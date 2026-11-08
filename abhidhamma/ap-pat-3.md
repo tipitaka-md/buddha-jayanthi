@@ -1,0 +1,1832 @@
+# 3. Dukatika paṭṭhānaṃ
+
+**Abhidhammapiṭaka / Paṭṭhānappakaraṇaṃ**
+
+> **Source:** Buddha Jayanthi Tripitaka (`ap-pat-3.json`)
+> **BJT Book:** Vol. 57
+
+---
+
+
+<!-- BJT Page 1175 -->
+<a id="page-1175"></a>
+
+##### *[BJT Page 1175]*
+
+### 3. Dukatika paṭṭhānaṃ
+
+##### 1. Hetukusala dukatikaṃ.
+
+Hetuṃ kusalaṃ dhammaṃ paṭicca hetu kusalo dhammo uppajjati hetupaccayā, hetuṃ kusalaṃ dhammaṃ paṭicca na hetu kusalo dhammo uppajjati hetupaccayā, hetuṃ kusalaṃ dhammaṃ paṭicca hetu kusalo ca na hetu kusalo ca dhammā uppajjanti hetupaccayā, na hetuṃ kusalaṃ dhammaṃ paṭicca na hetu kusalo dhammo uppajjati hetupaccayā, na hetuṃ kusalaṃ dhammaṃ paṭicca hetu kusalo dhammo uppajjati hetu paccayā, na hetuṃ kusalaṃ dhammaṃ paṭicca hetu kusalo ca na hetu kusalo ca dhammā uppajjanti hetupaccayā, hetuṃ kusalaṃ ca na hetuṃ kusalaṃ ca na hetuṃ kusalaṃ ca dhammaṃ paṭicca hetu kusalo dhammo uppajjati hetupaccayā, hetuṃ kusalaṃ ca na hetuṃ kusalaṃ ca dhammaṃ paṭicca na hetu kusalo dhammo uppajjati hetupaccayā, hetuṃ kusalaṃ ca na hetuṃ kusalaṃ ca dhammaṃ paṭicca hetu kusalo ca na hetu kusalo ca dhammā uppajjanti hetupaccayā.
+
+Hetuṃ kusalaṃ dhammaṃ paṭicca hetu kusalo dhammo uppajjati ārammaṇapaccayā, hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava. Nissaye nava, upanissaye nava. Purejāte nava, āsevane nava, kamme nava, āhāre nava, indriye nava, jhāne nava, magge nava, sampayutte nava, vippayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava. Hetuṃ kusalaṃ dhammaṃ paṭicca hetu kusalo dhammo uppajjati na adhipatipaccayā hetuṃ kusalaṃ dhammaṃ paṭicca na hetu kusalo dhammo uppajjati na adhipatipaccayā. Hetuṃ kusalaṃ dhammaṃ paṭicca hetu kusalo ca na hetu kusalo ca dhammā uppajjanti na adhipati paccayā, na hetuṃ kusalaṃ dhammaṃ paṭicca na hetu kusalo dhammo uppajjati na adhipati paccayā-. Tīṇi-. Hetuṃ kusalaṃ ca na hetuṃ kusalaṃ ca dhammaṃ paṭicca hetu kusalo dhammo uppajjati na adhipati paccayā. Tīṇi. Hetuṃ kusalaṃ dhammaṃ paṭicca hetu kusalo dhammo uppajjati na purejātapaccayā, nava. Na pacchājāta paccayā, nava. Na āsevanapaccayā nava.
+
+Hetuṃ kusalaṃ dhammaṃ paṭicca na hetu kusalo dhammo uppajjati na kammapaccayā, na hetuṃ kusalaṃ dhammaṃ paṭicca na hetu kusalo dhammo uppajjati na kammapaccayā. Hetuṃ
+
+
+<!-- BJT Page 1176 -->
+<a id="page-1176"></a>
+
+##### *[BJT Page 1176]*
+
+Kusalaṃ ca na hetuṃ kusalaṃ ca dhammaṃ paṭicca na hetu kusalo dhammo uppajjati na kammapaccayā. Hetuṃ kusalaṃ dhammaṃ paṭicca hetu kusalo dhammo uppajjati na vipāka paccayā, nava. Na vippayutta paccayā. Nava. Nādhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetupaccayā nādhipatiyā nava, nādhipatipaccayā hetuyā nava, ārammaṇe nava, (sahajātavārampi paccayavārampi nissayavārampi saṃsaṭṭhavārampi sampayuttavārampi paṭiccavārasadisaṃ. Ganthaṃ vitthāretabbaṃ.)
+
+Hetu kusalo dhammo hetussa kusalassa dhammassa hetu paccayena paccayo. Hetu kusalo dhammo na hetussa kusalassa dhammassa hetu paccayena paccayo. Hetu kusalo dhammo hetussa kusalassa ca na hetussa kusalassa ca dhammassa hetupaccayena paccayo. Hetu kusalo dhammo hetussa kusalassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Na hetu kusalo dhammo na hetussa kusalassa dhammassa ārammaṇapaccayena paccayo. Tīṇi, hetu kusalo ca na hetu kusalo ca dhammā hetussa kusalassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Hetu kusalo dhammo hetussa kusalassa dhammassa adhipati paccayena paccayo. Ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu kusalo dhammo na hetussa kusalassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Hetu kusalo ca na hetu kusālo ca dhammā hetussa kusalassa dhammassa adhipati paccayena paccayo. Ārammaṇādhipati, tīṇi. Hetu kusalo dhammo hetussa kusalassa dhammassa anantara paccayena paccayo, samanantara paccayena paccayo. Sahajātapaccayena paccayo, aññamaññapaccayena paccayo, nissaya paccayena paccayo, upanissaya paccayena paccayo, ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo, tīṇi. Na hetu kusalo dhammo na hetussa kusalassa dhammassa upanissaya paccayena paccayo. Ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo. Tīṇi hetu kusālo ca na hetu kusalo ca dhammā hetussa kusalassa dhammassa upanissaya paccayena paccayo, ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo, tīṇi āsevane nava.
+
+Na hetu kusalo dhammo na hetussa kusalassa dhammassa kamma paccayena paccayo, na hetu kusalo dhammo hetussa kusalassa dhammassa kammapaccayena paccayo, na hetu kusalo
+
+
+<!-- BJT Page 1177 -->
+<a id="page-1177"></a>
+
+##### *[BJT Page 1177]*
+
+Dhammo hetussa kusalassa ca na hetussa kusalassa ca dhammassa kammapaccayena paccayo, na hetu kusalo dhammo na hetussa kusalassa dhammassa āhārapaccayena paccayo, tīṇi, hetu kusalo dhammo hetussa kusalassa dhammassa indriyapaccayena paccayo, nava. Na hetu kusalo dhammo na hetussa kusalassa dhammassa jhānapaccayena paccayo, tīṇi. Hetu kusalo dhammo hetussa kusalassa dhammassa maggapaccayena paccayo, nava-. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava.
+
+Hetu kusalo dhammo hetussa dhammassa ārammaṇapaccayena paccayo, sahajātapaccayena paccayo, upanissaya paccayena paccayo, tīṇi, na hetu kusalo dhammo na hetussa kusalassa dhammassa ārammaṇapaccayena paccayo, sahajāta -pe- upanissaya na hetu kusalo dhammo hetussa kusalassa dhammassa ārammaṇapaccayena paccayo, sahajāta -pe- upanissayapaccayena paccayo, na hetu kusalo dhammo hetussa kusalassa ca na hetussa kusalassa ca dhammassa ārammaṇapaccayena paccayo, sahajātaṃ-. Upanissayapaccayena paccayo, hetu kusalo ca na hetu kusalo ca dhammā hetussa kusalassa dhammassa ārammaṇapaccayena paccayo, sahajāta -pe- upanissaya paccayena paccayo, tīṇi. Na hetuyā nava, na ārammaṇe nava, na adhipatiyā nava, no avigate nava, hetupaccayā na ārammaṇe tīṇi, no natthiyā tīṇi, no vigate tīṇi, na hetupaccayā ārammaṇe nava, avigate nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi, gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ akusalaṃ dhammaṃ paṭicca hetu akusalo dhammo uppajjati hetupaccayā, hetuṃ akusalaṃ dhammaṃ paṭicca na hetu akusalo dhammo uppajjati hetupaccayā, hetuṃ akusalaṃ dhammaṃ paṭicca hetu akusalo ca na hetu akusalo ca dhammā uppajjanti hetupaccayā, na hetuṃ akusalaṃ dhammaṃ paṭicca na hetu akusalo dhammo uppajjati hetu paccayā, na hetuṃ akusalaṃ dhammaṃ paṭicca hetu akusalo dhammo uppajjati hetu paccayā, na hetuṃ akusalaṃ dhammaṃ paṭicca hetu akusalo ca na hetu akusalo ca dhammā uppajjanti hetupaccayā, hetuṃ
+
+
+<!-- BJT Page 1178 -->
+<a id="page-1178"></a>
+
+##### *[BJT Page 1178]*
+
+Akusalaṃ ca na hetuṃ akusalaṃ ca dhammaṃ paṭicca hetu akusalo dhammo uppajjati hetupaccayā, hetuṃ akusalaṃ ca na hetuṃ akusalaṃ ca dhammaṃ paṭicca na hetu akusalo dhammo uppajjati hetupaccayā, hetuṃ akusalaṃ ca na hetuṃ akusalaṃ ca dhammaṃ paṭicca hetu akusalo ca na hetu akusalo ca dhammā uppajjanti hetupaccayā. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, kamme nava, āhāre nava, avigate nava, na hetuṃ akusalaṃ dhammaṃ paṭicca hetu akusalo dhammo uppajjati na hetupaccayā, na hetuṃ akusalaṃ dhammaṃ paṭicca hetu akusalo dhammo uppajjati na adhipati paccayā, nava. Hetuṃ akusalaṃ dhammaṃ paṭicca na hetu akusalo dhammo uppajjati na kammapaccayā na hetuṃ akusalaṃ dhammaṃ paṭicca na hetu akusalo dhammo uppajjati na kammapaccayā, hetu akusalaṃ ca na hetuṃ akusalaṃ ca dhammaṃ paṭicca na hetu akusalo dhammo uppajjati na kammapaccayā, na hetuyā ekaṃ, na adhipatiyā nava, na purejāte nava, na pacchājāte na va, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetupaccayā na adhipatiyā nava, na hetupaccayā ārammaṇe ekaṃ, (sahajātavāraṃpi paccayavāraṃpi nissayavāraṃpi saṃsaṭṭhavāraṃpi sampayuttavāraṃpi paṭiccavārasadisaṃ-. Vitthāretabbaṃ.)
+
+Hetu akusalo dhammo hetussa akusalassa dhammassa hetupaccayena paccayo, hetu akusalo dhammo na hetussa akusalassa dhammassa hetupaccayena paccayo. Hetu akusalo dhammo hetussa akusalassa ca na hetussa akusalassa ca dhammassa hetupaccayena paccayo-. Hetu akusalo dhammo hetussa akusalassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Na hetu akusalo dhammo na hetussa akusalassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Hetu akusālo ca na hetu akusalo ca dhammā hetussa akusalassa dhammassa ārammaṇapaccayena paccayo, tīṇi, na hetu akusalo dhammo hetussa akusalassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, tīṇi, na hetu akusalo dhammo na hetussa akusalassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi, hetu akusalo ca na hetu akusalo ca dhammā hetussa akusalassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, tīṇi, na hetu akusalo dhammo na hetussa akusalassa dhammassa kammapaccayena paccayo, na hetu akusalo dhammo hetussa akusalassa dhammassa kammapaccayena paccayo, na hetu akusalo
+
+
+<!-- BJT Page 1179 -->
+<a id="page-1179"></a>
+
+##### *[BJT Page 1179]*
+
+Dhammo hetussa akusalassa ca na hetussa akusalassa ca dhammassa kammapaccayena paccayo. Tīṇi, na hetu akusalo dhammo na hetussa akusalassa dhammassa āhārapaccayena paccayo, tīṇi, na hetu akusalo dhammo na hetussa akusalassa dhammassa indriyapaccayena paccayo, tīṇi, na hetu akusalo dhammo na hetussa akusalassa dhammassa jhānapaccayena paccayo, tīṇi, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, āhāre tīṇi, indriye tīṇi, jhāne tīṇi, magge tīṇi, sampayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava.
+
+Hetu akusalo dhammo hetussa akusalassa dhammassa ārammaṇa paccayena paccayo, sahajāta, upanissayapaccayena paccayo, -pe- na hetuyā nava, na ārammaṇe nava, na adhipatiyā nava, na anantare nava, na samanantare nava, na sahajāte nava, na aññamaññe nava, -pe- no avigate nava, hetupaccayā nārammaṇe tīṇi, na hetu paccayā ārammaṇe nava (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.) hetuṃ abyākataṃ dhammaṃ paṭicca hetu abyākato dhammo uppajjati hetupaccayā, hetuṃ abyākataṃ dhammaṃ paṭicca na hetu abyākato dhammo uppajjati hetupaccayā, hetuṃ abyākataṃ dhammaṃ paṭicca hetu abyākato ca na hetu abyākato ca dhammā uppajjanti hetupaccayā, na hetuṃ abyākataṃ dhammaṃ paṭicca na hetu abyākato dhammo uppajjati hetupaccayā, tīṇi. Hetuṃ abyākataṃ ca na hetuṃ abyākataṃ ca dhammaṃ paṭicca hetu abyākato dhammo uppajjati hetupaccayā, tīṇi.
+
+Hetuṃ abyākataṃ dhammaṃ paṭicca hetu abyākato dhammo uppajjati ārammaṇapaccayā, hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte nava, pacchājāte nava, āsevane nava, kamme nava, vipāke nava, āhāre nava, indriye nava, jhāne nava, magge nava, sampayutte nava, vippayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava.
+
+
+<!-- BJT Page 1180 -->
+<a id="page-1180"></a>
+
+##### *[BJT Page 1180]*
+
+Na hetuṃ abyākataṃ dhammaṃ paṭicca na hetu abyākato dhammo uppajjati na hetupaccayā, hetuṃ abyākataṃ dhammaṃ paṭicca na hetu abyākato dhammo uppajjati na ārammaṇapaccayā, na hetuṃ abyākataṃ dhammaṃ paṭicca na hetu abyākato dhammo uppajjati na ārammaṇa paccayā, hetuṃ abyākataṃ ca na hetuṃ abyākataṃ ca dhammaṃ paṭicca na hetu abyākato dhammo uppajjati na ārammaṇa paccayā, hetuṃ abyākataṃ dhammaṃ paṭicca hetu abyākato dhammo uppajjati na adhipati paccayā nava, hetuṃ abyākataṃ dhammaṃ paṭicca na hetu abyākato dhammo uppajjati na kammapaccayā-. Na hetuṃ abyākataṃ dhammaṃ paṭicca na hetu abyākato dhammo uppajjati na kamma paccayā, hetuṃ abyākataṃ ca na heṃ abyākataṃ ca dhammaṃ paṭicca na hetu abyākato dhammo uppajjati na kamma paccayā, na hetuṃ abyākataṃ dhammaṃ paṭicca na hetu abyākato dhammo uppajjati na āhāra paccayā, na indriya paccayā, na jhāna paccayā, na hetuyā ekaṃ, na ārammaṇe tīṇi, na adhipatiyā nava, na anantare tīṇi, na samanantare tīṇi, na aññamaññe tīṇi, na upanissaye tīṇi, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge ekaṃ, na sampayutte tīṇi, na vippayutte nava, no natthiyā tīṇi, no vigate tīṇi. Hetupaccayā na ārammaṇe tīṇi, na adhipatiyā nava, na hetupaccayā ārammaṇe ekaṃ (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetu abyākato dhammo hetussa abyākatassa dhammassa hetupaccayena paccayo, hetu abyākato dhammo na hetussa abyākatassa dhammassa hetupaccayena paccayo, hetu abyākato dhammo hetussa abyākatassa ca na hetussa abyākatassa ca dhammassa hetupaccayena paccayo, hetu abyākato dhammo hetussa abyākatassa dhammassa ārammaṇapaccayena paccayo, nava, hetu abyākato dhammo hetussa abyākatassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu abyākato dhammo na hetussa abyākatassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Hetu abyākato ca na hetu abyākato ca dhammo hetussa abyākatassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, tīṇi. Na hetu abyākato dhammo na hetussa abyākatassa dhammassa purejātapaccayena paccayo, tīṇi. Hetu abyākato dhammo na hetussa abyākatassa
+
+
+<!-- BJT Page 1181 -->
+<a id="page-1181"></a>
+
+##### *[BJT Page 1181]*
+
+Dhammassa pacchājātapaccayena paccayo, na hetu abyākato dhammo na hetussa abyākatassa dhammassa pacchājātapaccayena paccayo, hetu abyākato ca na hetu abyākato ca dhammā na hetussa abyākatassa dhammassa pacchājātapaccayena paccayo, na hetu abyākato dhammo na hetussa abyākatassa dhammassa kamma paccayena paccayo, tīṇi. Hetu abyākato dhammo hetussa abyākatassa dhammassa vipākapaccayena paccayo, nava.
+
+Na hetu abyākato dhammo na hetussa abyākatassa dhammassa āhārapaccayena paccayo, indriyapaccayena paccayo, jhāna, - magga-. Sampayuttapaccayena paccayo, hetu abyākato dhammo na hetussa abyākatassa dhammassa vippayuttapaccayena paccayo, na hetu abyākato dhammo na hetussa abyākatassa dhammassa vippayuttapaccayena paccayo, tīṇi-. Hetu abyākato ca na hetu abyākato ca dhammā na hetussa abyākatassa dhammassa vippayutta paccayena paccayo, hetuyā tīṇi. Ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte tīṇi, pacchājāte tīṇi, āsevane nava, kamme tīṇi, vipāke nava. Āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, vippayutte pañca, atthiyā nava, natthiyā nava, vigate nava, avigate nava.
+
+Hetu abyākāto dhammo hetussa abyākatassa dhammassa ārammaṇapaccayena paccayo, sahajāta-. Upanissayapaccayena paccayo, hetu abyākato dhammo na hetussa abyākatassa dhammassa ārammaṇapaccayena paccayo, sahajātapaccayena paccayo, upanissaya paccayena paccayo, pacchājātapaccayena paccayo, hetu abyākato dhammo hetussa abyākatassa ca na hetussa abyākatassa ca dhammassa ārammaṇapaccayena paccayo, sahajāta-. Upanissaya-. Na hetu abyākato dhammo na hetussa abyākatassa dhammassa ārammaṇapaccayena paccayo, sahajāta-. Upanissaya-. Purejāta-. Pacchājāta-. Āhāra-. Indriyapaccayena paccayo, na hetuyā nava, na ārammaṇe nava, na adhipatiyā nava, na hetupaccayā na ārammaṇe tīṇi. Na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetukusala dukatikaṃ niṭṭhikaṃ.</p>
+
+
+<!-- BJT Page 1182 -->
+<a id="page-1182"></a>
+
+##### *[BJT Page 1182]*
+
+##### 2. Hetu vedanā dukatikaṃ
+
+Hetuṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca hetu sukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā, hetuṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca na hetu sukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā, hetuṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca hetu sukhāya vedanāya sampayutto ca na hetu sukhāya vedanāya sampayutto ca dhammā uppajjanti hetupaccayā, na hetuṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca na hetu sukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā, na hetuṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca hetu sukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā, na hetuṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca hetu sukhāya vedanāya sampayutto ca na hetu sukhāya vedanāya sampayutto ca dhammā uppajjanti hetupaccayā-. Hetuṃ sukhāya vedanāya sampayuttaṃ ca na hetuṃ sukhāya vedanāya sampayuttaṃ ca dhammaṃ paṭicca hetu sukhāya vedanāya sampayutto dhammo uppajjati hetu paccayā. Hetuṃ sukhāya vedanāya sampayuttaṃ ca na hetuṃ sukhāya vedanāya sampayuttaṃ ca dhammaṃ paṭicca na hetuṃ sukhāya vedanāya sampayuttaṃ ca dhammaṃ paṭicca na hetu sukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā. Hetuṃ sukhāya vedanāya sampayuttaṃ ca na hetuṃ sukhāya vedanāya sampayuttaṃ ca dhammaṃ paṭicca hetu sukhāya vedanāya sampayutto ca na hetu sukhāya vedanāya sampayutto ca dhammā uppajjanti hetupaccayā. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte nava, āsevane nava, kamme nava, vipāke nava, āhāre nava, -pe- avigate nava.
+
+Na hetuṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca na hetu sukhāya vedanāya sampayutto dhammo uppajjati na hetupaccayā, hetuṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca hetu sukhāya vedanāya sampayutto dhammo uppajjati na adhipati paccayā, hetuṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca na hetu sukhāya vedanāya sampayutto dhammo uppajjati na adhipati paccayā, na hetuyā ekaṃ, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na jhāne ekaṃ, na magge ekaṃ, na vippayutte nava. Hetupaccayā na adhipatiyā nava, na hetupaccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi
+
+
+<!-- BJT Page 1183 -->
+<a id="page-1183"></a>
+
+##### *[BJT Page 1183]*
+
+Nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, vitthāretabbaṃ.)
+
+Hetu sukhāya vedanāya sampayutto dhammo hetussa sukhāya vedanāya sampayuttassa dhammassa hetupaccayena paccayo, tīṇi. Hetu sukhāya vedanāya sampayutto dhammo hetussa sukhāya vedanāya sampayuttassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Na hetu sukhāya vedanāya sampayutto dhammo na hetussa sukhāya vedanāya sampayuttassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Hetu sukhāya vedanāya sampayutto ca na hetu sukhāya vedanāya sampayutto ca dhammā hetussa sukhāya vedanāya sampayuttassa dhammassa ārammaṇapaccayena pacayo, tīṇi hetu sukhāya vedanāya sampayutto dhammo hetussa sukhāya vedanāya sampayuttassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu sukhāya vedanāya sampayutto dhammo na hetussa sukhāya vedanāya sampayuttassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Hetu sukhāya vedanāya sampayutto ca na hetu sukhāya vedanāya sampayutto ca dhammā hetussa sukhāya vedanāya sampayuttassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, tīṇi.
+
+Hetu sukhāya vedanāya sampayutto dhammo hetussa sukhāya vedanāya sampayuttassa dhammassa upanissayapaccayena paccayo, ārammaṇūpanissayo anantarūpanissayo, pakatūpanissayo, nava, na hetu sukhāya vedanāya sampayutto dhammo na hetussa sukhāya vedanāya sampayuttassa dhammassa kamma paccayena paccayo, na hetu sukhāya vedanāya sampayutto dhammo hetussa sukhāya vedanāya sampayuttassa dhammassa kammapaccayena paccayo, na hetu sukhāya vedanāya sampayutto dhammo hetussa sukhāya vedanāya sampayuttassa ca na hetussa sukhāya vedanāya sampayuttassa ca dhammassa kammapaccayena paccayo, vipākapaccayena paccayo, na hetu sukhāya vedanāya sampayutto dhammo na hetussa sukhāya vedanāya sampayuttassa dhammassa āhārapaccayena paccayo, tīṇi. Hetu sukhāya vedanāya sampayutto dhammo hetussa sukhāya vedanāya sampayuttassa dhammassa avigatapaccayena paccayo. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi. Vipāke nava, āhāre tīṇi,
+
+
+<!-- BJT Page 1184 -->
+<a id="page-1184"></a>
+
+##### *[BJT Page 1184]*
+
+Indriye nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava. Hetu sukhāya vedanāya sampayutto dhammo hetussa sukhāya vedanāya sampayuttassa dhammassa ārammaṇapaccayena paccayo, sahajāta-. Upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, no avigate nava, hetu paccayā na ārammaṇe tīṇi. Na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyampi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ dukkhāya vedanāya sampayuttaṃ dhammaṃ paṭicca hetu dukkhāya vedanāya sampayutto dhammā uppajjati hetupaccayā, hetuṃ dukkhāya vedanāya sampayuttaṃ dhammaṃ paṭicca na hetu dukkhāya vedanāya sampayutto dhammo uppajjati hetupaccayā, hetuṃ dukkhāya vedanāya sampayuttaṃ dhammaṃ paṭicca hetu dukkhāya vedanāya sampayutto ca na hetu dukkhāya vedanāya sampayutto ca dhammā uppajjanti hetu paccayā, na hetuṃ dukkhāya vedanāya sampayuttaṃ dhammaṃ paṭicca na hetu dukkhāya vedanāya sampayutto dhammo uppajjati hetupaccayā, tīṇi. Hetuṃ dukkhāya vedanāya sampayuttaṃ ca na hetuṃ dukkhāya vedanāya sampayuttaṃ ca dhammaṃ paṭicca hetu dukkhāya vedanāya sampayutto dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte nava, āsevane nava, kamme nava, vipāke ekaṃ, āhāre nava, indriye nava, jhāne nava, magge nava, sampayutte nava, vippayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava.
+
+Na hetuṃ dukkhāya vedanāya sampayuttaṃ dhammaṃ paṭicca na hetu dukkhāya vedanāya sampayutto dhammo uppajjati hetupaccayā, hetuṃ dukkhāya vedanāya sampayuttaṃ dhammaṃ paṭicca hetu dukkhāya vedanāya sampayutto dhammo uppajjati na adhipati paccayā, na hetuyā ekaṃ, na adhipatiyā nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na jhāne ekaṃ, na magge ekaṃ, hetu paccayā na adhipatiyā nava, na hetu paccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāre sadisaṃ, evaṃ vitthāretabbaṃ.)
+
+
+<!-- BJT Page 1185 -->
+<a id="page-1185"></a>
+
+##### *[BJT Page 1185]*
+
+Hetu dukkhāya vedanāya sampayutto dhammo hetussa dukkhāya vedanāya sampayuttassa dhammassa hetupaccayena paccayo, hetu dukkhāya vedanāya sampayutto dhammo na hetussa dukkhāya vedanāya sampayuttassa dhammassa hetupaccayena paccayo, hetu dukkhāya vedanāya sampayutto dhammo hetussa dukkhāya vedanāya sampayuttassa ca na hetussa dukkhāya vedanāya sampayuttassa ca dhammassa hetupaccayena paccayo. Hetu dukkhāya vedanāya sampayutto dhammo hetussa dukkhāya vedanāya sampayuttassa dhammassa ārammaṇapaccayena paccayo. Tīṇi, na hetu dukkhāya vedanāya sampayutto dhammo na hetussa dukkhāya vedanāya sampayuttassa dhammassa ārammaṇapaccayena paccayo, tīṇi, hetu dukkhāya vedanāya sampayutto ca na hetu dukkhāya vedanāya sampayutto ca dhammā hetussa dukkhāya vedanāya sampayuttassa dhammassa ārammaṇapaccayena paccayo, tīṇi, na hetu dukkhāya vedanāya sampayutto dhammo na hetussa dukkhāya vedanāya sampayuttassa dhammassa kammapaccayena paccayo, tīṇi, hetuyā tīṇi, ārammaṇe nava, adhipatiyā tīṇi, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, vipāke ekaṃ, āhāre tīṇi, indriye tīṇi, jhāne tīṇi, magge tīṇi, sampayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava.
+
+Hetu dukkhāya vedanāya sampayutto dhammo hetussa dukkhāya vedanāya sampayuttassa dhammassa ārammaṇapaccayena paccayo, sahajāta-. Upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, na adhipatiyā nava, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetu adukkhamasukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca hetu adukkhamasukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ adukkhamasukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca na hetu adukkhamasukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā, tīṇi. Hetuṃ adukkhamasukhāya vedanāya sampayuttaṃ ca na hetuṃ adukkhamasukhāya vedanāya sampayuttaṃ ca dhammaṃ paṭicca hetu adukkhamasukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā, tīṇi, hetuyā nava, ārammaṇe nava,
+
+
+<!-- BJT Page 1186 -->
+<a id="page-1186"></a>
+
+##### *[BJT Page 1186]*
+
+Adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte nava, āsevane nava, kamme nava, vipāke nava, āhāre nava, indriye nava, jhāne nava, magge nava, sampayutte nava, vippayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava.
+
+Na hetuṃ adukkhamasukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca na hetu adukkhamasukhāya vedanāya sampayutto dhammo uppajjati na hetu paccayā. Dve, hetuṃ adukkhamasukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca hetu adukkhamasukhāya vedanāya sampayutto dhammo uppajjati na adhipati paccayā-. Na hetuyā dve, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na jhāne ekaṃ, na magge ekaṃ, na vippayutte nava, hetupaccayā na adhipatiyā nava, na hetupaccayā ārammaṇe dve, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, evaṃ vitthāretabbaṃ.)
+
+Hetu adukkhamasukhāya vedanāya sampayutto dhammo hetussa adukkhamasukhāya vedanāya sampayuttassa dhammassa hetupaccayena paccayo, tīṇi, hetu adukkhamasukhāya vedanāya sampayutto dhammo hetussa adukkhamasukhāya vedanāya sampayuttassa dhammassa ārammaṇa paccayena paccayo, nava. Hetu adukkhamasukhāya vedanāya sampayutto dhammo hetussa adukkhamasukhāya vedanāya sampayuttassa dhammassa adhipatipaccayena paccayo. Ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu adukkhamasukhāya vedanāya sampayutto dhammo na hetussa adukkhamasukhāya vedanāya sampayuttassa dhammassa adhipati paccayena paccayo. Ārammaṇādhipati, sahajātādhipati, tīṇi. Hetu adukkhamasukhāya vedanāya sampayutto ca na hetu adukkhamasukhāya vedanāya sampayutto ca dhammā hetussa adukkhamasukhāya vedanāya sampayuttassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, tīṇi. Ārammaṇādhipati yeva. Hetu adukkhamasukhāya vedanāya sampayutto dhammo hetussa adukkhamasukhāya vedanāya sampayuttassa dhammassa upanissaya paccayena paccayo ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo, nava. Āsevane nava.
+
+Na hetu adukkhamasukhāya vedanāya sampayutto dhammo na hetussa adukkhamasukhāya vedanāya sampayuttassa dhammassa kammapaccayena paccayo, tīṇi hetu adukkhamasukhāya vedanāya sampayutto dhammo hetussa adukkhamasukhāya vedanāya sampayuttassa dhammassa vipāka
+
+
+<!-- BJT Page 1187 -->
+<a id="page-1187"></a>
+
+##### *[BJT Page 1187]*
+
+Paccayena paccayo. Nava. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava. Aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava, hetu adukkhamasukhāya vedanāya sampayutto dhammo hetussa adukkhamasukhāya vedanāya sampayuttassa dhammassa ārammaṇa paccayena paccayo, sahajāta paccayena paccayo, upanissayapaccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetuvedanā dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 3. Hetuvipāka dukatikaṃ.
+
+Hetuṃ vipākaṃ dhammaṃ paṭicca hetu vipāko dhammo uppajjati hetu paccayā, hetuṃ vipākaṃ dhammaṃ paṭicca na hetu vipāko dhammo uppajjati hetupaccayā. Hetuṃ vipākaṃ dhammaṃ paṭicca hetu vipāko ca na hetu vipāko ca dhammā uppajjanti hetu paccayā, na hetuṃ vipākaṃ dhammaṃ paṭicca na hetu vipāko dhammo uppajjati hetupaccayā, tīṇi. Hetu vipākaṃ ca na hetuṃ vipākaṃ ca dhammaṃ paṭicca hetu vipāko dhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe tīṇi, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte nava, kamme nava, vipāke nava, āhāre nava, indriye nava, jhāne nava, magge nava, sampayutte nava, vippayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava. Na hetuṃ vipākaṃ dhammaṃ paṭicca na hetu vipāko dhammo uppajjati na hetu paccayā, hetuṃ vipākaṃ dhammaṃ paṭicca hetu vipāko dhammo uppajjati na adhipati paccayā, na hetu paccayā ekaṃ, na adhipatiyā nava, na purejāte nava. Na pacchājāte nava, na āsevane nava, na jhāne ekaṃ, na magge ekaṃ, na vippayutte nava, hetupaccayā na adhipatiyā nava, na hetu paccayā ārammaṇe ekaṃ, (sahajāta vāropi paccaya vāropi nissayavāropi saṃsaṭṭha vāropi sampayutta vāropi paṭiccavāra sadisaṃ, evaṃ vitthāretabbaṃ.)
+
+
+<!-- BJT Page 1188 -->
+<a id="page-1188"></a>
+
+##### *[BJT Page 1188]*
+
+Hetu vipāko dhammo hetussa vipākassa dhammassa hetu paccayena paccayo, tīṇi-. Hetu vipāko dhammo hetussa vipākassa dhammassa ārammaṇapaccayena paccayo tīṇi. Na hetu vipāko dhammo na hetussa vipākassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Hetu vipāko ca na hetu vipāko ca dhammā hetussa vipākassa dhammassa ārammaṇa paccayena paccayo, tīṇi tadārammaṇāyeva labbhanti. Hetu vipāko dhammo hetussa vipākassa dhammassa adhipatipaccayena paccayo. Tīṇi (sahajātādhipatiyeva labbhati, ārammaṇādhipati natthi.) -pe- hetu vipāko dhammo hetussa vipākassa dhammassa upanissayapaccayena paccayo, anantarūpanissayo. Pakatūpanissayo, hetu vipāko dhammo na hetussa vipākassa dhammassa upanissayapaccayena paccayo, anantarūpanissayo, pakatūpanissayo, hetu vipāko dhammo hetussa vipākassa ca na hetussa vipākassa ca dhammassa upanissaya paccayena paccayo. Anantarūpanissayo, pakatūpanissayo, na hetu vipāko dhammo na hetussa vipākassa dhammassa upanissaya paccayena paccayo. Anantarū, pakatū, -pe- (itare dve anantarūpa nissayo, pakatūpanissayo yeva)
+
+Na hetu vipāko dhammo na hetussa vipākassa dhammassa kammapaccayena paccayo, tīṇi. (sahajāta kamma meva.) hetu vipāko dhammo hetussa vipākassa dhammassa vipākapaccayena paccayo, nava. Na hetu vipāko dhammo na hetussa vipākassa dhammassa āhāra paccayena paccayo. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā cha. Anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava hetuvipāko dhammo hetussa vipākassa dhammassa ārammaṇapaccayena paccayo, sahajātā-. Upanissayapaccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi. Na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ vipākadhammadhammaṃ paṭicca hetu vipākadhammadhammo uppajjati hetupaccayā, hetuṃ vipākadhammadhammaṃ paṭicca na hetu vipāka dhammadhammo uppajjati hetu paccayā, hetuṃ vipākadhamma-
+
+
+<!-- BJT Page 1189 -->
+<a id="page-1189"></a>
+
+##### *[BJT Page 1189]*
+
+Dhammaṃ paṭicca hetu vipākadhammadhammo ca na hetu vipākadhammadhammo ca dhammā uppajjanti hetu paccayā, na hetuṃ vipākadhammadhammaṃ paṭicca na hetu vipākadhammadhammo uppajjati hetu paccayā tīṇi. Hetuṃ vipāka dhammadhammaṃ ca na hetuṃ vipākadhammadhammaṃ ca paṭicca hetu vipākadhammadhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, -pe- kamme nava, āhāre nava, indriye nava, jhāne nava, magge nava, sampayutte nava, vippayutte nava, atthiyā nava, natthiyā nava, sampayutte nava, vippayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava. Na hetuṃ vipākadhammadhammaṃ paṭicca hetu vipākadhammadhammo uppajjati na hetupaccayā, hetuṃ vipākadhammadhammaṃ paṭicca hetu vipākadhammadhammo uppajjati na adhipati paccayā, nava hetuṃ vipākadhammadhammaṃ paṭicca hetu vipākadhammadhammo uppajjati na purejātapaccayā nava, na pacchājāte nava. Na āsevane nava, hetuṃ vipākadhammadhammaṃ paṭicca na hetu vipākadhammadhammo uppajjati na kamma paccayā, na hetuṃ vipākadhammadhammaṃ paṭicca na hetu vipākadhammadhammo uppajjati na kamma pacacyā, hetuṃ vipākadhammadhammañca na hetuṃ vipākadhammadhammañca paṭicca na hetu vipākadhammadhammo uppajjati na kamma paccayā na hetuyā ekaṃ, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetu paccayā na adhipatiyā nava, na hetupaccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭha vāropi sampayuttavāropi paṭiccavārasadisaṃ, evaṃ vitthāretabbaṃ.)
+
+Hetu vipākadhammadhammo hetussa vipākadhammadhammassa hetupaccayena paccayo, tīṇi. Hetu vipākadhammadhammo hetussa vipākadhammadhammassa ārammaṇapaccayena paccayo, nava. Hetu vipākadhammadhammo hetussa vipākadhammadhammassa adhipatipaccayena paccayo. Ārammaṇādhipati-. Sahajātādhipati-. Nava. Hetu vipākadhammadhammo hetussa vipākadhammadhammassa anantarapaccayena paccayo, upanissayapaccayena paccayo, ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo, nava. Āsevane nava, na hetu vipākadhammadhammo na hetussa vipākadhammadhammassa kammapaccayena paccayo. Tīṇi, na hetu vipākadhammadhammo na hetussa vipākadhammadhammassa āhārapaccayena paccayo, hetuyā tīṇi. Ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte
+
+
+<!-- BJT Page 1190 -->
+<a id="page-1190"></a>
+
+##### *[BJT Page 1190]*
+
+Nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava, hetu vipākadhammadhammo hetussa vipākadhammadhammassa ārammaṇapaccayena paccayo. Sahajāta-. Upanissaya paccayena paccayo. Na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃ pi paccaniyaṃ pi anulomapaccaniyaṃ pi paccanīyānulomaṃ pi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ neva vipāka na vipākadhammadhammaṃ paṭicca hetu neva vipāka na vipākadhammadhammo uppajjati hetu paccayā. Tīṇi. Na hetuṃ ne va vipāka na vipākadhammadhammaṃ paṭicca na hetu neva vipāka na vipākadhammadhammo uppajjati hetu paccayā, tīṇi. Hetuṃ neva vipāka na vipākadhammadhammañca na hetuṃ neva vipāka na vipākadhammadhammañca paṭicca hetu neva vipāka na vipākadhammadhammo uppajjati hetupaccayā-. Tīṇi-. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte nava, āsevane nava, kamme nava, vipāke ekaṃ. Āhāre nava, indriye nava, jhāne nava, magge nava, sampayutte nava, vippayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava. Na hetuṃ neva vipāka na vipākadhammadhammaṃ paṭicca na hetu neva vipāka na vipākadhammadhammo uppajjati na hetupaccayā. Hetuṃ neva vipāka na vipākadhammadhammaṃ paṭicca na hetu neva vipāka na vipākadhammadhammo uppajjati na ārammaṇa paccayā, na hetuṃ neva vipākadhammadhammaṃ paṭicca na hetu neva vipāka na vipākadhammadhammo uppajjati na ārammaṇapaccayā, hetuṃ neva vipāka na vipākadhammadhammañca na hetu neva vipāka na vipākadhammadhammañca paṭicca na hetu neva vipāka na vipāka dhammadhammo uppajjati na ārammaṇapaccayā, hetuṃ neva vipāka na vipāka dhammadhammaṃ paṭicca hetu neva vipāka na vipāka dhammadhammo uppajjati na adhipatipaccayā, nava. Hetuṃ neva vipāka na vipāka dhammadhammaṃ paṭicca na hetu neva vipāka na vipāka dhammadhammo uppajjati na kammapaccayā, tīṇi. Na hetuṃ neva vipāka na vipāka dhammadhammaṃ paṭicca na hetu neva vipāka na vipāka dhammadhammo uppajjati na āhārapaccayā, na hetuyā ekaṃ, nārammaṇe tīṇi, na adhipatiyā nava, na anantare tīṇi. Na samanantare tīṇi, na
+
+
+<!-- BJT Page 1191 -->
+<a id="page-1191"></a>
+
+##### *[BJT Page 1191]*
+
+Aññamaññe tīṇi, na upanissaye tīṇi, na purejāte nava, na pacchājāte nava, nāsevane nava, na kamme tīṇi, na vipāke nava, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ. Na magge ekaṃ, na sampayutte tīṇi, na vippayutte nava, no natthiyā tīṇi, no vigate tīṇi, hetupaccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ vitthāretabbaṃ.)
+
+Hetu neva vipāka na vipākadhammadhammo hetussa neva vipāka na vipāka dhammadhammassa hetupaccayena paccayo, tīṇi -pe- hetu neva vipāka na vipāka dhammadhammo hetussa neva vipāka na vipāka dhammadhammassa adhipatipaccayena paccayo, sahajātādhipati, tīṇi na hetu neva vipāka na vipāka dhammadhammo na hetussa neva vipāka na vipākadhammadhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu neva vipāka na vipākadhammadhammo na hetussa neva vipāka na vipākadhammadhammassa purejāta paccayena paccayo, arammaṇa purejātaṃ, vatthu purejātaṃ, tīṇi. Hetu neva vipāka na vipāka dhammadhammo na hetussa neva vipāka na vipākadhammadhammassa pacchājātapaccayena paccayo, na hetu neva vipāka na vipāka dhammadhammo na hetussa neva vipāka na vipāka dhammadhammassa pacchājātapaccayena paccayo, hetu neva vipāka na vipāka dhammadhammo ca na hetu neva vipāka na vipākadhammadhammo ca na hetussa neva vipāka na vipākadhammadhammassa pacchājāta paccayena paccayo. Āsevane nava. Na hetu neva vipāka na vipāka dhamma dhammo na hetussa neva vipāka na vipāka dhammadhammassa kammapaccayena paccayo, tīṇi. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā cha, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte tīṇi, pacchājāte tīṇi, āsevane nava, kamme tīṇi, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, vippayutte pañca, atthiyā nava, natthiyā nava, vigate nava, avigate nava.
+
+Hetu neva vipāka na vipākadhammadhammo hetussa neva vipāka na vipākadhammadhammassa ārammaṇapaccayena paccayo, sahajāta paccayena paccayo, upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, na adhipatiyā nava, hetupaccayā
+
+
+<!-- BJT Page 1192 -->
+<a id="page-1192"></a>
+
+##### *[BJT Page 1192]*
+
+Na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccanīyānulomaṃ pi gaṇitaṃ, evaṃ gaṇettabbaṃ.)
+
+<p align="center">Hetuvipāka dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 4. Hetu upādinna dukatikaṃ
+
+Hetuṃ upādinnupādāniyaṃ dhammaṃ paṭicca hetu upādinnūpādāniyo dhammo uppajjati hetupaccayā, tīṇi, na hetuṃ upādinnupādāniyaṃ dhammaṃ paṭicca na hetu upādinnūpādāniyo dhammo uppajjati hetupaccayā, tīṇi. Hetuṃ upādinnupādāniyaṃ ca na hetuṃ upādinnupādāniyaṃ ca dhammaṃ paṭicca hetu upādinnūpādāniyo dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, anantare nava, samanantare nava, -pe- kamme nava, vipāke nava, -pe- avigate nava, na hetuṃ upādinnupādāniyaṃ dhammaṃ paṭicca na hetu upādinnūpādāniyo dhammo uppajjati na hetupaccayā, hetuṃ upādinnupādāniyaṃ dhammaṃ paṭicca na hetu upādinnupādāniyo dhammo uppajjati na ārammaṇapaccayā, na hetuṃ upādinnupādāniyaṃ dhammaṃ paṭicca na hetu upādinnūpādāniyo dhammo uppajjati na ārammaṇapaccayā, hetuṃ upādinnupādāniyaṃ ca na hetuṃ upādinnupādāniyaṃ ca dhammaṃ paṭicca na hetu upādinnūpādāniyo dhammo uppajjati na ārammaṇapaccayā, hetuṃ upādinnupādāniyaṃ dhammaṃ paṭicca hetu upādinnūpādāniyo dhammo uppajjati na adhipatipaccayā nava, na hetuṃ upādinnupādāniyaṃ dhammaṃ paṭicca na hetu upādinnūpādāniyo dhammo uppajjati na vipākapaccayā, na āhārapaccayā, na hetuyā ekaṃ, na ārammaṇe tīṇi, na adhipatiyā nava, na anantare tīṇi, na samanantare tīṇi. Na aññamaññe tīṇi. Na upanissaye tīṇi. Na purejāte nava, na pacchājāte nava, na āsevane nava, na vipāke ekaṃ, na āhāre ekaṃ, na indriye ekaṃ na jhāne ekaṃ, na magge ekaṃ na samputte tīṇi, na vipputte nava, no natthiyā tīṇi, no vigate tīṇi, hetu paccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu upādinnūpādāniyo dhammo hetussa upādinnūpādāniyassa dhammassa hetupaccayena paccayo, tīṇi. Hetu upādinnūpādāniyo dhammo hetussa upādinnūpādāniyassa dhammassa ārammaṇapaccayena
+
+
+<!-- BJT Page 1193 -->
+<a id="page-1193"></a>
+
+##### *[BJT Page 1193]*
+
+Paccayo, tīṇi. Na hetu upādinnūpādāniyo dhammo na hetussa upādinnūpādāniyassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Hetu upādinnūpādāniyo ca na hetu upādinnūpādāniyo ca dhammā na hetussa upādinnūpādāniyassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Hetuyā tīṇi, ārammaṇe nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte tīṇi, pacchājāte tīṇi, kamme tīṇi, vipāke nava, āhāre tīṇi. Indriye nava, jhāne tīṇi, magge nava, sampayutte nava, vippayutte pañca. Atthiyā nava, natthiyā nava, vigate nava, avigate nava. Hetu upādinnūpādāniyo dhammo hetussa upādinnūpādāniyassa dhammassa ārammaṇapaccayena paccayo. Sahajāta-. Upanissayapaccayena paccayo, tīṇi. Na hetu upādinnūpādāniyo dhammo na hetussa upādinnūpādāniyassa dhammassa ārammaṇapaccayena paccayo. Sahajātapaccayena paccayo, upanissaya paccayena paccayo, purejāta-. Paccachājāta-. Āhāra-. Indriya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, na adhipatiyā nava, hetupaccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccanīyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ anupādinnupādāniyaṃ dhammaṃ paṭicca hetu anupādinnupādāniyo dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ anupādinnupādāniyaṃ dhammaṃ paṭicca na hetu anupādinnupādāniyo dhammo uppajjati hetupaccayā, tīṇi. Hetuṃ anupādinnupādāniyañca na hetuṃ anupādinnupādāniyañca dhammaṃ paṭicca hetu anupādinnupādāniyo dhammo uppajjati hetupaccayā, tīṇi hetuyā nava, ārammaṇe nava, adhipatiyā nava, -pe- vigate nava, avigate nava, na hetuṃ anupādinnupādāniyaṃ dhammaṃ paṭicca na hetu anupādinnupādāniyo dhammo uppajjati na hetupaccayā. Dve, hetuṃ anupādinnupādāniyaṃ dhammaṃ paṭicca na hetu anupādinnupādāniyo dhammo uppajjati na ārammaṇapaccayā, na hetuṃ anupādinnupādāniyaṃ dhammaṃ paṭicca na hetu anupādinnupādāniyo dhammo uppajjati na ārammaṇapaccayā, hetuṃ anupādinnupādāniyañca na hetuṃ anupādinnupādāniyañca dhammaṃ paṭicca na hetu anupādinnupādāniyo dhammo uppajjati na ārammaṇapaccayā, na hetuyā dve, na ārammaṇe tīṇi, na adhipatiyā nava, na anantare tīṇi, na samanantare tīṇi, na aññamaññe tīṇi, na upanissaye tīṇi, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi,
+
+
+<!-- BJT Page 1194 -->
+<a id="page-1194"></a>
+
+##### *[BJT Page 1194]*
+
+Na vipāke nava, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge ekaṃ, na sampayutte tīṇi, na vippayutte nava, no natthiyā tīṇi, no vigate tīṇi, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe dve, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Evaṃ vitthāretabbaṃ.)
+
+Hetuṃ anupādinnupādāniyo dhammo hetussa anupādinnupādāniyassa dhammassa hetupaccayena paccayo, tīṇi, hetu anupādāniyo dhammo hetussa anupādinnupādāniyassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Na hetu anupādinnupādāniyo dhammo na hetussa anupādinnupādāniyassa dhammassa ārammaṇa paccayena paccayo. Nava hetu anupādinnupādāniyo dhammo hetussa anupādinnupādāniyassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu anupādinnupādāniyo dhammo na hetussa anupādinnupādāniyassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, nava. Hetu anupādinnupādāniyo dhammo hetussa anupādinnupādāniyassa dhammassa upanissayapaccayena paccayo, ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo, nava na hetu anupādinnupādāniyo dhammo na hetussa anupādinnupādāniyassa dhammassa purejātapaccayena paccayo, ārammaṇa purejātaṃ, tīṇi. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte tīṇi, pacchājāte tīṇi, āsevane nava, kamme tīṇi, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, vippayutte tīṇi, atthiyā nava, natthiyā nava, vigate nava, avigate nava. Hetu anupādinnupādāniyo dhammo hetussa anupādinnupādāniyassa dhammassa ārammaṇapaccayena paccayo, sahajāta-. Upanissayapaccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ anupādinna anupādāniyaṃ dhammaṃ paṭicca hetu anupādinna anupādāniyo dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ anupādinna anupādāniyaṃ dhammaṃ paṭicca na hetu anupādinna anupādāniyo dhammo uppajjati hetupaccayā. Tīṇi, hetuṃ.
+
+
+<!-- BJT Page 1195 -->
+<a id="page-1195"></a>
+
+##### *[BJT Page 1195]*
+
+Anupādinna anupādāniyañca na hetuṃ anupādinna anupādāniyañca dhammaṃ paṭicca hetu anupādinna anupādāniyo dhammo uppajjati hetupaccayā, tīṇi hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte nava, āsevane nava, kamme nava, vipāke nava, āhāre nava, indriye nava, jhāne nava, magge nava, sampayutte nava, vippayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava. Hetuṃ anupādinna anupādāniyaṃ dhammaṃ paṭicca hetu anupādinna anupādāniyo dhammo uppajjati na adhipatipaccayā, na adhipatiyā cha, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetupaccayā na adhipatiyā cha, na adhipati paccayā hetuyā cha, (sahajāta vāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayutta vāropi paṭiccavārasadisaṃ. Vitthāretabbaṃ.)
+
+Hetu anupādinnaanupādāniyo dhammo hetussa anupādinna anupādāniyassa dhammassa hetu paccayena paccayo, tīṇi. Na hetu anupādinna anupādāniyo dhammo na hetussa anupādinna anupādāniyassa dhammassa ārammaṇapaccaye paccayo, hetuyā tīṇi, ārammaṇe tīṇi, adhipatiyā cha, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava nissaye nava, upanissaye nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, vippayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava, hetu anupādinna anupādāniyo dhammo hetussa anupādinna anupādāniyassa dhammassa sahajātapaccayena paccayo, upanissayapaccayena paccayo. Na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetupaccayā na ārammaṇe tīṇi, (yathā kusalattike pañhāvārassa anulomaṃ pi paccanīyaṃ pi anulomapaccanīyaṃ pi paccanīyānulomaṃ pi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetu upādinna dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 5. Hetu saṃkiliṭṭha dukatikaṃ
+
+Hetuṃ saṃkiliṭṭhasaṃkilesikaṃ dhammaṃ paṭicca hetu saṃkiliṭṭha saṃkilesiko dhammo uppajjati hetu paccayā, tīṇi. Na hetuṃ
+
+
+<!-- BJT Page 1196 -->
+<a id="page-1196"></a>
+
+##### *[BJT Page 1196]*
+
+Saṃkiliṭṭha saṃkilesikaṃ dhammaṃ paṭicca na hetu saṃkiliṭṭha saṃkilesiko dhammo uppajjati hetu paccayā, tīṇi. Hetuṃ saṃkiliṭṭha saṃkilesikañca na hetuṃ saṃkiliṭṭha saṃkilesikañca dhammaṃ paṭicca hetu saṃkiliṭṭha saṃkilesiko dhammo uppajjati hetu paccayā tīṇi, hetuyā nava, ārammaṇe nava, adhipatiyā nava, -pe- kamme nava, āhāre nava, avigate nava, na hetuṃ saṃkiliṭṭha saṃkilesikaṃ dhammaṃ paṭicca na hetu saṃkiliṭṭha saṃkilesiko dhammo uppajjati na hetu paccayā. Hetuṃ saṃkiliṭṭha saṃkilesikaṃ dhammaṃ paṭicca hetu saṃkiliṭṭha saṃkilesiko dhammo uppajjati na adhipati paccayā na hetuyā ekaṃ, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi. Na vipāke nava, na vippayutte nava, hetu paccayā na adhipatiyā nava, na hetu paccayā ārammaṇe ekaṃ, (sahajāta vāropi paccaya vāropi nissaya vāropi saṃsaṭṭha vāropi sampayutta vāropi paṭiccavāra sadisaṃ vitthāretabbaṃ.)
+
+Hetu saṃkiliṭṭha saṃkilesiko dhammo hetussa saṃkiliṭṭha saṃkilesikassa dhammassa hetu paccayena paccayo, tīṇi. Hetu saṃkiliṭṭha saṃkilesiko dhammo hetussa saṃkiliṭṭha saṃkilesikassa dhammassa ārammaṇa paccayena paccayo, nava. Hetu saṃkiliṭṭha saṃkilesiko dhammo hetussa saṃkiliṭṭha saṃkilesikassa dhammassa adhipati paccayena paccayo ārammaṇādhipati, nava. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samannatera nava, sahajāte nava, aññamaññe nava, nissaye nava. Upanissaye nava, āsevane nava, kamme tīṇi, āhāre tīṇi, indriye tīṇi, jhāne tīṇi, magge tīṇi sampayutte nava, atthiyā nava. Natthiyā nava, vigate nava, avigate nava, hetu saṃkiliṭṭha saṃkilesiko dhammo hetussa saṃkiliṭṭha saṃkilesikassa dhammassa ārammaṇa paccayena paccayo, sahajāta paccayena paccayo, upanissaya paccayena paccayo, na hetu paccayā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi. Na hetupaccayā ārammaṇe nava (yathā kusalattike pañhāvārassa anulomaṃ pi paccanīyaṃ pi anulomapaccanīyaṃ pi paccanīyānulomaṃ pi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ asaṃkiliṭṭha saṃkilesikaṃ dhammaṃ paṭicca hetu asaṃkiliṭṭha saṃkilesiko dhammo uppajjati hetu paccayā tīṇi. Na hetuṃ asaṃkiliṭṭha saṃkilesikaṃ dhammaṃ paṭicca na hetu
+
+
+<!-- BJT Page 1197 -->
+<a id="page-1197"></a>
+
+##### *[BJT Page 1197]*
+
+Asaṃkiliṭṭha saṃkilesiko dhammo uppajjati hetu paccayā tīṇi. Hetuṃ asaṃkiliṭṭha saṃkilesikañca na hetuṃ asaṃkiliṭṭha saṃkilesikañca dhammaṃ paṭicca hetu asaṃkiliṭṭha saṃkilesiko dhamme uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, avigate nava. Na hetuṃ asaṃkiliṭṭha saṃkilesikaṃ dhammaṃ paṭicca na hetu asaṃkiliṭṭha saṃkilesiko dhammo uppajjati na hetu paccayā, na hetuyā ekaṃ, na ārammaṇe tīṇi, na adhipatiyā nava, na anantare tīṇi, na samanantare tīṇi, na aññamaññe tīṇi, na upanissaye tīṇi, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge ekaṃ, na sampayutte tīṇi. Na vippayutte nava, no natthiyā tīṇi, no vigate tīṇi. Hetu paccayā nārammaṇe tīṇi, na hetu paccayā ārammaṇe ekaṃ, (sahajāta vāropi paccaya vāropi nissaya vāropi saṃsaṭṭha vāropi sampayutta vāropi paṭiccavāra sadisaṃ vitthāretabbaṃ.)
+
+Hetu asaṃkiliṭṭha saṃkilesiko dhammo hetussa asaṃkiliṭṭha saṃkilesikassa dhammassa hetu paccayena paccayo, tīṇi. Hetu asaṃkiliṭṭha saṃkilesiko dhammo hetussa asaṃkiliṭṭha saṃkilesikassa dhammassa ārammaṇa paccayena paccayo, nava. Hetu asaṃkiliṭṭha saṃkilesiko dhammo hetussa asaṃkiliṭṭha saṃkilesikassa dhammassa adhipati paccayena paccayo. Ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu asaṃkiliṭṭha saṃkilesiko dhammo na hetussa asaṃkiliṭṭha saṃkilesikassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati tīṇi. Hetu asaṃkiliṭṭha saṃkilesiko ca na hetu asaṃkiliṭṭha saṃkilesiko ca dhammaṃ hetussa asaṃkiliṭṭha saṃkilesikassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati-. Tīṇi, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samannatera nava, sahajāte nava, aññamaññe nava, nissaye nava. Upanissaye nava, purejāte tīṇi, pacchājāte tīṇi, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye tīṇi, jhāne tīṇi, magge nava, sampayutte nava, vippayutte pañca, atthiyā nava. Natthiyā nava, vigate nava, avigate nava, hetu asaṃkiliṭṭha saṃkilesiko dhammo hetussa asaṃkiliṭṭha saṃkilesikassa dhammassa ārammaṇa paccayena paccayo, sahajāta paccayena
+
+
+<!-- BJT Page 1198 -->
+<a id="page-1198"></a>
+
+##### *[BJT Page 1198]*
+
+Paccayo, upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi. Na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃ pi paccaniyaṃ pi anulomapaccanīyaṃ pi paccanīyānulomaṃ pi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ asaṃkiliṭṭha asaṃkilesikaṃ dhammaṃ paṭicca hetu asaṃkiliṭṭha asaṃkilesiko dhammo uppajjati hetu paccayā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte nava, āsevane nava, kamme nava, vipāke nava, āhāre nava, indriye nava, jhāne nava, magge nava, sampayutte nava, vippayutte nava, atthiyā nava, natthiyā nava, vigate nava. Avigate nava, hetuṃ asaṃkiliṭṭha asaṃkilesikaṃ dhammaṃ paṭicca hetu asaṃkiliṭṭha asaṃkilesiko dhammo uppajjati na adhipati paccayā, hetuṃ asaṃkiliṭṭha asaṃkilesikaṃ dhammaṃ paṭicca na hetu asaṃkiliṭṭha asaṃkilesiko dhammo uppajjati na adhipati paccayā, na hetuṃ asaṃkiliṭṭha asaṃkilesikeṃ dhammaṃ paṭicca na hetu asaṃkiliṭṭha asaṃkilesiko dhammo uppajjati na adhipati paccayā. Na hetuṃ asaṃkiliṭṭha asaṃkilesikaṃ dhammaṃ paṭicca hetu asaṃkiliṭṭha asaṃkilesiko dhammo uppajjati na adhipati paccayā, na adhipatiyā cha, na purejāte nava, pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetu paccayā na adhipatiyā cha, na adhipatiyā hetuyā cha, (sahajāta vāropi paccaya vāropi nissaya vāropi saṃsaṭṭha vāropi sampayutta vāropi paṭiccavāra sadisaṃ vitthāretabbaṃ.)
+
+Hetu asaṃkiliṭṭha asaṃkilesiko dhammo hetussa asaṃkiliṭṭha asaṃkilesikassa dhammassa hetu paccayena paccayo, tīṇi, na hetu asaṃkiliṭṭha asaṃkilesiko dhammo na hetussa asaṃkiliṭṭha asaṃkilesikassa dhammassa ārammaṇa paccayena paccayo, hetuyā tīṇi, ārammaṇe tīṇi, adhipatiyā cha, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava upanissaye nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, vippayutte nava, atthiyā nava. Natthiyā nava, vigate nava, avigate nava, hetu asaṃkiliṭṭha asaṃkilesiko dhammo hetussa asaṃkiliṭṭha
+
+
+<!-- BJT Page 1199 -->
+<a id="page-1199"></a>
+
+##### *[BJT Page 1199]*
+
+Asaṃkilesikassa dhammassa sahajāta-. Upanissaya paccayena paccayo, tīṇi, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe tīṇi, (yathā kusalattike pañhāvārassa anulomaṃ pi paccanīyaṃ pi anulomapaccanīyaṃ pi paccaniyānulomaṃpi gaṇitaṃ evaṃ gaṇetabbaṃ.
+
+<p align="center">Hetu saṃkiliṭṭha dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 6. Hetu savitakka dukatikaṃ
+
+Hetuṃ savitakka savicāraṃ dhammaṃ paṭicca hetu savitakka savicāro dhammo uppajjati hetu paccayā, hetuṃ savitakka savicāraṃ dhammaṃ paṭicca na hetu savitakka savicāro dhammo uppajjati hetu paccayā, hetuṃ savitakka savicāraṃ dhammaṃ paṭicca hetu savitakka savicāro ca na hetu savitakka savicāro ca dhammā uppajjanti hetu paccayā, na hetuṃ savitakka savicāraṃ dhammaṃ paṭicca na hetu savitakka savicāro dhammo uppajjati hetu paccayā, tīṇi hetuṃ savitakka savicāraṃ ca na hetuṃ savitakka savicāraṃ ca dhammaṃ paṭicca hetu savitakka savicāro dhammo uppajjati hetu paccayā tīṇi hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, -pe- kamme nava, vipāke nava, -pe- avigate nava, na hetuṃ savitakka savicāraṃ dhammaṃ paṭicca na hetu savitakka savicāro dhammo uppajjati na hetu paccayā dve hetuṃ savitakka savicāraṃ dhammaṃ paṭicca hetu savitakka savicāro dhammo uppajjati na adhipati paccayā, na hetuyā dve, na adhipatiyā nava, -pe- na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na magge ekaṃ, na vippayutte nava, hetu paccayā na adhipatiyā nava, na hetu paccayā ārammaṇe dve. (sahajāta vāropi paccaya vāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu savitakka savicāro dhammo hetussa savitakka savicārassa dhammassa hetu paccayena paccayo, tīṇi hetu savitakka savicāro dhammo hetussa savitakka savicārassa dhammassa ārammaṇa paccayena paccayo. Nava. Hetu savitakka savicāro dhammo hetussa savicārassa dhammassa adhipati paccayena
+
+
+<!-- BJT Page 1200 -->
+<a id="page-1200"></a>
+
+##### *[BJT Page 1200]*
+
+Paccayā, ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu savitakka savicāro dhammo na hetussa savitakka savicārassa dhammassa adhipati paccayena paccayo. Ārammaṇādhipati, sahajātādhipati, tīṇi. Hetu savitakka savicāro ca na hetu savitakka savicāro ca dhammā hetussa savitakka savicārassa dhammassa adhipati paccayena paccayo ārammaṇādhipati-. Tīṇi. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava. Hetu savitakka savicāro dhammo hetussa savitakka savicārassa dhammassa ārammaṇa paccayena paccayo, sahajāta-. Upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃ pi paccaniyaṃ pi anulomapaccaniyaṃ pi paccanīyānulomaṃ pi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+Hetuṃ avitakka vicāramattaṃ dhammaṃ paṭicca hetu avitakka vicāramatto dhammo uppajjati hetu paccayā, tīṇi. Na hetu avitakka vicāra mattaṃ dhammaṃ paṭicca na hetu avitakka vicāra matto dhammo uppajjati hetu paccayā, tīṇi. Hetu avitakka vicāra mattañca na hetuṃ avitakka vicāra mattañca dhammaṃ paṭicca hetu avitakka vicāra matto dhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, kamme nava, vipāke nava, -pe- avigate nava. Hetuṃ avitakka vicāra mattaṃ dhammaṃ paṭicca hetu avitakka vicāra matto dhammo uppajjati na adhipati paccayā, na adhipatiyā nava, na purejāte nava, na pacchājāte na nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetu paccayā na adhipatiyā nava, nādhipati paccayā hetuyā nava, (sahajātavāropi paccayāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+Hetu avitakka vicāramatto dhammo hetussa avitakka vicāramattassa dhammassa hetupaccayena paccayo, tīṇi. Hetu avitakka vicāramatto dhammo na hetussa avitakka vicāramattassa dhammassa ārammaṇa paccayena paccayo. Tīṇi. Hetu avitakka
+
+
+<!-- BJT Page 1201 -->
+<a id="page-1201"></a>
+
+##### *[BJT Page 1201]*
+
+Vicāramatto dhammo hetussa avitakka vicāramattassa dhammassa adhipati paccayena paccayo. Sahajātādhipati, tīṇi. Na hetu avitakka vicāramatto dhammo na hetussa avitakka vicāramattassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi, hetu avitakka vicāramatto ca na hetu avitakka vicāramatto ca dhammā na hetussa avitakka vicāramattassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati-. Hetuyā tīṇi, ārammaṇe tīṇi, adhipatiyā satta, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava, hetu avitakka vicāramatto dhammo hetussa avitakka vicāramattassa dhammassa sahajāta-. Upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe tīṇi. (yathā kusalattike pañhāvārassa anulomaṃ pi paccaniyaṃ pi anulomapaccaniyaṃ pi paccanīyānulomaṃ pi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ avitakka avicāraṃ dhammaṃ paṭicca hetu avitakka avicāro dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe nava, adhipatiyā nava, kamme nava, vipāke nava, vigate nava, avigate nava. Na hetuṃ avitakka avicāraṃ dhammaṃ paṭicca hetu avitakka avicāro dhammo uppajjati na hetu paccayā, hetuṃ avitakka avicāraṃ dhammaṃ paṭicca na hetu avitakka avicāro dhammo uppajjati na ārammaṇa paccayā, na hetuṃ avitakka avicāraṃ dhammaṃ paṭicca na hetu avitakka avicāro dhammo uppajjati na ārammaṇa paccayā, hetuṃ avitakka avicārañca na hetuṃ avitakka avicāraṃ ca dhammaṃ paṭicca na hetu avitakka avicāro dhammo uppajjati na ārammaṇa paccayā, hetuṃ avitakka avicāraṃ dhammaṃ paṭicca hetu avitakka avicāro dhammo uppajjati na adhipati paccayā, nava. Na hetuyā ekaṃ. Na ārammaṇe tīṇi, na adhipatiyā, nava, na anantare tīṇi, na samanantare tīṇi, na aññamaññe tīṇi, na upanissaye tīṇi, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge ekaṃ, na sampayutte tīṇi, na vippayutte nava, natthiyā tīṇi, no vigate tīṇi, hetu
+
+
+<!-- BJT Page 1202 -->
+<a id="page-1202"></a>
+
+##### *[BJT Page 1202]*
+
+Paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+Hetu avitakka avicāro dhammo hetussa avitakka avicārassa dhammassa hetu paccayena paccayo, tīṇi, hetu avitakka avicāro dhammo hetussa avitakka avicārassa dhammassa ārammaṇa paccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā cha, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte tīṇi, pacchājāte tīṇi, āsevane nava, kamme tīṇi, vipāka nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, vippayuteta pañca, atthiyā nava, natthiyā nava, vigate nava, avigate nava. Hetu avitakka avicāro dhammo hetussa avitakka avicārassa dhammassa ārammaṇa paccayena paccayo. Sahajāta paccayena paccayo. Upanissaya paccayena, paccayo, na hetuyā nava, na ārammaṇe nava, na adhipatiyā nava, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusasalattike pañhāvārassa anulomaṃ pi paccanīyaṃ pi anulomapaccanīyaṃ pi paccanīyānulomaṃ pi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetu vitakka dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 7. Hetu pīti dukatikaṃ
+
+Hetuṃ pītisahagataṃ dhammaṃ paṭicca hetu pītisahagato dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ pītisahagataṃ dhammaṃ paṭicca na hetu pītisahagato dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe nava, adhipatiyā nava, kamme nava, vipāke nava, āhāre nava, avigate nava, na hetuṃ pītisahagataṃ dhammaṃ paṭicca na hetu pītisahagato dhammo uppajjati na hetupaccayā. Hetuṃ pītisahagataṃ dhammaṃ paṭicca hetu pīhisahagato dhammo uppajjati na adhipati paccayā, na hetuyā ekaṃ, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, āsevane nava, na kamme tīṇi, na vipāke nava, na magge ekaṃ, na vippayutte nava, hetupaccayā na adhipatiyā nava, na hetupaccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi
+
+
+<!-- BJT Page 1203 -->
+<a id="page-1203"></a>
+
+##### *[BJT Page 1203]*
+
+Nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ vitthāretabbaṃ.)
+
+Hetu pītisahagato dhammo hetussa pītisahagatassa dhammassa hetupaccayena paccayo, tīṇi. Hetu pītisahagato dhammo hetussa pītisahagatassa dhammassa ārammaṇa paccayena paccayo, tīṇi. Na hetu pītisahagato dhammo na hetussa pītisahagatassa dhammassa ārammaṇa paccayena paccayo. Nava. Hetu pītisahagato dhammo hetussa pītisahagatassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu pītisahagato dhammo na hetussa pītisahagatassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Hetu pītisahagato ca na hetu pītisahagato ca dhammā hetussa pītisahagatassa dhammassa adhipati paccayena paccayo. Ārammaṇādhipati, tīṇi. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava āsevane nava, kamme tīṇi, vipāke nava. Āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava. Atthiyā nava, natthiyā nava, vigate nava, avigate nava. Hetu pītisahagato dhammo hetussa pītisahagatassa dhammassa ārammaṇa paccayena paccayo, sahajāta paccayena paccayo, upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ sukhasahagataṃ dhammaṃ paṭicca hetu sukhasahagato dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ sukhasahagataṃ dhammaṃ paṭicca hetu sukhasahagato dhammo uppajjati hetupaccayā, tīṇi. Hetuṃ sukhasahagatañca na hetuṃ sukhasahagatañca dhammaṃ paṭicca hetu sukhasahagato dhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava. Avigate nava, na hetuṃ sukhasahagataṃ dhammaṃ paṭicca na hetu sukhasahagato dhammo uppajjati na hetu paccayā, hetuṃ sukhasahagataṃ dhammaṃ paṭicca hetu sukhasahagato dhammo uppajjati na adhipati paccayā nava. Na hetuyā ekaṃ, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na jhāne ekaṃ, na magge ekaṃ. Na vippayutte
+
+
+<!-- BJT Page 1204 -->
+<a id="page-1204"></a>
+
+##### *[BJT Page 1204]*
+
+Nava, hetupaccayā na adhipatiyā nava, na hetu paccayā ārammaṇe ekaṃ (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+Hetu sukhasahagato dhammo hetussa sukhasahagatassa dhammassa hetu paccayena paccayo, tīṇi. Hetu sukhasahagato dhammo hetussa sukhasahagatassa dhammassa ārammaṇa paccayena paccayo, nava, hetusukhasahagato dhammo hetussa sukhasahagatassa dhammassa adhipati paccayena paccayo. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava. Hetu sukhasahagato dhammo hetussa sukhasahagatassa dhammassa ārammaṇa paccayena paccayo, sahajāta paccayena paccayo, upanissaya paccayena paccayo. Na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomaṃ paccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ upekkhāsahagataṃ dhammaṃ paṭicca hetu upekkhāsahagato dhammo uppajjati hetu paccayā, tīṇi, na hetuṃ upekkhāsahagataṃ dhammaṃ paṭicca na hetu upekkhāsahagato dhammo uppajjati hetu paccayā, tīṇi. Hetuṃ upekkhāsahagatañca na hetuṃ upekkhāsahagatañca dhammaṃ paṭicca hetu upekkhāsahagato dhammo uppajjati hetu paccayā, tīṇi, hetuyā nava, ārammaṇe nava, adhipatiyā nava, kamme nava, vipāke nava. Avigate nava. Na hetuṃ upekkhāsahagataṃ dhammaṃ paṭicca na hetu upekkhāsahagato dhammo uppajjati na hetu paccayā, dve. Hetuṃ upekkhāsahagataṃ dhammaṃ paṭicca hetu upekkhāsahagato dhammo uppajjati na adhipati paccayā, nava. Hetuṃ upekkhāsahagataṃ dhammaṃ paṭicca hetu upekkhāsahagato dhammo uppajjati na purejāta paccayā, nava. Hetuṃ upekkhāsahagataṃ dhammaṃ paṭicca hetu upekkhāsahagato dhammo uppajjati na pacchājāta paccayā, nava. Na hetuyā dve, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na jhāne ekaṃ, na magge ekaṃ, na vippayutte nava. Hetu paccayā na adhipatiyā nava, na hetupaccayā ārammaṇe
+
+
+<!-- BJT Page 1205 -->
+<a id="page-1205"></a>
+
+##### *[BJT Page 1205]*
+
+Dve, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, vitthāretabbaṃ.)
+
+Hetu upekkhāsahagato dhammo hetussa upekkhāsahagatassa dhammassa hetupaccayena paccayo, tīṇi. Hetu upekkhāsahagato dhammo hetussa upekkhāsahagatassa dhammassa ārammaṇa paccayena paccayo nava, hetu upekkhāsahagato dhammo hetussa upekkhāsahagatassa dhammassa adhipati paccayena paccayo, nava hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava. Sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi. Magge nava, sampayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava hetu upekkhāsahagato dhammo hetussa upekkhāsahagatassa dhammassa ārammaṇa paccayena paccayo. Sahajāta paccayena paccayo, upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetu pīti dukatikaṃ niṭṭhitaṃ</p>
+
+##### 8. Hetu dassanena pahātabba dukatikaṃ.
+
+Hetuṃ dassanena pahātabbaṃ dhammaṃ paṭicca hetu dassanena pahātabbo dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ dassanena pahātabbaṃ dhammaṃ paṭicca na hetu dassanena pahātabbo dhammo uppajjati hetupaccayā tīṇi. Hetuṃ dassanena pahātabbañca hetuṃ dassanena pahātabbañca dhammaṃ paṭicca hetu dassanena pahātabbo dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, kamme nava, āhāre nava. Avigate nava. Na hetuṃ dassanena pahātabbaṃ dhammaṃ paṭicca hetu dassanena pahātabbo dhammo uppajjati na hetu paccayā, hetuṃ dassanena pahātabbaṃ dhammaṃ paṭicca hetu dassanena pahātabbo dhammo uppajjati na adhipati paccayā, na hetuyā ekaṃ, na adhipatiyā nava, na purejāta nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetu paccayā nava adhipatiyā
+
+
+<!-- BJT Page 1206 -->
+<a id="page-1206"></a>
+
+##### *[BJT Page 1206]*
+
+Nava, na hetupaccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, evaṃ vitthāretabbaṃ.)
+
+Hetu dassanena pahātabbo dhammo hetussa dassanena pahātabbassa dhammassa hetu paccayena paccayo, tīṇi, hetu dassanena pahātabbo dhammo hetussa dassanena pahātabbassa dhammassa ārammaṇapaccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, āhāre tīṇi, indriye tīṇi, avigate nava. Hetu dassanena pahātabbo dhammo hetussa dassanena pahātabbassa dhammassa āmmaṇa paccayena paccayo, sahajāta paccayena paccayo, upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccanīyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ bhāvanāya pahātabbaṃ dhammaṃ paṭicca hetu bhāvanāya pahātabbo dhammo uppajjati hetu paccayā, tīṇi, na hetuṃ bhāvanāya pahātabbaṃ dhammaṃ paṭicca na hetu bhāvanāya pahātabbo dhammo uppajjati hetu paccayā. Tīṇi. Hetuṃ bhāvanāya pahātabbañca na hetuṃ bhāvanāya pahātabbañca dhammaṃ paṭicca hetu bhāvanāya pahātabbo dhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, avigate nava, na hetuṃ bhāvanāya pahātabbaṃ dhammaṃ paṭicca hetu bhāvanāya pahātabbo dhammo uppajjati na hetu paccayā, na hetuyā ekaṃ, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetu paccayā na adhipatiyā nava, na hetu paccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, evaṃ vitthāretabbaṃ.)
+
+Hetu bhāvanāya pahātabbo dhammo hetussa bhāvanāya pahātabbassa dhammassa hetu paccayena paccayo, tīṇi. Hetu bhāvanāya pahātabbo dhammo hetussa bhāvanāya pahātabbassa dhammassa ārammaṇa paccayena paccayo, hetuyā tīṇi ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane
+
+
+<!-- BJT Page 1207 -->
+<a id="page-1207"></a>
+
+##### *[BJT Page 1207]*
+
+Nava, kamme tīṇi, āhāre tīṇi, indriye tīṇi, avigate nava. Hetu bhāvanāya pahātabbo dhammo hetussa bhāvanāya pahātabbassa dhammassa ārammaṇa paccayena paccayo, sahajāta paccayena paccayo, upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava. (yathā kusalattike pañhāvārassa anulomaṃ pi paccanīyaṃ pi anulomapaccanīyaṃpi paccaniyānulomaṃpi gaṇitaṃ evaṃ gaṇetabbaṃ.)
+
+Hetuṃ neva dassanena na bhāvanāya pahātabbaṃ dhammaṃ paṭicca hetu neva dassanena na bhāvanāya pahātabbo dhammo uppajjati hetu paccayā, tīṇi. Na hetuṃ neva dassanena na bhāvanāya pahātabbaṃ dhammaṃ paṭicca na hetu neva dassanena na bhāvanāya pahātabbo dhammo uppajjati hetu paccayā, hetuyā nava, ārammaṇe nava, adhipatiyā nava, kamme nava, vipāke nava, avigate nava, na hetuṃ neva dassanena na bhāvanāya pahātabbaṃ dhammaṃ paṭicca na hetu neva dassanena na bhāvanāya pahātabbo dhammo uppajjati na hetu paccayā, hetuṃ neva dassanena na bhāvanāya pahātabbaṃ dhammaṃ paṭicca na hetu neva dassanena na bhāvanāya pahātabbo dhammo uppajjati na ārammaṇapaccayā, na hetuṃ neva dassanena na bhāvanāya pahātabbaṃ dhammaṃ paṭicca na hetu neva dassanena na bhāvanāya pahātabbo dhammo uppajjati na ārammaṇapaccayā, hetuṃ neva dassanena na bhāvanāya pahātabbañca na hetuṃ neva dassanena na bhāvanāya pahātabbañca dhammaṃ paṭicca na hetu neva dassanena na bhāvanāya pahātabbo dhammo uppajjati na ārammaṇapaccayā, hetuṃ neva dassanena na bhāvanāya pahātabbaṃ dhammaṃ paṭicca hetu neva dassanena na bhāvanāya pahātabbo dhammo uppajjati na adhipatipaccayā, na hetuyā ekaṃ, na ārammaṇe tīṇi, na adhipatiyā nava, na anantare tīṇi, na samanantare tīṇi, na aññamaññe tīṇi, na upanissaye tīṇi, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi. Na vipāke nava, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge ekaṃ, na sampayutte tīṇi, na vippayutte nava, no natthiyā tīṇi, no vigate tīṇi, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ; vitthāretabbaṃ.)
+
+Hetu neva dassanena na bhāvanāya pahātabbo dhammo hetussa neva dassanena na bhāvanāya pahātabbassa dhammassa hetu paccayena paccayo, tīṇi. Hetu neva dassanena na bhāvanāya pahātabbo
+
+
+<!-- BJT Page 1208 -->
+<a id="page-1208"></a>
+
+##### *[BJT Page 1208]*
+
+Dhammo hetussa neva dassanena na bhāvanāya pahātabbassa dhammassa ārammaṇa paccayena paccayo. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte tīṇi, pacchājāte tīṇi, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, vippayutte pañca, atthiyā nava, natthiyā nava, vigate nava, avigate nava, hetu neva dassanena na bhāvanāya pahātabbo dhammo hetussa neva dassanena na bhāvanāya pahātabbassa dhammassa ārammaṇa paccayena paccayo. Sahajāta paccayena paccayo upanissaya paccayena paccayo. Na hetuyā nava. Na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccanīyaṃ pi anulomapaccanīyaṃ pi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetu dassanena pahātabba dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 9. Hetu dassanena pahātabba hetuka dukatikaṃ
+
+Hetuṃ dassanena pahātabba hetukaṃ dhammaṃ paṭicca hetu dassanena pahātabba hetuko dhammo uppajjati hetu paccayā, tīṇi. Na hetuṃ dassanena pahātabba hetukaṃ dhammaṃ paṭicca na hetu dassanena pahātabba hetuko dhammo uppajjati hetu paccayā, tīṇi. Hetuṃ dassanena pahātabba hetukañca na hetuṃ dassanena pahātabba hetukañca dhammaṃ paṭicca hetu dassanena pahātabba hetuko dhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, avigate nava. Hetuṃ dassanena pahātabba hetukaṃ dhammaṃ paṭicca hetu dassanena pahātabba hetuko dhammo uppajjati na adhipati paccayā, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetu paccayā na adhipatiyā nava, na adhipati paccayā hetuyā nava, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+Hetu dassanena pahātabba hetuko dhammo hetukassa dassanena pahātabba hetukassa dhammassa hetu paccayena paccayo, tīṇi. Hetu dassanena pahātabba hetuko dhammo hetussa dassanena pahātabba hetukassa dhammassa ārammaṇa paccayena paccayo, hetuyā tīṇi. Ārammaṇe nava, adhipatiyā nava, āsevane
+
+
+<!-- BJT Page 1209 -->
+<a id="page-1209"></a>
+
+##### *[BJT Page 1209]*
+
+Nava, kamme tīṇi, āhāre tīṇi. Avigate nava. Hetu dassanena pahātabba hetuko dhammo hetussa dassanena pahātabba hetukassa dhammassa ārammaṇapaccayena paccayo, sahajātapaccayena paccayo, upanissayapaccayena paccayo na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃ pi paccanīyaṃ pi anulomapaccanīyaṃ pi paccaniyānu lomaṃ pi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+Hetuṃ bhāvanāya pahātabba hetukaṃ dhammaṃ paṭicca hetu bhāvanāya pahātabba hetuko dhammo uppajjati hetu paccayā, tīṇi. Na hetuṃ bhāvanāya pahātabba hetukaṃ dhammaṃ paṭicca na hetu bhāvanāya pahātabba hetuko dhammo uppajjati hetu paccayā, hetuyā nava, ārammaṇe nava, adhipatiyā nava, avigate nava, hetuṃ bhāvanāya pahātabba hetukaṃ dhammaṃ paṭicca hetu bhāvanāya pahātabba hetuko, dhammo uppajjati na adhipati paccayā, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi. Na vipāke nava, na vippayutte nava, hetu paccayā na adhipatiyā nava, na adhipati paccayā hetuyā nava, (sahajāvāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+Hetu bhāvanāya pahātabba hetuko dhammo hetussa bhāvanāya pahātabba hetukassa dhammassa hetu paccayena paccayo, tīṇi. Hetu bhāvanāya pahātabba hetuko dhammo hetussa bhāvanāya pahātabba hetukassa dhammassa ārammaṇa paccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, avigate nava, hetu bhāvanāya pahātabba hetuko dhammo hetussa bhāvanāya pahātabba hetukassa dhammassa ārammaṇa paccayena paccayo, sahajāta-. Upanissaya paccayena paccayo. Na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃ pi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ neva dassanena na bhāvanāya pahātabbahetukaṃ dhammaṃ paṭicca hetu neva dassanena na bhāvanāya pahātabbahetuke
+
+
+<!-- BJT Page 1210 -->
+<a id="page-1210"></a>
+
+##### *[BJT Page 1210]*
+
+Dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe nava, avigate nava, hetuṃ neva dassanena na bhāvanāya pahātabba hetukaṃ dhammaṃ paṭicca na hetu neva dassanena na bhāvanāya pahātabbahetuko dhammo uppajjati na hetu paccayā, na hetuyā ekaṃ, na ārammaṇe tīṇi, na adhipatiyā nava, na anantare tīṇi, na samanantare tīṇi, na aññamaññe tīṇi, na upanissaye tīṇi, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamema tīṇi, na vipāke nava, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge ekaṃ, na sampayutte tīṇi, na vippayutte nava, no natthiyā tīṇi, no vigate tīṇi, hetupaccayā ārammaṇe tīṇi, na hetupaccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, vitthāretabbaṃ.)
+
+Hetu neva dassanena na bhāvanāya pahātabbahetuko dhammo hetussa neva dassanena na bhāvanāya pahātabbahetukassa dhammassa hetu paccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte tīṇi, pacchājāte tīṇi, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, vippayutte pañca, atthiyā nava, natthiyā nava, vigate nava, avigate nava. Hetu neva dassanena na bhāvanāya pahātabbahetuko dhammo hetussa neva dassanena na bhāvanāya pahātabbahetukassa dhammassa ārammaṇa paccayena paccayo, sahajāta-. Upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccanīyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetu dassanena pahātabbahetuka dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 10. Hetu ācayagāmi dukatikaṃ
+
+Hetuṃ ācayagāmiṃ dhammaṃ paṭicca hetu ācayagāmi dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ ācayagāmiṃ dhammaṃ paṭicca na hetu ācayagāmi dhammo uppajjati hetupaccayā, tīṇi. Hetuṃ ācayagāmiñca na hetuṃ ācayagāmiñca dhammaṃ paṭicca hetu ācayagāmi dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe
+
+
+<!-- BJT Page 1211 -->
+<a id="page-1211"></a>
+
+##### *[BJT Page 1211]*
+
+Nava, adhipatiyā nava, anantare nava, samanantare nava, avigate nava. Na hetuṃ ācayagāmiṃ dhammaṃ paṭicca hetu ācayagāmī dhammo uppajjati na hetupaccayā, hetuṃ ācayagāmiṃ dhammaṃ paṭicca hetu ācayagāmī dhammo uppajjati na adhipati paccayā, na hetuyā ekaṃ, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetu paccayā na adhipatiyā nava, na hetu paccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+Hetu ācayagāmī dhammo hetussa ācayagāmissa dhammassa hetu paccayena paccayo, tīṇi. Hetu ācayagāmi dhammo hetussa ācayagāmissa dhammassa ārammaṇa paccayena paccayo, nava. Hetu ācayagāmi dhammo hetussa ācayagāmissa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu ācayagāmi dhammo na hetussa ācayagāmissa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Hetu ācayagāmī ca na hetu ācayagāmī ca dhammā hetussa ācayagāmissa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati-. Tīṇi. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, upanissaye nava, āsevane nava, kamme tīṇi, āhāre tīṇi, avigate nava, hetu ācayagāmī dhammo hetussa ācayagāmissa dhammassa ārammaṇa paccayena paccayo, sahajāta-. Upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetu apacayagāmiṃ dhammaṃ paṭicca hetu apacayagāmī dhammo uppajjati hetu paccayā, tīṇi. Na hetuṃ apacayagāmiṃ dhammaṃ paṭicca na hetu apacayagāmī dhammo uppajjati hetupaccayā, tīṇi. Hetuṃ apacayagāmiñca na hetuṃ apacayagāmiñca dhammaṃ paṭicca hetu apacayagāmī dhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, kamme nava, āhāre nava, avigate nava, hetuṃ apacayagāmiṃ dhammaṃ paṭicca hetu apacayagāmī dhammo uppajjati na adhipati paccayā, na adhipatiyā cha, na purejāte nava, na pacchājāte nava, na kamme tīṇi. Vipāke nava, na vippayutte nava, hetu paccayā na adhipatiyā cha, na adhipati paccayā hetuyā cha, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+
+<!-- BJT Page 1212 -->
+<a id="page-1212"></a>
+
+##### *[BJT Page 1212]*
+
+Hetu apacayagāmī dhammo hetussa apacayagāmissa dhammassa hetu paccayena paccayo, tīṇi. Hetu apacayagāmī dhammo hetussa apacayagāmissa dhammassa adhipati paccayena paccayo, sahajātādhipati tīṇi. Na hetu apacayagāmiṃ dhammo na hetussa apacayagāmissa dhammassa adhipati paccayena paccayo, sahajātādhipati, tīṇi. Hetuyā tīṇi, adhipatiyā cha, sahajāte nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, avigate nava, hetu apacayagāmī dhammo hetussa apacayagāmissa dhammassa sahajāta, upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetu paccayā adhipatiyā tīṇi, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+Hetuṃ neva ācayagāmiṃ na apacayagāmiṃ dhammaṃ paṭicca hetu neva ācayagāmī na apacayagāmī dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ neva ācayagāmī na apacayagāmiṃ dhammaṃ paṭicca na hetu neva ācayagāmī na apacayagāmī dhammo uppajjati hetupaccayā. Tīṇi. Hetuṃ neva ācayagāmi na apacayagāmiñca na hetuṃ neva ācayagāmi na apacayagāmiñca dhammaṃ paṭicca hetu neva ācayagāmi na apacayagāmī dhammo uppajjati hetu paccayā. Tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, upanissaye nava, purejāte nava, āsevane nava, kamme nava, vipāke nava, āhāre nava, indriye nava, avigate nava, na hetuṃ neva ācayagāmi na apacayagāmiṃ dhammaṃ paṭicca na hetu neva ācayagāmi na apacayagāmī dhammo uppajjati na hetu paccayā, hetuṃ neva ācayagāmi na apacayagāmiṃ dhammaṃ paṭicca na hetu neva ācayagāmi na apacayagāmī dhammo uppajjati na ārammaṇa paccayā, na hetuṃ neva ācayagāmi apacayagāmiṃ dhammaṃ paṭicca na hetu neva ācayagāmi na apacayagāmī dhammo uppajjati na ārammaṇa paccayā, hetuṃ neva ācayagāmi na apacayagāmiñca na hetuṃ neva ācayagāmi na apacayagāmiñca dhammaṃ paṭicca hetu neva ācayagāmi na apacayagāmi dhammo uppajjati na ārammaṇapaccayā, hetuṃ neva ācayagāmi na apacayagāmiṃ dhammaṃ paṭicca hetu neva ācayagāmi na apacayagāmi dhammo uppajjati na adhipati paccayā, hetuṃ, neva ācayagāmi na ācayagāmiṃ dhammaṃ paṭicca hetu neva ācayagāmi na apacayagāmi dhammo uppajjati na purejāta paccayā, tīṇi. Hetuṃ neva ācayagāmi na apacayagāmiṃ dhammaṃ paṭicca hetu neva ācayagāmi na apacayagāmī dhammo uppajjati na pacchājāta paccayā, hetuṃ neva ācayagāmi na apacayagāmiṃ
+
+
+<!-- BJT Page 1213 -->
+<a id="page-1213"></a>
+
+##### *[BJT Page 1213]*
+
+Dhammaṃ paṭicca na hetu neva ācayagāmi na apacayagāmī dhammo uppajjati na kamma paccayā, na hetuyā ekaṃ, na ārammaṇe tīṇi, na adhipatiyā nava, na anantare tīṇi, na samanantare tīṇi, na aññamaññe tīṇi, na nissaye tīṇi, na upanissaye tīṇi, na purejāte nava, na pacchājāta nava, na āsevane nava, na kamme tīṇi, na vipāke nava. Na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge ekaṃ, na sampayutte tīṇi, na vippayutte nava, no natthiyā tīṇi, no vigate tīṇi, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu neva ācayagāmi na apacayagāmī dhammo hetussa neva ācayagāmi na apacayagāmissa dhammassa hetu paccayena paccayo, tīṇi. Hetu neva ācayagāmi na apacayagāmī dhammo hetussa neva ācayagāmi na apacayagāmissa dhammassa ārammaṇa paccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte tīṇi, pacchājāte tīṇi, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, vippayutte pañca, atthiyā nava, natthiyā nava, vigate nava, avigate nava. Hetu neva ācayagāmi na apacayagāmī dhammo hetussa neva ācayagāmi na apacayagāmissa dhammassa ārammaṇa paccayena paccayo, sahajāta-. Upanissaya paccayena paccayo, tīṇi. Na hetu neva ācayagāmi na apacayagāmī dhammo na hetussa neva ācayagāmi na apacayagāmissa dhammassa ārammaṇapaccayena paccayo, sahajāta-. Upanissaya-. Purejāta-. Pacchājāta-. Āhāra-. Indriya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetu ācayagāmi dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 11. Hetu sekha dukatikaṃ
+
+Hetuṃ sekhaṃ dhammaṃ paṭicca hetu sekho dhammo uppajjati hetu paccayā, tīṇi. Na hetuṃ sekhaṃ dhammaṃ paṭicca na hetu
+
+
+<!-- BJT Page 1214 -->
+<a id="page-1214"></a>
+
+##### *[BJT Page 1214]*
+
+Sekho dhammo uppajjati hetu paccayā tīṇi. Hetuṃ sekhañca na hetuṃ sekhañca dhammaṃ paṭicca hetu sekho dhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte nava, āsevane nava, kamme nava, vipāke nava, āhāre nava, avigate nava. Hetuṃ sekhaṃ dhammaṃ paṭicca hetu sekho dhammo uppajjati na adhipati paccayā, na adhipatiyā cha, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetu paccayā na adhipatiyā cha, na adhipati paccayā hetuyā cha, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu sekho dhammo hetussa sekhassa dhammassa hetu paccayena paccayo. Tīṇi hetu sekho dhammo hetussa sekhassa dhammassa adhipati paccayena paccayo. Sahajātādhipati, tīṇi. Na hetu sekho dhammo na hetussa sekhassa dhammassa adhipati paccayena paccayo sahajātādhipati, tīṇi hetu sekho dhammo hetussa sekhassa dhammassa anantara paccayena paccayo, hetuyā tīṇi, adhipatiyā cha, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava, hetu sekho dhammo hetussa sekhassa dhammassa sahajāta paccayena paccayo. Upanissaya paccayena paccayo. Na hetuyā nava, na ārammaṇe nava, hetu paccayā ārammaṇe tīṇi, na hetupaccayā adhipatiyā tīṇi, (yathā kusalattike pañhāvārassa anulomaṃ pi paccaniyaṃ pi anulomapaccaniyaṃ pi paccanīyānulomaṃ pi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+Hetuṃ asekhaṃ dhammaṃ paṭicca hetu asekho dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ asekhaṃ dhammaṃ paṭicca na hetu asekho dhammo uppajjati hetupaccayā, tīṇi hetuṃ sekhañca na hetuṃ asekhañca dhammaṃ paṭicca hetu asekho dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava. Upanissaye nava, purejāte nava, kamme
+
+
+<!-- BJT Page 1215 -->
+<a id="page-1215"></a>
+
+##### *[BJT Page 1215]*
+
+Nava, vipāke nava, avigate nava, hetuṃ asekhaṃ dhammaṃ paṭicca hetu asekho dhammo uppajjati na adhipatipaccayā, nādhipatiyā cha, na purejāte nava, na pacchājāte nava, na āsevane nava, na vippayutte nava, hetupaccayā na adhipatiyā cha, nādhipatipaccayā hetuyā cha, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu asekho dhammo hetussa asekhassa dhammassa hetu paccayena paccayo, tīṇi. Hetu asekho dhammo hetussa asekhassa dhammassa adhipati paccayena paccayo, sahajātādhipati-. Tīṇi. Na hetu asekho dhammo na hetussa asekhassa dhammassa adhipati paccayena paccayo, sahajātādhipati-. Tīṇi. Hetu asekho dhammo hetussa asekhassa dhammassa upanissaya paccayena paccayo. Anantarūpanissayo-. Hetuyā tīṇi, adhipatiyā cha, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriyena nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava, hetu asekho dhammo hetussa asekhassa dhammassa sahajāta paccayena paccayo. Upanissaya paccayena paccayo. Na hetuyā nava, na ārammaṇe nava. Hetupaccayā na ārammaṇe tīṇi. Na hetupaccayā adhipatiyā tīṇi, (yathā kusalattike pañhāvārassa anulomaṃ pi paccaniyaṃ pi anulāma paccaniyaṃ pi paccanīyānulomaṃ pi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+Hetuṃ neva sekha na asekhaṃ dhammaṃ paṭicca hetu neva sekha na āsekho dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ neva sekha na asekhaṃ dhammaṃ paṭicca na hetu neva sekha na asekho dhammo uppajjati hetupaccayā, tīṇi. Hetuṃ neva sekha nā sekhañca na hetuṃ neva sekha nā sekhañca dhammaṃ paṭicca hetu neva sekha na asekho dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte nava, āsevane nava, kamme nava, vipāke nava, avigate nava, na hetuṃ neva sekha na asekhaṃ dhammaṃ paṭicca na hetu neva sekha na asekho dhammo uppajjati na hetu paccayā, na hetuṃ neva sekha na asekhaṃ dhammaṃ paṭicca hetu neva sekha na asekho dhammo uppajjati na hetu paccayā, hetuṃ neva sekha na asekhaṃ dhammaṃ paṭicca na hetu neva sekha na asekho dhammo uppajjati na hetupaccayā, hetuṃ neva sekha na asekhaṃ dhammaṃ paṭicca na hetu neva sekha na asekho dhammo uppajjati na
+
+
+<!-- BJT Page 1216 -->
+<a id="page-1216"></a>
+
+##### *[BJT Page 1216]*
+
+Ārammaṇapaccayā, na hetuṃ neva sekha na asekhaṃ dhammaṃ paṭicca na hetu neva sekha na asekho dhammo uppajjati na ārammaṇapaccayā, hetuṃ neva sekha na asekhañca na hetuṃ neva sekha na asekhañca dhammaṃ paṭicca na hetu neva sekha na asekho dhammo uppajjati na ārammaṇapaccayā. Hetuṃ neva sekha na asekhaṃ dhammaṃ paṭicca hetu neva sekha na asekho dhammo uppajjati na adhipatipaccayā, hetuṃ neva sekha na asekhaṃ dhammaṃ paṭicca hetu neva sekha na asekho dhammo uppajjati na purejātapaccayā, tīṇi. Na hetuyā dve, na ārammaṇe tīṇi, na adhipatiyā nava, na anantare tīṇi. Na samanantare tīṇi, na aññamaññe tīṇi, na upanissaye tīṇi, na purejāte nava, na pacchājāte nava, na āsevane nava. Na kamme tīṇi, na vipāke nava, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge ekaṃ, na sampayutte tīṇi, na vippayutte nava, no natthiyā tīṇi, no vigate tīṇi, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe dve, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu neva sekha na asekho dhammo hetussa neva sekha na asekhassa dhammassa hetu paccayena paccayo, tīṇi. Hetu neva sekha na asekho dhammo hetussa neva sekha na asekhassa dhammassa ārammaṇa paccayena paccayo, nava. Hetu neva sekha na asekho dhammo hetussa neva sekha na āsekhassa dhammassa adhipati paccayena paccayo. Ārammaṇādhipati, sahajātādhipati, nava. Na hetu neva sekha na asekho dhammo na hetussa neva sekha na asekhassa dhammassa purejāta paccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava samanantare nava. Sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte tīṇi, pacchājāte tīṇi, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava. Sampayutte nava. Vippayutte pañca, atthiyā nava, natthiyā nava, vigate nava, avigate nava. Hetu neva sekha na asekho dhammo hetussa neva sekha na asekhassa dhammassa ārammaṇa paccayena paccayo sahajāta-. Upanissaya paccayena paccayo. Na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike
+
+
+<!-- BJT Page 1217 -->
+<a id="page-1217"></a>
+
+##### *[BJT Page 1217]*
+
+Pañhāvārassa anulomaṃ pi paccaniyaṃ pi anulomapaccaniyaṃ pi paccaniyānu lomaṃ pi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetu sekha dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 12. Hetu paritta dukatikaṃ.
+
+Hetuṃ parittaṃ dhammaṃ paṭicca hetu paritto dhammo uppajjati hetu paccayā, tīṇi. Na hetuṃ parittaṃ dhammaṃ paṭicca na hetu paritto dhammo uppajjati hetupaccayā, tīṇi. Hetuṃ parittañca na hetuṃ parittañca dhammaṃ paṭicca hetu paritto dhammo uppajjati hetupaccayā, tīṇi hetuyā nava, ārammaṇe nava, adhipatiyā nava, avigate nava, na hetuṃ parittaṃ dhammaṃ paṭicca na hetu paritto dhammo uppajjati na hetupaccayā, na hetuṃ parittaṃ dhammaṃ paṭicca na hetu paritto dhammo uppajjati na hetupaccayā hetuṃ parittaṃ dhammaṃ paṭicca na hetu. Paritto dhammo uppajjati na ārammaṇapaccayā, na hetuṃ parittaṃ dhammaṃ paṭicca na hetu paritto dhammo uppajjati na ārammaṇapaccayā, hetuṃ parittañca na hetuṃ parittañca dhammaṃ paṭicca na hetu paritto dhammo uppajjati ārammaṇapaccayā, hetuṃ parittaṃ dhammaṃ paṭicca hetu paritto dhammo uppajjati na adhipatipaccayā, na hetuyā dve, na ārammaṇe tīṇi, na adhipatiyā nava, na anantare tīṇi, na samanantare tīṇi, na aññamaññe tīṇi, na upanissaye tīṇi, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge ekaṃ, na sampayutte tīṇi, na vippayutte nava, no natthiyā tīṇi, no vigate tīṇi, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe dve. (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu paritto dhammo hetussa parittassa dhammassa hetu paccayena paccayo, tīṇi. Hetu paritto dhammo hetussa parittassa dhammassa ārammaṇa paccayena paccayo. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, avigate nava. Hetu paritto dhammo hetussa parittassa dhammassa ārammaṇa paccayena paccayo, sahajāta-. Upanissaya paccayena paccayo. Na hetuyā nava, na ārammaṇe nava, hetu paccayā
+
+
+<!-- BJT Page 1218 -->
+<a id="page-1218"></a>
+
+##### *[BJT Page 1218]*
+
+Na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃ pi paccaniyaṃ pi anulomapaccaniyaṃ pi paccanīyānulomaṃ pi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+Hetuṃ mahaggataṃ dhammaṃ paṭicca hetu mahaggato dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ mahaggataṃ dhammaṃ paṭicca na hetu mahaggato dhammo uppajjati hetupaccayā, tīṇi. Hetuṃ mahaggatañca na hetuṃ mahaggatañca dhammaṃ paṭicca hetu mahaggato dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte nava, āsevane nava, kamema nava, vipāke nava, āhāre nava, avigate nava, hetuṃ mahaggataṃ dhammaṃ paṭicca hetu mahaggato dhammo uppajjati na adhipatipaccayā, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetupaccayā na adhipatiyā nava, na adhipatipaccayā hetuyā nava, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu mahaggato dhammo hetussa mahaggatassa dhammassa hetu paccayena paccayo, tīṇi. Hetu mahaggato dhammo hetussa mahaggatassa dhammassa ārammaṇa paccayena paccayo, tīṇi. Na hetumahaggato dhammo na hetussa mahaggatassa dhammassa ārammaṇa paccayena paccayo, tīṇi. Hetu mahaggato ca na hetu mahaggato ca dhammā hetussa mahaggatassa dhammassa ārammaṇa paccayena paccayo, tīṇi. Hetu mahaggato dhammo hetussa mahaggatassa dhammassa adhipati paccayena paccayo, sahajātādhipati, tīṇi. Na hetu mahaggato dhammo na hetussa mahaggatassa dhammassa adhipati paccayena paccayo, sahajātādhipati, tīṇi hetu mahaggato dhammo hetussa mahaggatassa dhammassa anantara paccayena paccayo hetuyā tīṇi, ārammaṇe nava, adhipatiyā cha, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, vipāke nava, anantare tīṇi, indriye nava, jhāne tīṇi, magge nava. Sampayutte nava, atthiyā nava, avigate nava. Hetu mahaggato dhammo hetussa mahaggatassa dhammassa ārammaṇa paccayena paccayo, sahajāta paccayena paccayo, upanissaya paccayena paccayo, na hetuyā
+
+
+<!-- BJT Page 1219 -->
+<a id="page-1219"></a>
+
+##### *[BJT Page 1219]*
+
+Nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃ pi paccaniyaṃ pi anulomapaccaniyaṃ pi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ appamāṇaṃ dhammaṃ paṭicca hetu appamāṇo dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ appamāṇaṃ dhammaṃ paṭicca na hetu appamāṇo dhammo uppajjati hetupaccayā, tīṇi. Hetuṃ appamāṇañca na hetuṃ appamāṇañca dhammaṃ paṭicca hetu appamāṇo dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, upanissaye nava, kamme nava, vipāke nava, avigate nava, hetuṃ appamāṇaṃ dhammaṃ paṭicca hetu appamāṇo dhammo uppajjati na adhipatipaccayā, na adhipatiyā cha, na purejāte nava, na pacchājāte nava, na āsevena nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetupaccayā na adhipatiyā cha, na adhipatipaccayā hetuyā cha, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu appamāṇo dhammo hetussa appamāṇassa dhammassa hetupaccayena paccayo tīṇi. Na hetu appamāṇo dhammo na hetussa appamāṇassa dhammassa ārammaṇa paccayena paccayo, tīṇi, hetu appamāṇo dhammo hetussa appamāṇassa dhammassa adhipati paccayena paccayo, sahajātādhipati-. Tīṇi na hetu appamāṇo dhammo na hetussa appamāṇassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati-. Sahajātādhipati-. Tīṇi. Hetu appamāṇo dhammo hetussa appamāṇassa dhammassa anantara paccayena paccayo, nava. Hetu appamāṇo dhammo hetussa appamāṇassa dhammassa upanissaya paccayena paccayo, anantarūpanissayo, pakūtapanissayo, hetuyā tīṇi, ārammaṇe tīṇi, adhipatiyā cha, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava, hetu appamāṇo dhammo hetussa appamāṇassa dhammassa sahajāta paccayena paccayo, upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe tīṇi, (yathā kusalattike
+
+
+<!-- BJT Page 1220 -->
+<a id="page-1220"></a>
+
+##### *[BJT Page 1220]*
+
+Pañhāvārassa anulomaṃ pi paccaniyaṃ pi anuloma paccayaṃ pi paccaniyānu lomaṃ pi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetu paritta dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 13. Hetu parittārammaṇa dukatikaṃ
+
+Hetu parittārammaṇaṃ dhammaṃ paṭicca hetu parittārammaṇo dhammo uppajjati hetu paccayā tīṇi. Na hetuṃ parittārammaṇaṃ dhammaṃ paṭicca na hetu parittārammaṇo dhammo uppajjati hetu paccayā, tīṇi. Hetuṃ parittārammaṇañca na hetuṃ parittārammaṇañca dhammaṃ paṭicca hetu parittārammaṇo dhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte nava, āsevane nava, kamme nava, vipāke nava, avigate nava, na hetuṃ parittārammaṇaṃ dhammaṃ paṭicca na hetu parittārammaṇo dhammo uppajjati na hetu paccayā, na hetuṃ parittārammaṇaṃ dhammaṃ paṭicca hetu parittārammaṇo dhammo uppajjati na hetu paccayā, hetuṃ parittārammaṇaṃ dhammaṃ paṭicca hetu parittārammaṇo dhammo uppajjati na adhipati paccayā, na hetuyā dve, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na jhāne ekaṃ, na magge ekaṃ, na vippayutte nava. Hetu paccayā na adhipatiyā nava, na hetu paccayā ārammaṇe dve, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+Hetu parittārammaṇo dhammo hetussa parittārammaṇassa dhammassa hetu paccayena paccayo, tīṇi. Hetu parittārammaṇo dhammo hetussa parittārammaṇassa dhammassa ārammaṇapaccayena paccayo nava. Hetu parittārammaṇo dhammo hetussa parittārammaṇassa dhammassa adhipati paccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava. Upanissaye nava, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava sampayutte nava, atthiyā nava, natthiyā nava. Vigate nava, avigate nava, hetu parittārammaṇo dhammo hetussa parittārammaṇassa
+
+
+<!-- BJT Page 1221 -->
+<a id="page-1221"></a>
+
+##### *[BJT Page 1221]*
+
+Dhammassa ārammaṇa paccayena paccayo, sahajāta-. Upanissaya paccayena paccayo. Na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ mahaggatārammaṇaṃ dhammaṃ paṭicca hetu mahaggatārammaṇo dhammo uppajjati hetu paccayā, tīṇi. Na hetuṃ mahaggatārammaṇaṃ dhammaṃ paṭicca na hetu mahaggatārammaṇo dhammo uppajjati hetu paccayā, tīṇi. Hetuṃ mahaggatārammaṇañca na hetuṃ mahaggatārammaṇañca dhammaṃ paṭicca hetu mahaggatārammaṇo dhammo uppajjati hetupaccayā, tīṇi hetuyā nava, ārammaṇe nava, adhipatiyā nava, kamme nava, vipāke nava, āhāre nava, avigate nava. Na hetuṃ mahaggatārammaṇaṃ dhammaṃ paṭicca na hetu mahaggatārammaṇo dhammo uppajjati na hetu paccayā, na hetuṃ mahaggatārammaṇaṃ dhammaṃ paṭicca hetu mahaggatārammaṇo dhammo uppajjati na hetu paccayā, hetuṃ mahaggatārammaṇaṃ dhammaṃ paṭicca hetu mahaggatārammaṇo dhammo uppajjati nādhipati paccayā, na hetuyā dve, na adhipatiyā nava, na purejāte nava. Na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na magge ekaṃ, na vippayutte nava. Hetupaccayā na adhipatiyā nava, na hetu paccayā ārammaṇe dve, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu mahaggatārammaṇo dhammo hetussa mahaggatārammaṇassa dhammassa hetu paccayena paccayo, tīṇi hetu mahaggatārammaṇo dhammo hetussa mahaggatārammaṇassa dhammassa ārammaṇa paccayena paccayo, nava. Hetu mahaggatārammaṇo dhammo hetussa mahaggatārammaṇassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi, na hetu mahaggatārammaṇo dhammo na hetussa mahaggatārammaṇassa dhammassa adhipati paccayena paccayo-. Ārammaṇādhipati, sahajātādhipati, tīṇi. Hetu mahaggatārammaṇo ca na hetu mahaggatārammaṇo ca dhammā hetussa mahaggatārammaṇassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, tīṇi. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, avigate nava. Hetu mahaggatārammaṇo dhammo hetussa mahaggatārammaṇassa dhammassa ārammaṇa paccayena paccayo. Sahajāta-. Upanissaya paccayena paccayo, na hetuyā nava. Na ārammaṇe nava, hetu
+
+
+<!-- BJT Page 1222 -->
+<a id="page-1222"></a>
+
+##### *[BJT Page 1222]*
+
+Paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ appamāṇārammaṇaṃ dhammaṃ paṭicca hetu appāmāṇarammaṇo dhammo uppajjati hetu paccayā, tīṇi, na hetuṃ appamāṇārammaṇaṃ dhammaṃ paṭicca na hetu appamāṇārammaṇo dhammo uppajjati hetu paccayā, tīṇi. Hetu appamāṇārammaṇañca na hetuṃ appamāṇārammaṇañca dhammaṃ paṭicca hetu appamāṇārammaṇo dhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte nava, āsevane nava, kamme nava, vipāke nava, avigate nava. Na hetuṃ appamāṇārammaṇaṃ dhammaṃ paṭicca na hetu appamāṇārammaṇo dhammo uppajjati na hetu paccayā, na hetuyā ekaṃ, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na magge ekaṃ, na vippayutte nava, hetu paccayā na adhipatiyā nava, na hetu paccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu appamāṇārammaṇo dhammo hetussa appamāṇārammaṇassa dhammassa hetu paccayena paccayo, tīṇi. Hetu appamāṇārammaṇo dhammo hetussa appamāṇārammaṇassa dhammassa ārammaṇa paccayena paccayo, nava. Hetu appamāṇārammaṇo dhammo hetussa appamāṇārammaṇassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati tīṇi. Na hetu appamāṇārammaṇo dhammo na hetussa appamāṇārammaṇassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu appamāṇārammaṇo dhammo na hetussa appamāṇārammaṇassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Hetu appamāṇārammaṇo ca na hetu appamāṇārammaṇo ca dhammā hetussa appamāṇārammaṇassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, tīṇi. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi. Indriye nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, avigate nava. Hetu appamāṇā-
+
+
+<!-- BJT Page 1223 -->
+<a id="page-1223"></a>
+
+##### *[BJT Page 1223]*
+
+Rammaṇo dhammo hetussa appamāṇārammaṇassa dhammassa ārammaṇapaccayena paccayo, sahajāta, upanissaya paccayena paccayo. Na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetu parittārammaṇa dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 14. Hetu hīna dukatikaṃ
+
+Hetuṃ hīnaṃ dhammaṃ paṭicca hetu hīno dhammo uppajjati hetu paccayā tīṇi. Na hetuṃ hīnaṃ dhammaṃ paṭicca na hetu hīno dhammo uppajjati hetu paccayā, tīṇi. Hetuṃ hīnañca na hetuṃ hīnaṃ ca dhammaṃ paṭicca hetu hīno dhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte nava, āsevane nava, kamme nava, āhāre nava, avigate nava, na hetuṃ hīnaṃ dhammaṃ paṭicca na hetu hīno dhammo uppajjati na adhipati paccayā, tīṇi, na hetuṃ hīnaṃ dhammaṃ paṭicca na hetu hīno dhammo uppajjati na adhipati paccayā, tīṇi. Hetuṃ hīnañca na hetuṃ hīnañca dhammaṃ paṭicca hetu hīno dhammo uppajjati na adhipati paccayā, tīṇi. Na hetuyā ekaṃ, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, vippayutte nava, hetupaccayā na adhipatiyā nava, na hetu paccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+Hetu hīno dhammo hetussa hīnassa dhammassa hetu paccayena paccayo, tīṇi. Hetu hīno dhammo hetussa hīnassa dhammassa ārammaṇa paccayena paccayo, adhipati paccayena paccayo ārammaṇādhipati-. Sahajātādhipati-. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, āhāre tīṇi, avigate nava. Hetu hīno dhammo hetussa hīnassa dhammassa
+
+
+<!-- BJT Page 1224 -->
+<a id="page-1224"></a>
+
+##### *[BJT Page 1224]*
+
+Ārammaṇa paccayena paccayo, sahajāta, upanissaya paccayena paccayo. Na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+Hetuṃ majjhimaṃ dhammaṃ paṭicca hetu majjhimo dhammo uppajjati hetu paccayā, hetuyā nava, ārammaṇe nava, avigate nava, na hetuṃ majjhimaṃ dhammaṃ paṭicca na hetu majjhimo dhammo uppajjati na hetu paccayā, na hetuyā ekaṃ, na ārammaṇe tīṇi, na adhipatiyā nava, no vigate tīṇi, hetu paccayā na ārammaṇe tīṇi na hetupaccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+Hetu majjhimo dhammo hetussa majjhimassa dhammassa hetu paccayena paccayo, tīṇi. Hetu majjhimo dhammo hetussa majjhimassa dhammassa ārammaṇa paccayena paccayo, adhipati paccayena paccayo, ārammaṇādhipati-. Sahajātādhipati-. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, kamme tīṇi, vipāke nava, āhāre tīṇi, avigate nava, hetu majjhimo dhammo hetussa majjhimassa dhammassa ārammaṇapaccayena paccayo, sahajāta paccayena paccayo, upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi. Na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ paṇītaṃ dhammaṃ paṭicca hetu paṇīto dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ paṇītaṃ dhammaṃ paṭicca na hetu paṇīto dhammo uppajjati hetupaccayā: tīṇi. Hetuṃ paṇītañca na hetuṃ paṇītañca dhammaṃ paṭicca hetu paṇīto dhammo uppajjati hetu paccayā, tīṇi hetuyā nava, ārammaṇe nava, adhipatiyā nava, kamme nava, vipāka nava, āhāre nava, avigate nava. Hetuṃ paṇītaṃ dhammaṃ paṭicca hetu paṇīto dhammo uppajjati na adhipatipaccayā, na adhipatiyā cha, na purejāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetu paccayā na adhipatiyā cha, na adhipatipaccayā hetuyā cha, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+
+<!-- BJT Page 1225 -->
+<a id="page-1225"></a>
+
+##### *[BJT Page 1225]*
+
+Hetu paṇīto dhammo hetussa paṇītassa dhammassa hetu paccayena paccayo. Tīṇi. Na hetu paṇīto dhammo na hetussa paṇītassa dhammassa ārammaṇa paccayena paccayo, tīṇi, hetu paṇīto dhammo hetussa paṇītassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati-. Sahajātādhipati-. Tīṇi hetuyā tīṇi, ārammaṇe tīṇi. Adhipatiyā cha, anantare nava. Samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi. Magge nava, sampayutte nava, atthiyā nava, avigate nava. Hetu paṇīto dhammo hetussa paṇītassa dhammassa sahajāta-. Upanissaya paccayena paccayo na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe tīṇi. (yathā kusalattike pañhāvārassa anulomaṃ pi paccaniyaṃ pi anulomapaccaniyaṃ pi paccanīyānulomaṃ pi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetu hīna dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 15. Hetu micchattaniyata dukatikaṃ
+
+Hetuṃ micchattaniyataṃ dhammaṃ paṭicca hetu micchājaniyato dhammo uppajjati hetupaccayā, tīṇi, na hetuṃ micchattaniyataṃ dhammaṃ paṭicca na hetu micchattaniyato dhammo uppajjati hetu paccayā, tīṇi. Hetuṃ micchattaniyatañca na hetuṃ micchattaniyatañca dhammaṃ paṭicca hetu micchattaniyato dhamme uppajjati hetupaccayā, tīṇi. Hetuṃ micchattaniyataṃ dhammaṃ paṭicca hetu micchattaniyato dhammo uppajjati na ārammaṇapaccayā, hetuyā nava, ārammaṇe nava. Adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava. Aññamaññe nava, nissaye nava, upanissaye nava, purejāte nava, āsevane nava. Kamme nava, āhāre nava, avigate nava, hetuṃ micchattaniyataṃ dhammaṃ paṭicca na hetu micchattaniyato dhammo uppajjati na adhipatiyapaccayā. Na adhipatiyā tīṇi, na pacchājāte nava, na kamme tīṇi. Na vipāke nava, hetupaccayā na adhipatiyā tīṇi, na adhipatipaccayā hetuyā tīṇi, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu micchattaniyato dhammo hetussa micchattaniyatassa dhammassa hetu paccayena paccayo. Tīṇi. Na hetu micchattaniyato
+
+
+<!-- BJT Page 1226 -->
+<a id="page-1226"></a>
+
+##### *[BJT Page 1226]*
+
+Dhammo na hetussa micchattaniyatassa dhammassa adhipati paccayena paccayo. Sahajātādhipati, tīṇi, hetuyā tīṇi, adhipatiyā tīṇi, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, kamme tīṇi, āhāre tīṇi, indriye tīṇi. Jhāne tīṇi, magge tīṇi, sampayutte nava, atthiyā nanava, avigate nava, hetu micchattaniyato dhammo hetussa micchattaniyatassa dhammassa sahajāta paccayena paccayo, upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetu paccayā na adhipatiyā tīṇi. Na hetu paccayā adhipatiyā tīṇi. (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccanīyānulomaṃ pi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+Hetuṃ sammattaniyataṃ dhammaṃ paṭicca hetu sammattaniyato dhammo uppajjati hetupaccayā, tīṇi, na hetu sammattaniyataṃ dhammaṃ paṭicca na hetu sammattaniyato dhammo uppajjati hetupaccayā, tīṇi, hetuṃ sammattiyatañca na hetuṃ sammattaniyatañca dhammaṃ paṭicca sammattaniyato dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, purejāte nava, āsevane nava, kamme nava, āhāre nava, purejātenava, āsevane nava, kamme nava, āhāre nava, hetuṃ sammattaniyataṃ dhammaṃ paṭicca hetu sammattaniyato dhammo uppajjati na adhipatipaccayā, na adhipatiyā cha, na purejāte nava, na pacchājāte nava, na kamme tīṇi. Na vipāke nava, na vippayutte nava, hetupaccayā na adhipatiyā cha, na adhipatipaccayā hetuyā cha, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ vitthāretabbaṃ.)
+
+Hetu sammattaniyato dhammo hetussa sammattaniyatassa dhammassa hetu paccayena paccayo, tīṇi. Hetu sammattiyato dhammo hetussa sammattaniyatassa dhammassa adhipati paccayena paccayo. Sahajātādhipati, tīṇi. Na hetu sammattaniyato dhammo na hetussa sammattaniyatassa dhammassa adhipati paccayena paccayo, sahajātādhipati, tīṇi. Hetuyā tīṇi, adhipatiyā cha, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, kamme tīṇi, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, avigate nava. Hetu sammattaniyato dhammo hetussa sammattaniyatassa dhammassa sahajāta-. Upanissaya paccayena paccayo. Na hetuyā nava, na ārammaṇe
+
+
+<!-- BJT Page 1227 -->
+<a id="page-1227"></a>
+
+##### *[BJT Page 1227]*
+
+Nava, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā adhipatiyā tīṇi, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccanīyānulomaṃ pi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+Hetuṃ aniyataṃ dhammaṃ paṭicca hetu aniyato dhammo uppajjati hetupaccayā, tīṇi, na hetuṃ aniyataṃ dhammaṃ paṭicca na hetu aniyato dhammo uppajjati hetupaccayā, tīṇi, hetuṃ aniyatañca na hetuṃ aniyatañca dhammaṃ paṭicca hetu aniyato dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, kamme nava, vipāke nava, avigate nava. Na hetuṃ aniyataṃ dhammaṃ paṭicca na hetu aniyato dhammo uppajjati na hetupaccayā, na hetuṃ aniyataṃ dhammaṃ paṭicca hetu aniyato dhammo uppajjati na hetupaccayā hetuṃ aniyataṃ dhammaṃ paṭicca na hetu aniyato dhammo uppajjati na ārammaṇapaccayā, na hetuṃ aniyataṃ dhammaṃ paṭicca na hetu aniyato dhammo uppajjati na ārammaṇapaccayā, hetuṃ aniyatañca na hetuṃ aniyatañca dhammaṃ paṭicca na hetu aniyato dhammo uppajjati na ārammaṇapapaccayā, na hetuyā dve, na ārammaṇe tīṇi, na adhipatiyā nava, na anantare tīṇi, na samanantare tīṇi, na aññamaññe tīṇi, na upanissaye tīṇi, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge ekaṃ, na sampayutte tīṇi, na vippayutte nava, no natthiyā tīṇi, no vigate tīṇi, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe dve, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu aniyato dhammo hetussa aniyatassa dhammassa hetu paccayena paccayo, tīṇi. Hetu aniyato dhammo hetussa aniyatassa dhammassa ārammaṇa paccayena paccayo, nava. Hetu aniyato dhammo hetussa aniyatassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu aniyato dhammo na hetussa aniyatassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Hetu aniyato ca na hetu aniyato ca dhammā hetussa aniyatassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava,
+
+
+<!-- BJT Page 1228 -->
+<a id="page-1228"></a>
+
+##### *[BJT Page 1228]*
+
+Samanantare nava. Sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte tīṇi, pacchājāte tīṇi, āsevane nava, kamema tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, vippayutte pañca, atthiyā nava. Natthiyā nava, vigate nava, avigate nava. Hetu aniyato dhammo hetussa aniyatassa dhammassa ārammaṇa paccayena paccayo, sahajāta-. Upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetu micchatta niyata dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 16. Hetu maggārammaṇa dukatikaṃ
+
+Hetuṃ maggārammaṇaṃ dhammaṃ paṭicca hetu maggārammaṇo dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ maggārammaṇaṃ dhammaṃ paṭicca na hetu maggārammaṇo dhammo uppajjati hetupaccayā, tīṇi. Hetuṃ maggārammaṇañca na hetuṃ maggārammaṇañca dhammaṃ paṭicca hetu maggārammaṇo dhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, kamme nava, avigate nava, na hetuṃ maggārammaṇaṃ dhammaṃ paṭicca na hetu maggārammaṇo dhammo uppajjati na hetu paccayā, na hetuyā ekaṃ, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na magge ekaṃ, na vippayutte nava, hetu paccayā na adhipatiyā nava, na hetu paccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu maggārammaṇo dhammo hetussa maggārammaṇassa dhammassa hetu paccayena paccayo, tīṇi. Hetu maggārammaṇo dhammo hetussa maggārammaṇassa dhammassa adhipati paccayena paccayo, sahajātādhipati tīṇi. Na hetu maggārammaṇo dhammo na hetussa maggārammaṇassa dhammassa adhipati paccayena paccayo, sahajātādhipati, tīṇi. Hetu maggārammaṇo dhammo hetussa maggārammaṇassa dhammassa anantara paccayena paccayo, hetuyā tīṇi. Adhipatiyā cha, anantare nava, samanantare nava, sahajāte nava, aññamaññe
+
+
+<!-- BJT Page 1229 -->
+<a id="page-1229"></a>
+
+##### *[BJT Page 1229]*
+
+Nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava, hetu maggārammaṇo dhammo hetussa maggārammaṇassa dhammassa sahajāta paccayena paccayo, upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi. Na hetu paccayā adhipatiyā tīṇi. (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+Hetuṃ magga hetukaṃ dhammaṃ paṭicca hetu magga hetuko dhammo uppajjati hetu paccayā, tīṇi. Na hetuṃ dhammaṃ paṭicca na hetu magga hetuko dhammo uppajjati hetu paccayā, tīṇi, hetuṃ magga hetukañca na hetuṃ maggahetukañca dhammaṃ paṭicca hetu maggahetuko dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, āsevane nava, kamme nava, āhāre nava, indriye nava, avigate nava. Hetuṃ maggahetukaṃ dhammaṃ paṭicca hetu maggahetuko dhammo uppajjati na adhipati paccayā, adhipatiyā cha, na purejāta nava, na pacchāte nava, na kamme tīṇi, na vipāke nava. Na vippayutte nava, hetu paccayā na adhipatiyā cha, na adhipati paccayā hetuyā cha, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu magga hetuko dhammo hetussa maggahetussa dhammassa hetupaccayena paccayo, tīṇi. Hetu magga hetuko dhammo hetussa magga hetussa dhammassa adhipati paccayena paccayo, sahajātādhipati, tīṇi, na hetu magga hetuko dhammo na hetussa magga hetukassa dhammassa adhipati paccayena paccayo, sahajātādhipati, tīṇi. Hetuyā tīṇi, adhipatiyā cha, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, kamme tīṇi, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, avigate nava. Hetu magga hetuko dhammo hetussa magga hetukassa dhammassa sahajāta paccayena paccayo, unissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā adhipatiyā tīṇi, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+
+<!-- BJT Page 1230 -->
+<a id="page-1230"></a>
+
+##### *[BJT Page 1230]*
+
+Hetuṃ maggādhipatiṃ dhammaṃ paṭicca hetu maggādhipati dhammo uppajjati hetu paccayā, tīṇi. Na hetuṃ maggādhipatiṃ dhammaṃ paṭicca na hetu maggādhipati dhammo uppajjati hetu paccayā, tīṇi-. Hetuṃ maggādhipatiñca na hetuṃ maggādhipatiṃ ca dhammaṃ paṭicca hetu maggādhipati dhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, kamme nava, āhāre nava, avigate nava, hetuṃ maggādhipatiṃ dhammaṃ paṭicca hetu maggādhipati dhammo uppajjati nādhipati paccayā, nādhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetu paccayā na adhipatiyā nava, na adhipati paccayā hetuyā nava, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu maggādhipati dhammo hetussa maggādhipatissa dhammassa hetu paccayena paccayo, tīṇi. Hetu maggādhipati dhammo hetussa maggādhipatissa dhammassa ārammaṇe paccayena paccayo nava. Hetu maggādhipati dhammo hetussa maggādhipatissa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, na hetu maggādhipati dhammo na hetussa maggādhipatissa dhammassa adhipati paccayena paccayo, ārammaṇādhipati. Sahajātādhipati, tīṇi. Hetu maggādhipati cha. Na hetu maggādhipati cha. Na hetu maggādhipati cha, dhammā hetussa maggādhipatissa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, tīṇi, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava. Āsevane nava, kamme tīṇi, āhāre tīṇi, indriye nava. Jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, avigate nava. Na hetu maggādhipati dhammo hetussa dhammassa ārammaṇapaccayena paccayo, sahajāta paccayena paccayo, upanissaya paccayena paccayo. Na hetuyā nava. Na ārammaṇe nava, hetupaccayā nārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ. Evaṃ gaṇetabbaṃ.)
+
+<p align="center">16. Hetu maggārammaṇa dukatikaṃ niṭṭhitaṃ.</p>
+
+
+<!-- BJT Page 1231 -->
+<a id="page-1231"></a>
+
+##### *[BJT Page 1231]*
+
+##### 17. Hetu uppanna dukatikaṃ
+
+##### 18. Hetu atīta dukatikaṃ
+
+Hetu uppanno dhammo hetussa uppannassa dhammassa hetu paccayena paccayo, tīṇi. Na hetu uppanno dhammo na hetussa uppannassa dhammassa ārammaṇa paccayena paccayo, tīṇi. Hetu uppanno dhammo hetussa uppannassa dhammassa adhipati paccayena paccayo, sahajātādhipati, tīṇi. Na hetu uppanno dhammo na hetussa uppannassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Hetu uppanno dhammo hetussa uppannassa dhammassa sahajāta paccayena paccayo, hetuyā tīṇi, ārammaṇe tīṇi, adhipatiyā cha, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye tīṇi. Uppannaṃ utuṃ upanissāya jhānaṃ uppādeti, vipassanaṃ uppādeti, maggaṃ uppādeti abhiññaṃ uppādeti, samāpattiṃ uppādeti-. Purejāte tīṇi, pacchājāte tīṇi, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava. Vippayutte pañca, atthiyā nava, avigate nava. Hetu uppanno dhammo hetussa uppannassa dhammassa sahajāta paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe tīṇi, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.) (imamhi dukatike paṭiccavārampi sahajātavārampi paccayavārampi nissayavāraṃpi saṃsaṭṭhavāraṃpi sampayuttavārampi anuppannaṃpi uppādipi natthi.)
+
+Hetu paccuppanno dhammo hetussa paccuppannassa dhammassa hetu paccayena paccayo, tīṇi. Na hetu paccuppanno dhammo na hetussa paccuppannassa dhammassa ārammaṇa paccayena paccayo. Tīṇi, hetu paccuppanno dhammo hetussa paccuppannassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi, na hetu paccuppanno dhammo na hetussa paccuppannassa dhammassa adhipati paccayena paccayo, ārammaṇādhipati, sahajātādhipati. Tīṇi, hetu paccuppanno dhammo hetussa paccuppannassa dhammassa sahajāta paccayena paccayo, hetuyā tīṇi, ārammaṇe tīṇi, adhipatiyā cha, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte tīṇi, pacchājāte tīṇi, kamme
+
+
+<!-- BJT Page 1232 -->
+<a id="page-1232"></a>
+
+##### *[BJT Page 1232]*
+
+Tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, vippayutte pañca, atthiyā nava, avigate nava. Hetu paccuppanno dhammo hetussa paccuppannassa dhammassa sahajāta paccayena paccayo, na hetuyā nava, na ārammaṇe nava. Hetu paccayā na ārammaṇe tīṇi. Na hetu paccayā ārammaṇe tīṇi, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ. Evaṃ gaṇetabbaṃ. Imamhi dukatike paṭiccavāraṃpi sahajātavāraṃpi paccayavāraṃpi nissayavāraṃpi saṃsaṭṭhavāraṃpi sampayuttavāraṃpi atītaṃpi anāgataṃpi natthi.)
+
+<p align="center">Hetu uppanna dukatikaṃ ca, hetu atīta dukatikaṃ ca niṭṭhitaṃ.</p>
+
+##### 19. Hetu atītārammaṇa dukatikaṃ
+
+Hetuṃ atītārammaṇaṃ dhammaṃ paṭicca hetu atītārammaṇo dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ atītārammaṇaṃ dhammaṃ paṭicca na hetu atītārammaṇo dhammo uppajjati hetupaccayā, tīṇi. Hetuṃ atītārammaṇañca na hetuṃ atītārammaṇañca dhammaṃ paṭicca hetu atītārammaṇo dhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, kamme nava avigate nava. Na hetuṃ atītārammaṇaṃ dhammaṃ paṭicca na hetu atītārammaṇo dhammo uppajjati na hetupaccayā, na hetuṃ atītārammaṇaṃ dhammaṃ paṭicca hetu atītārammaṇo dhammo uppajjati na hetupaccayā, hetuṃ atītārammaṇaṃ dhammaṃ paṭicca hetu atītārammaṇo dhammo uppajjati na adhipatiyapaccayā, na hetuyā dve, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na magge ekaṃ, na vippayutte nava, hetupaccayā na adhipatiyā nava, na hetupaccayā ārammaṇe dve, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ. Vitthāretabbaṃ.)
+
+Hetu atītārammaṇo dhammo hetussa atītārammaṇassa dhammassa hetupaccayena paccayo, tīṇi. Hetu atītārammaṇo dhammo hetussa atītārammaṇassa dhammassa ārammaṇapaccayena paccayo, nava. Atītārammaṇo dhammo hetussa atītārammaṇassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu atītārammaṇo dhammo na hetussa atītārammaṇassa
+
+
+<!-- BJT Page 1233 -->
+<a id="page-1233"></a>
+
+##### *[BJT Page 1233]*
+
+Dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati-. Tīṇi. Hetu atītārammaṇo ca na hetu atītārammaṇo ca dhammā hetussa atītārammaṇassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati-. Tīṇi. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, avigate nava, hetu atītārammaṇo dhammo hetussa atītārammaṇassa dhammassa ārammaṇapaccayena paccayo. Sahajāta-. Upanissayapaccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ anāgatārammaṇaṃ dhammaṃ paṭicca hetu anāgatārammaṇo dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ anāgatārammaṇaṃ dhammaṃ paṭicca na hetu anāgatārammaṇo dhammo uppajjati hetu paccayā, tīṇi. Hetuṃ anāgatārammaṇañca na hetuṃ anāgatārammaṇañca dhammaṃ paṭicca hetu anāgatārammaṇo dhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, kamme nava, avigate nava, na hetu anāgatārammaṇaṃ dhammaṃ paṭicca na hetu anāgatārammaṇo dhammo uppajjati na hetupaccayā, na hetuṃ anāgatārammaṇaṃ dhammaṃ paṭicca hetu anāgatārammaṇo dhammo uppajjati na hetupaccayā. Hetuṃ anāgatārammaṇaṃ dhammaṃ paṭicca hetu anāgatārammaṇo dhammo uppajjati na adhipatipaccayā, na hetuyā dve, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, āsevane nava, na kamme tīṇi, na vipāke nava, na magge ekaṃ, na vippayutte nava. Hetupaccayā na adhipatiyā nava, na hetupaccayā ārammaṇe dve, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ vitthāretabbaṃ.)
+
+Hetu anāgatārammaṇo dhammo hetussa anāgatārammaṇassa dhammassa hetu paccayena paccayo, tīṇi. Hetu anāgatārammaṇo dhammo hetussa anāgatārammaṇassa dhammassa ārammaṇapaccayena paccayo, nava. Hetu anāgatārammaṇo dhammo hetussa anāgatārammaṇassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu anāgatārammaṇo dhammo na hetussa
+
+
+<!-- BJT Page 1234 -->
+<a id="page-1234"></a>
+
+##### *[BJT Page 1234]*
+
+Anāgatārammaṇassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Hetu anāgatārammaṇo ca na hetu anāgatārammaṇo ca dhammā hetussa anāgatārammaṇassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, avigate nava. Hetu anāgatārammaṇo dhammo hetussa anāgatārammaṇassa dhammassa ārammaṇapaccayena paccayo, sahajāta-. Upanissayapaccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā ārammaṇe tīṇi, na hetupaccayā āramamane nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ paccuppannārammaṇaṃ dhammaṃ paṭicca hetupaccuppanno dhammo uppajjati hetupaccayā tīṇi. Na hetuṃ paccuppannārammaṇaṃ dhammaṃ paṭicca na hetu paccuppannārammaṇo dhammo uppajjati hetupaccayā. Tīṇi. Hetuṃ paccuppannārammaṇañca na hetuṃ paccuppannārammaṇañca dhammaṃ paṭicca hetu paccuppannārammaṇo dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, kamme nava, avigate nava, na hetuṃ paccuppannārammaṇaṃ dhammaṃ paṭicca na hetu paccuppannārammaṇo dhammo uppajjati na hetupaccayā, na hetuṃ paccuppannārammaṇaṃ dhammaṃ paṭicca hetu paccuppannārammaṇo dhammo uppajjati na hetu paccayā, hetuṃ paccuppannārammaṇaṃ dhammaṃ paṭicca hetu paccupannannārammaṇo dhammo uppajjati na adhipatipaccayā. Na hetuyā dve, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na jhāne ekaṃ, na magge ekaṃ, na vippayutte nava, hetupaccayā na adhipatiyā nava, na hetupaccayā ārammaṇe dve, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, vitthāretabbaṃ.)
+
+Hetu paccuppannārammaṇo dhammo hetussa paccuppannārammaṇassa dhammassa hetu paccayena paccayo, tīṇi. Hetu paccuppannārammaṇo dhammo hetussa paccuppannārammaṇassa dhammassa ārammaṇa paccayena paccayo, nava. Hetu paccuppannārammaṇo dhammo hetussa paccuppannārammaṇassa dhammassa adhipatipaccayena paccayo,
+
+
+<!-- BJT Page 1235 -->
+<a id="page-1235"></a>
+
+##### *[BJT Page 1235]*
+
+Ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu paccuppannārammaṇo dhammo na hetussa paccuppannārammaṇassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Hetu paccuppannārammaṇo ca na hetu paccuppannārammaṇo ca dhammā hetussa paccuppannārammaṇassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, tīṇi. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, avigate nava. Hetu paccuppannārammaṇo dhammo hetussa paccuppannārammaṇassa dhammassa ārammaṇapaccayena paccayo. Sahajāta, upanissayapaccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetu atītārammaṇa dukatika niṭṭhitaṃ.</p>
+
+##### 20. Hetu ajjhatta dukatikaṃ
+
+Hetuṃ ajjhattaṃ dhammaṃ paṭicca hetu ajjhatto dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ ajjhattaṃ dhammaṃ paṭicca na hetu ajjhatto dhammo uppajjati hetupaccayā, tīṇi. Hetuṃ ajjhattañca na hetuṃ ajjhattañca dhammaṃ paṭicca hetu ajjhatto dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, kamme nava, vipāke nava, āhāre nava, avigate nava, na hetuṃ ajjhattaṃ dhammaṃ paṭicca na hetu ajjhatto dhammo uppajjati na hetupaccayā, na hetuṃ ajjhattaṃ dhammaṃ paṭicca hetu ajjhatto dhammo uppajjati na hetu paccayā, hetuṃ ajjhattaṃ dhammaṃ paṭicca na hetu ajjhatto dhammo uppajjati na ārammaṇapaccayā, na hetuṃ ajjhattaṃ dhammaṃ paṭicca hetu ajjhatto dhammo uppajjati na ārammaṇapaccayā, hetuṃ ajjhattañca na hetuṃ ajjhattañca dhammaṃ paṭicca na hetu ajjhatto dhammo uppajjati na ārammaṇapaccayā, hetuṃ ajjhattaṃ dhammaṃ paṭicca hetu ajjhatto dhammo uppajjati na adhipatipaccayā na hetuyā dve, na ārammaṇe tīṇi. Na adhipatiyā nava, na anantare tīṇi, na samanantare tīṇi, na aññamaññe tīṇi, na upanissaye tīṇi, na purejāte nava, na pacchājāte nava. Na āsevane nava,
+
+
+<!-- BJT Page 1236 -->
+<a id="page-1236"></a>
+
+##### *[BJT Page 1236]*
+
+Na kamme tīṇi, na vipāke nava, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge ekaṃ, na sampayutte tīṇi, na vippayutte nava, no natthiyā tīṇi, no vigate tīṇi, hetupaccayā na ārammaṇe tīṇi, hetupaccayā ārammaṇe dve, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, vitthāretabbaṃ.)
+
+Hetu ajjhatto dhammo hetussa ajjhattassa dhammassa hetu paccayena paccayo, tīṇi. Hetu ajjhattā dhammo hetussa ajjhattassa dhammassa ārammaṇapaccayena paccayo, nava. Hetu ajjhatto dhammo hetussa ajjhattassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu ajjhatto dhammo na hetussa ajjhattassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi hetu ajjhatto ca na hetu ajhatto ca dhammā hetussa ajjhattassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, tīṇi. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte tīṇi, pacchājāte tīṇi, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, vippayutte pañca, atthiyā nava, natthiyā nava, vigate nava, avigate nava. Hetu ajjhatto dhammo hetussa ajjhattassa dhammassa ārammaṇapaccayena paccayo. Sahajāta-. Upanissayapaccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ bahiddhā dhammaṃ paṭicca hetu bahiddhā dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe nava, kamme nava, vipāke nava, avigate nava, na hetuṃ bahiddhā dhammaṃ paṭicca na hetu bahiddhā dhammo uppajjati na hetupaccayā. Na hetuṃ bahiddhā dhammaṃ paṭicca hetu bahiddhā dhammo uppajjati na hetu paccayā, na hetuyā dve, na ārammaṇe tīṇi, na adhipatiyā nava, na anantare tīṇi, na samanantare tīṇi, na aññamaññe tīṇi, na upanissaye tīṇi, na purejāte nava na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ. Na magge ekaṃ, na sampayutte tīṇi, na vippayutte nava, no natthiyā tīṇi, no vigate tīṇi. Hetupaccayā na ārammaṇe
+
+
+<!-- BJT Page 1237 -->
+<a id="page-1237"></a>
+
+##### *[BJT Page 1237]*
+
+Tīṇi, na hetupaccayā ārammaṇe dve, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ vitthāretabbaṃ.)
+
+Hetu bahiddhā dhammo hetussa bahiddhā dhammassa hetupaccayena paccayo, tīṇi. Hetu bahiddhā dhammo hetussa bahiddhā dhammassa ārammaṇapaccayena paccayo, nava. Hetu bahiddhā dhammo hetussa bahiddhā dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu bahiddhā dhammo na hetussa bahiddhā dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Hetu bahiddhā ca na hetu bahiddhā ca dhammo hetussa bahiddhā dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, tīṇi. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, purejāte tīṇi, āsevane nava, kamme tīṇi, vipāke nava, avigate nava, hetu bahiddhā dhammo hetussa bahiddhā dhammassa ārammaṇapaccayena paccayo, sahajāta-. Upanissayapaccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā nārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ. Ajjhatta bahiddhā na labbhanti.)
+
+<p align="center">Hetu ajjhatta dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 21. Hetu ajjhattārammaṇa dukatikaṃ
+
+Hetuṃ ajjhattārammaṇaṃ dhammaṃ paṭicca hetu ajjhattārammaṇo dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ ajjhattārammaṇaṃ dhammaṃ paṭicca hetu ajjhattārammaṇo dhammo uppajjati hetupaccayā, tīṇi, hetuṃ ajjhattārammaṇañca na hetuṃ ajjhattārammaṇañca dhammaṃ paṭicca hetu ajjhattārammaṇo dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe nava, adhipatiyā nava, na hetu ajjhattārammaṇaṃ dhammaṃ paṭicca na hetu ajjhattārammaṇo dhammo uppajjati na hetupaccayā, na hetuṃ ajjhattārammaṇaṃ dhammaṃ paṭicca hetu ajjhattārammaṇo dhammo uppajjati na hetupaccayā hetuṃ ajjhattārammaṇaṃ dhammaṃ paṭicca hetu ajjhattārammaṇo dhammo uppajjati na adhipatipaccayā, na hetuyā dve, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na jhāne ekaṃ, na magge ekaṃ,
+
+
+<!-- BJT Page 1238 -->
+<a id="page-1238"></a>
+
+##### *[BJT Page 1238]*
+
+Na vippayutte nava, hetupaccayā na adhipati nava, na hetupaccayā ārammaṇe dve, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, vitthāretabbaṃ.)
+
+Hetu ajjhattārammaṇo dhammo hetussa ajjhattārammaṇassa dhammassa hetupaccayena paccayo, hetuyā tīṇi, ārammaṇe tīṇi, adhipatiyā nava, avigate nava, hetu ajjhattārammaṇo dhammo hetussa ajjhattārammaṇassa dhammassa ārammaṇapaccayena paccayo, sahajāta-. Upanissayapaccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi. Na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ bahiddhārammaṇaṃ dhammaṃ paṭicca hetu bahiddhārammaṇo dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe nava, avigate nava, na hetuṃ bahiddhārammaṇaṃ dhammaṃ paṭicca na hetu bahiddhārammaṇo dhammo uppajjati na hetupaccayā, na hetuyā dve, na adhipatiyā nava, purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na jhāne ekaṃ, na magge ekaṃ, na vippayutte nava, hetupaccayā na adhipatiyā nava, na hetu paccayā na ārammaṇe dve, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, vitthāretabbaṃ.)
+
+Hetu bahiddhārammaṇo dhammo hetussa bahiddhārammaṇassa dhammassa hetupaccayena paccayo, tīṇi hetu bahiddhārammaṇo dhammo hetussa bahiddhārammaṇassa dhammassa ārammaṇapaccayena paccayo, nava. Hetu bahiddhārammaṇo dhammo hetussa bahiddhārammaṇassa dhammassa adhipatipaccayena paccayo, sahajātādhipati, tīṇi. Na hetu bahiddhārammaṇo dhammo na hetussa bahiddhārammaṇassa dhammassa adhipatipaccayena paccayo, sahajātādhipati-. Tīṇi, hetuyā tīṇi, ārammaṇe nava, adhipatiyā cha, kamme tīṇi, vipāke nava, āhāre tīṇi, avigate nava, hetu bahiddhārammaṇo dhammo hetussa bahiddhārammaṇassa dhammassa ārammaṇapaccayena paccayo. Sahajāta, upanissayapaccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā nārammaṇe tīṇi, na hetupaccayā ārammaṇe nava,
+
+
+<!-- BJT Page 1239 -->
+<a id="page-1239"></a>
+
+##### *[BJT Page 1239]*
+
+(yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetu ajjhattārammaṇa dukatikaṃ niṭṭhitaṃ.</p>
+
+<p align="center">(idha ūnatā dissati)</p>
+
+##### 22. Hetu anidassana appaṭigha dukatikaṃ
+
+Na hetu anidassana appaṭighaṃ dhammaṃ paṭicca na hetu anidassana appaṭigho dhammo uppajjati hetupaccayā, adhipatipaccayā, sahajāta paccayā, aññamaññapaccayā, nissayapaccayā, kammapaccayā, vipāka paccayā, āhārapaccayā, indriyapaccayā, jhānapaccayā, maggapaccayā, vippayuttapaccayā, atthipaccayā, avigatapaccayā, hetuyā ekaṃ, adhipatiyā ekaṃ, sahajāte ekaṃ, aññamaññe ekaṃ, nissaye ekaṃ, kamme ekaṃ, vipāke ekaṃ, -pe- magge ekaṃ, vippayutte ekaṃ, atthiyā ekaṃ, avigate ekaṃ, na hetuyā ekaṃ, na ārammaṇe ekaṃ, nādhipatiyā ekaṃ, (sabbe paccayā kātabbā.) -pe- no vigate ekaṃ, na hetu anidassana sappaṭigho na hetussa anidassana sappaṭighassa dhammassa sahajāta paccayena paccayo, aññamañña paccayena paccayo, nissayapaccayena paccayo, atthipaccayena paccayo avigatapaccayena paccayo, sabbattha ekaṃ. Hetuṃ anidassana appaṭighaṃ dhammaṃ paṭicca hetu anidassana appaṭigho dhammo uppajjati hetu paccayā, tīṇi. Na hetuṃ anidassana appaṭighaṃ dhammaṃ paṭicca na hetu anidassana appaṭigho dhammo uppajjati hetupaccayā, tīṇi. Hetuṃ anidassana appaṭighañca na hetuṃ anidassana sappaṭighañca dhammaṃ paṭicca hetu anidassana appaṭigho dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, kamme nava, vipāke nava, āhāre nava, avigate nava, na hetuṃ anidassana appaṭighaṃ dhammaṃ paṭicca na hetu anidassana appaṭigho dhammo uppajjati na hetupaccayā, na hetuṃ anidassana appaṭighaṃ dhammaṃ paṭicca hetu anidassana appaṭigho dhammo uppajjati na hetupaccayā, na hetuṃ anidassana appaṭighaṃ dhammaṃ paṭicca na hetu anidassana appaṭigho dhammo uppajjati nārammaṇapaccayā, tīṇi. Hetu anidassana appaṭighaṃ dhammaṃ paṭicca hetu anidassana appaṭigho dhammo uppajjati na adhipati paccayā, na hetuyā dve, na ārammaṇe tīṇi. Na adhipatiyā nava, na purejāte nava. Na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na āhāre ekaṃ, na jhāne ekaṃ, na magge ekaṃ, na sampayutte tīṇi, na vippayutte nava, no natthiyā tīṇi, no vigate tīṇi, hetupaccayā na ārammaṇe tīṇi,
+
+
+<!-- BJT Page 1240 -->
+<a id="page-1240"></a>
+
+##### *[BJT Page 1240]*
+
+Na hetupaccayā ārammaṇe dve, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, vitthāretabbaṃ.)
+
+Hetu anidassana appaṭigho dhammo hetussa anidassana appaṭighassa dhammassa hetupaccayena paccayo, tīṇi. Hetu anidassana appaṭigho dhammo hetussa anidassana appaṭighassa dhammassa ārammaṇa paccayena paccayo, nava. Hetu anidassana appaṭigho dhammo hetussa anidassana appaṭighassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Na hetu anidassana appaṭigho dhammo na hetussa anidassana appaṭighassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, tīṇi. Hetu anidassana appaṭigho ca na hetu anidassana appaṭigho ca dhammā hetussa anidassana appaṭighassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, tīṇi. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāte tīṇi, pacchājāte tīṇi, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi, indriye nava, jhāne tīṇi, magge nava, sampayutte nava, vippayutte pañca, atthiyā nava, natthiyā nava, vigate nava, avigate nava. Hetu anidassana appaṭigho dhammo hetussa anidassana appaṭighassa dhammassa ārammaṇapaccayena paccayo, sahajāta, upanissayapaccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetu anidassana appaṭigha dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 1. Hetu gocchaka kusala dukatikaṃ.
+
+Sahetukaṃ kusalaṃ dhammaṃ paṭicca sahetuko kusalo dhammo uppajjati hetupaccayā, sahetukaṃ kusalaṃ dhammaṃ paṭicca sahahetuko kusalo dhammo uppajjati ārammaṇapaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, adhipatiyā ekaṃ, anantare ekaṃ, samanantare ekaṃ, sahajāte ekaṃ, aññamaññe ekaṃ, nissaye ekaṃ, upanissaye ekaṃ. Purejāte ekaṃ, āsevane ekaṃ, kamme ekaṃ, āhāre ekaṃ, avigate ekaṃ. Sahetukaṃ kusalaṃ dhammaṃ
+
+
+<!-- BJT Page 1241 -->
+<a id="page-1241"></a>
+
+##### *[BJT Page 1241]*
+
+Paṭicca sahetuko kusalo dhammo uppajjati na adhipatipaccayā, na adhipatiyā ekaṃ, na purejāte ekaṃ, na pacchājāte ekaṃ, na āsevane ekaṃ, na kamme ekaṃ, na vipāke ekaṃ, na vippayutte ekaṃ, hetu paccayā na adhipatiyā ekaṃ, na adhipatipaccayā hetuyā ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+Sahetuko kusalo dhammo sahetukassa kusalassa dhammassa hetupaccayena paccayo. Sahetuko kusalo dhammo sahetukassa kusalassa dhammassa ārammaṇapaccayena paccayo, hetuyā ekaṃ, ārammaṇe ekaṃ, adhipatiyā ekaṃ, anantare ekaṃ, samanantare ekaṃ, sahajāte ekaṃ, aññamaññe ekaṃ, nissaye ekaṃ, upanissaye ekaṃ, āsevane ekaṃ, kamme ekaṃ, āhāre ekaṃ, indriye ekaṃ. Jhāne ekaṃ, magge ekaṃ, sampayutte ekaṃ. Atthiyā ekaṃ, natthiyā ekaṃ, vigate ekaṃ, avigate ekaṃ, sahetuko kusalo dhammo sahetukassa kusalassa dhammassa ārammaṇapaccayena paccayo, sahajāta, upanissaya paccayena paccayo, na hetuyā ekaṃ, na ārammaṇe ekaṃ, hetupaccayā ārammaṇe ekaṃ, na hetupaccayā ārammaṇe, ekaṃ, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Sahetukaṃ akusalaṃ dhammaṃ paṭicca sahetuko akusalo dhammo uppajjati hetupaccayā, ahetukaṃ akusalaṃ dhammaṃ paṭicca sahetuko akusalo dhammo uppajjati hetupaccayā, sahetukaṃ akusalañca ahetukaṃ akusalañca dhammaṃ paṭicca sahetuko akusalo dhammo uppajjati hetupaccayā, sahetukaṃ akusalaṃ dhammaṃ paṭicca sahetuko akusalo dhammo uppajjati ārammaṇapaccayā. Sahetukaṃ akusalaṃ dhammaṃ paṭicca sahetuko akusalo dhammo uppajjati ārammaṇapaccayā, sahetukaṃ akusalaṃ dhammaṃ paṭicca sahetuko akusalo ca ahetuko akusalo ca dhammā uppajjanti ārammaṇapaccayā, pañca. Sahetukaṃ akusalaṃ dhammaṃ paṭicca sahetuko akusalo dhammo uppajjati adhipatipaccayā, hetuyā tīṇi, ārammaṇe pañca, adhipatiyā ekaṃ, anantare pañca, samanantare pañca, sahajāte pañca, aññamaññe pañca, nissaye pañca, upanissaye pañca, purejāte pañca, āsevane pañca, kamme pañca, āhāre pañca, indriye pañca, jhāne pañca, magge pañca, sampayutte pañca. Vippayutte pañca,
+
+
+<!-- BJT Page 1242 -->
+<a id="page-1242"></a>
+
+##### *[BJT Page 1242]*
+
+Atthiyā pañca, natthiyā pañca, vigate pañca, avigate pañca, sahetukaṃ akusalaṃ dhammaṃ paṭicca ahetuko akusalo dhammo uppajjati na hetupaccayā, sahetukaṃ akusalaṃ dhammaṃ paṭicca sahetuko akusalo dhammo uppajjati na adhipatipaccayā, na hetuyā ekā, na adhipatiyā pañca, na purejāte pañca, na pacchājāte pañca, na āsevane pañca, na kamme tīṇi, na vipāke pañca, na vippayutte pañca, hetupaccayā na adhipatiyā tīṇi, na hetupaccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, vitthāretabbaṃ.)
+
+Sahetuko akusalo dhammo sahetukassa akusalassa dhammassa hetupaccayena paccayo, dve. Sahetuko akusalo dhammo sahetukassa akusalassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Sahetuko akusalo dhammo sahetukassa akusalassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Sahetuko akusalo ca ahetuko akusalo ca dhammā ahetukassa akusalassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Sahetuko akusalo dhammo sahetukassa akusalassa dhammassa adhipatipaccayena paccayo, ārammaṇādhipati, sahajātādhipati, hetuyā dve, ārammaṇe nava, adhipatiyā ekaṃ, anantare ekaṃ, samanantare ekaṃ, sahajāte pañca, aññamaññe pañca, nissaye pañca, upanissaye nava, āsevane nava, kamme tīṇi, āhāre tīṇi, indriye tīṇi, jhāne tīṇi, magge tīṇi, sampayutte pañca, atthiyā pañca, natthiyā nava, vigate nava, avigate pañca, sahetuko akusalo dhammo sahetukassa akusalassa dhammassa ārammaṇapaccayena paccayo, sahajāta, upanissaya paccayena paccayo, na hetuyā nava. Na ārammaṇe nava, hetupaccayā na ārammaṇe dve, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ evaṃ gaṇetabbaṃ.)
+
+Sahetukaṃ abyākataṃ dhammaṃ paṭicca sahetuke abyākato dhammo uppajjati hetupaccayā, tīṇi, ahetukaṃ abyākataṃ dhammaṃ paṭicca ahetuko abyākato dhammo uppajjati hetupaccayā, tīṇi. Sahetukaṃ abyākatañca ahetukaṃ abyākatañca dhammaṃ paṭicca ahetuko abyākato dhammo uppajjati hetupaccayā,
+
+
+<!-- BJT Page 1243 -->
+<a id="page-1243"></a>
+
+##### *[BJT Page 1243]*
+
+Tīṇi. Hetuyā nava, ārammaṇe cattāri, adhipatiyā pañca, anantare cattāri, samanantare cattāri. Sahajāte nava, aññamaññe cha, -pe- purejāte dve, āsevane dve, kamme nava, vipāke nava, vippayutte nava, avigate nava, ahetukaṃ abyākataṃ dhammaṃ paṭicca ahetuko abyākato dhammo uppajjati na hetupaccayā, sahetukaṃ abyākataṃ dhammaṃ paṭicca ahetuko abyākato dhammo uppajjati na ārammaṇapaccayā, ahetukaṃ abyākataṃ dhammaṃ paṭicca ahetuko abyākato dhammo uppajjati na ārammaṇapaccayā. Sahetukaṃ abyākatañca ahetukaṃ abyākatañca dhammaṃ paṭicca ahetuko abyākato dhammo uppajjati na ārammaṇapaccayā, sahetukaṃ abyākataṃ dhammaṃ paṭicca sahetuko abyākato dhammo uppajjati na adhipatipaccayā, na hetuyā ekaṃ, na ārammaṇe tīṇi, na adhipatiyā nava, na anantare tīṇi, na samanantare tīṇi, na aññamaññe tīṇi, na upanissaye tīṇi, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme dve, na vipāke pañca, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge ekaṃ, na sampayutte tīṇi, na vippayutte dve, no natthiyā tīṇi, no vigate tīṇi, hetupaccayā na ārammaṇe tīṇi. Na hetupaccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+Sahetuko abyākato dhammo sahetukassa abyākatassa dhammassa hetupaccayena paccayo, tīṇi. Sahetuko abyākato dhammo sahetukassa abyākatassa dhammassa ārammaṇapaccayena paccayo, hetuyā tīṇi. Ārammaṇe cattāri, adhipatiyā cattāri, anantare cattāri, samanantare cattāri, sahajāte satta, aññamaññe cha, nissaye satta, upanissaye cattāri, purejāte dve. Pacchājāte dve, āsevane dve, kamme cattāri, vipāke cattāri, āhāre cattāri, indriye cattāri, jhāne cattāri, magge tīṇi, sampayutte dve, vippayutte tīṇi. Atthiyā satta, avigate satta, ahetuko abyākato dhammo sahetukassa abyākatassa dhammassa ārammaṇapaccayena paccayo, sahajāta, upanissayapaccayena paccayo. Na hetuyā satta, na ārammaṇe satta, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe cattāri, (yathā kusalattike pañhāvārassa
+
+
+<!-- BJT Page 1244 -->
+<a id="page-1244"></a>
+
+##### *[BJT Page 1244]*
+
+Anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Sahetuka kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+Hetu sampayuttaṃ kusalaṃ dhammaṃ paṭicca hetu sampayutto kusalo dhammo uppajjati hetupaccayā. Hetuyā ekaṃ, ārammaṇe ekaṃ, adhipatiyā ekaṃ, avigate ekaṃ, na adhipatiyā ekaṃ, na purejāte ekaṃ, na pacchājāte ekaṃ, nāsevane ekaṃ, na kamme ekaṃ, na vipāke ekaṃ, na vippayutte ekaṃ, hetupaccayā na adhipatiyā ekaṃ, na adhipatipaccayā hetuyā ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+Hetu sampayutto kusalo dhammo hetu sampayuttassa kusalassa dhammassa hetupaccayena paccayo. Hetuyā ekaṃ, ārammaṇe ekaṃ, adhipatiyā ekaṃ, anantare ekaṃ, samanantare ekaṃ, kamme ekaṃ, avigate ekaṃ, hetu sampayutto kusalo dhammo hetu sampayuttassa kusalassa dhammassa ārammaṇapaccayena paccayo, sahajāta, upanissayapaccayena paccayo, na hetuyā ekaṃ, ārammaṇe ekaṃ, hetupaccayā na ārammaṇe ekaṃ, na hetu paccayā ārammaṇe ekaṃ, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetu sampayuttaṃ akusalaṃ dhammaṃ paṭicca hetu sampayutto akusalo dhammo uppajjati hetupaccayā. Hetu vippayuttaṃ akusalaṃ dhammaṃ paṭicca hetu sampayutto akusalo dhammo uppajjati hetupaccayā, hetu sampayuttaṃ akusalañca hetu vippayuttaṃ akusalañca dhammaṃ paṭicca hetu sampayutto akusalo dhammo uppajjati hetupaccayā, hetu sampayuttaṃ akusalaṃ dhammaṃ paṭicca hetu sampayutto akusalo dhammo uppajjati ārammaṇapaccayā tīṇi. Hetu vippayuttaṃ akusalaṃ dhammaṃ paṭicca hetusampayutto akusalo dhammo uppajjati ārammaṇapaccayā, hetu sampayuttaṃ akusalañca hetu vippayuttaṃ akusalañca dhammaṃ paṭicca hetusampayutto akusalo dhammo uppajjati ārammaṇapaccayā, hetu sampayuttaṃ akusalaṃ dhammaṃ paṭicca hetu sampayutto akusalo dhammo uppajjati adhipatipaccayā, hetuyā tīṇi, ārammaṇe pañca, adhipatiyā ekaṃ, anantare pañca. Samanantare pañca, sahajāte pañca. Aññamaññe pañca, nissaye pañca,
+
+
+<!-- BJT Page 1245 -->
+<a id="page-1245"></a>
+
+##### *[BJT Page 1245]*
+
+Upanissaye pañca, purejāte pañca, āsevane pañca, kamme pañca, āhāre pañca, indriye pañca, jhāne pañca, magge pañca, sampayutte pañca. Vippayutte pañca, atthiyā pañca, avigate pañca, hetu sampayuttaṃ akusalaṃ dhammaṃ paṭicca hetu vippayutto akusalo dhammo uppajjati na hetupaccayā, hetu sampayuttaṃ akusalaṃ dhammaṃ paṭicca hetu sampayutto akusalo dhammo uppajjati na adhipatipaccayā, na hetuyā ekaṃ, na adhipatiyā pañca, na purejāte pañca, na pacchājāte pañca, na āsevane pañca, na kamme tīṇi, na vipāke pañca, na vippayutte pañca, hetupaccayā, na adhipatiyā tīṇi, na hetupaccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, vitthāretabbaṃ.)
+
+Hetu sampayutto akusalo dhammo hetu sampayuttassa akusalassa dhammassa hetupaccayena paccayo, dve. Hetu sampayutto akusalo dhammo hetu sampayuttassa akusalassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Hetu vippayutto akusalo dhammo hetu vippayuttassa akusalassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Hetu sampayutto akusalo ca hetu vippayutto akusalo ca dhammā hetu sampayuttassa akusalassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Hetuyā dve, ārammaṇe nava, adhipatiyā ekaṃ, anantare nava. Samanantare nava, sahajāte pañca, aññamaññe pañca. Nissaye pañca, upanissaye nava, āsevane nava, kamme nava, āhāre tīṇi, indriye tīṇi, jhāne tīṇi, magge tīṇi, sampayutte pañca. Atthiyā pañca, avigate pañca, hetu sampayutto akusalo dhammo hetu sampayuttassa akusalassa dhammassa ārammaṇapaccayena paccayo, sahajāta, upanissaya paccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe dve, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetu sampayuttaṃ abyākataṃ dhammaṃ paṭicca hetu sampayutto abyākato dhammo uppajjati hetu paccayā, tīṇi. Hetu vippayuttaṃ abyākataṃ dhammaṃ paṭicca hetu vippayutto
+
+
+<!-- BJT Page 1246 -->
+<a id="page-1246"></a>
+
+##### *[BJT Page 1246]*
+
+Abyākato dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe cattāri, adhipatiyā pañca, anantare cattāri, samanantare cattāri. Sahajāte nava, aññamaññe nava. -pe- purejāte dve, āsevane dve, kamme nava, vipāke nava, avigate nava, hetu vippayuttaṃ abyākataṃ dhammaṃ paṭicca hetu vippayutto abyākato dhammo uppajjati na hetu paccayā, hetu sampayuttaṃ abyākataṃ dhammaṃ paṭicca hetu vippayutto abyākato dhammo uppajjati na ārammaṇapaccayā, na hetuyā ekaṃ, na ārammaṇe tīṇi. Na adhipatiyā nava, na anantare tīṇi, na samanantare tīṇi, aññamaññe tīṇi, na upanissaye tīṇi, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme dve, na vipāke pañca, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge ekaṃ, na sampayutte tīṇi, na vippayutte dve, no natthiyā tīṇi, no vigate tīṇi, hetu paccayā
+
+Na ārammaṇe tīṇi. Na hetu paccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, vitthāretabbaṃ.)
+
+Hetu sampayutto abyākato dhammo hetu sampayuttassa abyākatassa dhammassa hetupaccayena paccaye, tīṇi. Hetu sampayutto abyākato dhammo hetu sampayuttassa abyākatassa dhammassa ārammaṇapaccayena paccayo, hetuyā tīṇi, ārammaṇe cattāri, adhipatiyā cattāri, anantare cattāri, kamme cattāri, vipāke cattāri, avigate satta, hetu sampayutto abyākato dhammo hetu sampayuttassa abyākatassa dhammassa ārammaṇapaccayena paccayo, sahajāta, upanissayapaccayena paccayo, na hetuyā satta, nārammaṇe satta, hetu paccayā nārammaṇe tīṇi, na hetu paccayā ārammaṇe cattāri, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetu sampayutta dukatikaṃ niṭṭhitaṃ.</p>
+
+Hetuṃ ceva sahetukaṃ ca kusalaṃ dhammaṃ paṭicca hetu ceva sahetuko ca kusalo dhammo uppajjati hetupaccayā, tīṇi. Sahetukañceva na ca hetu kusalaṃ dhammaṃ paṭicca sahetuko ceva na ca hetu kusalo dhammo uppajjati hetu paccayā, tīṇi. Hetuṃ ceva sahetukaṃ ca kusalañca sahetukañceva na ca
+
+
+<!-- BJT Page 1247 -->
+<a id="page-1247"></a>
+
+##### *[BJT Page 1247]*
+
+Hetuṃ kusalañca dhammaṃ paṭicca hetu ceva sahetuko ca kusalo dhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, kamme nava, āhāre nava, avigate nava, hetuṃ ceva sahetukaṃ ca kusalaṃ dhammaṃ paṭicca hetu ceva sahetuko ca kusalo dhammo uppajjati na adhipati paccayā, na adhipatiyā nava. Na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetu paccayā na adhipatiyā nava, na adhipatipaccayā hetuyā nava, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, vitthāretabbaṃ.)
+
+Hetu ceva sahetuko ca kusalo dhammo hetussa ceva sahetukassa ca kusalassa dhammassa hetupaccayena paccayo, hetuyā tīṇi. Ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, āhāre tīṇi, avigate nava, hetu ceva sahetuko ca kusalo dhammo hetussa ceva sahetukassa ca kusalassa dhammassa ārammaṇapaccayena paccayo, sahajāta, upanissayapaccayena paccayo. Na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.) hetuṃ ceva sahetukaṃ ca akusalaṃ dhammaṃ paṭicca hetu ceva sahetuko ca akusalo dhammo uppajjati hetu paccayā, hetuyā nava, ārammaṇe nava, kamme nava, āhāre nava, avigate nava, hetuṃ ceva sahetukaṃ ca akusalaṃ dhammaṃ paṭicca hetu ceva sahetuko ca akusalo dhammo uppajjati na adhipatipaccayā, nava. Na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetupaccayā na adhipatiyā nava, na adhipati paccayā hetuyā nava, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ. Vitthāretabbaṃ.)
+
+Hetu ceva sahetuko ca akusalo dhammo hetussa ceva sahetukassa ca akusalassa dhammassa hetupaccayena paccayo hetuyā tīṇi, ārammaṇe nava, kamme tīṇi, āhāre tīṇi, avigate nava, hetu ceva sahetuko ca akusalo dhammo
+
+
+<!-- BJT Page 1248 -->
+<a id="page-1248"></a>
+
+##### *[BJT Page 1248]*
+
+Hetussa ceva sahetukassa ca akulassa dhammassa ārammaṇapaccayena paccayo, sahajāta, upanissayapaccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetupaccayā- na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ ceva sahetukaṃ ca abyākataṃ dhammaṃ paṭicca hetu ceva sahetuko ca abyākato dhammo uppajjati hetu paccayā, hetuyā nava, ārammaṇe nava, kamme nava, vipāke nava, avigate nava, hetuṃ ceva sahetukaṃ ca abyākataṃ dhammaṃ paṭicca hetu ceva sahetuko ca abyākato dhammo uppajjati na adhipati paccayā, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi. Na vipāke nava, na vippayutte nava, hetupaccayā- na adhipatiyā nava, na adhipati paccayā hetuyā nava, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+Hetu ceva sahetuko ca abyākato dhammo hetussa ceva sahetukassa ca abyākatassa dhammassa hetupaccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, āsevane nava, kamme tīṇi, vipāke nava, āhāre tīṇi. Avigate nava. Hetu ceva sahetuko ca abyākato dhammo hetussa ceva sahetukassa ca abyākatassa dhammassa ārammaṇapaccayena paccayo, sahajāta, upanissayapaccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ ceva hetusampayuttaṃ ca kusalaṃ dhammaṃ paṭicca hetu ceva hetu sampayutto ca kusalo dhammo uppajjati hetupaccayā, hetuṃ ceva hetu sampayuttaṃ ca kusalaṃ dhammaṃ paṭicca hetu sampayutto ceva na ca hetu kusalo dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe nava, avigate nava, hetuṃ ceva hetu sampayuttaṃ ca kusalaṃ dhammaṃ paṭicca hetu ceva hetu sampayutto ca kusalo dhammo uppajjati nādhipati
+
+
+<!-- BJT Page 1249 -->
+<a id="page-1249"></a>
+
+##### *[BJT Page 1249]*
+
+Paccayā, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetu paccayā na adhipatiyā nava, na adhipati paccayā hetuyā nava, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, vitthāretabbaṃ.)
+
+Hetu ceva hetu sampayutto ca kusalo dhammo hetussa ceva hetusampayuttassa ca kusalassa dhammassa hetupaccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, kamme tīṇi, āhāre tīṇi, avigate nava. Hetu ceva hetu sampayutto ca kusalo dhammo hetussa ceva hetu sampayuttassa ca kusalassa dhammassa ārammaṇapaccayena paccayo, sahajāta, upanissayapaccayena paccayo, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ ceva hetu sampayuttaṃ ca akusalaṃ dhammaṃ paṭicca hetu ceva hetusampayutto ca akusalo dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe nava, avigate nava, hetuṃ ceva hetusampayuttaṃ ca akusalaṃ dhammaṃ paṭicca hetu ceva hetu sampayutto ca akusalo dhammo uppajjati na adhipati paccayā, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetupaccayā na adhipati paccayā tīṇi, na adhipatipaccayā hetuyā nava, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+Hetu ceva hetu sampayutto ca akusalo dhammo hetussa ceva hetu sampayuttassa ca kusalassa dhammassa hetu paccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, kamme tīṇi, āhāre tīṇi. Avigate nava, hetu ceva hetu sampayutto ca akusalo dhammo hetussa ceva hetu sampayuttassa ca akusalassa dhammassa ārammaṇapaccayena paccayo, sahajātapaccayena paccayo. Upanissayapaccayena paccayo, na hetuyā nava, nārammaṇe nava, hetupaccayā. Nārammaṇe tīṇi,
+
+
+<!-- BJT Page 1250 -->
+<a id="page-1250"></a>
+
+##### *[BJT Page 1250]*
+
+Na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Hetuṃ ceva hetu sampayuttaṃ ca abyākataṃ dhammaṃ paṭicca hetu ceva hetusampayutto ca abyākato dhammo uppajjati hetupaccayā. Hetuyā nava, ārammaṇe nava, kamme nava, vipāke nava, avigate nava, hetuṃ ceva hetu sampayuttaṃ ca abyākataṃ dhammaṃ paṭicca hetu ceva hetu sampayutto ca abyākato dhammo uppajjati nādhipatipaccayā, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, hetupaccayā na adhipatiyā nava, na adhipatipaccayā, hetuyā nava, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhāvāropi sampayuttavāropi paṭiccavārasadisaṃ, vitthāretabbaṃ.)
+
+Hetuṃ ceva hetu sampayutto ca abyākato dhammo hetussaceva hetu sampayuttassa ca abyākatassa dhammassa hetupaccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, āsevane nava, kamme tīṇi, vipāke nava, avigate nava, hetu ceva hetu sampayutto ca abyākato dhammo hetussa ceva hetu sampayuttassa ca abyākatassa dhammassa ārammaṇapaccayena paccayo. Sahajāta, upanissayapaccayena paccayo. Na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Na hetuṃ sahetukaṃ kusalaṃ dhammaṃ paṭicca na hetu sahetuko kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, sabbattha ekaṃ, avigate ekaṃ, na adhipatiyā ekaṃ, na purejāte ekaṃ, na vipāke ekaṃ, na vippayutte ekaṃ, (pañhāvārepi sabbattha ekaṃ,) na hetuṃ sahetukaṃ akusalaṃ dhammaṃ paṭicca na hetu sahetuko akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, sabbattha ekaṃ, avigate ekaṃ, hetupaccayo natthi (pañhāvārepi sabbattha ekaṃ, pañhāvārepi imesaṃ tiṇṇannaṃ hetupaccayo natthi.) na hetu sahetukaṃ abyākataṃ dhammaṃ paṭicca na hetu sahetuko abyākato dhammo uppajjati hetupaccayā, na hetuṃ sahetukaṃ abyākataṃ dhammaṃ paṭicca na hetu ahetuko
+
+
+<!-- BJT Page 1251 -->
+<a id="page-1251"></a>
+
+##### *[BJT Page 1251]*
+
+Abyākato dhammo uppajjati hetupaccayā, na hetuṃ sahetukaṃ abyākataṃ dhammaṃ paṭicca na hetu sahetuko abyākato ca na hetu ahetuko abyākato ca dhammā uppajjanti hetu paccayā. Na hetuṃ ahetukaṃ dhammaṃ paṭicca na hetu ahetuko abyākato dhammo uppajjati hetupaccayā, tīṇi. Na hetuṃ sahetukaṃ abyākatañca na hetuṃ ahetukaṃ abyākatañca dhammaṃ paṭicca na hetu sahetuko abyākato dhammo uppajjati hetu paccayā, tīṇi, hetuyā nava, ārammaṇe cattāri, adhipatiyā pañca, kamme nava, vipāke nava, avigate nava, na hetuṃ ahetukaṃ abyākataṃ dhammaṃ paṭicca na hetu ahetuko abyākato dhammo uppajjati na hetupaccayā, na hetuyā ekaṃ, na ārammaṇe tīṇi, na adhipatiyā nava, na anantare tīṇi, na samanantare tīṇi, na aññamaññe tīṇi, na upanissaye tīṇi, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme dve, na vipāke pañca, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge ekaṃ, na sampayutte tīṇi, na vippayutte dve, no natthiyā tīṇi, no vigate tīṇi. Hetupaccayā na ārammaṇe tīṇi, na hetu paccayā ārammaṇe ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhāvāropi sampayuttavāropi paṭiccavāra sadisaṃ, vitthāretabbaṃ.)
+
+Na hetu sahetuko abyākato dhammo na hetussa sahetukassa abyākatassa dhammassa ārammaṇapaccayena paccayo, ārammaṇe cattāri, adhipatiyā cattāri, anantare cattāri, samanantare cattāri, sahajāte satta, aññamaññe cha, nissaye satta, upanissaye cattāri, purejāte dve, pacchājāte dve, āsevane dve, kamme cattāri, vipāke cattāri, āhāre cattāri, indriye cattāri, jhāne cattāri, magge tīṇi, sampayutte dve. Vippayutte tīṇi, atthiyā satta, natthiyā cattāri, vigate cattāri, avigate satta, na hetu sahetuko abyākato dhammo na hetussa sahetukassa abyākatassa dhammassa ārammaṇapaccayena paccayo, sahajātapaccayena paccayo, upanissayapaccayena paccayo, na hetuyā satta, na ārammaṇe satta, ārammaṇapaccayā na hetuyā cattāri, na hetu paccayā ārammaṇe cattāri, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Hetu gocchaka kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+
+<!-- BJT Page 1252 -->
+<a id="page-1252"></a>
+
+##### *[BJT Page 1252]*
+
+##### 2. Cullantara kusala dukatikaṃ
+
+Sappaccayaṃ kusalaṃ dhammaṃ paṭicca sappaccayo kusalo dhammo uppajjati hetu paccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, adhipatiyā ekaṃ, avigate ekaṃ, sappaccayaṃ kusalaṃ dhammaṃ paṭicca sappaccayo kusalo dhammo uppajjati na adhipatipaccayā, na adhipatiyā ekaṃ, na purejāte ekaṃ, na pacchājāte ekaṃ, na āsevane ekaṃ, na kamme ekaṃ, na vipāke ekaṃ, na vippayutte ekaṃ, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, vitthāretabbaṃ.)
+
+Sappaccayo kusalo dhammo sappaccayassa kusalassa dhammassa hetupaccayena paccayo, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sappaccayaṃ akusalaṃ dhammaṃ paṭicca sappaccayo akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sabbattha ekaṃ. Sappaccayaṃ abyākataṃ dhammaṃ paṭicca sappaccayo abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, na hetuyā ekaṃ, na ārammaṇe ekaṃ, na adhipatiyā ekaṃ, sabbattha ekaṃ, sappaccayo abyākato dhammo sappaccayassa abyākatassa dhammassa hetupaccayena paccayo, sappaccayo abyākato dhammo sappaccayassa abyākatassa dhammassa ārammaṇapaccayena paccayo, appaccayo abyākato dhammo sappaccayassa abyākatassa dhammassa ārammaṇapaccayena paccayo, hetuyā ekaṃ, ārammaṇe dve, adhipatiyā dve, anantare ekaṃ, sappaccayo abyākato dhammo sappaccayassa abyākatassa dhammassa upanissayapaccayena paccayo, appaccayo abyākato dhammo sappaccayassa abyākatassa dhammassa upanissaya-. Ārammaṇūpanissayo, purejāte ekaṃ, pacchājāte ekaṃ, sabbattha ekaṃ, avigate ekaṃ, sappaccayo abyākato dhammo sappaccayassa abyākatassa dhammassa ārammaṇa-. Sahajāta-. Upanissaya-. Appaccayo abyākato dhammo sappaccayassa abyākatassa dhammassa ārammaṇa-. Upanissaya-. Na hetuyā dve, na ārammaṇe ekaṃ, hetu paccayā na ārammaṇe ekaṃ, na hetu paccayā ārammaṇe dve, saṅkhataṃ kusalaṃ dhammaṃ paṭicca saṅkhato kusalo dhammo uppajjati hetupaccayā. (sappaccayasadisaṃ.)
+
+Anidassanaṃ kusalaṃ dhammaṃ paṭicca anidassano kusalo dhammo uppajjati hetu paccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, pañhāvāropi sabbattha ekaṃ. Anidassanaṃ akusalaṃ dhammaṃ
+
+
+<!-- BJT Page 1253 -->
+<a id="page-1253"></a>
+
+##### *[BJT Page 1253]*
+
+Paṭicca anidassano akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, (pañhāvāropi sabbattha ekaṃ.) anidassanaṃ abyākataṃ dhammaṃ paṭicca anidassano abyākato dhammo uppajjati hetupaccayā, hetuyā tīṇi. Ārammaṇe ekaṃ, adhipatiyā tīṇi, avigate tīṇi, na hetuyā tīṇi, sabbattha tīṇi, na kamme tīṇi, na vipāke tīṇi, na āhāre tīṇi, sabbattha tīṇi, no vigate tīṇi, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ, vitthāretabbaṃ.)
+
+Anidassano abyākato dhammo anidassanassa abyākatassa dhammassa hetupaccayena paccayo, tīṇi. Sanidassano abyākato dhammo anidassanassa abyākatassa dhammassa ārammaṇa-. Anidassano abyākato dhammo anidassanassa abyākatassa dhammassa adhipati-. Tīṇi. Anantare ekaṃ, -pe- sahajāte tīṇi, aññamaññe ekaṃ, nissaye tīṇi, sanidassano abyākato dhammo anidassanassa abyākatassa dhammassa upanissaya-. Pakatūpa-. Anidassano abyākato dhammo anidassanassa abyākatassa dhammassa upanissaya-. Ārammaṇū-. Anantarū-. Pakatū-. -pe- purejāte tīṇi, pacchājāte tīṇi, āsevane ekaṃ, kamme tīṇi, vipāke tīṇi, sabbattha tīṇi, sampayutte ekaṃ, vippayutte tīṇi, atthiyā pañca, natthiyā ekaṃ.
+
+<p align="center">Anidassana kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+(appaccayaṃpi asaṅkhataṃpi sanidassanaṃpi na labhati.) appaṭighaṃ kusalaṃ dhammaṃ paṭicca appaṭigho kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, vippayutte ekaṃ, avigate ekaṃ, pañhāvāropi sabbattha ekaṃ, appaṭighaṃ akusalaṃ dhammaṃ paṭicca appaṭigho akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, avigate ekaṃ, pañhāvārepi sabbattha ekaṃ, sappaṭighaṃ abyākataṃ dhammaṃ paṭicca sappaṭigho abyākato dhammo uppajjati hetupaccayā, sappaṭighaṃ abyākataṃ dhammaṃ paṭicca appaṭigho abyākato dhammo uppajjati hetupaccayā, sappaṭighaṃ abyākataṃ dhammaṃ paṭicca sappaṭigho abyākato ca appaṭigho abyākato ca dhammā uppajjanti hetupaccayā, nava. Appaṭighaṃ abyākataṃ dhammaṃ paṭicca appaṭigho abyākato dhammo uppajjati ārammaṇapaccayā, hetuyā nava, ārammaṇe ekaṃ, adhipatiyā nava, aññamaññe cha, nissaye nava, upanissaye ekaṃ, kamme nava, vipāke nava, avigate nava,
+
+
+<!-- BJT Page 1254 -->
+<a id="page-1254"></a>
+
+##### *[BJT Page 1254]*
+
+Passaṭighaṃ abyākataṃ dhammaṃ paṭicca sappaṭigho abyākato dhammo uppajjati na hetupaccayā, na hetuyā nava, sabbattha nava, no vigate nava, appaṭigho abyākato dhammo appaṭighassa abyākatassa dhammassa hetupaccayena paccayo, hetuyā tīṇi, ārammaṇe dve, adhipatiyā tīṇi. Anantare ekaṃ, samanantare ekaṃ, sahajāte nava, aññamaññe cha, nissaye nava, upanissaye dve, purejāte tīṇi, pacchājāte tīṇi, āsevane ekaṃ, kamme tīṇi, vipāke tīṇi, āhāre tīṇi, indriye pañca, jhāne tīṇi, magge tīṇi, sampayutte ekaṃ, vippayutte cattāri, atthiyā nava, natthiyā ekaṃ, vigate ekaṃ, avigate nava, sappaṭigho abyākato dhammo sappaṭighassa abyākatassa dhammassa sahajāta-. -pe- na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe dve, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Sappaṭigha kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+Arūpiṃ kusalaṃ dhammaṃ paṭicca arūpī kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, (sahajātavārepi -pe- pañhāvārepi sabbattha ekaṃ,) arūpiṃ akusalaṃ dhammaṃ paṭicca arūpī akusalo dhammo uppajjati hetu paccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, (sahajātavārepi -pe- pañhāvārepi sabbattha ekaṃ) rūpiṃ abyākataṃ dhammaṃ paṭicca rūpī abyākato dhammo uppajjati hetu paccayā, tīṇi-. Arūpiṃ abyākataṃ dhammaṃ paṭicca arūpī abyākato dhammo uppajjati hetu paccayā, tīṇi, rūpiṃ abyākatañca arūpiṃ abyākatañca dhammaṃ paṭicca rūpī abyākato dhammo uppajjati hetu paccayā, tīṇi. Rūpiṃ abyākataṃ dhammaṃ paṭicca arūpī abyākato dhammo uppajjati ārammaṇa paccayā. Hetuyā nava, ārammaṇe tīṇi, adhipatiyā pañca, anantare tīṇi, samanantare tīṇi, aññamaññe cha, purejāte ekaṃ, āsevane ekaṃ, kamme nava, vipāke nava, avigate nava, na hetuyā nava, na ārammaṇe tīṇi, na adhipatiyā nava, -pe- na kamme dve, na vipāke pañca, na āhāre ekaṃ, indriye ekaṃ, na jhāne dve, na magge nava, na sampayutte tīṇi, na vippayutte dve, no natthiyā tīṇi, no vigate tīṇi, arūpī abyākato dhammo arūpissa abyākatassa dhammassa hetupaccayena paccayo, hetuyā tīṇi, ārammaṇe dve, adhipatiyā tīṇi, anantare ekaṃ, samanantare ekaṃ, sahajāte satta, aññamaññe cha, nissaye
+
+
+<!-- BJT Page 1255 -->
+<a id="page-1255"></a>
+
+##### *[BJT Page 1255]*
+
+Satta, upanissaye dve, purejāte ekaṃ, pacchājāte ekaṃ, āsevane ekaṃ, kamme tīṇi, vipāke tīṇi, āhāre cattāri, indriye cha, jhāne tīṇi, magge tīṇi, sampayutte ekaṃ, vippayutte dve, -pe- avigate satta, na hetuyā satta, na ārammaṇe satta, hetu paccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe dve, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Rūpī kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+Lokiyaṃ kusalaṃ dhammaṃ paṭicca lokiyo kusalo dhammo uppajjati hetupaccayā, lokuttaraṃ kusalaṃ dhammaṃ paṭicca lokuttaro kusalo dhammo uppajjati hetupaccayā, lokiyaṃ kusalaṃ dhammaṃ paṭicca lokiyo kusalo dhammo uppajjati ārammaṇa paccayā, lokuttara kusalaṃ dhammaṃ paṭicca lokuttaro kusalo dhammo uppajjati ārammaṇapaccayā, hetuyā dve, ārammaṇe dve, adhipatiyā dve, kamme dve, avigate dve, na adhipatiyā dve, na āsevane ekaṃ, na vippayutte dve, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ vitthāretabbaṃ.) lokiyo kusalo dhammo lokiyassa kusalassa dhammassa hetu-. Lokuttaro kusalo dhammo lokuttarassa kusalassa dhammassa hetu-. Dve-. Lokiyo kusalo dhammo lokiyassa kusalassa dhammassa ārammaṇa-. Lokuttaro kusalo dhammo lokiyassa kusalassa dhammassa ārammaṇa-. Lokiyo kusalassa dhammassa adhipati-. Ārammaṇādhipati, sahajātādhipati. Lokuttaro kusalo dhammo lokuttarassa kusalassa dhammassa adhipati-. Sahajātādhipati. Lokuttaro kusalo dhammo lokiyassa kusalassa dhammassa adhipati-. Ārammaṇādhipati-. Hetuyā dve, ārammaṇe dve, adhipatiyā tīṇi, anantare dve, samanantare dve, sahajāte dve, -pe- upanissaye cattāri, āsevane dve, kamme dve, āhāre dve, avigate dve.
+
+Lokiyaṃ akusalaṃ dhammaṃ paṭicca lokiyo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, (sahajātavāropi -pe- pañhāvāropi sabbattha sadisaṃ.) lokiyaṃ abyākataṃ dhammaṃ paṭicca lokiyo abyākato dhammo uppajjati hetupaccayā, lokuttaraṃ abyākataṃ dhammaṃ paṭicca
+
+
+<!-- BJT Page 1256 -->
+<a id="page-1256"></a>
+
+##### *[BJT Page 1256]*
+
+Lokuttaro abyākato dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe dve, kamme pañca, vipāke pañca, avigate pañca, na hetuyā ekaṃ, na ārammaṇe tīṇi, na adhipatiyā dve, -pe- na purejāte cattāri, na pacchājāte pañca, na kamme ekaṃ, na vipāke ekaṃ, na āhāre ekaṃ, -pe- na magge ekaṃ, na sampayutte tīṇi, na vippayutte dve, no natthiyā tīṇi, no vigate tīṇi (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ vitthāretabbaṃ.)
+
+Lokiyo abyākato dhammo lokiyassa abyākatassa dhammassa hetupaccayena paccayo, lokuttaro abyākato dhammo lokuttarassa abyākatassa dhammassa hetupaccayena paccayo, hetuyā cattāri, ārammaṇe tīṇi, adhipatiyā cattāri, anantare cattāri, sahajāte pañca, aññamaññe dve, nissaye satta, upanissaye cattāri, purejāte dve, pacchājāte dve, āsevane ekaṃ, kamme tīṇi, vipāke cattāri, āhāre cattāri, -pe- magge cattāri, sampayutte dve, vippayutte tīṇi, atthiyā satta, avigate satta. (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Lokiya kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+Kenaciviññeyyaṃ kusalaṃ dhammaṃ paṭicca kenaciviññeyyo kusalo dhammo uppajjati hetupaccayā, kenaci viññeyyaṃ kusalaṃ dhammaṃ paṭicca na kenaciviññeyyo kusalo dhammo uppajjati hetupaccayā, kenaci viññeyyaṃ kusalaṃ dhammaṃ paṭicca kenaciviññeyyo kusalo ca na kenaciviññeyyo kusalo ca dhammā uppajjanti hetupaccayā, hetuyā nava, ārammaṇe nava, avigate nava, kenaci viññeyyaṃ kusalaṃ dhammaṃ paṭicca kenaci viññeyyo kusalo dhammo uppajjati na adhipatipaccayā, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme nava, na vipāke nava, na vippayutte nava, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ vitthāretabbaṃ.) kenaci viññeyyo kusalo dhammo kenaciviññeyyassa kusalassa dhammassa hetu paccayena paccayo, hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, kamme
+
+
+<!-- BJT Page 1257 -->
+<a id="page-1257"></a>
+
+##### *[BJT Page 1257]*
+
+Nava, avigate nava, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe nava, na hetu paccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ. Kenaci viññeyyaṃ akusalaṃpi kenaciviññeyyaṃ abyākataṃpi kenaci viññeyyaṃ, kusalasadisaṃ vitthāretabbaṃ.)
+
+<p align="center">Kenaciviññeyya kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+<p align="center">Cullantara kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 3. Āsavagocchaka kusala dukatikaṃ
+
+No āsavaṃ kusalaṃ dhammaṃ paṭicca no āsavo kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, kamme ekaṃ, avigate ekaṃ, sahajātavāropi -pe- pañhāvārepi sabbattha ekaṃ, āsavaṃ akusalaṃ dhammaṃ paṭicca āsavo akusalo dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe nava, avigate nava, na hetuyā ekaṃ, na adhipatiyā nava, -pe- na kamme tīṇi, na vipāke nava, na vippayutte nava, (sahajātavāropi -pe- sampayuttavāropi sabbattha vitthāretabbo.) āsavo akusalo dhammo āsavassa akusalassa dhammassa hetupaccayena paccayo. Hetuyā satta, ārammaṇe nava, adhipatiyā nava, majjhe tiṇṇaṃ sahajātādhipati labbhati. Anantare nava, -pe- upanissaye nava, āsevane nava, kamme tīṇi, -pe- magge nava, no āsavaṃ abyākataṃ dhammaṃ paṭicca no āsavo abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi paccayavārepi -pe- pañhāvārepi sabbattha ekaṃ, sāsavaṃ kusalaṃ dhammaṃ paṭicca sāsavo kusalo dhammo uppajjati hetupaccayā, anāsavaṃ kusalaṃ dhammaṃ paṭicca anāsavo kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, adhipatiyā dve, avigate dve, na adhipatiyā dve, na vippayutte dve, sahajātavārepi sampayuttavārepi sabbattha dve, sāsavo kusalo dhammo sāsavassa kusalassa dhammassa hetupaccayena paccayo. Anāsavo kusalo dhammo anāsavassa kusalassa dhammassa hetupaccayena paccayo, hetuyā dve, ārammaṇe dve, adhipatiyā tīṇi, upanissaye cattāri, avigate dve, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+
+<!-- BJT Page 1258 -->
+<a id="page-1258"></a>
+
+##### *[BJT Page 1258]*
+
+Sāsavaṃ akusalaṃ dhammaṃ paṭicca sāsavo akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, sāsavaṃ abyākataṃ dhammaṃ paṭicca sāsavo abyākato dhammo uppajjati hetupaccayā. Anāsavaṃ abyākataṃ dhammaṃ paṭicca anāsavo abyākato dhammo uppajjati hetupaccayā, anāsavaṃ abyākataṃ dhammaṃ paṭicca sāsavo abyākato ca anāsavo abyākato ca dhammo uppajjanti hetupaccayā, sāsavaṃ abyākataṃ ca anāsavaṃ abyākataṃ ca dhammaṃ paṭicca sāsavo abyākato dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe dve, adhipatiyā pañca, vipāka pañca, avigate pañca, na hetuyā ekaṃ, na ārammaṇe tīṇi, na adhipatiyā dve, (sahajātavāropi, -pe- sampayuttavāropi sabbattha vitthāretabbo.)
+
+Sāsavo abyākato dhammo āsavassa abyākatassa dhammassa hetupaccayena paccayo. Anāsavo abyākato dhammo anāsavassa abyākatassa dhammassa hetupaccayena paccayo, hetuyā cattāri, ārammaṇe tīṇi, avigate satta. (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Āsavavippayuttaṃ kusalaṃ dhammaṃ paṭicca āsavavippayutto kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ.
+
+Kusala dukacchedo.?
+
+Akusala dukaṃ pana kiṃ.? Āsavasampayuttaṃ akusalaṃ dhammaṃ paṭicca āsavasampayutto akusalo dhammo uppajjati hetupaccayā, tīṇi. Āsavavippayuttaṃ akusalaṃ dhammaṃ paṭicca āsavasampayutto akusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, avigate pañca, sahajātavārepi sampayuttavārepi sabbattha pañca. Na hetuyā ekaṃ, na adhipatiyā pañca, na purejāte pañca, -pe- na kamme tīṇi, na vipāke pañca, na vippayutte pañca, -pe- āsava sampayutto akusalo dhammo āsavasampayuttassa akusalassa dhammassa hetupaccayena paccayo, tīṇi. Āsava vippayutto akusalo dhammo āsavasampayuttassa akusalassa dhammassa hetupaccayena paccayo hetuyā pañca, ārammaṇe nava, avigate pañca, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+
+<!-- BJT Page 1259 -->
+<a id="page-1259"></a>
+
+##### *[BJT Page 1259]*
+
+Āsavavippayuttaṃ abyākataṃ dhammaṃ paṭicca āsavavippayutto abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, na hetuyā ekaṃ, na ārammaṇe ekaṃ, na adhipatiyā ekaṃ, sahajātavārepi sampayuttavārepi sabbattha ekaṃ.
+
+Āsavavippayutto abyākato dhammo āsava vippayuttassa abyākatassa dhammassa hetupaccayena paccayo, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.) sāsavañceva no ca āsavaṃ kusalaṃ dhammaṃ paṭicca sāsavo ceva no ca āsavo kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Āsavañce va sāsavañca akusalaṃ dhammaṃ paṭicca āsavo ceva sāsavoca akusalo dhammo uppajjati hetu paccayā, tīṇi. Sāsavañce va no ca āsavaṃ akusalaṃ dhammaṃ paṭicca sāsavo ce va no ca āsavo akusalo dhammo uppajjati hetu paccayā, tīṇi. Āsavañceva sāsavaṃ akusalañca sāsavañceva no ca āsavaṃ akusalañca dhammaṃ paṭicca āsavo ceva sāsavo ca akusalo dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, avigate nava, sāsavañce va no ca āsavaṃ akusalaṃ dhammaṃ paṭicca āsavo ceva sāsavo ca akusalo dhammo uppajjati na hetupaccayā, na hetuyā ekaṃ, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, (sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi vitthāretabbo.)
+
+Āsavo ceva sāsavo ca akusalo dhammo āsavassa ceva sāsavassa ca akusalassa dhammassa hetupaccayena paccayo. Hetuyā satta, ārammaṇe nava, adhipatiyā nava, avigate nava, āsavo ceva sāsavo ca akusalo dhammo āsavassaceva sāsavassa ca akusalassa dhammassa ārammaṇapaccayena paccayo. Sahajāta, upanissayapaccayena paccayo. Na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe satta, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ evaṃ gaṇetabbaṃ.)
+
+Sāsavañceva no ca āsavaṃ abyākataṃ dhammaṃ paṭicca āsavo ceva no ca āsavo abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi
+
+
+<!-- BJT Page 1260 -->
+<a id="page-1260"></a>
+
+##### *[BJT Page 1260]*
+
+Pañhāvārepi sabbattha ekaṃ. Āsavañce va āsava sampayuttañca akusalaṃ dhammaṃ paṭicca āsavo ceva āsava sampayutto ca akusalo dhammo uppajjati hetupaccayā, tīṇi. Āsava sampayuttañca ca no ca āsavaṃ akusalaṃ dhammaṃ paṭicca āsava sampayuttoceva no ca āsavo akusalo dhammo uppajjati hetupaccayā, tīṇi. Āsavañceva āsava sampayuttaṃ akusalañca āsavasampayuttañce va no ca āsavaṃ akusalaṃ dhammaṃ paṭicca āsavo ceva āsavasampayutto ca akusalo dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, avigate nava, āsavañce va āsava sampayuttañca akusalaṃ dhammaṃ paṭicca āsavo ceva āsavasampayutto ca akusalo dhammo uppajjati na adhipatipaccayā, na adhipatiyā nava, na purejāte nava, na pacchājāta nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, sahajātavārepi sampayuttavārepi sabbattha nava.
+
+Āsavo ceva āsavasampayutto ca akusalo dhammo āsavassa ceva āsavasampayuttassa ca akusalassa dhammassa hetupaccayena paccayo. Hetuyā cattāri, ārammaṇe nava, adhipatiyā nava, avigate nava, na hetuyā nava, na ārammaṇe nava, hetupaccayā. Na ārammaṇe cattāri, na hetupaccayā. Ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Āsavavippayuttaṃ sāsavaṃ kusalaṃ dhammaṃ paṭicca āsavavippayutto sāsavo kusalo dhammo uppajjati hetupaccayā, āsavavippayuttaṃ anāsavaṃ kusalaṃ dhammaṃ paṭicca āsavavippayutto anāsavo kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, (sahajātavāropi pañhāvāropi vitthāretabbo.)
+
+Āsava vippayuttaṃ sāsavaṃ abyākataṃ dhammaṃ paṭicca āsavavippayutto sāsavo abyākato dhammo uppajjati hetupaccayā, āsavavippayuttaṃ anāsavaṃ abyākataṃ dhammaṃ paṭicca āsavavippayutto anāsavo abyākato dhammo uppajjati hetupaccayā, āsavavippayuttaṃ anāsavaṃ abyākataṃ dhammaṃ paṭicca āsavavippayutto sāsavo abyākato dhammo uppajjati hetupaccayā. Āsavavippayuttaṃ anāsavaṃ abyākataṃ dhammaṃ paṭicca āsavavippayutto sāsavo abyākato ca āsavavippayutto anāsavo abyākato ca dhammā uppajjanti hetu paccayā. Āsavavippayuttaṃ sāsavaṃ abyākatañca āsavavippayuttaṃ anāsavaṃ abyākatañca dhammaṃ paṭicca āsavavippayutto sāsavo abyākato dhammo uppajjati hetupaccayā, hetuyā pañca,
+
+
+<!-- BJT Page 1261 -->
+<a id="page-1261"></a>
+
+##### *[BJT Page 1261]*
+
+Ārammaṇe dve, adhipatiyā pañca, kamme pañca, vipāke pañcaṃ avigate pañca, āsavavippayuttaṃ abyākataṃ dhammaṃ paṭicca āsavavippayutto sāsavo abyākato dhammo uppajjati na hetu paccayā, na hetuyā ekaṃ, na ārammaṇe tīṇi, na adhipatiyā dve, no vigate tīṇi, (sahajātavāropi saccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisaṃ vitthāretabbaṃ.)
+
+Āsavavippayutto sāsavo abyākato dhammo āsavavippayuttassa sāsavassa abyākatassa dhammassa hetupaccayena paccayo āsava vippayutto anāsavo abyākato dhammo āsavavippayuttassa anāsavassa abyākatassa dhammassa hetupaccayena paccayo, āsavavippayutto anāsavo abyākato dhammo āsavavippayuttassa sāsavassa abyākatassa dhammassa hetupaccayena paccayo, āsavavippayutto anāsavo abyākato dhammo āsavavippayuttassa sāsavassa abyākatassa ca āsava vippayuttassa anāsavassa abyākatassa ca dhammassa hetupaccayena paccayo, āsavavippayutto sāsavo abyākato dhammo āsavavippayuttassa sāsavassa abyākatassa dhammassa ārammaṇapaccayena paccayo, āsavavippayutto anāsavo abyākato dhammo āsavavippayuttassa anāsavassa abyākatassa dhammassa ārammaṇa paccayena paccayo, hetuyā cattāri, ārammaṇe tīṇi, adhipatiyā cattāri, anantare cattāri, samanantare cattāri, sahajāte pañca, aññamaññe dve, nissaye satta, upanissaye cattāri, purejāte dve, āsevane ekaṃ, kamme cattāri, vipāke cattāri, āhāre cattāri, avigate satta. Āsavavippayutto sāsavo abyākato dhammo āsavavippayuttassa sāsavassa abyākatassa dhammassa ārammaṇapaccayena paccayo. Sahajātapaccayena paccayo, upanissayapaccayena paccayo, purejātapaccayena paccayo, pacchājātapaccayena paccayo, āhārapaccayena paccayo, indriyapaccayena paccayo, na hetuyā satta, na ārammaṇe satta, hetupaccayā na ārammaṇe cattāri, na hetu paccayā ārammaṇe tīṇi. (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Āsava gocchaka kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 4. Saññojana gocchaka kusala dukatikaṃ
+
+No saññojanaṃ kusalaṃ dhammaṃ paṭicca no saññojano kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ,
+
+
+<!-- BJT Page 1262 -->
+<a id="page-1262"></a>
+
+##### *[BJT Page 1262]*
+
+Saññojanaṃ akusalaṃ dhammaṃ paṭicca saññojano akusalo dhammo uppajjati hetupaccayā, saññojanaṃ akusalaṃ dhammaṃ paṭicca no saññojano akusalo dhammo uppajjati hetupaccayā, saññojanaṃ akusalaṃ dhammaṃ paṭicca saññojano akusalo ca no saññojano akusalo ca dhammā uppajjanti hetupaccayā, hetuyā nava, ārammaṇe nava, adhipatiyā nava, avigate nava, na hetuyā tīṇi, na adhipatiyā nava, na vippayutte nava, (sahajātavāropi -pe- sampayuttavāropi paṭiccavārasadisaṃ. Vitthāretabbaṃ.)
+
+Saññojano akusalo dhammo saññojanassa akusalassa dhammassa hetupaccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, avigate nava, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetupapaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+No saññojanaṃ abyākataṃ dhammaṃ paṭicca no saññojano abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, saññojaniyaṃ kusalaṃ dhammaṃ paṭicca saññojaniyo kusalo dhammo uppajjati hetupaccayā, asaññojaniyaṃ kusalaṃ dhammaṃ paṭicca asaññojaniyo kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, (yathā cūlantaraduke lokiyalokuttaraduka gamanaṃ. Evaṃ imaṃpi ñātabbaṃ. Sahajātavāropi pañhāvāropi vitthāretabbā.)
+
+Saññojaniyaṃ akusalaṃ dhammaṃ paṭicca saññojaniyo akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi sañhāvārepi sabbattha ekaṃ, saññojaniyaṃ abyākataṃ dhammaṃ paṭicca saññojaniyo abyākato dhammo uppajjati hetupaccayā, asaññojaniyaṃ abyākataṃ dhammaṃ paṭicca asaññojaniyo abyākato dhammo uppajjati hetupaccayā, asaññojaniyaṃ abyākataṃ dhammaṃ paṭicca saññojaniyo abyākato dhammo uppajjati hetupaccayā, asaññojaniyaṃ abyākataṃ dhammaṃ paṭicca saññojaniyo abyākato ca asaññojaniyo abyākato ca dhammā uppajjanti hetupaccayā. Saññojaniyaṃ abyākatañca asaññojaniyaṃ abyākatañca dhammaṃ paṭicca saññojaniyo abyākato dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe
+
+
+<!-- BJT Page 1263 -->
+<a id="page-1263"></a>
+
+##### *[BJT Page 1263]*
+
+Dve, adhipatiyā pañca, avigate pañca, (cūlantaraduke lokiyalokuttaradukadisaṃ, sahajātavāropi -pe- sampayuttavāropi vitthāretabbā.)
+
+Saññojaniyo abyākato dhammo saññojaniyassa abyākatassa dhammassa hetupaccayena paccayo. Asaññojaniyo abyākato dhammo asaññājaniyassa abyākatassa dhammassa hetupaccayena paccayo, tīṇi. Hetuyā cattāri, ārammaṇe tīṇi, adhipatiyā cattāri, avigate satta, saññojaniyo abyākato dhammo saññojaniyassa abyākatassa dhammassa ārammaṇapaccayena paccayo. Sahajātapaccayena paccayo, upanissayapaccayena paccayo, purejāta paccayena paccayo, pacchājātapaccayena paccayo, āhārapaccayena paccayo, indriyapaccayena paccayo, na hetuyā satta, na ārammaṇe satta, hetupaccayā na ārammaṇe cattāri, na hetupaccayā ārammaṇe tīṇi, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Saññojanavippayuttaṃ kusalaṃ dhammaṃ paṭicca saññojanavippayutto kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Saññojanasampayuttaṃ akusalaṃ dhammaṃ paṭicca saññojanasampayutto akusalo dhammo uppajjati hetupaccayā, saññojanasampayuttaṃ akusalaṃ dhammaṃ paṭicca saññojanasampayutto akusalo dhammo uppajjati ārammaṇapaccayā, hetuyā tīṇi ārammaṇe pañca, adhipatiyā ekaṃ, avigate pañca. Saññojanasampayuttaṃ akusalaṃ dhammaṃ paṭicca saññojanasampayutto akusalo dhammo uppajjati na hetupaccayā, vicikicchāsahagate khandhe paṭicca vicikicchāsahagato mohā, na hetuyā dve, na adhipatiyā pañca, na purejāte pañca, -pe- na kamme tīṇi -pe- na vippayutte pañca, saññojanasampayutto akusalo dhammo saññojanasampayuttassa akusalassa dhammassa hetupaccayena paccayo, saññojanavippayutto akusalo dhammo saññojanavimpayuttassa akusalassa dhammassa hetupaccayena paccayo, hetuyā dve, ārammaṇe nava, saññojana sampayutto akusalo dhammo saññojanasampayuttassa akusalassa dhammassa adhipatipaccayena paccayo, adhipatiyā ekaṃ, anantare nava, -pe- sahajāte pañca, -pe- upanissaye nava, āsevane nava, kamme tīṇi, -pe- magge tīṇi, sampayutte pañca, atthiyā pañca. Saññojanavippayuttaṃ abyākataṃ dhammaṃ paṭicca
+
+
+<!-- BJT Page 1264 -->
+<a id="page-1264"></a>
+
+##### *[BJT Page 1264]*
+
+Saññojanavippayutto abyākato dhammo uppajjati hetupaccayā. Hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ. Sahajātavārepi pañhāvārepi sabbattha ekaṃ. Saññojanañceva no ca saññojanaṃ kusalaṃ dhammaṃ paṭicca saññojaniyo ceva no ca saññojano kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi sañhāvārepi sabbattha ekaṃ, saññojanañceva saññojaniyañca akusalaṃ dhammaṃ paṭicca saññojano ceva saññojaniyo ca akusalo dhammo uppajjati hetu paccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, avigate nava, na hetuyā tīṇi. Na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, (sahajātavāropi sampayuttavāropi paṭiccavārasadisaṃ.) saññojano ceva saññojaniyo ca akusalo dhammo saññojanassa ceva saññojaniyassa ca akusalassa dhammassa hetupaccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, avigate nava, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava. (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Saññojaniyañceva no ca saññojanaṃ abyākataṃ dhammaṃ paṭicca saññojaniyo ceva no ca saññojano abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ. Sahajātavārepi pañhāvārepi sabbattha ekaṃ. Saññojanañceva saññojanasampayuttañca akusalaṃ dhammaṃ paṭicca saññojano ceva saññojanasampayutto ca akusalo dhammo uppajjati hetupaccayā, tīṇi. Saññojanampayuttañceva no ca saññojanaṃ akusalaṃ dhammaṃ paṭicca saññojanasampayutto ceva no ca saññojano akusalo dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe nava, adhipatiyā nava, avigate nava, na hetuyā tīṇi, na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, (sahajātavāropi sampayuttavāropi paṭiccavārasadisaṃ vitthāretabbaṃ.)
+
+Saññojano ceva saññojanasampayutto ca akusalo dhammo saññojanassa ceva saññojanasampayuttassa ca akusalassa dhammassa hetupaccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā
+
+
+<!-- BJT Page 1265 -->
+<a id="page-1265"></a>
+
+##### *[BJT Page 1265]*
+
+Nava, avigate nava, na hetuyā nava, na ārammaṇe nava. Hetupaccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ)
+
+Saññojanavippayuttaṃ saññojaniyaṃ kusalaṃ dhammaṃ paṭicca saññojanavippayutto saññojaniyo kusalo dhammo uppajjati hetupaccayā, saññojanavippayuttaṃ asaññojaniyaṃ kusalaṃ dhammaṃ paṭicca saññojanavippayutto asaññojaniyo kusalo dhammo uppajjati hetupaccayā, hetuyā dve. Ārammaṇe dve, avigate dve, (yathā? Cūlantaraduke lokiyalokuntaraduka sadisaṃ sahajātavāropi pañhāvāropi sabbattha vitthāretabbo.) saññojanavippayutto saññojaniyo akusalo dhammo saññojanavippayuttassa saññojaniyassa akusalassa dhammassa ārammaṇapaccayena paccayo. Ārammaṇe ekaṃ, sabbattha ekaṃ, saññojanavippayuttaṃ saññojaniyaṃ abyākataṃ dhammaṃ paṭicca saññojanavippayutto saññojaniyo abyākato dhammo uppajjati hetupaccayā, saññojanavippayuttaṃ asaññojaniyaṃ abyākataṃ dhammaṃ paṭicca saññojanavippayutto asaññojaniyo abyākato dhammo uppajjati hetupaccayā, saññojanavippayuttaṃ asaññojaniyaṃ abyākataṃ dhammaṃ paṭicca saññojanavippayutto saññojaniyo abyākato dhammo uppajjati hetupaccayā, saññojanavippayuttaṃ asaññojaniyaṃ abyākataṃ dhammaṃ paṭicca saññojanavippayutto asaññojaniyo abyākato ca saññojanavippayutto asaññojaniyo abyākato ca dhammā uppajjanti hetupaccayā, saññojanavippayuttaṃ saññojaniyaṃ abyākatañca saññojanavippayuttaṃ asaññojaniyaṃ abyākatañca dhammaṃ paṭicca saññojanavippayutto saññojaniyo abyākato dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe dve, adhipatiyā pañca, kamme pañca, vipāke pañca, avigate pañca, na hetuyā ekaṃ, na ārammaṇe tīṇi, na adhipatiyā dve, na purejāte cattāri, na pacchāte pañca, na āsevane pañca, na kamme ekaṃ, na vipāke ekaṃ, na vippayutte dve, no vigate tīṇi, (sahajātavāropi sampayuttavāropi paṭiccavāra sadiso.) saññojanavippayutto saññojaniyo abyākato dhammo saññojanavippayuttassa saññojaniyassa abyākatassa dhammassa hetupaccayena paccayo. Hetuyā cattāri, ārammaṇe tīṇi, adhipatiyā cattāri, anantare cattāri, avigate satta, na hetuyā satta, na ārammaṇe satta, hetupaccayā na ārammaṇe cattāri, na hetupaccayā ārammaṇe
+
+
+<!-- BJT Page 1266 -->
+<a id="page-1266"></a>
+
+##### *[BJT Page 1266]*
+
+Tīṇi, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Saññojana gocchaka kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 5. Gantha gocchaka kusala dukatikaṃ
+
+No ganthaṃ kusalaṃ dhammaṃ paṭicca no gantho kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ. Ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, ganthaṃ akusalaṃ dhammaṃ paṭicca gantho akusalo dhammo uppajati hetupaccayā, ganthaṃ akusalaṃ dhammaṃ paṭicca no gantho akusalo dhammo uppajjati hetupaccayā, ganthaṃ akusalaṃ dhammaṃ paṭicca gantho akusalo ca no gantho akusalo ca dhammā uppajjanti hetu paccayā, no ganthaṃ akusalaṃ dhammaṃ paṭicca no gantho akusalo dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe nava, avigate nava, na hetuyā, ekaṃ, na adhipatiyā nava. Na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, (sahajātavāropi sampayuttavāropi paṭiccavārasadisaṃ vitthārebbaṃ.)
+
+Gantho akusalo dhammo ganthassa akusalassa dhammassa hetu paccayena paccayo, hetuyā nava, ārammaṇe nava, adhipatiyā nava, avigate nava, na hetuyā nava, na ārammaṇe nava, hetu paccayā na ārammaṇe ṇava, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+No ganthaṃ abyākataṃ dhammaṃ paṭicca no gantho abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, ganthaniyaṃ kusalaṃ dhammaṃ paṭicca ganthaniyo kusalo dhammo uppajjati hetupaccayā, aganthaniyaṃ kusalaṃ dhammaṃ paṭicca aganthaniyo kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, (lokiya lokuttara gamana sadisaṃ, sahajātavāropi pañhāvāropi vitthāretabbo.) ganthaniyaṃ akusalaṃ dhammaṃ paṭicca ganthaniyo akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, ganthaniyaṃ abyākataṃ dhammaṃ paṭicca ganthaniyo abyākato dhammo uppajjati hetupaccayā.
+
+
+<!-- BJT Page 1267 -->
+<a id="page-1267"></a>
+
+##### *[BJT Page 1267]*
+
+Aganthaniyaṃ abyākataṃ dhammaṃ paṭicca aganthaniyo abyākato dhammo uppajjati hetupaccayā, tīṇi ganthaniyaṃ abyākatañca aganthaniyaṃ abyākatañca dhammaṃ paṭicca ganthaniyo abyākato dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe dve, avigate pañca, (lokiya lokuttara gamanasadisaṃ. Sahajātavāropi pañhāvāropi vitthāretabbo.) gantha vippayuttaṃ kusalaṃ dhammaṃ paṭicca ganthavippayutto kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Ganthasampayuttaṃ akusalaṃ dhammaṃ paṭicca ganthasampayutto akusalo dhammo uppajjati hetupaccayā, tīṇi. Hetuyā cha, ārammaṇe cha, adhipatiyā pañca, avigate cha, na hetuyā ekaṃ, na adhipatiyā cha, purejāte cha, -pe- na kamme cattāri, na vippayutte cha, -pe- (sahajātavāropi sampayuttavāropi vitthāretabbo.)
+
+Ganthasampayutto akusalo dhammo ganthasampayuttassa akusalassa dhammassa hetupaccayena paccayo, hetuyā cha, ārammaṇe nava, adhipatiyā nava, anantare nava, sahajāta cha, upanissaye nava, āsevane nava, kamme cattāri, magge cattāri, sampayutte cha, avigate cha, ganthavippayuttaṃ abyākataṃ dhammaṃ paṭicca ganthavippayutto abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, ganthanīyañce va no ca ganthaṃ kusalaṃ dhammaṃ paṭicca ganthaniyo ceva no ca gantho kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, ganthañce va ganthaniyañca akusalaṃ dhammaṃ paṭicca gantho ceva ganthaniyo ca akusalo dhammo uppajjati hetupaccayā, tīṇi. Ganthaniyañce ca no ca ganthaṃ akusalaṃ dhammaṃ paṭicca ganthaniyo ceva no ca gantho akusalo dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe nava, adhipatiyā nava, avigate nava, na hetuyā ekaṃ, na adhipatiyā nava, (sahajātavāraṃpi sampayuttavāraṃpi paṭiccavārasadisaṃ vitthāretabbaṃ.)
+
+Gantho ceva ganthaniyo ca akusalo dhammo ganthassa ceva ganthaniyassa ca akusalassa dhammassa hetupaccayena paccayo, hetuyā nava, ārammaṇe nava, adhipatiyā nava. Avigate nava, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe nava, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+
+<!-- BJT Page 1268 -->
+<a id="page-1268"></a>
+
+##### *[BJT Page 1268]*
+
+Ganthaniyañce va no ca ganthaṃ abyākataṃ dhammaṃ paṭicca ganthaniyo ceva no ca gantho abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Ganthañce va ganthasampayuttañca akusalaṃ dhammaṃ paṭicca gantho ceva ganthasampayutto ca akusalo dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe nava, avigate nava, na adhipatiyā nava, na purejāte nava, (sahajātavāropi sampayuttavāropi paṭiccavārasadiso.) gantho ceva ganthasampayutto ca akusalo dhammo ganthassa ceva ganthasampayuttassa ca akusalassa dhammassa hetupaccayena paccayo, hetuyā tava, ārammaṇe nava, avigate nava, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe nava, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Ganthavippayuttaṃ ganthaniyaṃ kusalaṃ dhammaṃ paṭicca ganthavippayutto ganthaniyo kusalo dhammo uppajjati hetupaccayā ganthavippayuttaṃ aganthanīyaṃ kusalaṃ dhammaṃ paṭicca ganthavippayutto aganthaniyo kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, (sahajātavāropi pañhāvāropi sabbattha vitthāretabbo.)
+
+Ganthavippayuttaṃ ganthaniyaṃ akusalaṃ dhammaṃ paṭicca gantha vippayutto ganthaniyo akusalo dhammo uppajjati hetupaccayā. Hetuyā ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, ganthavippayuttaṃ ganthanīyaṃ abyākataṃ dhammaṃ paṭicca ganthavippayutto ganthaniyo abyākato dhammo uppajjati hetupaccayā. Ganthavippayuttaṃ aganthaniyaṃ abyākataṃ dhammaṃ paṭicca ganthavippayutto aganthaniyo abyākato dhammo uppajjati hetupaccayā, tīṇi. Ganthavippayuttaṃ ganthaniyaṃ abyākatañca ganthavippayuttaṃ aganthaniyaṃ abyākatañca dhammaṃ paṭicca ganthavippayutto aganthaniyo abyākato dhammo uppajjati hetupaccayā. Hetuyā pañca, ārammaṇe dve, vipāke pañca, avigate pañca, (sahajātavāraṃpi sampayuttavāraṃpi paṭiccavārasadisaṃ.) ganthavippayutto ganthaniyo abyākato dhammo ganthavippayuttassa ganthaniyassa abyākatassa dhammassa hetupaccayena paccayo. Ganthavippayutto aganthaniyo abyākato dhammo ganthavippayuttassa aganthaniyassa abyākatassa dhammassa hetupaccayena paccayo, tīṇi. Hetuyā cattāri, ārammaṇe tīṇi, adhipatiyā
+
+
+<!-- BJT Page 1269 -->
+<a id="page-1269"></a>
+
+##### *[BJT Page 1269]*
+
+Cattāri, avigate satta. Na hetuyā satta, na ārammaṇe satta, hetupaccayā na ārammaṇe cattāri, na hetupaccayā ārammaṇe tīṇi, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccanīyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Gantha gocchaka kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 6. Ogha gocchakaṃpi
+
+##### 7. Yoga gocchakaṃpi
+
+<p align="center">Āsava gocchaka kusala dukatika sadisaṃ.</p>
+
+##### 8. Nīvaraṇa gocchaka kusala dukatikaṃ.
+
+No nīvaraṇaṃ kusalaṃ dhammaṃ paṭicca no nīvaraṇo kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ. Sahajātavārepi pañhāvārepi sabbattha ekaṃ. Nīvaraṇaṃ akusalaṃ dhammaṃ paṭicca nīvaraṇo akusalo dhammo uppajjati hetu paccayā. Nīvaraṇaṃ akusalaṃ dhammaṃ paṭicca no nīvaraṇo akusalo dhammo uppajjati hetupaccayā. Nīvaraṇaṃ akusalaṃ dhammaṃ paṭicca nīvaraṇo akusalo ca no nīvaraṇo akusalo ca dhammā uppajjanti hetupaccayā. Hetuyā nava, ārammaṇe nava. Nīvaraṇaṃ akusalaṃ dhammaṃ paṭicca nīvaraṇo akusalo dhammo uppajjati na hetupaccayā, vicikicchānīvaraṇaṃ uddhaccanīvaraṇaṃ paṭicca avijjānīvaraṇaṃ. No nīvaraṇaṃ akusalaṃ dhammaṃ paṭicca nīvaraṇo akusalo dhammo uppajjati na hetupaccayā, vicikicchā sahagate uddhacca sahagate khandhe paṭicca avijjānīvaraṇaṃ, nīvaraṇañca no nīvaraṇañca akusalaṃ dhammaṃ paṭicca nīvaraṇo akusalo dhammo uppajjati hetupaccayā, vicikicchānīvaraṇañca uddhaccanīvaraṇañca sampayuttake ca khandhe paṭicca avijjānīvaraṇaṃ, na hetuyā tīṇi, na adhipatiyā nava, na purejāte nava, -pe- na vippayutte nava, sahajātavārepi sampayuttavārepi sabbattha nava. Nīvaraṇo akusalo dhammo nīvaraṇassa akusalassa dhammassa hetupaccayena paccayo. Hetuyā tīṇi, ārammaṇe nava. Adhipatiyā nava, avigate nava. Na hetuyā nava. Na ārammaṇe nava. Adhipatiyā nava, avigate nava. Na hetuyā nava na ārammaṇe nava. Hetupaccayā na ārammaṇe tīṇi. Na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccanīyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+
+<!-- BJT Page 1270 -->
+<a id="page-1270"></a>
+
+##### *[BJT Page 1270]*
+
+No nīvaraṇaṃ abyākataṃ dhammaṃ paṭicca no nīvaraṇo abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavāropi pañhāvārepi sabbattha ekaṃ, nīvaraṇiyaṃ kusalaṃ dhammaṃ paṭicca nīvaraṇiyo kusalo dhammo uppajjati hetupaccayā. Anīvaraṇiyaṃ kusalaṃ dhammaṃ paṭicca anīvaraṇiyo kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve. Avigate dve. (sahajāvāropi pañhāvāropi vitthāretabbo.) nīvaraṇiyaṃ akusalaṃ dhammaṃ paṭicca nīvaraṇiyo akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavāropi pañhāvāropi sabbattha ekaṃ, nīvaraṇiyaṃ abyākataṃ dhammaṃ paṭicca nīvaraṇiyo abyākato dhammo uppajjati hetupaccayā, anīvaraṇiyaṃ abyākataṃ dhammaṃ paṭicca anīvaraṇiyo abyākato dhammo uppajjati hetupaccayā, tīṇi. Nīvaraṇiyaṃ abyākatañca anīvaraṇiyaṃ abyākatañca dhammaṃ paṭicca nīvaraṇiyo abyākato dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe dve, vipāke pañca, avigate pañca, (sahajātavāropi pañhāvāropi vitthāretabbo.)
+
+Nīvaraṇavippayuttaṃ kusalaṃ dhammaṃ paṭicca nīvaraṇavippayutto kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, nīvaraṇasampayuttaṃ akusalaṃ dhammaṃ paṭicca nīvaraṇa sampayutto akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavāropi pañhāvāropi sabbattha ekaṃ, nīvaraṇasampayuttaṃ akusalaṃ dhammaṃ paṭicca nīvaraṇa sampayutto akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, nīvaraṇavippayuttaṃ abyākataṃ dhammaṃ paṭicca nīvaraṇavippayutto abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Nīvaraṇīyañce va no ca nīvaraṇaṃ kusalaṃ dhammaṃ paṭicca nīvaraṇiyo ceva no ca nīvaraṇo kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ ārammaṇe ekaṃ, avigate ekaṃ. Sahajātavārepi pañhāvārepi sabbattha ekaṃ.
+
+Nīvaraṇañce va nīvaraṇiyañca akusalaṃ dhammaṃ paṭicca nīvaraṇo ceva nīvaraṇiyo ca akusalo dhammo uppajjati hetupaccayā, tīṇi. Nīvaraṇiyaṃ ce va no ca nīvaraṇaṃ akusalaṃ dhammaṃ paṭicca
+
+
+<!-- BJT Page 1271 -->
+<a id="page-1271"></a>
+
+##### *[BJT Page 1271]*
+
+Nīvaraṇiyo ceva no ca nīvaraṇo akusalo dhammo uppajjati hetupaccayā hetuyā nava, ārammaṇe nava, -pe- avigate nava, sahajātavārepi pañhāvārepi sabbattha nava, nīvaraṇiyaṃ ceva no ca nīvaraṇaṃ abyākataṃ dhammaṃ paṭicca nīvaraṇiyo ceva no ca nīvaraṇo abyākato dhammo uppajjati hetupaccayā. Hetuyā ekaṃ, ārammaṇe ekaṃ. Avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ nīvaraṇaṃ ceva nīvaraṇasampayuttaṃ ca akusalaṃ dhammaṃ paṭicca nīvaraṇo ceva nīvaraṇasampayutto ca akusalo dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe nava, avigate nava, sahajātavārepi pañhāvārepi sabbattha nava, nīvaraṇavippayuttaṃ nīvaraṇiyaṃ kusalaṃ dhammaṃ paṭicca nīvaraṇavippayutto nīvaraṇiyo kusalo dhammo uppajjati hetupaccayā, nīvaraṇavippayuttaṃ anīvaraṇiyaṃ kusalaṃ dhammaṃ paṭicca nīvaraṇavippayutto anīvaraṇiyo kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, (sahajātavāropi pañhāvāropi vitthāretabbo.)
+
+Nīvaraṇavippayuttaṃ nīvaraṇiyaṃ abyākataṃ dhammaṃ paṭicca nīvaraṇa vippayutto nīvaraṇiyo abyākato dhammo uppajjati hetupaccayā nīvaraṇa vippayuttaṃ anīvaraṇiyaṃ abyākataṃ dhammaṃ paṭicca nīvaraṇavippayutto anīvaraṇiyo abyākato dhammo uppajjati hetupaccayā, tīṇi, nīvaraṇavippayuttaṃ nīvaraṇiyaṃ abyākatañca nīvaraṇavippayuttaṃ anīvaraṇiyaṃ abyākataṃ ca dhammaṃ paṭicca nīvaraṇavippayutto nīvaraṇiyo abyākato dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe dve, vipāke pañca, (sahajātavārepi pañhāvārepi sabbattha vitthāretabbā.)
+
+<p align="center">Nīvaraṇa gocchaka kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 9. Parāmāsa gocchaka kusala dukatikaṃ.
+
+No parāmāsaṃ kusalaṃ dhammaṃ paṭicca no parāmāso kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ ārammaṇe ekaṃ, avigate ekaṃ, sahajatāvārepi pañhāvārepi sabbattha ekaṃ, parāmāsaṃ akusalaṃ dhammaṃ paṭicca no parāmāso akusalo dhammo uppajjati hetupaccayā, no parāmāsaṃ akusalaṃ dhammaṃ paṭicca no parāmāso akusalo dhammo uppajjati hetu paccayā, tīṇi. Parāmāsaṃ akusalañca no parāmāsaṃ akusalañca dhammaṃ paṭicca no parāmāso
+
+
+<!-- BJT Page 1272 -->
+<a id="page-1272"></a>
+
+##### *[BJT Page 1272]*
+
+Akusalo dhammo uppajjati hetupaccayā. Hetuyā pañca, ārammaṇe pañca, avigate pañca, na hetuyā ekaṃ, na adhipatiyā pañca, na purejāte pañca, na pacchājāte pañca, (sahajātavāraṃpi sampayuttavāraṃpi vitthāretabbaṃ.)
+
+No parāmāso akusalo dhammo no parāmāsassa akusalassa dhammassa hetupaccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, avigate pañca, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccanīyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+No parāmāsaṃ abyākataṃ dhammaṃ paṭicca no parāmāso abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ.
+
+Parāmaṭṭhaṃ kusalaṃ dhammaṃ paṭicca parāmaṭṭho kusalo dhammo uppajjati hetupaccayā, aparāmaṭṭhaṃ kusalaṃ dhammaṃ paṭicca aparāmaṭṭho kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve. (sahajātavāropi pañhāvāropi vitthāretabbo.) parāmaṭṭhaṃ akusalaṃ dhammaṃ paṭicca parāmaṭṭho akusalo dhammo uppajjati hetupaccayā. Hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, parāmaṭṭhaṃ abyākataṃ dhammaṃ paṭicca parāmaṭṭho abyākato dhammo uppajjati hetupaccayā, aparāmaṭṭhaṃ abyākataṃ dhammaṃ paṭicca aparāmaṭṭho abyākato dhammo uppajjati hetupaccayā, tīṇi. Parāmaṭṭhaṃ abyākatañca aparāmaṭṭhaṃ abyākatañca dhammaṃ paṭicca parāmaṭṭho abyākato dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe dve, avigate pañca, (sahajātavāraṃpi pañhāvāraṃpi vitthāretabbaṃ.)
+
+Parāmāsavippayuttaṃ kusalaṃ dhammaṃ paṭicca parāmāsavippayutto kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, parāmāsasampayuttaṃ akusalaṃ dhammaṃ paṭicca parāmāsasampayutto akusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, sabbattha dve, avigate dve, na hetuyā ekaṃ, na adhipatiyā dve, sabbattha dve. -pe- na vippayutte dve, (sahajātavāropi sampayuttavāropi vitthāretabbo.)
+
+
+<!-- BJT Page 1273 -->
+<a id="page-1273"></a>
+
+##### *[BJT Page 1273]*
+
+Parāmāsasampayutto akusalo dhammo parāmāsasampayuttassa akusalassa dhammassa hetupaccayena paccayo, hetuyā dve, ārammaṇe cattāri, adhipatiyā cattāri, majjhali ca? Aggali ca? Ārammaṇādhipati anantare dve, sahajāte dve, upanissaye cattāri, āsevane dve. Kamme dve, āhāre dve. -pe- magge dve, -pe- parāmāsa vippayuttaṃ abyākataṃ dhammaṃ paṭicca parāmāsavippayutto abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ.
+
+Parāmaṭṭhaṃ ceva no ca parāmāsaṃ kusalaṃ dhammaṃ paṭicca parāmaṭṭho ceva no ca parāmāso kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ. Sahajātavārepi pañhāvārepi sabbattha ekaṃ. Parāmāsaṃ ceva parāmaṭṭhaṃ ca akusalaṃ dhammaṃ paṭicca parāmaṭṭho ceva no ca parāmāso akusalo dhammo uppajjati hetupaccayā, ekaṃ, parāmaṭṭhaṃ ceva no ca parāmāsaṃ akusalaṃ dhammaṃ paṭicca parāmaṭṭho ceva no ca parāmāso akusalo dhammo uppajjati hetupaccayā. Tīṇi. Parāmāsañceva parāmaṭṭhaṃ ca akusalaṃ dhammaṃ parāmaṭṭhaṃ ceva no ca parāmāsaṃ akusalaṃ dhammaṃ paṭicca parāmaṭṭho ceva no ca parāmāso akusalo dhammo uppajjati hetupaccayā, ekaṃ hetuyā pañca, ārammaṇe pañca, avigate pañca, (sahajātavāraṃpi sampayuttavāraṃpi vitthāretabbaṃ.) parāmaṭṭho ceva no ca parāmāso akusalo dhammo parāmaṭṭhassa ceva no ca parāmāsassa akusalassa dhammassa hetupaccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, avigate pañca, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccanīyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Parāmaṭṭhañceva no ca parāmāsaṃ abyākataṃ dhammaṃ paṭicca parāmaṭṭho ceva no ca parāmāso abyākato dhamme uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Parāmāsavippayuttaṃ parāmaṭṭhaṃ kusalaṃ dhammaṃ paṭicca parāmāsavippayutto parāmaṭṭho kusalo dhammo uppajjati hetupaccayā, parāmāsavippayuttaṃ aparāmaṭṭhaṃ kusalaṃ dhammaṃ paṭicca parāmāsavippayutto aparāmaṭṭho kusalo dhammo uppajjati hetupaccayā, hetuyā dve, avigate dve, (lokiyalokuttara dukatikasadisaṃ sahajātavāropi pañhāvāropi vitthāretabbo.)
+
+
+<!-- BJT Page 1274 -->
+<a id="page-1274"></a>
+
+##### *[BJT Page 1274]*
+
+Parāmāsavippayuttaṃ parāmaṭṭhaṃ akusalaṃ dhammaṃ paṭicca parāmāsavippayutto parāmaṭṭho akusalo dhammo uppajjati hetupaccayā, sabbattha ekaṃ. Parāmāsavippayuttaṃ parāmaṭṭhaṃ abyākataṃ dhammaṃ paṭicca parāmāsavippayutto parāmaṭṭho abyākato dhammo uppajjati hetupaccayā. Parāmāsavippayuttaṃ aparāmaṭṭhaṃ abyākataṃ dhammaṃ paṭicca parāmāsavippayutto aparāmaṭṭho abyākato dhammo uppajjati hetupaccayā, tīṇi. Parāmāsavippayuttaṃ parāmaṭṭhaṃ abyākataṃ ca parāmāsavippayuttaṃ aparāmaṭṭhaṃ abyākataṃca dhammaṃ paṭicca parāmāsavippayutto parāmaṭṭho abyākato dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe dve, avigate pañca, (lokiya lokuttara dukatika sadisaṃ sahajātavāraṃpi pañhāvāraṃpi vitthāretabbaṃ.)
+
+<p align="center">Parāmāsa gocchaka kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 10. Mahantara kusala dukatikaṃ.
+
+Ārammaṇaṃ kusalaṃ dhammaṃ paṭicca sārammaṇo kusalo dhammo uppajjati hetupaccayā, (yathā sappaccayaṃ kusalaṃ dhammaṃ paṭicca-. Evaṃ vitthāretabbaṃ.) sārammaṇaṃ akusalaṃ dhammaṃ paṭicca sārammaṇo akusalo dhammo uppajjati hetupaccayā. (yathā sappaccayaṃ akusalaṃ-. Evaṃ kātabbaṃ.) sārammaṇaṃ abyākataṃ dhammaṃ paṭicca sārammaṇo abyākato dhammo uppajjati hetupaccayā, tīṇi. Anārammaṇaṃ abyākataṃ dhammaṃ paṭicca anārammaṇo abyākato dhammo uppajjati hetupaccayā tīṇi. Sārammaṇaṃ abyākatañca anārammaṇaṃ abyākatañca dhammaṃ paṭicca sārammaṇo abyākato dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe tīṇi. Adhipatiyā pañca. -pe- aññamaññe cha, purejāte ekaṃ, āsevane ekaṃ, -pe- na hetuyā nava, na ārammaṇe tīṇi, na adhipatiyā nava, -pe- na kamme dve, na vipāke pañca, na āhāre ekaṃ, na indriye ekaṃ, na jhāne dve, na magge nava, na sampayutte tīṇi, na vippayutte dve, no natthiyā dve, na vigate dve. Sārammaṇo abyākato dhammo sārammaṇassa abyākatassa dhammassa hetupaccayena paccayo, tīṇi. Sārammaṇo abyākato dhammo sārammaṇassa abyākatassa dhammassa ārammaṇapaccayena paccayo. Anārammaṇo abyākato dhammo sārammaṇassa abyākatassa dhammassa ārammaṇapaccayena paccayo, dve. Sārammaṇo abyākato dhammo sārammaṇassa abyākatassa dhammassa adhipati, ārammaṇādhipati, sahajātādhipatipaccayena paccayo. Anārammaṇo.
+
+
+<!-- BJT Page 1275 -->
+<a id="page-1275"></a>
+
+##### *[BJT Page 1275]*
+
+Abyākato dhammo sārammaṇassa abyākatassa dhammassa adhipati, ārammaṇādhipatipaccayena paccayo, hetuyā tīṇi, ārammaṇe dve, adhipatiyā cattāri, anantare ekaṃ, -pe- sahajāte satta aññamaññe cha, nissaye satta, upanissaye dve, purejāte ekaṃ, pacchājāte ekaṃ, āsevane ekaṃ, kamme tīṇi. Vipāke tīṇi, -pe- sampayutte ekaṃ, vippayutte dve, -pe-
+
+Cittaṃ kusalaṃ dhammaṃ paṭicca no citto kusalo dhammo uppajjati hetupaccayā, no cittaṃ kusalaṃ dhammaṃ paṭicca no citte kusalo dhammo uppajjati hetupaccayā, no cittaṃ kusalaṃ dhammaṃ paṭicca citto kusalo dhammo uppajjati hetupaccayā, no cittaṃ kusalaṃ dhammaṃ paṭicca citto kusalo ca no citte kusalo ca dhammā uppajjanti hetupaccayā, cittaṃ. Kusalaṃ ca no cittaṃ kusalaṃ ca dhammaṃ paṭicca no citto kusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, sabbattha pañca, avigate pañca, na adhipatiyā pañca, na purejāte pañca, na pacchājāte pañca, na āsevane pañca, na kamme tīṇi, na vipāke pañca, na vippayutte pañca, (sahajātavāraṃpi sampayuttavāraṃpi vitthāretabbaṃ.) no citto kusalo dhammo no cittassa kusalassa dhammassa hetupaccayena paccayo, no citto kusalo dhammo cittassa kusalassa dhammassa hetupaccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, avigate pañca, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccanīyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Cittaṃ akusalaṃ dhammaṃ paṭicca no citto akusalo dhammo uppajjati hetupaccayā, no cittaṃ akusalaṃ dhammaṃ paṭicca no citto akusalo dhammo uppajjati hetupaccayā, no cittaṃ akusalaṃ dhammaṃ paṭicca citto akusalo dhammo uppajjati hetupaccayā, no cittaṃ akusalaṃ dhammaṃ paṭicca citto akusalo ca no citto akusalo ca dhammā uppajjanti hetupaccayā, cittaṃ akusalaṃ ca no cittaṃ akusalaṃ ca dhammaṃ paṭicca no citto akusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca. Avigate pañca, (citta kusala dhamma sadisaṃ. Na hetuyāpi kātabbaṃ sahajātavāraṃpi pañhāvāraṃpi vitthāretabbaṃ.)
+
+
+<!-- BJT Page 1276 -->
+<a id="page-1276"></a>
+
+##### *[BJT Page 1276]*
+
+Cittaṃ abyākataṃ dhammaṃ paṭicca no citto abyākato dhammo uppajjati hetupaccayā, no cittaṃ abyākataṃ dhammaṃ paṭicca no citto abyākato dhammo uppajjati hetupaccayā, no cittaṃ abyākataṃ dhammaṃ paṭicca citto abyākato dhammo uppajjati hetupaccayā, no cittaṃ abyākataṃ dhammaṃ paṭicca citto abyākato ca no citto abyākato ca dhammā uppajjanti hetupaccayā, cittaṃ abyākatañca no cittaṃ abyākatañca dhammaṃ paṭicca no citto abyākato dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca. Vipāke pañca, avigate pañca. Na hetuyā pañca, ārammaṇe pañca. Vipāke pañca, avigate pañca na hetuyā pañca, na ārammaṇe tīṇi, na adhipatiyā pañca, -pe- na kamme tīṇi, na vipāke pañca, na āhāre ekaṃ, na indriye ekaṃ, na jhāne pañca, na magge pañca, na sampayutte tīṇi. Na vippayutte pañca, (sahajātavāraṃpi sampayuttavāraṃpi vitthāretabbaṃ.)
+
+No citto abyākato dhammo no cittassa abyākatassa dhammassa hetupaccayena paccayo, tīṇi. (cittakusalasadisaṃ vitthāretabbaṃ.)
+
+Hetuyā tīṇi ārammaṇe nava. Adhipatiyā nava, anantare nava, -pe- sahajāte pañca, purejāte tīṇi, āsevane nava, kamme tīṇi, vipāke pañca, vippayutte pañca, atthiyā pañca, natthiyā nava.
+
+Cetasikaṃ kusalaṃ dhammaṃ paṭicca cetasiko kusalo dhammo uppajjati hetupaccayā, cetasikaṃ kusalaṃ dhammaṃ paṭicca acetasiko kusalo dhammo uppajjati hetupaccayā, cetasikaṃ kusalaṃ dhammaṃ paṭicca cetasiko kusalo ca acetasiko kusalo ca dhammā uppajjanti hetupaccayā, acetasikaṃ kusalaṃ dhammaṃ paṭicca cetasiko kusalo dhammo uppajjati hetupaccayā, cetasikaṃ kusalañca acetasikaṃ kusalañca dhammaṃ paṭicca cetasiko kusalo dhammo uppajjati hetupaccayā hetuyā pañca. Ārammaṇe pañca, adhipatiyā pañca, avigate pañca, nādhipatiyā pañca, na purejāte pañca, -pe- na kamme tīṇi, na vipāke pañca, na vippayutte pañca, (sahajātavārādi vitthāretabbo.)
+
+Cetasiko kusalo dhammo cetasikassa kusalassa dhammassa hetu paccayena paccayo, tīṇi, ārammaṇe nava, adhipatiyā nava, ādimhi tīṇi, sahajātādhipati majjhānulomikesu tīsu majjhānulomikā yeva pañhā, sahajātādhipati, anantare nava, -pe-
+
+
+<!-- BJT Page 1277 -->
+<a id="page-1277"></a>
+
+##### *[BJT Page 1277]*
+
+Sahajāte pañca, upanissaye nava, āsevane nava, kamme tīṇi, āhāre pañca, indriye pañca, jhāne tīṇi, magge tīṇi, sampayutte pañca, atthiyā pañca, natthiyā nava. Cetasikaṃ akusalaṃ dhammaṃ paṭicca cetasiko akusalo dhammo uppajjati, hetupaccayā cetasikaṃ akusalaṃ dhammaṃ paṭicca acetasiko akusalo dhammo uppajjati hetupaccayā, cetasikaṃ akusalaṃ dhammaṃ paṭicca cetasiko akusalo ca acetasiko akusalo ca dhammā uppajjanti hetupaccayā. Acetasikaṃ akusalaṃ dhammaṃ paṭicca cetasiko akusalo dhammo uppajjati hetupaccayā. Cetasikaṃ akusalañca acetasikaṃ akusalañca dhammaṃ paṭicca cetasiko akusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, avigate pañca, (yathā kusala nayaṃ evaṃ, na hetupaccayāpi kātabbaṃ. Sahajātavāraṃpi pañhāvāraṃpi vitthāretabbaṃ.)
+
+Cetasikaṃ abyākataṃ dhammaṃ paṭicca cetasiko abyākato dhammo uppajjati hetupaccayā, cetasikaṃ abyākataṃ dhammaṃ paṭicca acetasiko dhammo uppajjati hetupaccayā, cetasikaṃ abyākataṃ dhammaṃ paṭicca cetasiko abyākato ca acetasiko abyākato ca dhammā uppajjanti hetupaccayā. Acetasikaṃ abyākataṃ dhammaṃ paṭicca acetasiko abyākato dhammo uppajjati hetu paccayā, tīṇi. Cetasikaṃ abyākatañca acetasikaṃ abyākatañca dhammaṃ paṭicca cetasiko abyākato dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, vipāke nava, avigate nava, na hetuyā nava, na ārammaṇe tīṇi, nādhipatiyā nava, (sabbe kātabbā) na kamme cattāri, na vipāke nava, nāhāre ekaṃ, na indriye ekaṃ, na jhāne cha, na magge nava, na sampayutte tīṇi, na vippayutte cha, -pe- (sahajātavārādi vitthāretabbo.)
+
+Cetasiko abyākato dhammo cetasikassa abyākatassa dhammassa hetupaccayena paccayo, hetuyā tīṇi. Ārammaṇe nava, adhipatiyā nava, sahajātādhipati, anantare nava, -pe- sahajāte nava, aññamaññe nava, nissaye nava, upanissaye nava, purejāta tīṇi. Āsevane nava, kamme tīṇi, vipāke nava, āhāre nava, indriye nava, jhāne tīṇi, magge tīṇi, sampayutte pañca, vippayutte pañca, atthiyā nava, -pe- cittasampayuttaṃ kusalaṃ dhammaṃ paṭicca cittasampayutto kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate
+
+
+<!-- BJT Page 1278 -->
+<a id="page-1278"></a>
+
+##### *[BJT Page 1278]*
+
+Ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, cittasampayuttaṃ akusalaṃ dhammaṃ paṭicca cittasampayutto akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, cittasampayuttaṃ abyākataṃ dhammaṃ paṭicca citta sampayutto abyākato dhammo uppajjati hetupaccayā, cittasampayuttaṃ abyākataṃ dhammaṃ paṭicca cittavippayutto abyākato dhammo uppajjati hetupaccayā cittasampayuttaṃ abyākataṃ dhammaṃ paṭicca cittasampayutto abyākato ca cittavippayutto abyākato ca dhammā uppajjanti hetupaccayā, cittavippayuttaṃ abyākataṃ dhammaṃ paṭicca cittavippayutto abyākato dhammo uppajjati hetupaccayā, cittavippayuttaṃ abyākataṃ dhammaṃ paṭicca cittasampayutto abyākato dhammo uppajjati hetupaccayā, cittavippayuttaṃ abyākataṃ dhammaṃ paṭicca cittasampayutto abyākato ca cittavippayutto abyākato ca dhammā uppajjanti hetupaccayā, cittasampayuttaṃ abyākatañca cittavippayuttaṃ abyākatañca dhammaṃ paṭicca cittasampayutto abyākato dhammo uppajjati hetupaccayā, cittasampayuttaṃ abyākatañca cittavippayuttaṃ abyākatañca dhammaṃ paṭicca cittavippayutto abyākato dhammo uppajjati hetupaccayā, cittasampayuttaṃ abyākataṃ ca cittavippayuttaṃ abyākataṃ ca dhammaṃ paṭicca cittasampayutto abyākato ca cittavippayutto abyākato ca dhammā uppajjanti hetupaccayā, hetuyā nava, ārammaṇe tīṇi, adhipatiyā pañca, aññamaññe cha, purejāte ekaṃ, āsevane ekaṃ. Kamme nava, vipāke nava, avigate nava, na hetuyā nava, na ārammaṇe tīṇi, na adhipatiyā nava, -pe- na purejāte -pe- na kamme dve, na vipāke pañca, na āhāre ekaṃ, na indriye ekaṃ, na jhāne dve, na magge nava. Na sampayutte tīṇi, na vippayutte dve, -pe- (sahajātavārādi vitthāretabbo.)
+
+Cittasampayutto abyākato dhammo cittasampayuttassa abyākatassa dhammassa hetupaccayena paccayo, tīṇi. Cittasampayutto abyākato dhammo cittasampayuttassa abyākatassa dhammassa ārammaṇapaccayena paccayo, cittavippayutto abyākato dhammo cittasampayuttassa abyākatassa dhammassa ārammaṇapaccayena paccayo, hetuyā tīṇi, ārammaṇe dve, adhipatiyā cattāri, ārammaṇādhipati anantare ekaṃ, sahajāte satta, aññamaññe cha, nissaye satta, upanissaye dve, purejāte
+
+
+<!-- BJT Page 1279 -->
+<a id="page-1279"></a>
+
+##### *[BJT Page 1279]*
+
+Ekaṃ, pacchājāte ekaṃ, āsevane ekaṃ, kamme tīṇi, vipāke tīṇi, āhāre cattāri, indriye cha, jhāne tīṇi, magge tīṇi, sampayutte ekaṃ, vippayutte dve, -pe-
+
+Cittasaṃsaṭṭhaṃ kusalaṃ dhammaṃ paṭicca cittasaṃsaṭṭho kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātāvārepi pañhāvārepi sabbattha ekaṃ, citta saṃsaṭṭhaṃ akusalaṃ dhammaṃ paṭicca citta saṃsaṭṭho akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, citta saṃsaṭṭhaṃ abyākataṃ dhammaṃ paṭicca citta saṃsaṭṭho abyākato dhammo uppajjati hetupaccayā tīṇi. No cittasaṃsaṭṭhaṃ abyākataṃ dhammaṃ paṭicca no citta saṃsaṭṭho abyākato dhammo uppajjati hetupaccayā, tīṇi. Citta saṃsaṭṭhaṃ abyākatañca no citta saṃsaṭṭhaṃ abyākatañca dhammaṃ paṭicca cittasaṃsaṭṭho abyākato dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe tīṇi, avigate nava, (yathā cittasampayuttaṃ abyākatasadisaṃ. Sahajātavāraṃpi pañhāvāraṃpi vitthāretabbaṃ.)
+
+Citta samuṭṭhānaṃ kusalaṃ dhammaṃ paṭicca cittasamuṭṭhāno kusalo dhammo uppajjati hetupaccayā, cittasamuṭṭhānaṃ kusalaṃ dhammaṃ paṭicca no cittasamuṭṭhāno kusalo dhammo uppajjati hetupaccayā, cittasamuṭṭhānaṃ kusalaṃ dhammaṃ paṭicca citta samuṭṭhāno kusalo ca no cittasamuṭṭhāno kusalo ca dhammā uppajjanti hetupaccayā, no cittasamuṭṭhānaṃ kusalaṃ dhammaṃ paṭicca cittasamuṭṭhāno kusalo dhammo uppajjati hetupaccayā, cittasamuṭṭhānaṃ kusalañca no cittasamuṭṭhānaṃ kusalañca dhammaṃ paṭicca cittasamuṭṭhāno kusalo dhammo uppajjati hetupaccayā. Hetuyā pañca, ārammaṇe pañca. Sabbattha pañca, avigate pañca, na adhipatiyā pañca, na purejāte pañca. -pe- na kamme tīṇi, na vipāke pañca, -pe- na vippayutte pañca, (sahajātavārādi vitthāretabbo.)
+
+Cittasamuṭṭhāno kusalo dhammo cittasamuṭṭhānassa kusalassa dhammassa hetupaccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava, sahajāte pañca, -pe- upanissaye nava, āsevane nava, kamme tīṇi, āhāre pañca, indriye pañca, jhāne tīṇi. Magge tīṇi, sampayutte pañca, atthiyā pañca, -pe- cittasamuṭṭhānaṃ akusalaṃ
+
+
+<!-- BJT Page 1280 -->
+<a id="page-1280"></a>
+
+##### *[BJT Page 1280]*
+
+Dhammaṃ paṭicca cittasamuṭṭhāno akusalo dhammo uppajjati hetupaccayā, tīṇi no cittasamuṭṭhānaṃ akusalaṃ dhammaṃ paṭicca cittasamuṭṭhāno akusalo dhammo, uppajjati hetupaccayā. Cittasamuṭṭhānaṃ akusalañca no cittasamuṭṭhānaṃ akusalañca dhammaṃ paṭicca cittasamuṭṭhāno akusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, avigate pañca, (yathā kusalattika sadisaṃ, sahajātavāraṃpi pañhāvāraṃpi vitthāretabbaṃ.)
+
+Cittasamuṭṭhānaṃ abyākataṃ dhammaṃ paṭicca citta samuṭṭhāno abyākato dhammo dhammo uppajjati hetupaccayā, tīṇi. No cittasamuṭṭhānaṃ abyākataṃ dhammaṃ paṭicca no citta samuṭṭhāno abyākato dhammo uppajjati hetupaccayā, tīṇi. Cittasamuṭṭhānaṃ abyākatañca no cittasamuṭṭhānaṃ abyākatañca dhammaṃ paṭicca no cittasamuṭṭhāno abyākato dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā pañca, sabbattha nava. Purejāte pañca, āsevane pañca, -pe- avigate nava, na hetuyā nava, na ārammaṇe nava, na adhipatiyā nava, -pe- na kamme tīṇi, na vipāke cha, na āhāre ekaṃ, na indriye ekaṃ, na jhāne cha, na magge nava, na sampayutte cha, na vippayutte cha, no natthiyā cha, no vigate cha, (sahajātavāraṃpi sampayuttavāraṃpi vitthāretabbaṃ.)
+
+Cittasamuṭṭhāno abyākato dhammo cittasamuṭṭhānassa abyākatassa dhammassa hetupaccayena paccayo, tīṇi. Cittasamuṭṭhāno abyākato dhammo cittasamuṭṭhānassa abyākatassa dhammassa ārammaṇapaccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, sabbattha nava, purejāte nava, pacchājāte nava, āsevane nava, kamme tīṇi, vipāke nava, āhāre nava, cittasamuṭṭhānaṃ mūlaṃ. No cittasamuṭṭhānassa kabaḷīkāro āhāro kātabbo. No cittasamuṭṭhāno cittasamuṭṭhānassa-. Kabaḷīkāro āhāro ghaṭane majjhe kabaḷīkāro āhāro indriye nava, rūpajīvitindriyaṃ ekaṃ, jhāne tīṇi, magge tīṇi, sampayutte pañca, vippayutte nava, atthiyā nava, natthiyā nava, vigate nava, avigate nava, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Cittasahabhuṃ kusalaṃ dhammaṃ paṭicca cittasahabhū kusalo dhammo uppajjati hetupaccayā, cittasahabhuṃ kusalaṃ dhammaṃ paṭicca no
+
+
+<!-- BJT Page 1281 -->
+<a id="page-1281"></a>
+
+##### *[BJT Page 1281]*
+
+Cittasahabhū kusalo dhammo uppajjati hetupaccayā, cittasahabhuṃ kusalaṃ dhammaṃ paṭicca cittasahabhū kusalo ca no cittasahabhū kusalo ca dhammā uppajjanti hetupaccayā, no cittasahabhuṃ kusalaṃ dhammaṃ paṭicca cittasahabhū kusalo dhammo uppajjati hetu paccayā, cittasahabhuṃ kusalañca no cittasahabhuṃ kusalañca dhammaṃ paṭicca cittasahabhū kusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, avigate pañca, (sahajātavāraṃpi pañhāvāraṃpi vitthāretabbaṃ.) cittasahabhuṃ akusalaṃ dhammaṃ paṭicca cittasahabhū akusalo dhammo uppajjati hetupaccayā, tīṇi. No cittasahabhuṃ kusalaṃ dhammaṃ paṭicca cittasahabhū akusalo dhammo uppajjati hetupaccayā, cittasahabhuṃ akusalañca no cittasahabhuṃ akusalañca dhammaṃ paṭicca cittasahabhū akusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, avigate pañca, (sahajātavāraṃpi pañhāvāraṃpi vitthāretabbaṃ.)
+
+Cittasahabhuṃ abyākataṃ dhammaṃ paṭicca cittasahabhū abyākato dhammo uppajjati hetu paccayā, tīṇi. No cittasahabhuṃ abyākataṃ dhammaṃ paṭicca no cittasahabhū abyākato dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe nava, avigate nava, (yathā cetasika duka mūlā tīṇi gamanā. Evaṃ imepi tīṇi gamanā kātabbā. Sahajātavāraṃpi pañhāvāraṃpi vitthāretabbaṃ.)
+
+Cittānuparivattiṃ kusalaṃ dhammaṃ paṭicca cittānuparivatti kusalo dhammo uppajjati hetupaccayā, tīṇi. No cittānuparivattiṃ kusalaṃ dhammaṃ paṭicca cittānuparivatti kusalo dhammo uppajjati hetupaccayā. Cittānuparivattiṃ kusalaṃ ca no cittānuparivattiṃ kusalaṃ ca dhammaṃ paṭicca cittānuparivatti kusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, avigate pañca, (sahajātavāraṃpi pañhāvāraṃpi vitthāretabbaṃ.)
+
+Cittānuparivattiṃ akusalaṃ dhammaṃ paṭicca cittānuparivatti akusalo dhammo uppajjati hetu paccayā tīṇi no cittānuparivattiṃ akusalaṃ dhammaṃ paṭicca cittānuparivatti akusalo dhammo uppajjati hetupaccayā, cittānuparivattiṃ akusalañca no cittānuparivattiṃ akusalañca dhammaṃ paṭicca cittānuparivatti akusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, avigate pañca, (sahajātavāraṃpi pañhāvāraṃpi vitthāretabbaṃ.)
+
+
+<!-- BJT Page 1282 -->
+<a id="page-1282"></a>
+
+##### *[BJT Page 1282]*
+
+Cittānuparivattiṃ abyākataṃ dhammaṃ paṭicca cittānuparivatti abyākato dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe nava, avigate nava, (yathā cetasika duka sadisaṃ sahajātavāraṃpi pañhāvāraṃpi vitthāretabbaṃ.)
+
+Cittasaṃsaṭṭhasamuṭṭhānaṃ kusalaṃ dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhāno kusalo dhammo uppajjati hetupaccayā, cittasaṃsaṭṭhasamuṭṭhānaṃ kusalaṃ dhammaṃ paṭicca no cittasaṃsaṭṭhasamuṭṭhāno kusalo dhammo uppajjati hetupaccayā, cittasaṃsaṭṭhasamuṭṭhānaṃ kusalaṃ dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhāno kusalo ca no cittasaṃsaṭṭhasamuṭṭhāno kusalo ca dhammā uppajjanti hetupaccayā, no cittasaṃsaṭṭhasamuṭṭhānaṃ kusalaṃ dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhāno kusalo dhammo uppajjati hetupaccayā, cittasaṃsaṭṭhasamuṭṭhānaṃ kusalaṃ ca no cittasaṃsaṭṭhasamuṭṭhānaṃ kusalaṃ ca dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhāno kusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, avigate pañca, (yathā mahanantara duke cetasika kusalasadisaṃ. Tattakā eva pañhā sahajātavāraṃpi pañhāvāraṃpi vitthāretabbaṃ.) cittasaṃsaṭṭhasamuṭṭhānaṃ akusalaṃ dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhāno akusalo dhammo uppajjati hetupaccayā. Tīṇi. No cittasaṃsaṭṭhasamuṭṭhānaṃ akusalaṃ dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhāno akusalo dhammo uppajjati hetupaccayā, cittasaṃsaṭṭhasamuṭṭhānaṃ akusalañca no cittasaṃsaṭṭhasamuṭṭhānaṃ akusalañca dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhāno akusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, avigate pañca, (cetasika akusala sadisaṃ. Sahajātavāraṃpipañhāvāraṃpi vitthāretabbaṃ.)
+
+Cittasaṃsaṭṭhasamuṭṭhānaṃ abyākataṃ dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhāno abyākato dhammo uppajjati hetupaccayā tīṇi. No cittasaṃsaṭṭhasamuṭṭhānaṃ abyākataṃ dhammaṃ paṭicca no cittasaṃsaṭṭhasamuṭṭhāno abyākato dhammo uppajjati hetupaccayā, tīṇi. Cittasaṃsaṭṭhasamuṭṭhānaṃ abyākatañca no cittasaṃsaṭṭhasamuṭṭhānaṃ abyākatañca dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhāno abyākato dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, purejāte pañca, āsevane pañca, kamme nava, -pe- avigate nava, na hetuyā nava, na ārammaṇe tīṇi, -pe- na kamme cattāri, na vipāke nava, na āhāre ekaṃ, na indriye ekaṃ, na jhāne cha, na magge
+
+
+<!-- BJT Page 1283 -->
+<a id="page-1283"></a>
+
+##### *[BJT Page 1283]*
+
+Nava, na sampayutte tīṇi, na vippayutte cha, no natthiyā tīṇi, no vigate tīṇi, (sahajātavāraṃpi sampayuttavāraṃpi vitthāretabbaṃ.)
+
+Cittasaṃsaṭṭhasamuṭṭhāno abyākato dhammo cittasaṃsaṭṭhasamuṭṭhānassa abyākatassa dhammassa hetupaccayena paccayo hetuyā tīṇi. Ārammaṇe nava, adhipatiyā nava, ettha chasu sahajātādhipati. Anantare nava, sabbattha nava. Purejāte tīṇi, pacchājāte tīṇi, āsevane nava, kamme tīṇi, vipāke nava, āhāre nava. Indriye nava, jhāne tīṇi, magge tīṇi, sampayutte pañca, vippayutte pañca. Atthiyā nava, avigate nava, na hetuyā nava, ārammaṇe nava, hetupaccayā na ārammaṇe tīṇi, na hetupaccayā nārammaṇe nava, (yathākusalattike pañhāvārassa anulomaṃ pi paccaniyaṃ pi anulomapaccaniyaṃ pi paccanīyānulomaṃ pi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+Cittasaṃsaṭṭhasamuṭṭhānasahabhuṃ kusalaṃ dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhānasahabhū kusalo dhammo uppajjati hetupaccayā, tīṇi. No cittasaṃsaṭṭhasamuṭṭhānasahabhuṃ kusalaṃ dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhānasahabhū kusalo dhammo uppajjati hetu paccayā cittasaṃsaṭṭhasamuṭṭhānasahabhuṃ kusalaṃ ca no cittasaṃsaṭṭhasamuṭṭhānasahabhuṃ kusalaṃ ca dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhānasahabhū kusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, avigate pañca. (sahajātavāraṃ pi pañhāvāraṃ pi vitthāretabbaṃ), cittasaṃsaṭṭhasamuṭṭhānasahabhuṃ akusalaṃ dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhānasahabhū kusalo dhammo uppajjati hetupaccayā, tīṇi. No cittasaṃsaṭṭhasamuṭṭhānasahabhuṃ akusalaṃ dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhānasahabhū kusalo dhammo uppajjati hetupaccayā, tīṇi. No cittasaṃsaṭṭhasamuṭṭhānasahabhuṃ akusalaṃ dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhānasahabhū akusalo dhammo uppajjati hetupaccayā, cittasaṃsaṭṭhasamuṭṭhānasahabhuṃ akusalañca no cittasaṃsaṭṭhasamuṭṭhānasahabhuṃ akusalañca dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhānasahabhū akusalo dhammo uppajjati hetupaccayā. Hetuyā pañca, ārammaṇe pañca, (sahajātavāraṃ pi pañhāvāraṃ pi vitthāretabbaṃ.)
+
+Cittasaṃsaṭṭhasamuṭṭhānaṃ sahabhuṃ abyākataṃ dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhānasahabhū abyākato dhammo uppajjati hetupaccayā.
+
+
+<!-- BJT Page 1284 -->
+<a id="page-1284"></a>
+
+##### *[BJT Page 1284]*
+
+Hetuyā nava. Ārammaṇe nava, avigate nava, (cittasaṃsaṭṭhasamuṭṭhānaabyākata sadisaṃ. Sahajātavāraṃ pi pañhāvāraṃ pi vitthāretabbaṃ.) cittasaṃsaṭṭhasamuṭṭhānānuparivattiṃ kusalaṃ dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhānānuparivatti kusalo dhammo uppajjati hetupaccayā, tīṇi. No cittasaṃsaṭṭhasamuṭṭhānānuparivattiṃ kusalaṃ dhammaṃ paṭicca cittasaṃsaṭṭhānānuparivattiṃ kusalo dhammo uppajjati hetu paccayā, cittasaṃsaṭṭhānānuparivattiṃ kusalañca no cittasaṃsaṭṭhasamuṭṭhānānuparivattiṃ kusalañca dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhānānuparivatti kusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, avigate pañca, (sahajātavāraṃ pi pañhāvāraṃ pi vitthāretabbaṃ.) cittasaṃsaṭṭhasamuṭṭhānānuparivattiṃ akusalaṃ dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhānānuparivatti akusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, avigate pañca, (sahajātavāraṃ pi pañhāvāraṃ pi vitthāretabbaṃ.)
+
+Cittasaṃsaṭṭhasamuṭṭhānānuparivattiṃ abyākataṃ dhammaṃ paṭicca cittasaṃsaṭṭhasamuṭṭhānānuparivatti abyākato dhammo uppajjati hetupaccayā. Hetuyā nava, ārammaṇe nava, avigate nava, (cittasaṃsaṭṭhasamuṭṭhānaṃ abyākata sadisaṃ. Sahajātavāraṃpi vitthāretabbaṃ.)
+
+Ajjhattikaṃ kusalaṃ dhammaṃ paṭicca bāhiro kusalo dhammo uppajjati hetupaccayā bāhiraṃ kusalaṃ dhammaṃ paṭicca bāhiro kusalo dhammo uppajjati hetu paccayā, bāhiraṃ kusalaṃ dhammaṃ paṭicca ajjhattiko kusalo dhammo uppajjati hetu paccayā, bāhiraṃ kusalaṃ dhammaṃ paṭicca ajjhattiko kusalo ca bāhiro kusalo ca dhammā uppajjanti hetupaccayā, ajjhattikaṃ kusalañca bāhiraṃ kusalañca dhammaṃ paṭicca bāhiro kusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, avigate pañca, (cittaduka sadisaṃ. Sahajātavāraṃpi pañhāvāraṃpi vitthāretabbaṃ.) ajjhattikaṃ akusalaṃ dhammaṃ paṭicca bāhiro akusalo dhammo uppajjati hetupaccayā, bāhiraṃ akusalaṃ dhammaṃ paṭicca bāhiro akusalo dhammo uppajjati hetupaccayā, bāhiraṃ akusalaṃ dhammaṃ paṭicca ajjhattiko akusalo dhammo uppajjati hetupaccayā. Bāhiraṃ akusalaṃ dhammaṃ paṭicca ajjhattiko akusalo ca bāhiro akusalo ca dhammā uppajjanti hetu paccayā, ajjhattikaṃ akusalañca bāhiraṃ akusalañca dhammaṃ paṭicca bāhiro akusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, avigate pañca. (cittaduka sadisaṃ. Sahajātavāraṃ pi pañhāvāraṃ pi vitthāretabbaṃ.)
+
+
+<!-- BJT Page 1285 -->
+<a id="page-1285"></a>
+
+##### *[BJT Page 1285]*
+
+Ajjhattikaṃ abyākataṃ dhammaṃ paṭicca ajjhattiko abyākato dhammo uppajjati hetupaccayā, tīṇi. Bāhiraṃ abyākataṃ dhammaṃ paṭicca bāhiro abyākato dhammo uppajjati hetupaccayā, tīṇi. Ajjhattikaṃ abyākatañca bāhiraṃ abyākatañca dhammaṃ paṭicca ajjhattiko abyākato dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe pañca, adhipatiyā pañca, -pe- aññamaññe pañca, purejāte pañca, āsevane pañca, avigate nava, na hetuyā nava, na ārammaṇe nava, na adhipatiyā nava, -pe- na kamme tīṇi, na vipāke pañca, na āhāre ekaṃ, na indriye ekaṃ, na jhāne pañca, na magge nava, na sampayutte nava, na vippayutte pañca, no natthiyā nava, no vigate nava, (sahajātavāraṃ pi pañhāvāraṃ pi vitthāretabbaṃ.)
+
+Bāhiro abyākato dhammo bāhirassa abyākatassa dhammassa hetupaccayena paccayo. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava. Ajjhattiko bāhirassa gacchana kāle sahajātādhipati, majjhe tīsupi sahajātādhipati anantare nava, sahajāte nava, aññamaññe pañca, nissaye nava, upanissaye nava, purejāte nava, ārammaṇa purejātaṃ pi vatthu purejātaṃ pi, pacchājāte nava, āsevane nava, bāhiro abyākato dhammo bāhirassa abyākatassa dhammassa kammapaccayā, tīṇi vipāke nava, āhāre nava, tiṇṇannaṃ kabaḷīkāro āhāro. Indriye nava, tiṇṇannaṃ rūpa jīvitindriyaṃ sampayutte pañca, vippayutte nava, atthiyā nava, -pe-.
+
+No upādā kusalaṃ paṭicca no upādā kusalo dhammo uppajjati hetupaccayā. Hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. No upādā akusalaṃ dhammaṃ paṭicca no upādā akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbathe ekaṃ, upādā abyākataṃ dhammaṃ paṭicca no upādā abyākato dhammo uppajjati hetupaccayā, no upādā abyākataṃ dhammaṃ paṭicca no upādā abyākato dhammo uppajjati hetupaccayā.
+
+No upādā abyākataṃ dhammaṃ paṭicca upādā abyākato dhammo uppajjati hetupaccayā, no upādā abyākataṃ dhammaṃ paṭicca upādā abyākato ca no upādā abyākato ca dhammā
+
+
+<!-- BJT Page 1286 -->
+<a id="page-1286"></a>
+
+##### *[BJT Page 1286]*
+
+Uppaccanti hetupaccayā, upādā abyākatañca no upādā abyākatañca dhammaṃ paṭicca no upādā abyākato dhammo uppajjati hetupaccayā, hetuyā pañca. Ārammaṇe tīṇi, -pe- aññamaññe pañca -pe- purejāte ekaṃ, āsevane ekaṃ, kamme pañca, avigate pañca, na hetuyā pañca, na ārammaṇe tīṇi, na adhipatiyā pañca, -pe- na kamme tīṇi. Na vipāke tīṇi, na āhāre tīṇi, na indriye tīṇi. Na jhāne tīṇi, na magge pañca, na sampayutte tīṇi, na vippayutte tīṇi, no natthiyā tīṇi, no vigate tīṇi, (sahajātavāraṃ pi sampayuttavāraṃ pi vitthāretabbaṃ.)
+
+No upādā abyākato dhammo upādā abyākatassa dhammassa hetupaccayena paccayo. Tīṇi. Upādā abyākato dhammo no upādā abyākatassa dhammassa ārammaṇapaccayena paccayo. No upādā abyākato dhammo no upādā abyākatassa dhammassa ārammaṇe dve, no upādā abyākato dhammo no upādā abyākatassa adhipati-. Tīṇi. Paṭhame dve pi adhipati dvīsu sahajātādhipati anantare ekaṃ, sahajāte pañca, aññamaññe pañca, nissaye pañca, upādā abyākato dhammo no upādā abyākatassa dhammassa upanissaya-. No upādā abyākato dhammo no upādā abyākatassa dhammassa upanissaye dve, purejāte tīṇi. Pacchājāte tīṇi, āsevane ekaṃ, kamme tīṇi, vipāke tīṇi, āhāre cha, indriye satta, jhāne tīṇi, magge tīṇi, sampayutte ekaṃ, vippayutte cattāri, atthiyā nava.
+
+Anupādinnaṃ kusalaṃ dhammaṃ paṭicca anupādinno kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sabbattha ekaṃ, sahajātavārepi sañhāvārepi ekaṃ, (sappaccaya kusala sadisaṃ), anupādinnaṃ akusalaṃ dhammaṃ paṭicca anupādinno akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ. Avigate ekaṃ. Sahajātavārepi pañhāvārepi sabbattha ekaṃ, upādinnaṃ abyākataṃ dhammaṃ paṭicca upādinno abyākato dhammo uppajjati hetupaccayā, tīṇi. Anupādinnaṃ abyākataṃ dhammaṃ paṭicca anupādinno abyākato dhammo uppajjati hetupaccayā, upādinnaṃ abyākatañca anupādinnaṃ abyākatañca dhammaṃ paṭicca anupādinno abyākato dhammo uppajjati hetupaccayā, upādinne khandhe ca mahābhūte ca paṭicca citta samuṭṭhānaṃ-. Hetuyā pañca, ārammaṇe dve, adhipatiyā ekaṃ. -pe- purejāte dve,
+
+
+<!-- BJT Page 1287 -->
+<a id="page-1287"></a>
+
+##### *[BJT Page 1287]*
+
+Āsevane ekaṃ, kamme pañca, vipāke pañca, avigate pañca, na hetuyā pañca, na ārammaṇe cattāri, na adhipatiyā pañca, -pe- na purejāte cattāri, na kamme ekaṃ, na vipāke dve, na āhāre dve, na indriye dve, na jhāne dve, na magge pañca, na sampayutte cattāri, na vippayutte dve, no natthiyā cattāri, novigate cattāri (sahajātavārādi vitthāretabbo.)
+
+Upādinno abyākato dhammo upādinnassa abyākatassa dhammassa hetupaccayena paccayo, tīṇi. Anupādinno abyākato dhammo anupādinnassa abyākatassa dhammassa hetu paccayena paccayo. Hetuyā cattāri, ārammaṇe cattāri, upādinnamūlakaṃ dve, anupādinnamulakaṃ dve. Anupādinno abyākato dhammo anupādinnassa abyākatassa dhammassa adhipatipaccayena paccayo. Ārammaṇādhipati, sahajātādhipati, ekaṃ. Anantare cattāri, samanantare cattāri, sahajāte pañca, aññamaññe dve, nissaye pañca, upanissaye cattāri, upādinno abyākato dhammo upādinnassa abyākatassa dhammassa purejāta-. Ārammaṇa pure-. Vatthupure-. Dve pañhā anupādinno abyākato dhammo anupādinnassa dve. Ārammaṇa purejātaṃ yeva ghaṭanā dve, ārammaṇa purejātaṃ pi vatthupurejātaṃ pi cha, pacchājāte cha, āsevane ekaṃ, kamme cattāri, vipāke cattāri, āhāre nava, indriye cattāri, jhāne cattāri, magge cattāri, sampayutte dve, vippayutte cha, atthiyā nava, natthiyā cattāri, vigate cattāri, avigate nava, -pe- na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe cattāri, na hetupaccayā ārammaṇe cattāri.
+
+<p align="center">Mahantara kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 11. Upādāna gocchaka kusala dukatikaṃ.
+
+No upādānaṃ kusalaṃ dhammaṃ paṭicca no upādāno kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, upādānaṃ akusalaṃ dhammaṃ paṭicca upādāno akusalo dhammo uppajjati hetupaccayā, upādānaṃ akusalaṃ dhammaṃ paṭicca no upādāno akusalo dhammo uppajjati hetupaccayā, upādānaṃ akusalaṃ dhammaṃ paṭicca upādāno akusalo ca no upādāno akusalo ca dhammā uppajjanti hetupaccayā, no upādānaṃ akusalaṃ dhammaṃ paṭicca no upādāno akusalo dhammo uppajjati hetupaccayā, tīṇi. Upādānaṃ
+
+
+<!-- BJT Page 1288 -->
+<a id="page-1288"></a>
+
+##### *[BJT Page 1288]*
+
+Akusalañca no upādānaṃ akusalañca dhammaṃ paṭicca upādāno akusalo dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, sabbattha nava, avigate nava, no upādānaṃ akusalaṃ dhammaṃ paṭicca no upādāno akusalo dhammo uppajjati na hetupaccayā, na hetuyā ekaṃ. Na adhipatiyā nava, na purejāte nava, -pe- na kamme tīṇi, na vipāke nava, na vippayutte nava, (sahajātavārādi vitthāretabbo.)
+
+Upādāno akusalo dhammo upādānassa akusalassa dhammassa hetupaccayena paccayo. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, no upādāna mūlake tīṇi, sahajātādhipati, anantare nava, -pe- upanissaye nava, āsevane nava, kamme tīṇi, no upādāna mūlake āhāre tīṇi. Indriye tīṇi, jhāne tīṇi, magge nava, sampayutte nava, atthiyā nava, no upādānaṃ abyākataṃ dhammaṃ paṭicca no upādāno abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, upādāniyaṃ kusalaṃ dhammaṃ paṭicca upādāniyo kusalo dhammo uppajjati hetupaccayā, anupādāniyaṃ kusalaṃ dhammaṃ paṭicca anupādāniyo kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, lekiyalokuttara kusala sadisaṃ. (sahajātavāraṃ pi pañhāvāraṃpi vitthāretabbaṃ.)
+
+Upādāniyaṃ akusalaṃ dhammaṃ paṭicca upādāniyo akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavāre pi pañhāvāre pi sabbattha ekaṃ.
+
+Upādāniyaṃ abyākataṃ dhammaṃ paṭicca upādāniyo abyākato dhammo uppajjati hetupaccayā, anupādāniyaṃ abyākataṃ dhammaṃ paṭicca anupādāniyo abyākato dhammo uppajjati hetupaccayā, anupādāniyaṃ abyākataṃ dhammaṃ paṭicca upādāniyo abyākato dhammo uppajjati hetupaccayā, anupādāniyaṃ abyākataṃ dhammaṃ paṭicca upādāniyo abyākato ca anupādāniyo abyākato ca dhammā uppajjanti hetupaccayā, upādāniyaṃ abyākataṃ ca anupādāniyaṃ abyākataṃ ca dhammaṃ paṭicca upādāniyo abyākato dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe dve, avigate pañca, (lokiya lokuttara abyākata sadisaṃ. Sahajātavāraṃ pi pañhāvāraṃ pi vitthāretabbaṃ.)
+
+
+<!-- BJT Page 1289 -->
+<a id="page-1289"></a>
+
+##### *[BJT Page 1289]*
+
+Upādāna vippayuttaṃ kusalaṃ dhammaṃ paṭicca upādāna vippayutto kusalo dhammo uppajjati hetupaccayā hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ. Sahajātavārepi pañhāvārepi sabbattha ekaṃ, upādānasampayuttaṃ akusalaṃ dhammaṃ paṭicca upādānasampayutto akusalo dhammo uppajjati hetupaccayā, tīṇi. Upādāna vippayuttaṃ akusalaṃ dhammaṃ paṭicca upādānavippayutto akusalo dhammo uppajjati hetupaccayā, dve. Upādānasampayuttaṃ akusalañca upādāna vippayuttaṃ akusalañca dhammaṃ paṭicca upādānasampayutto akusalo dhammo uppajjati hetupaccayā, hetuyā cha, ārammaṇe cha, sabbattha cha, avigate cha, na hetuyā ekaṃ, na adhipatiyā cha, na kamme cattāri, na vipāke cha, (sahajātavārādi vitthāretabbo.)
+
+Upādānasampayutto akusalo dhammo upādānasampayuttassa akusalassa dhammassa hetupaccayena paccayo, tīṇi. Hetuyā cha, ārammaṇe nava, adhipatiyā nava, upādānasampayuttamūlake tīṇi. Sahajātādhipati-. Upādāna vippayutte ekaṃ, anantare nava, samanantare nava, sahajāte cha, aññamaññe cha. Nissaye cha, upanissaye nava, āsevane nava, kamme cattāri, āhāre cattāri, indriye cattāri, jhāne cattāri, magge cattāri, sampayutte cha, atthiyā cha, natthiyā nava, vigate nava, avigate cha, upādāna vippayuttaṃ abyākataṃ dhammaṃ paṭicca upādānavippayutto abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajāta vārepi pañhāvārepi sabbattha ekaṃ, upādāniyaṃ ceva no ca upādānaṃ kusalaṃ dhammaṃ paṭicca upādāniyo ceva no ca upādāno kusalo dhammo uppajjati hetu paccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, upādānaṃ ceva upādāniyaṃ ca akusalaṃ dhammaṃ paṭicca upādāno ceva upādāniyo ca akusalo dhammo uppajjati hetu paccayā, tīṇi. Upādāniyaṃ ceva no ca upādānaṃ akusalaṃ dhammaṃ paṭicca upādāniyo ceva no ca upādāno akusalo dhammo uppajjati hetupaccayā, tīṇi. Upādānaṃ ceva upādāniyaṃ ca akusalañca upādāniyaṃ ceva no ca upādānaṃ akusalañca dhammaṃ paṭicca upādāno ceva upādāniyo ca akusalo dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, avigate nava, (imaṃ gamanaṃ upādānaṃ akusalaṃ sadisaṃ. Sahajātavāraṃ pi pañhāvāraṃ pi vitthāretabbaṃ).
+
+Upādāniyaṃ ceva no ca upādāniyaṃ abyākataṃ dhammaṃ paṭicca upādāniyo ceva no ca upādāniyo abyākato dhammo uppajjati
+
+
+<!-- BJT Page 1290 -->
+<a id="page-1290"></a>
+
+##### *[BJT Page 1290]*
+
+Hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajāta vārepi pañhāvārepi sabbattha ekaṃ, upādānaṃ ceva upādāna sampayuttaṃ ca akusalaṃ dhammaṃ paṭicca upādāno ceva upādānasampayutto ca akusalo dhammo uppajjati hetupaccayā, tīṇi. Upādānasampayuttaṃ ceva no ca upādānaṃ akusalaṃ dhammaṃ paṭicca uppajjati hetupaccayā, tīṇi. Upādānaṃ ceva upādāna sampayuttaṃ ca akusalañca upādāna sampayuttaṃ ceva no ca upādānaṃ akusalaṃ ca dhammaṃ paṭicca upādāno ceva upādāna sampayutto ca akusalo dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, adhipatiyā nava, avigate nava, (imaṃ gamanaṃ upādāna akusala sadisaṃ). Idha pana hetu paccayā idaṃ nānaṃ, sahajātavārepi pañhāvārepi sabbattha nava. Upādānavippayuttaṃ upādāniyaṃ kusalaṃ dhammaṃ paṭicca upādāna vippayutto upādāniyo kusalo dhammo uppajjati hetupaccayā, upādāna vippayuttaṃ anupādāniyaṃ kusalaṃ dhammaṃ paṭicca upādāna vippayutto anupādāniyo kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, (lokiya lokuttara kusala duka sadisaṃ. Sahajāta vāraṃ pi pañhāvāraṃ pi vitthāretabbā).
+
+Upādānavippayuttaṃ upādāniyaṃ akusalaṃ dhammaṃ paṭicca upādāna vippayutto upādāniyo akusalo dhammo uppajjati hetupaccayā, sabbattha ekaṃ. Upādāna vippayuttaṃ upādāniyaṃ abyākataṃ dhammaṃ paṭicca upādānavippayutto upādāniyo abyākato dhammo uppajjati hetupaccayā, upādānavippayuttaṃ anupādāniyaṃ abyākataṃ dhammaṃ paṭicca upādānavippayutto anupādāniyo abyākato dhammo uppajjati hetupaccayā, tīṇi. Upādānavippayuttaṃ upādāniyaṃ abyākataṃ ca upādānavippayuttaṃ anupādāniyaṃ abyākataṃ ca dhammaṃ paṭicca upādānavippayutto upādāniyo abyākato dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe dve, avigate pañca, lokiya lokuttara abyākata sadisaṃ. (sahajātavāraṃ pi pañhāvāraṃ pi sabbattha vitthāretabbā).
+
+<p align="center">Upādāna gocchaka kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 12. Kilesa gocchaka kusala dukatikaṃ
+
+No kilesaṃ kusalaṃ dhammaṃ paṭicca no kileso kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, kilesaṃ akusalaṃ
+
+
+<!-- BJT Page 1291 -->
+<a id="page-1291"></a>
+
+##### *[BJT Page 1291]*
+
+Dhammaṃ paṭicca kileso akusalo dhammo uppajjati hetupaccayā, tīṇi. No kilesaṃ akusalaṃ dhammaṃ paṭicca no kileso akusalo dhammo uppajjati hetupaccayā, tīṇi. Kilesaṃ akusalañca no kilesaṃ akusalañca dhammaṃ paṭicca kileso akusalo dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, sabbattha nava, avigate nava, kilesaṃ akusalaṃ dhammaṃ paṭicca kileso akusalo dhammo uppajjati na hetupaccayā, vicikicchaṃ paṭicca vicikicchāsahagato moho, uddhaccaṃ paṭicca uddhaccasahagato mohā, no kilesaṃ akusalaṃ dhammaṃ paṭicca kileso akusalo dhammo uppajjati na hetu,-. Vicikicchāsahagate uddhaccasahagate khandhe paṭicca vicikicchāsahagato moho, uddhaccasahagato moho, kilesaṃ akusalañca no kilesaṃ akusalañca dhammaṃ paṭicca kileso akusalo dhammo uppajjati hetupaccayā. Vicikicchāsahagate khandhe ca vicikicchañca paṭicca vicikicchāsahagato moho, uddhaccasahagate khandhe ca uddhaccañca paṭicca uddhaccasahagato moho, na hetuyā tīṇi. Na adhipatiyā nava, na purejāte nava, na pacchājāte nava, na āsevane nava, na kamme tīṇi, na vipāke nava, na vippayutte nava, (sahajātavārādi vitthāretabbo).
+
+Kileso akusalo dhammo kilesassa akusalassa dhammassa hetupaccayena paccayo. Hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, majjhe tīṇi. Sahajātādhipati anantare nava, samanantare nava, -pe- upanissaye nava, āsevane nava, kamme tīṇi, āhāre tīṇi, indriye tīṇi, jhāne tīṇi, magge nava, sampayutte nava, no kilesaṃ abyākataṃ dhammaṃ paṭicca no kileso abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavāre pi pañhāvāre pi sabbattha ekaṃ.
+
+Saṃkilesikaṃ kusalaṃ dhammaṃ paṭicca saṃkilesiko kusalo dhammo uppajjati hetupaccayā, asaṃkilesikaṃ kusalaṃ dhammaṃ paṭicca asaṃkilesiko kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, lokiya lokuttara kusala sadisaṃ. (sahajātavāraṃ pi pañhāvāraṃ pi vitthāretabbā).
+
+Saṃkilesikaṃ akusalaṃ dhammaṃ paṭicca saṃkilesiko akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajāta vārepi pañhāvārepi sabbattha ekaṃ, saṃkilesikaṃ abyākataṃ dhammaṃ paṭicca saṃkilesiko abyākato dhammo uppajjati hetupaccayā. Asaṃkilesikaṃ abyākataṃ dhammaṃ
+
+
+<!-- BJT Page 1292 -->
+<a id="page-1292"></a>
+
+##### *[BJT Page 1292]*
+
+Paṭicca asaṃkilesiko abyākato dhammo uppajjati hetupaccayā, tīṇi. Saṃkilesikaṃ abyākatañca asaṃkilesikaṃ abyākatañca dhammaṃ paṭicca saṃkilesiko abyākato dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe dve, avigate pañca, (lokiya lokuttara abyākata sadisaṃ. Sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ).
+
+Asaṃkiliṭṭhaṃ kusalaṃ dhammaṃ paṭicca asaṃkiliṭṭho kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Saṃkiliṭṭhaṃ akusalaṃ dhammaṃ paṭicca saṃkiliṭṭho akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Asaṃkiliṭṭhaṃ abyākataṃ dhammaṃ paṭicca asaṃkiliṭṭho abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Kilesavippayuttaṃ kusalaṃ dhammaṃ paṭicca kilesavippayutto kusalo dhammo uppajjati hetu paccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavāre pi pañhāvārepi sabbattha ekaṃ. Kilesasampayuttaṃ akusalaṃ dhammaṃ paṭicca kilesasampayutto akusalo dhammo uppajjati hetu paccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Kilesa vippayuttaṃ abyākataṃ dhammaṃ paṭicca kilesavippayutto abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ. Sahajātavārepi pañhāvārepi sabbattha ekaṃ. Saṃkilesikaṃ ceva no ca kilesaṃ kusalaṃ dhammaṃ paṭicca saṃkilesiko ceva no ca kileso kusalo dhammo uppajjati hetu paccayā, hetuyā ekaṃ. Ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Kilesaṃ ceva saṃkilesikaṃ ca akusalaṃ dhammaṃ paṭicca kileso ceva saṃkilesiko ca akusalo dhammo uppajjati hetupaccayā, tīṇi. Saṃkilesikaṃ ceva no ca kilesaṃ akusalaṃ dhammaṃ paṭicca saṃkilesiko ceva no ca kileso akusalo dhammo uppajjati hetupaccayā, tīṇi. Kilesaṃ ceva saṃkilesikaṃ ca akusalaṃ ca saṃkilesikaṃ ceva no ca kilesaṃ akusalaṃ ca dhammaṃ paṭicca kileso ceva saṃkilesiko ca akusalo dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, avigate nava, kilesa akusala sadisaṃ. (sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ).
+
+
+<!-- BJT Page 1293 -->
+<a id="page-1293"></a>
+
+##### *[BJT Page 1293]*
+
+Saṃkilesikañceva no ca kilesaṃ abyākataṃ dhammaṃ paṭicca saṃkilesiko ceva no ca kileso abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Kilesaṃceva saṃkiliṭṭhaṃ ca akusalaṃ dhammaṃ paṭicca kileso ceva saṃkiliṭṭho ca akusalo dhammo uppajjati hetupaccayā, tīṇi. Saṃkiliṭṭhaṃ ceva no ca kilesaṃ akusalaṃ dhammaṃ paṭicca saṃkiliṭṭho ceva no ca kileso akusalo dhammo uppajjati hetupaccayā, tīṇi. Kilesañceva saṃkiliṭṭhaṃ ca akusalaṃ ca saṃkiliṭṭhaṃ ceva no ca kilesaṃ akusalaṃ ca dhammaṃ paṭicca kileso ceva saṃkiliṭṭho ca akusalo dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, avigate nava, (kilesa akusalasadisaṃ sahajātavāraṃpi pañhāvāraṃpi sabbattha vitthāretabbaṃ).
+
+Kilesaṃ ceva kilesasampayuttaṃ ca akusalaṃ dhammaṃ paṭicca kileso ceva kilesasampayutto ca akusalo dhammo uppajjati hetupaccayā, tīṇi. Kilesasampayuttañceva no ca kilesaṃ akusalaṃ dhammaṃ paṭicca kilesasampayutto ceva no ca kileso akusalo dhammo uppajjati hetupaccayā, tīṇi. Kilesaṃ ceva kilesasampayuttaṃ ca akusalaṃ ca kilesa sampayuttañceva no ca kilesaṃ akusalaṃ ca dhammaṃ paṭicca kileso ceva kilesa sampayutto ca akusalo dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava. Avigate nava, (kilesa akusala sadisaṃ sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ).
+
+Kilesa vippayuttaṃ saṃkilesikaṃ kusalaṃ dhammaṃ paṭicca kilesavippayutto saṃkilesiko kusalo dhammo uppajjati hetupaccayā, kilesavippayuttaṃ asaṃkilesikaṃ kusalaṃ dhammaṃ paṭicca kilesa vippayutto asaṃkilesiko kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, (lokiya lokuttara kusala sadisaṃ. Sahajātavārepi pañhāvārepi vitthāretabbaṃ).
+
+Kilesavippayuttaṃ saṃkilesikaṃ abyākataṃ dhammaṃ paṭicca kilesavippayutto saṃkilesiko abyākato dhammo uppajjati hetupaccayā, kilesavippayuttaṃ asaṃkilesikaṃ abyākataṃ dhammaṃ paṭicca kilesavippayutto asaṃkilesiko abyākato dhammo uppajjati hetupaccayā, tīṇi. Kilesavippayuttaṃ saṃkilesikaṃ abyākatañca kilesavippayuttaṃ asaṃkilesikaṃ abyākatañca dhammaṃ paṭicca kilesa vippayutto saṃkilesiko abyākato dhammo uppajjati hetu
+
+
+<!-- BJT Page 1294 -->
+<a id="page-1294"></a>
+
+##### *[BJT Page 1294]*
+
+Paccayā, hetuyā pañca, ārammaṇe dve, avigate pañca, lokiya lokuttara abyākata sadisaṃ. (sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ).
+
+<p align="center">Kilesa gocchaka kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+##### 13. Piṭṭhi kusala dukatikaṃ.
+
+Na dassanena pahātabbaṃ kusalaṃ dhammaṃ paṭicca na dassanena pahātabbo kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, adhipatiyā ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, dassanena pahātabbaṃ akusalaṃ dhammaṃ paṭicca dassanena pahātabbo akusalo dhammo uppajjati hetu paccayā, hetuyā dve, ārammaṇe dve, adhipatiyā dve, avigate dve, dassanena pahātabbaṃ akusalaṃ dhammaṃ paṭicca dassanena pahātabbo akusalo dhammo uppajjati na hetupaccayā, vicikicchāsahagate khandhe paṭicca vicikicchāsahagato moho, na dassanena pahātabbaṃ akusalaṃ dhammaṃ paṭicca na dassanena pahātabbo akusalo dhammo uppajjati na hetupaccayā, na hetuyā dve, na adhipatiyā dve, na purejāte dve, na kamme dve, na vipāke dve, na vippayutte dve, (sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ).
+
+Dassanena pahātabbo akusalo dhammo dassanena pahātabbassa akusalassa dhammassa hetu paccayena paccayo na dassanena pahātabbo akusalo dhammo na dassanena pahātabbassa akusalassa dhammassa hetu paccayena paccayo, hetuyā dve, ārammaṇe tīṇi, dassanena ekaṃ, na dassanena dve, adhipatiyā tīṇi. Dassanena pahātabba mūlakaṃ ekaṃ. Na dassanena dve, ārammaṇādhipati, sahajātādhipati, ekārammaṇādhipati, anantare dve, dassana mūlakaṃ, na dassane ekaṃ, samanantare dve, sahajāte dve, -pe- upanissaye tīṇi, āsevane dve, kamme dve, āhāre dve, -pe- sampayutte dve. Atthiyā dve, natthiyā dve, -pe- na dassanena pahātabbaṃ abyākataṃ dhammaṃ paṭicca na dassanena pahātabbo abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi sañhāvārepi sabbattha ekaṃ.
+
+
+<!-- BJT Page 1295 -->
+<a id="page-1295"></a>
+
+##### *[BJT Page 1295]*
+
+Na bhāvanāya pahātabbaṃ kusalaṃ dhammaṃ paṭicca na bhāvanāya pahātabbo kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, bhāvanāya pahātabbaṃ akusalaṃ dhammaṃ paṭicca bhāvanāya pahātabbo akusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, (dassanena pahātabba akusala sadisaṃ. Sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ).
+
+Na bhāvanāya pahātabbaṃ abyākataṃ dhammaṃ paṭicca na bhāvanāya pahātabbo abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, na dassanena pahātabbahetukaṃ kusalaṃ dhammaṃ paṭicca na dassanena pahātabbahetuko kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Dassanena pahātabba hetukaṃ akusalaṃ dhammaṃ paṭicca dassanena pahātabbahetuko akusalo dhammo uppajjati hetupaccayā, na dassanena pahātabba hetukaṃ akusalaṃ dhammaṃ paṭicca na dassanena pahātabbahetuko akusalo dhammo uppajjati hetupaccayā. Na dassanena pahātabba hetukaṃ akusalaṃ dhammaṃ paṭicca dassanena pahātabba hetuko akusalo dhammo uppajjati hetupaccayā, dassanena pahātabba hetukaṃ akusalañca na dassanena pahātabbahetukaṃ akusalañca dhammaṃ paṭicca dassanena pahātabbahetuko akusalo dhammo uppajjati hetupaccayā, dassanena pahātabba hetukaṃ akusalaṃ dhammaṃ paṭicca dassanena pahātabbahetuko akusalo dhammo uppajjati ārammaṇapaccayā, tīṇi. Na dassanena dve, ghaṭane ekaṃ, hetuyā cattāri, ārammaṇe cha, adhipatiyā cha, sabbattha cha, avigate cha, dassanena pahātabbahetukaṃ akusalaṃ dhammaṃ paṭicca na dassanena pahātabbahetuko akusalo dhammo uppajjati na hetupaccayā, na dassanena pahātabbahetukaṃ akusalaṃ dhammaṃ paṭicca na dassanena pahātabbahetuko akusalo dhammo uppajjati na hetupaccayā, na hetuyā dve, na adhipatiyā cha, -pe- na kamme cattāri, na vipāke cha, na vippayutte cha, (sahajātavārādi vitthāretabbā).
+
+Dassanena pahātabbahetuko akusalo dhammo dassanena pahātabba hetukassa akusalassa dhammassa hetupaccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā tīṇi, dassane ekaṃ
+
+
+<!-- BJT Page 1296 -->
+<a id="page-1296"></a>
+
+##### *[BJT Page 1296]*
+
+Na dassane dve, anantare nava, samanantare nava, sahajāte cha, -pe- upanissaye nava, āsevane nava, kamme cattāri, āhāre cattāri, indriye cattāri, -pe- sampayutte cha, natthiyā nava, -pe- na dassanena pahātabbahetukaṃ abyākataṃ dhammaṃ paṭicca na dassanena pahātabbahetuko abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajāta vārepi pañhāvārepi sabbattha ekaṃ, na bhāvanāya pahātabbahetukaṃ kusalaṃ dhammaṃ paṭicca na bhāvanāya pahātabbahetuko kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi, pañhāvārepi sabbattha ekaṃ bhāvanāya pahātabbahetukaṃ akusalaṃ dhammaṃ paṭicca bhāvanāya pahātabbahetuko akusalo dhammo uppajjati hetupaccayā, na bhāvanāya pahātabba hetukaṃ akusalaṃ dhammaṃ paṭicca na bhāvanāya pahātabbahetuko akusalo dhammo uppajjati hetupaccayā, hetuyā cattāri, ārammaṇe cha, avigate cha, (dassanahetuka akusalasadisaṃ. Sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ.)
+
+Na bhāvanāya pahātabbahetukaṃ abyākataṃ dhammaṃ paṭicca na bhāvanāya pahātabbahetuko abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ sahajatāvārepi pañhāvārepi sabbattha ekaṃ.
+
+Savitakkaṃ kusalaṃ dhammaṃ paṭicca savitakko kusalo dhammo uppajjati hetupaccayā, savitakkaṃ kusalaṃ dhammaṃ paṭicca avitakko kusalo dhammo uppajjati hetupaccayā, savitakkaṃ kusalaṃ dhammaṃ paṭicca savitakko kusalo ca avitakko kusalo ca dhammā uppajjanti hetupaccayā, avitakkaṃ kusalaṃ dhammaṃ paṭicca avitakko kusalo dhammo uppajjati hetupaccayā, avitakkaṃ kusalaṃ dhammaṃ paṭicca savitakko kusalo dhammo uppajjati hetupaccayā, savitakkaṃ kusalañca avitakkaṃ kusalañca dhammaṃ paṭicca savitakko kusalo dhammo uppajjati hetupaccayā, hetuyā cha, ārammaṇe cha, sabbattha cha, avigate cha, na adhipatiyā cha, na purejāte cha, -pe- na kamme cattāri, -pe- na vippayutte cha, (sahajātavāraṃpi sampayuttavāraṃpi vitthāretabbaṃ).
+
+Savitakko kusalo dhammo savitakkassa kusalassa dhammassa hetupaccayena paccayo, savitakko kusalo dhammo avitakkassa kusalassa dhammassa hetupaccayena paccayo, savitakko kusalo dhammo savitakkassa kusalassa avitakkassa ca kusalassa ca dhammassa
+
+
+<!-- BJT Page 1297 -->
+<a id="page-1297"></a>
+
+##### *[BJT Page 1297]*
+
+Hetupaccayena paccayo, avitakko kusalo dhammo avitakkassa kusalassa dhammassa hetupaccayena paccayo. Savitakko kusalo dhammo savitakkassa kusalassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Avitakko kusalo dhammo avitakkassa kusalassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Savitakko kusalo ca avitakko kusalo ca dhammā savitakkassa kusalassa dhammassa ārammaṇapaccayena paccayo, tīṇi. Hetuyā cattāri, ārammaṇe nava, adhipatiyā nava, heṭṭhā tīsu sahajātādhipati, avitakke ekaṃ, sahajātādhipati, anantare nava, samanantare nava, sahajāte cha, upanissaye nava, āsevane nava, kamme cattāri, āhāre cattāri, indriye cattāri, jhāne cha, magge cha, atthiyā nava, natthiyā nava, vigate nava, avigate cha, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe cattāri, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvārassa evaṃ vitthāretabbaṃ.)
+
+Savitakkaṃ akusalaṃ dhammaṃ paṭicca savitakko akusalo dhammo uppajjati hetupaccayā, savitakkaṃ akusalaṃ dhammaṃ paṭicca avitakko akusalo dhammo uppajjati hetupaccayā, savitakkaṃ akusalaṃ dhammaṃ paṭicca savitakko akusalo ca avitakko akusalo ca dhammā uppajjanti hetupaccayā, avitakkaṃ akusalaṃ dhammaṃ paṭicca savitakko akusalo dhammo uppajjati hetupaccayā, savitakkaṃ akusalañca avitakkaṃ akusalañca dhammaṃ paṭicca savitakko akusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, sabbattha pañca, avigate pañca, savitakkaṃ akusalaṃ dhammaṃ paṭicca savitakko akusalo dhammo uppajjati na hetupaccayā, avitakkaṃ akusalaṃ dhammaṃ paṭicca savitakko akusalo dhammo uppajjati na hetupaccayā, savitakkaṃ akusalañca avitakkaṃ akusalañca dhammaṃ paṭicca savitakko akusalo dhammo uppajjati na hetupaccayā, na hetuyā tīṇi, na adhipatiyā pañca, na kamme tīṇi, -pe- na vippayutte pañca, (sahajātavārādi vitthāretabbo.)
+
+Savitakko akusalo dhammo savitakkassa akusalassa dhammassa hetupaccayena paccayo, hetuyā tīṇi, ārammaṇe nava, adhipatiyā nava, anantare nava, -pe- sahajāte pañca, upanissaye nava, āsevane nava, kamme tīṇi, āhāre tīṇi. -pe- jhāne pañca, magge pañca, sampayutte pañca, atthiyā pañca, natthiyā nava.
+
+
+<!-- BJT Page 1298 -->
+<a id="page-1298"></a>
+
+##### *[BJT Page 1298]*
+
+Savitakkaṃ abyākataṃ dhammaṃ paṭicca savitakko abyākato dhammo uppajjati hetupaccayā, tīṇi. Avitakkaṃ abyākataṃ dhammaṃ paṭicca avitakko abyākato dhammo uppajjati hetupaccayā, tīṇi. Savitakkaṃ abyākatañca avitakkaṃ abyākatañca dhammaṃ paṭicca savitakko abyākato dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, avigate nava, na hetuyā nava, na ārammaṇe tīṇi. Na adhipatiyā nava, na purejāte nava, na kamme cattāri, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge nava, na sampayutte tīṇi. Na vippayutte cha, (sahajātavāraṃpi sampayuttavāraṃpi vitthāretabbā.)
+
+Savitakko abyākato dhammo savitakkassa abyākatassa dhammassa hetupaccayena paccayo, tīṇi. Avitakko abyākato dhammo avitakkassa abyākatassa dhammassa hetupaccayena paccayo. Savitakko abyākato dhammo savitakkassa abyākatassa dhammassa ārammaṇapaccayena paccayo, hetuyā cattāri, ārammaṇe nava, adhipatiyā nava, sabbattha nava, upanissaye nava, purejāte tīṇi, pacchājāte tīṇi, āsevane nava, kamme cattāri, vipāke nava, āhāre cattāri, -pe- jhāne nava, magge nava, sampayutte cha, vippayutte pañca, atthiyā nava, natthiyā nava, vigate nava, avigate nava, na hetuyā nava, na ārammaṇe nava, hetupaccayā na ārammaṇe cattāri, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvāraṃ evaṃ vitthāretabbaṃ.)
+
+Savicāraṃ kusalaṃ dhammaṃ paṭicca savicāro kusalo dhammo uppajjati hetupaccayā, tīṇi. Avicāraṃ kusalaṃ dhammaṃ paṭicca avicāro kusalo dhammo uppajjati hetupaccayā, dve. Savicāraṃ kusalañca avicāraṃ kusalañca dhammaṃ paṭicca savicāro kusalo dhammo uppajjati hetupaccayā, hetuyā cha, ārammaṇe cha. Avigate cha, (savitakka duka kusala sadisaṃ. Sahajātavāraṃpi pañhāvāraṃpi vitthāretabbā.)
+
+Savicāraṃ akusalaṃ dhammaṃ paṭicca savicāro akusalo dhammo uppajjati hetupaccayā, tīṇi. Avicāraṃ akusalaṃ dhammaṃ paṭicca savicāro akusalo dhammo uppajjati hetupaccayā, savicāraṃ akusalañca avicāraṃ akusalañca dhammaṃ paṭicca savicāro akusalo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe pañca, avigate pañca, (savitakka duka kusala sadisaṃ. Sahajātavāraṃpi pañhāvāraṃpi vitthāretabbā.)
+
+
+<!-- BJT Page 1299 -->
+<a id="page-1299"></a>
+
+##### *[BJT Page 1299]*
+
+Savicāraṃ abyākataṃ dhammaṃ paṭicca savicāro abyākato dhammo uppajjati hetupaccayā, tīṇi. Avicāraṃ abyākataṃ dhammaṃ paṭicca avicāro abyākato dhammo uppajjati hetupaccayā, tīṇi. Savicāraṃ abyākatañca avicāraṃ abyākatañca dhammaṃ paṭicca savicāro abyākato dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava. Vipāke nava, avigate nava, (savitakka duka abyākata sadisaṃ. Sahajātavāropi sampayuttavāropi vitthāretabbā.)
+
+Savicāro abyākato dhammo savicārassa abyākatassa dhammassa hetupaccayena paccayo, hetuyā cattāri, ārammaṇe nava, -pe- magge cattāri, avigate nava, na hetuyā nava, na ārammaṇe nava, hetupaccayā nārammaṇe cattāri, na hetupaccayā ārammaṇe nava, (yathā kusalattike pañhāvāraṃpi evaṃ vitthāretabbaṃ.)
+
+Sappītikaṃ kusalaṃ dhammaṃ paṭicca sappītiko kusalo dhammo uppajjati hetupaccayā. Sappītikaṃ kusalaṃ dhammaṃ paṭicca appītiko kusalo dhammo uppajjati hetupaccayā, sappītikaṃ kusalaṃ dhammaṃ paṭicca sappītiko kusalo ca appītiko kusalo ca dhammā uppajjanti hetupaccayā, appītikaṃ kusalaṃ dhammaṃ paṭicca appītiko kusalo dhammo uppajjati hetupaccayā, appītikaṃ kusalaṃ dhammaṃ paṭicca sappītiko kusalo dhammo uppajjati hetupaccayā, sappītikaṃ kusalañca appītikaṃ kusalañca dhammaṃ paṭicca sappītiko kusalo dhammo uppajjati hetupaccayā, hetuyā cha, sabbattha cha, avigate cha, na adhipatiyā cha, na purejāte cha, na kamme cattāri, na vippayutte cha, (sahajātavāraṃpi sampayuttavāraṃpi vitthāretabbā.)
+
+Sappītiko kusalo dhammo sappītikassa kusalassa dhammassa hetupaccayena paccayo, tīṇi. Appītiko kusalo dhammo appītikassa kusalassa dhammassa hetupaccayena paccayo. Sappītiko kusalo dhammo sappītikassa kusalassa dhammassa ārammaṇapaccayena paccayo. Hetuyā cattāri, ārammaṇe nava, adhipatiyā nava, cattāri sahajātādhipati, anantare nava, samanantare nava, sahajāte cha, upanissaye nava, āsevane nava, kamme cattāri, āhāre cattāri, indriye cattāri, jhāne cha, magge cattāri, sampayutte cha, atthiyā cha, natthiyā nava, vigate nava, avigate cha, na hetuyā nava na ārammaṇe nava, hetupaccayā na ārammaṇe cattāri, na hetupaccayā ārammaṇe nava, (yathā kusalattikaṃ evaṃ vitthāretabbaṃ.)
+
+
+<!-- BJT Page 1300 -->
+<a id="page-1300"></a>
+
+##### *[BJT Page 1300]*
+
+Sappikaṃ akusalaṃ dhammaṃ paṭicca sappītiko akusalo dhammo uppajjati hetupaccayā tīṇi. Appītikaṃ akusalaṃ dhammaṃ paṭicca appītiko akusalo dhammo uppajjati hetupaccayā, dve. Sappītikaṃ akusalañca appītikaṃ akusalañca dhammaṃ paṭicca sappītiko akusalo dhammo uppajjati hetupaccayā, hetuyā cha, ārammaṇe cha, avigate cha, (kusala sadisaṃ. Sahajātavāropi pañhāvāropi vitthāretabbā.)
+
+Sappītikaṃ abyākataṃ dhammaṃ paṭicca sappītiko abyākato dhammo uppajjati hetupaccayā tīṇi. Appītikaṃ abyākataṃ dhammaṃ paṭicca appītiko abyākato dhammo uppajjati hetupaccayā, tīṇi. Sappītikaṃ abyākatañca appītikaṃ abyākatañca dhammaṃ paṭicca sappītiko abyākato dhammo uppajjati hetupaccayā, tīṇi. Hetuyā nava, ārammaṇe nava, purejāta cha, āsevane cha, avigate nava, na hetuyā nava, na ārammaṇe tīṇi, na adhipatiyā nava, -pe- na kamme cattāri, na vipāke nava. Na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge nava, na sampayutte tīṇi, na vippayutte cha, (sahajātavārādi vitthāretabbo.)
+
+Sappītiko abyākato dhammo sappītikassa abyākatassa dhammassa hetupaccayena paccayo, hetuyā cattāri, ārammaṇe nava, adhipatiyā nava, anantare nava, -pe- sabbattha nava, upanissaye nava, purejāte tīṇi, pacchājāte tīṇi, āsevane nava, kamme cattāri, vipāke nava, āhāre cattāri, indriye cattāri, jhāne nava, magge cattāri, sampayutte cha, vippayutte pañca, atthiyā nava, pītisahagataṃ kusalaṃ dhammaṃ paṭicca-. (kusalaṃpi akusalaṃpi abyākataṃpi sappītika sadisaṃ.) sukhasahagataṃ kusalaṃ dhammaṃ paṭicca-. (kusalaṃpi akusalaṃpi abyākataṃpi sappītika sadisaṃ.) akusalaṃ dhammaṃ paṭicca-. Paccaniye na hetuyā ekaṃ. Abyākataṃ dhammaṃ paṭicca paccaniye na hetuyā nava, -pe- na jhāne cha, kātabbā paccaniye pañhāvāre kusalākusalo indriye jhāne cha, pañhāvāre abyākate nava.
+
+Upekkhāsahagataṃ kusalaṃ dhammaṃ paṭicca cha, (sappītika duka sadisaṃ.) upekkhāti nānā upekkhā. Abyākate na hetuyā nava, na jhāne cha, upekkhāsahagataṃ akusalaṃ dhammaṃ paṭicca cha, upekkhāsahagataṃ akusalaṃ dhammaṃ paṭicca upekkhāsahagato na hetu-. Na upekkhāsahagataṃ akusalaṃ-. Upekkhāsahagato na hetupaccayā, upekkhāsahagatañca na upekkhāsahagatañca-. Upekkhāsahagato-. Na hetu-. Na hetuyā tīṇi, na adhipatiyā nava, (evaṃ sabbattha akusalaṃ vitthāretabbaṃ. Sappītika
+
+
+<!-- BJT Page 1301 -->
+<a id="page-1301"></a>
+
+##### *[BJT Page 1301]*
+
+Sadisaṃ.) upekkhāsahagataṃ abyākataṃ dhammaṃ paṭicca upekkhāsahagato-. Nava pañhā. (sappītikaabyākatasadisaṃ.) pañhāvāre kusalākusala indriye jhāne cha, abyākate nava.
+
+Kāmāvaraṃ kusalaṃ dhammaṃ paṭicca kāmāvacaro kusalo dhammo uppajjati hetupaccayā, na kāmāvacaraṃ kusalaṃ dhammaṃ paṭicca na kāmāvacaro kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, sabbattha dve, avigate dve, na adhipatiyā dve, -pe- na vippayutte dve, -pe- (sahajātavārādi vitthāretabbo.)
+
+Kāmāvacaro kusalo dhammo kāmāvacarassa kusalassa dhammassa hetupaccayena paccayo. Hetuyā dve, ārammaṇe cattāri, adhipatiyā tīṇi, kāmāvacare ekaṃ, na kāmāvacare dve, anantare tīṇi. Kāmāvacare dve, na kāmāvacare ekaṃ, -pe- upanissaye cattāri, āsevane tīṇi. Kamme dve, āhāre dve. -pe- natthiyā tīṇi, avigate dve, kāmāvacaraṃ akusalaṃ dhammaṃ paṭicca kāmāvacaro akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvāropi sabbattha ekaṃ, kāmāvacaraṃ abyākataṃ dhammaṃ paṭicca kāmāvacaro abyākato dhammo uppajjati hetupaccayā, tīṇi. Na kāmāvacaraṃ abyākataṃ dhammaṃ paṭicca na kāmāvacaro abyākato dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe cattāri, adhipatiyā pañca, -pe- aññamaññe cha, -pe- purejāte dve, āsevane deva, avigate nava, na hetuyā ekaṃ. Na ārammaṇe tīṇi, na adhipatiyā nava, -pe- na kamme dve, na vipāke pañca, na āhāre ekaṃ, na indriye ekaṃ, na jhāne ekaṃ, na magge ekaṃ, na sampayutte tīṇi, na vippayutte dve, no natthiyā tīṇi, no vigate tīṇi, (sahajātavārādi vitthāretabbo.)
+
+Kāmāvacaro abyākato dhammo kāmāvacarassa abyākatassa dhammassa hetupaccayena paccayo. Hetuyā cattāri, ārammaṇe cattāri, adhipatiyā cattāri, kāmāvacare ekaṃ, na kāmāvacare tīṇi, kāmāvacare sahajātādhipati yeva. Anantare cattāri, samanantare cattāri, sahajāte satta, aññamaññe cha, nissaye satta. Upanissaye cattāri, purejāte dve. Pacchājāte dve, āsevane tīṇi, kamme cattāri, vipāke cattāri, āhāre cattāri, sampayutte dve, vippayutte tīṇi, atthiyā satta, natthiyā cattāri, -pe-
+
+
+<!-- BJT Page 1302 -->
+<a id="page-1302"></a>
+
+##### *[BJT Page 1302]*
+
+Rūpāvacaraṃ kusalaṃ dhammaṃ paṭicca rūpāvacaro kusalo dhammo uppajjati hetupaccayā, na rūpāvacaraṃ kusalaṃ dhammaṃ paṭicca na rūpāvacaro kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, sabbattha dve. Na adhipatiyā dve, -pe- na purejāte ekaṃ, na āsevane ekaṃ, na vippayutte ekaṃ, (sahajātavārādi vitthāretabbo.)
+
+Rūpāvacaro kusalo dhammo rūpāvacarassa kusalassa dhammassa hetupaccayena paccayo. Hetuyā dve, ārammaṇe cattāri, adhipatiyā tīṇi, rūpāvacare ekaṃ, sahajātādhipati yeva. Na rūpāvacare dve, anantare tīṇi. Rūpāvacare ekaṃ, na rūpāvacare dve, samanantare tīṇi, sahajāte dve, -pe- upanissaye cattāri, āsevane tīṇi. Kamme dve, -pe- atthiyā dve, natthiyā tīṇi, -pe- na rūpāvacaraṃ akusalaṃ dhammaṃ paṭicca na rūpāvacāro akusalo dhammo uppajjati hetupaccayā, sabbattha ekaṃ, rūpāvacaraṃ abyākataṃ dhammaṃ paṭicca rūpāvacaro abyākato dhammo uppajjati hetupaccayā, tīṇi. Na rūpāvacaraṃ abyākataṃ dhammaṃ paṭicca na rūpāvacaro abyākato dhammo uppajjati hetupaccayā, hetuyā nava, ārammaṇe cattāri, avigate nava, (yathā kāmāvacara na kāmāvacaraṃ abyākata sadisaṃ.) ettakā yeva pañhā, heṭṭhā parikaṃ parivatti. (sahajātavāraṃpi pañhāvāraṃpi sabbattha vitthāretabbā.)
+
+Arūpāvacaraṃ kusalaṃ dhammaṃ paṭicca arūpāvacaro kusalo dhammo uppajjati hetupaccayā, na arūpāvacaraṃ kusalaṃ dhammaṃ paṭicca na arūpāvacaro kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, nādhipatiyā dve, -pe- na vippayutte dve, sahajātavārādi vitthāretabbo.
+
+Arūpāvacaro kusalo dhammo arūpāvacarassa kusalassa dhammassa hetupaccayena paccayo. Hetuyā dve, ārammaṇe tīṇi. Adhipatiyā tīṇi, anantare tīṇi. Sahajāte dve, upanissaye cattāri, āsevane tīṇi. Kamme dve, atthiyā dve, natthiyā tīṇi, na arūpāvacaraṃ akusalaṃ dhammaṃ paṭicca na arūpāvacaro akusalo dhammo uppajjati hetupaccayā, ekaṃ. Sabbattha ekaṃ. Arūpāvacaraṃ abyākataṃ dhammaṃ paṭicca arūpāvacaro abyākato dhammo uppajjati hetupaccayā, tīṇi. Na arūpāvacaraṃ abyākataṃ dhammaṃ paṭicca na arūpāvacaro abyākato dhammo uppajjati hetupaccayā, arūpāvacaraṃ abyākatañca na arūpāvacaraṃ abyākatañca dhammaṃ paṭicca na arūpāvacaro abyākato dhammo uppajjati hetupaccayā, hetuyā pañca,
+
+
+<!-- BJT Page 1303 -->
+<a id="page-1303"></a>
+
+##### *[BJT Page 1303]*
+
+Ārammaṇe dve, adhipatiyā pañca, avigate pañca, na hetuyā ekaṃ, na ārammaṇe tīṇi, na adhipatiyā dve, na purejāte cattāri, na kamme dve, na vipāke pañca, na āhāre ekaṃ, -pe- na vippayutte dve, no vigate tīṇi, (sahajātavārādi vitthāretabbo.)
+
+Arūpāvacaro abyākato dhammo arūpāvacarassa abyākatassa dhammassa hetupaccayena paccayo, tīṇi. Na arūpāvacaro abyākato dhammo na arūpāvacarassa abyākatassa dhammassa hetupaccayena paccayo, hetuyā cattāri, ārammaṇe tīṇi. Arūpāvacara mūle dve. Na arūpāvacare ekaṃ, adhipatiyā cattāri, arūpāvacara mūle tīṇi. Na arūpe ekaṃ, anantare cattāri, -pe- sahajāte pañca, aññamaññe dve. Nissaye satta, upanissaye cattāri, purejāte dve, pacchājāte dve, āsevane tīṇi, kamme cattāri, vipāke dve, -pe- sampayutte dve, vippayutte tīṇi, atthiyā satta, natthiyā cattāri, -pe-
+
+Pariyāpannaṃ kusalaṃ dhammaṃ paṭicca pariyāpanno kusalo dhammo uppajjati hetupaccayā, apariyāpannaṃ kusalaṃ dhammaṃ paṭicca apariyāpanno kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, (lokiya lokuttara kusalasadisaṃ. Sahajātavāropi pañhāvāropi vitthāretabbo.) pariyāpannaṃ akusalaṃ dhammaṃ paṭicca pariyāpanno akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, pariyāpannaṃ abyākataṃ dhammaṃ paṭicca pariyāpanno abyākato dhammo uppajjati hetupaccayā. Apariyāpannaṃ abyākataṃ dhammaṃ paṭicca apariyāpanno abyākato dhammo uppajjati hetupaccayā, pañca, ārammaṇe dve, avigate pañca, (lokiya lokuttara abyākata sadisaṃ. Sahajātavāraṃpi pañhāvāraṃpi sabbattha vitthāretabbā.)
+
+Niyyānikaṃ kusalaṃ dhammaṃ paṭicca niyyāniko kusalo dhammo uppajjati hetupaccayā, aniyyānikaṃ kusalaṃ dhammaṃ paṭicca aniyyāniko kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, (lokiya lokuttara duka sadisaṃ. Sahajātavāraṃpi pañhāvāraṃpi vitthāretabbaṃ.) aniyyānikaṃ akusalaṃ dhammaṃ paṭicca aniyyāniko akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, aniyyānikaṃ abyākataṃ dhammaṃ paṭicca aniyyāniko
+
+
+<!-- BJT Page 1304 -->
+<a id="page-1304"></a>
+
+##### *[BJT Page 1304]*
+
+Abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ.
+
+Niyataṃ kusalaṃ dhammaṃ paṭicca niyato kusalo dhammo uppajjati hetupaccayā, aniyataṃ kusalaṃ dhammaṃ paṭicca aniyato kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, (lokiya lokuttara kusala sadisaṃ sahajātavāraṃpi pañhāvāraṃpi vitthāretabbā.) niyataṃ akusalaṃ dhammaṃ paṭicca niyato akusalo dhammo uppajjati hetupaccayā, aniyataṃ akusalaṃ dhammaṃ paṭicca aniyato akusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, sabbattha dve. Avigate dve, na hetuyā ekaṃ. Na adhipatiyā dve, na purejāte ekaṃ, na kamme dve, -pe- na vippayutte ekaṃ, (sahajātavārādi vitthāretabbo.) niyato akusalo dhammo niyatassa akusalassa dhammassa hetupaccayena paccayo, aniyato akusalo dhammo aniyatassa akusalassa dhammassa hetupaccayena paccayo, hetuyā dve, ārammaṇe tīṇi, adhipatiyā dve, niyate sahajātādhipati, dutiye ārammaṇādhipati, sahajātādhipati, dutiye ārammaṇādhipati, sahajātādhipati, anantare dve, -pe- upanissaye cattāri, āsevane dve, kamme dve, avigate dve, -pe- aniyataṃ abyākataṃ dhammaṃ paṭicca aniyato abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ.
+
+Saüttaraṃ kusalaṃ dhammaṃ paṭicca saüttaro kusalo dhammo uppajjati hetupaccayā, anuttaraṃ kusalaṃ dhammaṃ paṭicca anuttaro kusalo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, (sahajātavāropi pañhāvāropi sabbattha vitthāretabbā.) saüttaraṃ akusalaṃ dhammaṃ paṭicca saüttaro akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Saüttaraṃ abyākataṃ dhammaṃ paṭicca saüttaro abyākato dhammo uppajjati hetupaccayā, anuttaraṃ abyākataṃ dhammaṃ paṭicca anuttaro abyākato dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe dve, avigate pañca, (sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ. Lokiyalokuttaraabyākatasadisaṃ.)
+
+Araṇaṃ kusalaṃ dhammaṃ paṭicca araṇo kusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate
+
+
+<!-- BJT Page 1305 -->
+<a id="page-1305"></a>
+
+##### *[BJT Page 1305]*
+
+Ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, saraṇaṃ akusalaṃ dhammaṃ paṭicca saraṇo akusalo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, araṇaṃ abyākataṃ dhammaṃ paṭicca araṇo abyākato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi sampayuttavārepi sabbattha ekaṃ, araṇo abyākato dhammo araṇassa abyākatassa dhammassa hetupaccayena paccayo, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, (yathā kusalattike pañhāvāraṃ evaṃ vitthāretabbaṃ.)
+
+Saraṇaṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca saraṇo sukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā, araṇaṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca araṇo sukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, kamme dve, avigate dve, (sahajātavāropi pañhāvāropi sabbattha vitthāretabbo.) saraṇaṃ dukkhāya vedanāya sampayuttaṃ dhammaṃ paṭicca saraṇo dukkhāya vedanāya sampayutto dhammo uppajjati hetupaccayā, saraṇaṃ dukkhāya vedanāya sampayuttaṃ dhammaṃ paṭicca saraṇo dukkhāya vedanāya sampayutto dhammo uppajjati ārammaṇapaccayā, hetuyā ekaṃ, ārammaṇe dve, avigate dve, (sahajātavāraṃpi pañhāvāraṃpi vitthāretabbeṃ) saraṇaṃ adukkhamasukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca saraṇo adukkhamasukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā, araṇaṃ adukkhamasukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca araṇo adukkhamasukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve. (sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ.)
+
+<p align="center">Saraṇa vedanā dukatikaṃ niṭṭhitaṃ.</p>
+
+Araṇaṃ vipākaṃ dhammaṃ paṭicca araṇo vipāko dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, saraṇaṃ vipākadhammadhammaṃ paṭicca saraṇo vipākadhammadhammo uppajjati hetupaccayā, araṇaṃ vipākadhammadhammaṃ paṭicca araṇo vipākadhammadhammo uppajajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, (sahajātavāraṃpi pañhāvāraṃpi vitthāretabbā.)
+
+
+<!-- BJT Page 1306 -->
+<a id="page-1306"></a>
+
+##### *[BJT Page 1306]*
+
+Araṇaṃ nevavipāka na vipākadhammadhammaṃ paṭicca araṇo nevavipāka na vipākadhammadhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ.
+
+Araṇaṃ upādinnupādāniyaṃ dhammaṃ paṭicca araṇo upādinnupādāniyo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, saraṇaṃ anupādinnupādāniyaṃ dhammaṃ paṭicca saraṇo anupādinnupādāniyo dhammo uppajjati hetupaccayā, tīṇi. Araṇaṃ anupādinnupādāniyaṃ dhammaṃ paṭicca araṇo anupādinnupādāniyo dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe dve, avigate pañca (sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ) araṇaṃ anupādinna anupādāniyaṃ dhammaṃ paṭicca araṇo anupādinna anupādāniyo dhammo uppajjati hetupaccayā. Hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, (sahajātavārepi pañhāvārepi sabbattha ekaṃ.)
+
+Saraṇaṃ saṃkiliṭṭhasaṃkilesikaṃ dhammaṃ paṭicca saraṇo saṃkiliṭṭhasaṃkilesiko dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajatāvārepi pañhāvārepi sabbattha ekaṃ, araṇaṃ asaṃkiliṭṭha saṃkilesikaṃ dhammaṃ paṭicca araṇo asaṃkiliṭṭhasaṃkilesiko dhammo uppajjati hetupaccayā, hetuyā ekaṃ. Ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Araṇaṃ asaṃkiliṭṭha asaṃkilesikaṃ dhammaṃ paṭicca araṇo asaṃkileṭṭhaasaṃkilesiko dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ. Avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ.
+
+Saraṇaṃ savitakkasavicāraṃ dhammaṃ paṭicca saraṇo savitakka savicāro dhammo uppajjati hetupaccayā, araṇaṃ savitakka savicāraṃ dhammaṃ paṭicca araṇo savitakkasavicāro dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, (sahajātavāraṃpi pañhāvāraṃpi vitthāretabbaṃ.) araṇaṃ avitakka vicāramattaṃ dhammaṃ paṭicca araṇo avitakkavicāramatto dhammo uppajjati hetupaccayā, hetuyā ekaṃ. Avigate ekaṃ. Sahajātavārepi pañhāvārepi sabbattha ekaṃ. Araṇaṃ avitakkaavicāraṃ dhammaṃ paṭicca araṇo avitakkaavicāro dhammo uppajjati hetupaccayā, hetuyā ekaṃ, sabbattha ekaṃ.
+
+
+<!-- BJT Page 1307 -->
+<a id="page-1307"></a>
+
+##### *[BJT Page 1307]*
+
+Saraṇaṃ pītisahagataṃ dhammaṃ paṭicca saraṇo pītisahagato dhammo uppajjati hetupaccayā, araṇaṃ pītisahagataṃ dhammaṃ paṭicca araṇo pītisahagato dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, (sahajātavārepi pañhāvārepi sabbattha vitthāro kātabbo.)
+
+Saraṇaṃ sukhasahagataṃ dhammaṃ paṭicca saraṇo sukhasahagato savicāro dhammo uppajjati hetupaccayā, araṇaṃ sukhasahagataṃ dhammaṃ paṭicca araṇo sukhasahagato dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, (sahajātavāropi pañhāvāropi vitthāretabbo. Saraṇaṃ upekkhāsahagataṃ dhammaṃ paṭicca saraṇo upekkhāsahagato dhammo uppajjati hetupaccayā araṇaṃ upekkhāsahagataṃ dhammaṃ paṭicca araṇo upekkhāsahagato dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, (sahajātavārepi pañhāvārepi vitthāretabbo.)
+
+Saraṇaṃ dassanena pahātabbaṃ dhammaṃ paṭicca saraṇo dassanena pahātabbo dhammo uppajjati hetupaccayā. Hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, saraṇaṃ bhāvanāya pahātabbaṃ dhammaṃ paṭicca saraṇo bhāvanāya pahātabbo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Araṇaṃ neva dassanena na bhāvanāya pahātabbaṃ dhammaṃ paṭicca araṇo neva dassanena na bhāvanāya pahātabbo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, sabbattha ekaṃ, saraṇaṃ dassanena pahātabba hetukaṃ dhammaṃ paṭicca saraṇo dassanena pahātabbahetuko dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ. Sahajātavārepi pañhāvārepi sabbattha ekaṃ, saraṇaṃ bhāvanāya pahātabbahetukaṃ dhammaṃ paṭicca saraṇo bhāvanāya pahātabbahetuko dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Araṇaṃ neva dassanena na bhāvanāya pahātabbahetukaṃ dhammaṃ paṭicca araṇo nevadassanena na bhāvanāya pahātabbahetuko dhammo uppajjati hetupaccayā. Hetuyā ekaṃ, ārammaṇe ekaṃ. (sabbattha vitthāretabbaṃ.)
+
+Saraṇaṃ ācayagāmiṃ dhammaṃ paṭicca saraṇo ācayagāmi dhammo uppajjati hetupaccayā araṇaṃ ācayagāmiṃ dhammaṃ paṭicca araṇo
+
+
+<!-- BJT Page 1308 -->
+<a id="page-1308"></a>
+
+##### *[BJT Page 1308]*
+
+Ācayagāmī dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve. Avigate dve, (sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ.) araṇaṃ apacayagāmiṃ dhammaṃ paṭicca araṇo apacayagāmī dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, araṇaṃ nevaācayagāmī na apacayagāmiṃ dhammaṃ paṭicca araṇo neva ācayagāmi na apacayagāmī dhammo uppajjati hetupaccayā. Hetuyā ekaṃ, ārammaṇe ekaṃ. Avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ.
+
+Araṇaṃ sekhaṃ dhammaṃ paṭicca araṇo sekho dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Saraṇaṃ asekhaṃ dhammaṃ paṭicca araṇo asekho dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, saraṇaṃ neva sekha na asekhaṃ dhammaṃ paṭicca saraṇo neva sekha na asekho dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe dve. Adhipatiyā pañca, avigate pañca, (sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ.)
+
+Saraṇaṃ parittaṃ dhammaṃ paṭicca saraṇo paritto dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe dve. Avigate pañca, (sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ.) araṇaṃ mahaggataṃ dhammaṃ paṭicca araṇo mahaggato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, araṇaṃ appamāṇaṃ dhammaṃ paṭicca araṇo appamāṇo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Saraṇaṃ parittārammaṇaṃ dhammaṃ paṭicca saraṇo parittārammaṇo dhammo uppajjati hetupaccayā, hetuyā dve, ārammaṇe dve, avigate dve, (sahajātavāropi pañhāvāropi sabbattha vitthārekatabbo.) saraṇaṃ mahaggatārammaṇaṃ dhammaṃ paṭicca saraṇo mahaggatārammaṇo dhammo uppajjati hetu paccayā, hetuyā dve, ārammaṇe dve, avigate dve, (sahajātavāropi pañhāvāropi vitthāretabbo.)
+
+Araṇaṃ appamāṇārammaṇaṃ dhammaṃ paṭicca araṇo appamāṇārammaṇo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi,
+
+
+<!-- BJT Page 1309 -->
+<a id="page-1309"></a>
+
+##### *[BJT Page 1309]*
+
+Sabbattha ekaṃ, saraṇaṃ hīnaṃ dhammaṃ paṭicca saraṇo hīno dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Araṇaṃ majjhimaṃ dhammaṃ paṭicca araṇo majjhimo dhammo uppajjati hetupaccayā hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, araṇaṃ paṇītaṃ dhammaṃ paṭicca araṇo paṇīto dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Saraṇaṃ micchattaniyataṃ dhammaṃ paṭicca saraṇo micchattaniyato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Araṇaṃ sammattaniyataṃ dhammaṃ paṭicca araṇo samattaniyato dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Saraṇaṃ aniyataṃ dhammaṃ paṭicca saraṇo aniyato dhammo uppajjati hetupaccayā, tīṇi. Hetuyā pañca, ārammaṇe dve, avigate pañca, (sahajātavāropi pañhāvāropi sabbattha vitthāretabbo) araṇaṃ maggārammaṇaṃ dhammaṃ paṭicca araṇo maggārammaṇo dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajatāvārepi pañhāvārepi sabbattha ekaṃ, araṇaṃ maggahetukaṃ dhammaṃ paṭicca araṇo maggahetuko dhammo uppajjati hetupaccayā, hetuyā ekaṃ, ārammaṇe ekaṃ, avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ, araṇaṃ maggādhipatiṃ dhammaṃ paṭicca araṇo dhammo uppajjati hetupaccayā, hetuyā ekaṃ ārammaṇe ekaṃ. Avigate ekaṃ, sahajātavārepi pañhāvārepi sabbattha ekaṃ. Saraṇo uppanno dhammo saraṇassa uppannassa dhammassa hetupaccayena paccayo, saraṇo uppanno dhammo araṇassa uppannassa dhammassa hetupaccayena paccayo. Saraṇo uppanno dhammo saraṇassa uppannassa ca araṇassa uppannassa ca dhammassa hetu paccayena paccayo. Araṇo uppanno dhammo araṇassa uppannassa dhammassa hetupaccayena paccayo, araṇo uppanno dhammo araṇassa uppannassa dhammassa ārammaṇa paccayena paccayo, hetuyā cattāri, ārammaṇe dve, avigate satta, (yathā kusalattike pañhāvāraṃ evaṃ vitthāretabbaṃ.) saraṇo paccuppanno dhammo saraṇassa paccuppannassa dhammassa hetupaccayena paccayo. Tīṇi. Araṇo paccuppanno dhammo araṇassa paccuppannassa dhammassa hetupaccayena paccayo. Hetuyā
+
+
+<!-- BJT Page 1310 -->
+<a id="page-1310"></a>
+
+##### *[BJT Page 1310]*
+
+Cattāri ārammaṇe dve, avigate satta, (yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)
+
+Saraṇaṃ atītārammaṇaṃ dhammaṃ paṭicca saraṇo atītārammaṇo dhammo uppajjati hetupaccayā, araṇaṃ atītārammaṇaṃ dhammaṃ paṭicca araṇo atītārammaṇo dhammo uppajjati hetupaccayā. Hetuyā dve, ārammaṇe dve, avigate dve, (sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ.) saraṇaṃ anāgatārammaṇaṃ dhammaṃ paṭicca saraṇo anāgatārammaṇo dhammo uppajjati hetu paccayā, araṇaṃ anāgatārammaṇaṃ dhammaṃ paṭicca araṇo anāgatārammaṇo dhammo uppajjati hetu paccayā, hetuyā dve, ārammaṇe dve, avigate dve, (sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ.) saraṇaṃ paccuppannārammaṇaṃ dhammaṃ paṭicca saraṇo paccuppannārammaṇo dhammo uppajjati hetu paccayā, araṇaṃ paccuppannārammaṇaṃ dhammaṃ paṭicca araṇo paccuppannārammaṇo dhammo uppajjati hetu paccayā. Hetuyā dve, ārammaṇe dve, avigate dve, (sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ.) saraṇaṃ ajjhattaṃ dhammaṃ paṭicca saraṇo ajjhatto dhammo uppajjati hetupaccayā, tīṇi araṇaṃ ajjhattaṃ dhammaṃ paṭicca araṇo ajjhatto dhammo uppajjati hetupaccayā. Hetuyā pañca, ārammaṇe dve, avigate pañca, (sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ.) saraṇaṃ bahiddhā dhammaṃ paṭicca saraṇo bahiddhā dhammo uppajjati hetupaccayā, tīṇi araṇaṃ bahiddhā dhammaṃ paṭicca araṇo bahiddhā dhammo uppajjati hetupaccayā, pañca, hetuyā ārammaṇe dve, avigate dve, (sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ.) saraṇaṃ ajjhattārammaṇaṃ dhammaṃ paṭicca saraṇo ajjhattārammaṇo dhammo uppajjati hetu paccayā, araṇaṃ ajjhattārammaṇaṃ dhammaṃ paṭicca araṇo ajjhattārammaṇo dhammo uppajjati hetu paccayā, hetuyā dve, ārammaṇe dve, avigate dve, (sahajātavārepi sapañhāvārepi sabbattha vitthāretabbo.)
+
+Saraṇaṃ bahiddhārammaṇaṃ dhammaṃ paṭicca saraṇo bahiddhārammaṇo dhammo uppajjati hetupaccayā, araṇaṃ bahiddhārammaṇaṃ dhammaṃ paṭicca araṇo bahiddhārammaṇo dhammo uppajjati hetupaccayā. Hetuyā dve, ārammaṇe dve, avigate dve, (sahajātavārepi pañhāvārepi sabbattha vitthāretabbaṃ.) araṇaṃ anidassana sappaṭighaṃ dhammaṃ paṭicca araṇo anidassana sappaṭigho dhammo uppajjati hetu
+
+
+<!-- BJT Page 1311 -->
+<a id="page-1311"></a>
+
+##### *[BJT Page 1311]*
+
+Paccayā, hetu ekaṃ, adhipatiyā ekaṃ, avigate ekaṃ. Sahajātavārepi pañhāvārepi sabbattha ekaṃ saraṇaṃ anidassana appaṭighaṃ dhammaṃ paṭicca saraṇo anidassana appaṭigho dhammo uppajjati hetupaccayā, tīṇi. Araṇaṃ anidassana appaṭighaṃ dhammaṃ paṭicca araṇo anidassana appaṭigho dhammo uppajjati hetupaccayā. Saraṇaṃ anidassana appaṭighañca araṇaṃ anidassana appaṭighañca dhammaṃ paṭicca araṇo anidassana appaṭigho dhammo uppajjati hetupaccayā, hetuyā pañca, ārammaṇe dve, avigate pañca, (sahajātavāraṃpi sampayuttavāraṃpi vitthāretabbaṃ.) saraṇo anidassana appaṭigho dhammo saraṇassa anidassana appaṭighassa dhammassa hetu paccayena paccayo, tīṇi. Saraṇo anidassana appaṭigho dhammo araṇassa anidassana appaṭighassa dhammassa hetupaccayena paccayo. Hetuyā cattāri, ārammaṇe cattāri, avigate satta, na hetuyā satta, na ārammaṇe satta. Hetupaccayā na ārammaṇe cattāri, na hetupaccayā ārammaṇe cattāri, (yathā kusalattike pañhāvārassa anulomaṃpi paccaniyaṃpi anulomapaccaniyaṃpi paccaniyānulomaṃpi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center">Piṭṭhi kusala dukatikaṃ niṭṭhitaṃ.</p>
+
+<p align="center">Dukatika paṭṭhānaṃ niṭṭhitaṃ.</p>
