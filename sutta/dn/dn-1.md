@@ -1190,7 +1190,7 @@ Idampi kho mahārāja, sandiṭṭhikaṃ sāmaññaphalaṃ purimehi sandiṭ�
 
 Evameva kho mahārāja, bhikkhu evaṃ samāhite citte parisuddhe pariyodāte anaṅgaṇe vigatūpakkilese mudubhūte kammaniye ṭhite āneñjappatte cetopariyañāṇāya cittaṃ abhinīharati abhininnāmeti.
 
-So parasattānaṃ parapuggalānaṃ cetasā ceto paricca pajānāti: sarāgaṃ vā cittaṃ sarāgaṃ cittanti pajānāti. Vītarāgaṃ vā cittaṃ vītarāgaṃ cittanti pajānāti. Sadosaṃ vā cittaṃ sadosaṃ cittanti pajānāti. Vītadosaṃ vā cittaṃ vītadosaṃ cittanti pajānāti. Samohaṃ vā cittaṃ samohaṃ cittanti pajānāti. Vītamohaṃ vā cittaṃ vītamohaṃ cittanti pajānāti. Saṅkhittaṃ vā cittaṃ -pe- vikkhittaṃ vā cittaṃ -pe- mahaggataṃ vā cittaṃ -pe- amahaggataṃ vā cittaṃ -pe- saüttaraṃ vā cittaṃ -pe- anuttaraṃ vā cittaṃ -pe- samāhitaṃ vā cittaṃ -pe- asamāhitaṃ vā cittaṃ -pe- vimuttaṃ vā cittaṃ vimuttaṃ cittati pajānāti. Avimuttaṃ vā cittaṃ avimuttaṃ cittanti pajānāti.
+So parasattānaṃ parapuggalānaṃ cetasā ceto paricca pajānāti: sarāgaṃ vā cittaṃ sarāgaṃ cittanti pajānāti. Vītarāgaṃ vā cittaṃ vītarāgaṃ cittanti pajānāti. Sadosaṃ vā cittaṃ sadosaṃ cittanti pajānāti. Vītadosaṃ vā cittaṃ vītadosaṃ cittanti pajānāti. Samohaṃ vā cittaṃ samohaṃ cittanti pajānāti. Vītamohaṃ vā cittaṃ vītamohaṃ cittanti pajānāti. Saṅkhittaṃ vā cittaṃ -pe- vikkhittaṃ vā cittaṃ -pe- mahaggataṃ vā cittaṃ -pe- amahaggataṃ vā cittaṃ -pe- saüttaraṃ vā cittaṃ -pe- anuttaraṃ vā cittaṃ -pe- samāhitaṃ vā cittaṃ -pe- asamāhitaṃ vā cittaṃ -pe- vimuttaṃ vā cittaṃ vimuttaṃ cittanti pajānāti. Avimuttaṃ vā cittaṃ avimuttaṃ cittanti pajānāti.
 
 Idampi kho mahārāja, sandiṭṭhikaṃ sāmaññaphalaṃ purimehi sandiṭṭhikehi sāmaññaphalehi abhikkantatarañca paṇītatarañca.
 

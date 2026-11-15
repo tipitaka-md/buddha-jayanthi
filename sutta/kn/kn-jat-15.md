@@ -1496,7 +1496,7 @@ Sace tvaṃ kāme bhuñjeyya bhiyyo bhiyyo chādeyasu taṃ.
 2623. Iṅgha āgacchatorena avidūrambhi gāyatu,  
 Assamassa samīpamhi santike mayha gāyatu.
 
-2624. Tirokuḍḍhambhi gāyitvā jhānāgārambhi pāvisi,  
+2624. Tirokuḍḍambhi gāyitvā jhānāgārambhi pāvisi,  
 Bandhi[^p66-5] naṃ anupubbena āraññamiva kuñjaraṃ.
 
 2625. Tassa kāmarasaṃ ñatvā issādhammo ajāyatha,  

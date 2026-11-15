@@ -1845,7 +1845,7 @@ Evaṃ upavuttho kho bhikkhave, aṭṭhaṅgasamannāgato uposatho mahapphalo h
 
 Aṭṭhaṅgasamannāgato bhikkhave, uposatho upavuttho mahapphalo hoti mahānisaṃso mahājutiko mahāvipphāro. Kathaṃ upavuttho ca bhikkhave, aṭṭhaṅgasamannāgato uposatho mahapphalo hoti mahānisaṃso mahājutiko mahāvipphāro:
 
-Idha bhikkhave, ariyasāvako iti paṭisañcikkhati: yāvajīvaṃ arahanto pāṇātipātaṃ pahāya pāṇātipātā paṭiviratā nihitadaṇḍā nihitasatthā lajjī dayāpannā sabbapāṇabhūtesu hitānukampino viharanti. Ahampajja imañca rattiṃ imañca divasaṃ pāṇātipātaṃ pahāya pāṇātipātā paṭivirato nihitadaṇḍo nihitasattho lajjī dayāpanno sabbapāṇabhūtesu hitānukampī viharāmi. Imipanāhaṃ aṅgena arahataṃ anukaromi. Uposatho ca me upavuttho bhavissatīti iminā paṭhamena aṅgena samannāgato hoti -pe-
+Idha bhikkhave, ariyasāvako iti paṭisañcikkhati: yāvajīvaṃ arahanto pāṇātipātaṃ pahāya pāṇātipātā paṭiviratā nihitadaṇḍā nihitasatthā lajjī dayāpannā sabbapāṇabhūtesu hitānukampino viharanti. Ahampajja imañca rattiṃ imañca divasaṃ pāṇātipātaṃ pahāya pāṇātipātā paṭivirato nihitadaṇḍo nihitasattho lajjī dayāpanno sabbapāṇabhūtesu hitānukampī viharāmi. Imināpahaṃ aṅgena arahataṃ anukaromi. Uposatho ca me upavuttho bhavissatīti iminā paṭhamena aṅgena samannāgato hoti -pe-
 
 
 <!-- BJT Page 180 -->

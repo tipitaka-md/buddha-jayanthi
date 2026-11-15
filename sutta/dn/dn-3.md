@@ -326,7 +326,7 @@ Evampi kho bhaggava, vuccamāno acelo pāthikaputto ‘āyāmi āvuso, āyāmi �
 
 Tasseva kho āvuso pāthikaputta, sīhassa migarañño vighāsesaṃvaddho jarasigālo[^p38-1] ditto ceva balavā ca. Atha kho āvuso tassa jarasigālassa etadahosi “ko cāhaṃ ko sīho migarājā? Yannūnāhampi aññataraṃ vanasaṇḍaṃ nissāya āsayaṃ kappeyyaṃ, tatrāsayaṃ kappetvā sāyaṇhasamayaṃ āsayā nikkhameyyaṃ, āsayā nikkhamitvā vijambheyyaṃ, vijambhitvā samantā catuddisā anuvilokeyyaṃ, samantā catuddisā anuviloketvā tikkhattuṃ sīhanādaṃ nadeyyaṃ, tikkhattuṃ sīhanādaṃ naditvā gocarāya pakkameyyaṃ. So varaṃ varaṃ migasaṃghe vadhitvā mudumaṃsāni mudumaṃsāni bhakkhayitvā tamevāsayaṃ ajjhupeyyanti.” atha kho so āvuso jarasigālo aññataraṃ vanasaṇḍaṃ nissāya āsayaṃ kappesi. Tatrāsayaṃ kappetvā sāyaṇhasamayaṃ āsayā nikkhami.
 
-Āsayā nikkhamitvā vijambhi. Vijambhitvā samantā catuddisā anuvilokesi. Samantā catuddisā anuviloketvā tikkhattuṃ sīhanādaṃ nadissāmī ti segālakaṃ yeva anadi, bheraṇḍakaṃ[^p38-2] yeva anadi. Ko ca chaco segālako ko pana sīhanādo![^p38-3]
+Āsayā nikkhamitvā vijambhi. Vijambhitvā samantā catuddisā anuvilokesi. Samantā catuddisā anuviloketvā tikkhattuṃ sīhanādaṃ nadissāmī ti segālakaṃ yeva anadi, bheraṇḍakaṃ[^p38-2] yeva anadi. Ko ca chavo segālako ko pana sīhanādo![^p38-3]
 
 “evameva kho tvaṃ āvuso pāthikaputta, sugatāpadānesu jīvamāno sugatātirittāni bhuñjamāno tathāgate arahante sammāsambuddhe āsādetabbaṃ maññasi. Ko ca chavo pāthikaputto[^p38-4] kā ca tathāgatānaṃ arahantānaṃ sammāsambuddhānaṃ āsādanā!”ti.
 
