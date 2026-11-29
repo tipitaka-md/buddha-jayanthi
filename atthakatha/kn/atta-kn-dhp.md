@@ -1,6 +1,4 @@
-# Dhammapada-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā**
+# atta-kn-dhp
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-dhp.json`)
 > **BJT Book:** Vol. 17

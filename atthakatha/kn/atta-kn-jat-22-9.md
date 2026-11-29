@@ -1,6 +1,4 @@
-# 9. Umaṅgajātakavaṇṇanā 546
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Jātaka-aṭṭhakathā / Mahānipāto**
+# atta-kn-jat-22-9
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-jat-22-9.json`)
 > **BJT Book:** Vol. 33

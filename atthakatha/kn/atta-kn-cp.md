@@ -1,6 +1,4 @@
-# Cariyāpiṭaka-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā**
+# atta-kn-cp
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-cp.json`)
 > **BJT Book:** Vol. 39

@@ -1,6 +1,4 @@
-# 5. Pañcakanipāto
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Theragāthā-aṭṭhakathā**
+# atta-kn-thag-5
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-thag-5.json`)
 > **BJT Book:** Vol. 24

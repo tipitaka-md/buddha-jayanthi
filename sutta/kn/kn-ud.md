@@ -1,6 +1,4 @@
-# Udānapāḷi
-
-**Suttapiṭaka / Khuddakanikāyo**
+# kn-ud
 
 > **Source:** Buddha Jayanthi Tripitaka (`kn-ud.json`)
 > **BJT Book:** Vol. 28
@@ -51,11 +49,11 @@ Yato pajānāti sahetudhammanti.
 
 ##### Dutiyabodhisuttaṃ
 
-Evaṃ me sutaṃ: eka samayaṃ bhagavā **uruvelāyaṃ** viharati najjā **nerañjarāya** tīre bodhirukkhamūle paṭhamābhisambuddho. Tena kho pana samayena[^p132-1] bhagavā sattāhaṃ ekapallaṅkena nisinno hoti vimuttisukhapaṭisaṃvedī.
+Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **uruvelāyaṃ** viharati najjā **nerañjarāya** tīre bodhirukkhamūle paṭhamābhisambuddho. Tena kho pana samayena[^p132-1] bhagavā sattāhaṃ ekapallaṅkena nisinno hoti vimuttisukhapaṭisaṃvedī.
 
 Atha kho bhagavā tassa sattāhassa accayena tamhā samādhimhā vuṭṭhahitvā rattiyā majjhimaṃ yāmaṃ paṭiccasamuppādaṃ paṭilomaṃ sādhukaṃ manasākāsi: “iti imasmiṃ asati idaṃ na hoti, imassa nirodhā idaṃ nirujjhati, yadidaṃ avijjānirodhā saṅkhāranirodho, saṅkhāranirodhā viññāṇanirodho, viññāṇanirodhā nāmarūpanirodho, nāmarūpanirodhā saḷāyatananirodho, saḷāyatananirodhā phassanirodho, phassanirodhā vedanānirodho, vedanānirodhā taṇhānirodho, taṇhānirodhā upādānanirodho, upādānanirodhā bhavanirodho, bhavanirodhā jātinirodho, jātinirodhā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā nirujjhanti. Evametassa kevalassa dukkhakkhandhassa nirodho hotī”ti.
 
-Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udāneti:
+Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
 Yadā have pātubhavanti dhammā,  
 Ātāpino jhāyato brāhmaṇassa,  
@@ -120,13 +118,13 @@ Evaṃ vutte, aññataro brāhmaṇajātiko bhikkhu bhagavantaṃ etadavoca: –
 Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
 Bāhitvā pāpake dhamme ye caranti sadā satā,  
-Khīṇasaṃyojanā buddhā te ve[^p136-2] lokasmi brāhmaṇā’ti.
+Khīṇasaṃyojanā buddhā te ve[^p136-2] lokasmiṃ brāhmaṇā’ti.
 
 <p align="center">1. 6.</p>
 
 ##### Kassapasuttaṃ
 
-Evaṃ me suta: ekaṃ samayaṃ bhagavā **rājagahe** viharati **veḷuvane** **kalandakanivāpe**. Tena kho pana samayena āyasmā **mahākassapo** pippaliguhāyaṃ[^p136-3] viharati ābādhiko dukkhito bāḷhagilāno. Atha kho āyasmā mahākassapo aparena samayena tamhā ābādhā vuṭṭhāsi.
+Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **rājagahe** viharati **veḷuvane** **kalandakanivāpe**. Tena kho pana samayena āyasmā **mahākassapo** pipphaliguhāyaṃ[^p136-3] viharati ābādhiko dukkhito bāḷhagilāno. Atha kho āyasmā mahākassapo aparena samayena tamhā ābādhā vuṭṭhāsi.
 
 Atha kho āyasmato mahākassapassa tamhā ābādhā vuṭṭhitassa etadahosi. – “yannūnāhaṃ rājagahaṃ piṇḍāya paviseyya”nti.
 
@@ -145,7 +143,7 @@ Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ ud�
 ##### *[BJT Page 138]*
 
 “anaññaposiṃ aññātaṃ[^p138-1] dantaṃ sāre patiṭṭhitaṃ,  
-Khīṇāsavaṃ vattadosaṃ, tamahaṃ brūmi brāhmaṇa”nti.
+Khīṇāsavaṃ vantadosaṃ tamahaṃ brūmi brāhmaṇa”nti.
 
 <p align="center">1. 7.</p>
 
@@ -178,7 +176,7 @@ Atha kho āyasmato saṅgāmajissa purāṇadutiyikā taṃ dārakaṃ āyasmato
 
 2. Atha kho āyasmā saṅgāmaji taṃ dārakaṃ neva olokesi, napi ālapi atha kho āyasmato saṅgāmajissa purāṇadutiyikā avidūraṃ gantvā apalokentī addasa āyasmantaṃ saṅgāmajiṃ taṃ dārakaṃ neva olokentaṃ napi ālapantaṃ. Disvānassā etadahosi: ‘na cāyaṃ samaṇo puttenapi atthiko’ti. Tato paṭinivattitvā dārakaṃ ādāya pakkāmi. Addasā kho bhagavā dibbena cakkhunā visuddhena atikkantamānusakena āyasmato saṅgāmajissa purāṇadutiyikāya evarūpaṃ vippakāraṃ.
 
-3. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udāneti:
+3. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
 Āyantiṃ nābhinandati pakkamantiṃ na socati,  
 Saṅgā saṅgāmajiṃ muttaṃ tamahaṃ brūmi brāhmaṇa’nti.
@@ -187,7 +185,7 @@ Saṅgā saṅgāmajiṃ muttaṃ tamahaṃ brūmi brāhmaṇa’nti.
 
 ##### Jaṭilasuttaṃ
 
-1. Evaṃ me suta: ekaṃ samayaṃ bhagavā **gayāyaṃ** viharati **gayāsīse**. Tena kho pana samayena sambahulā jaṭilā sītāsu hemantikāsu rattīsu antaraṭṭhake himapātasamaye gayāyaṃ ummujjanti’pi, nimujjanti’pi, ummujjanimujjampi karonti, osiñcanti’pi, aggimpi juhanti iminā suddhī’ti.
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **gayāyaṃ** viharati **gayāsīse**. Tena kho pana samayena sambahulā jaṭilā sītāsu hemantikāsu rattīsu antaraṭṭhake himapātasamaye gayāyaṃ ummujjanti’pi, nimujjanti’pi, ummujjanimujjampi karonti, osiñcanti’pi, aggimpi juhanti iminā suddhī’ti.
 
 Addasā kho bhagavā te sambahule jaṭile sītāsu hemantikāsu rattīsu antaraṭṭhake himapātasamaye gayāyaṃ ummujjante’pi nimujjante’pi ummujjanimujjaṃ karonte’pi osiñcante’pi aggimpi juhante ‘iminā suddhī’ti.
 
@@ -210,9 +208,9 @@ Yamhi saccañca dhammo ca so sucī so ca brāhmaṇo’ti.
 
 Tena kho pana samayena bāhiyo dārucīriyo suppārake paṭivasati samuddatīre sakkato garukato mānito pūjito apacito, lābhī cīvarapiṇḍapātasenāsana gilānapaccayabhesajjaparikkhārānaṃ. Atha kho **bāhiyassa dārucīriyassa** rahogatassa paṭisallīnassa evaṃ cetaso parivitakko udapādi: ‘ye ca kho keci[^p142-1] loke arahanto vā arahattamaggaṃ vā samāpannā, ahaṃ tesamaññataro’ti.
 
-Atha kho bāhiyassa dārucīriyassa purāṇasālohitā devatā anukampikā atthakāmā bāhiyassa dārucīriyassa cetasā cetoparivitakkamaññāya, yena bāhiyo dārucīriyo tenupasaṅkami. Upasaṅkamitvā bāhiyaṃ dārucīriyaṃ etadavoca: ‘ne va kho tvaṃ bāhiya arahā. Nāpi arahattamaggaṃ vā samāpanno. Sāpi te paṭipadā natthi yāya vā tvaṃ arahā assa,[^p142-2] arahattamaggaṃ vā samāpanno’ti. ‘atha ke carahi sadevake loke arahanto vā arahattamaggaṃ vā samāpanno?’ti. ‘atthi bāhiya uttaresu janapadesu sāvatthi nāma nagaraṃ. Tattha so bhagavā etarahi viharati arahaṃ sammāsambuddho. So hi bāhiya bhagavā arahā ceva, arahattāya ca dhammaṃ desetī’ti.
+Atha kho bāhiyassa dārucīriyassa purāṇasālohitā devatā anukampikā atthakāmā bāhiyassa dārucīriyassa cetasā cetoparivitakkamaññāya, yena bāhiyo dārucīriyo tenupasaṅkami. Upasaṅkamitvā bāhiyaṃ dārucīriyaṃ etadavoca: ‘ne va kho tvaṃ bāhiya arahā. Nāpi arahattamaggaṃ vā samāpanno. Sāpi te paṭipadā natthi yāya vā tvaṃ arahā assa,[^p142-2] arahattamaggaṃ vā samāpanno’ti. ‘atha ko carahi sadevake loke arahanto vā arahattamaggaṃ vā samāpanno?’ti. ‘atthi bāhiya uttaresu janapadesu sāvatthi nāma nagaraṃ. Tattha so bhagavā etarahi viharati arahaṃ sammāsambuddho. So hi bāhiya bhagavā arahā ceva, arahattāya ca dhammaṃ desetī’ti.
 
-Atha kho bāhiyo dārucīriyo tāya devatāya saṃvejito tāvadeva suppārakā[^p142-3] pakkāmi sabbattha ekarattiparivāsena. Yena sāvatthi jetavanaṃ anāthapiṇḍikassa ārāmo[^p142-4] tenupasaṅkami. Tena kho pana samayena sambahulā bhikkhū abbhokāse caṅkamanti. Atha kho bāhiyo dārucīriyo yena te bhikkhū tenupasaṅkami. Upasaṅkamitvā te bhikkhū etadavoca: ‘kahannu kho bhante etarahi bhagavā viharati arahaṃ sammāsambuddho? Dassanakāmamhā mayaṃ taṃ bhagavantaṃ[^p142-5] arahantaṃ sammāsambuddha’nti. Antaragharaṃ paviṭṭho kho bāhiya, bhagavā piṇḍāyā’ti.
+Atha kho bāhiyo dārucīriyo tāya devatāya saṃvejito tāvadeva suppārakā[^p142-3] pakkāmi sabbattha ekarattiparivāsena. Yena sāvatthi jetavanaṃ anāthapiṇḍikassa ārāmo[^p142-4] tenupasaṅkami. Tena kho pana samayena sambahulā bhikkhū abbhokāse caṅkamanti. Atha kho bāhiyo dārucīriyo yena te bhikkhū tenupasaṅkami. Upasaṅkamitvā te bhikkhū etadavoca: ‘kahannu kho bhante etarahi so bhagavā viharati arahaṃ sammāsambuddho? Dassanakāmamhā mayaṃ taṃ bhagavantaṃ[^p142-5] arahantaṃ sammāsambuddha’nti. Antaragharaṃ paviṭṭho kho bāhiya, bhagavā piṇḍāyā’ti.
 
 2. Atha kho bāhiyo dārucīriyo taramānarūpo jetavanā nikkhamitvā sāvatthiṃ pavisitvā addasa bhagavantaṃ sāvatthiyaṃ piṇḍāya carantaṃ pāsādikaṃ pasādanīyaṃ santindriyaṃ santamānasaṃ uttamadamathasamathamanuppattaṃ[^p142-6] dantaṃ guttaṃ yatindriyaṃ nāgaṃ. Disvāna yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavato pāde sirasā nipatitvā bhagavantaṃ etadavoca: ‘desetu me bhante bhagavā dhammaṃ, desetu sugato dhammaṃ, yaṃ mamassa dīgharattaṃ hitāya sukhāyā’ti.
 
@@ -230,9 +228,9 @@ Dutiyampi kho bhagavā bāhiyaṃ dārucīriyaṃ etadavoca: “akālo kho tāva
 
 Tatiyampi kho bāhiyo dārucīriyo bhagavantaṃ etadavoca: “dujjānaṃ kho panetaṃ, bhante, bhagavato vā jīvitantarāyānaṃ, mayhaṃ vā jīvitantarāyānaṃ. Desetu me bhante bhagavā dhammaṃ, desetu sugato dhammaṃ, yaṃ mamassa dīgharattaṃ hitāya sukhāyā”ti.
 
-Tasmātiha te bāhiya, evaṃ sikkhitabba: “diṭṭhe diṭṭhamattaṃ bhavissati, sute sutamattaṃ bhavissati, mute mutamattaṃ bhavissati, viññāte viññātamattaṃ bhavissatī”ti. Evaṃ hi te bāhiya, sikkhitabbaṃ.
+Tasmātiha te bāhiya, evaṃ sikkhitabbaṃ: “diṭṭhe diṭṭhamattaṃ bhavissati, sute sutamattaṃ bhavissati, mute mutamattaṃ bhavissati, viññāte viññātamattaṃ bhavissatī”ti. Evaṃ hi te bāhiya, sikkhitabbaṃ.
 
-Yato kho te bāhiya, diṭṭhe diṭṭhamattaṃ bhavissati, sute sutamattaṃ bhavissati, mute mutamattaṃ bhavissati. Viññāte viññātamattaṃ bhavissati, tato tvaṃ bāhiya na tena. Yato tvaṃ bāhiya na tena, tato tvaṃ bāhiya na tattha. Yato tvaṃ bāhiya na tattha, tato tvaṃ bāhiya nevidha, na huraṃ, na ubhayamantarena[^p144-1]. Esevanto dukkhassā”ti.
+Yato kho te bāhiya, diṭṭhe diṭṭhamattaṃ bhavissati, sute sutamattaṃ bhavissati, mute mutamattaṃ bhavissati. Viññāte viññātamattaṃ bhavissati, tato tvaṃ bāhiya na tena. Yato tvaṃ bāhiya na tena, tato tvaṃ bāhiya na tattha. Yato tvaṃ bāhiya na tattha, tato tvaṃ bāhiya nevidha, na huraṃ, na ubhayamantare[^p144-1]. Esevanto dukkhassā”ti.
 
 3. Atha kho bāhiyassa dārucīriyassa bhagavato imāya saṅkhittāya dhammadesanāya tāvadeva anupādāya āsavehi cittaṃ vimucci.
 
@@ -248,7 +246,7 @@ Atha kho acirapakkantassa bhagavato bāhiyaṃ dārucīriyaṃ gāvī taruṇava
 
 Atha kho bhagavā sāvatthiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkanto sambahulehi bhikkhūhi saddhiṃ nagaramhā nikkhamitvā addasa bāhiyaṃ dārucīriyaṃ kālakataṃ. Disvāna bhikkhū āmantesi: “gaṇhatha bhikkhave bāhiyassa dārucīriyassa sarīrakaṃ. Mañcakaṃ āropetvā nīharitvā jhāpetha. Thūpañcassa karotha. Sabrahmacārī vo bhikkhave kālakato”ti.
 
-“evaṃ bhante”ti kho te bhikkhū bhagavato paṭissutvā bāhiyassa dārucīriyassa sarīrakaṃ mañcakaṃ āropetvā nīharitvā jhāpetvā thūpañcassa katvā yena bhagavā tenupasaṅkamiṃsu. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu.
+“evaṃ bhante”ti kho te bhikkhū bhagavato paṭissutvā bāhiyassa dārucīriyassa sarīrakaṃ mañcakaṃ āropetvā nīharitvā jhāpetvā thūpañcassa karitvā yena bhagavā tenupasaṅkamiṃsu. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu.
 
 Ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ: “daḍḍhaṃ bhante bāhiyassa dārucīriyassa sarīraṃ. Thūpo cassa kato. Tassa kā gati? Ko abhisamparāyo?”ti.
 
@@ -283,9 +281,9 @@ Pāvāya saṅgāmaji jaṭilā bāhiyena te dasāti.
 
 ##### Mucalindasuttaṃ
 
-Evaṃ me suta: ekaṃ samayaṃ bhagavā **uruvelāyaṃ** viharati najjā **nerañjarāya** tīre **mucalinda**mūle paṭhamābhisambuddho. Tena kho pana samayena bhagavā sattāhaṃ ekapallaṅkena nisinno hoti, vimuttisukhapaṭisaṃvedī.
+Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **uruvelāyaṃ** viharati najjā **nerañjarāya** tīre **mucalinda**mūle paṭhamābhisambuddho. Tena kho pana samayena bhagavā sattāhaṃ ekapallaṅkena nisinno hoti, vimuttisukhapaṭisaṃvedī.
 
-Tena kho pana samayena mahā akālamegho udapādi sattāhavaddalikā sītavātaduddinī. Atha kho **mucalindo** nāgarājā sakabhavanā nikkhamitvā bhagavato kāyaṃ sattakkhattuṃ bhogehi parikkhipitvā upari muddhani mahantaṃ phaṇaṃ vihacca aṭṭhāsi: “mā bhagavantaṃ sītaṃ, mā bhagavantaṃ uṇhaṃ, mā bhagavantaṃ ḍaṃsamakasavātātapasiriṃsapasarīsapasamphasso”ti. Atha kho bhagavā tassa sattāhassa accayena tamhā samādhimhā vuṭṭhāsi.
+Tena kho pana samayena mahā akālamegho udapādi sattāhavaddalikā sītavātaduddinī. Atha kho **mucalindo** nāgarājā sakabhavanā nikkhamitvā bhagavato kāyaṃ sattakkhattuṃ bhogehi parikkhipitvā upari muddhani mahantaṃ phaṇaṃ vihacca aṭṭhāsi: “mā bhagavantaṃ sītaṃ, mā bhagavantaṃ uṇhaṃ, mā bhagavantaṃ ḍaṃsamakasavātātapasiriṃsapasamphasso”ti. Atha kho bhagavā tassa sattāhassa accayena tamhā samādhimhā vuṭṭhāsi.
 
 Atha kho mucalindo nāgarājā viddhaṃ vigatavalāhakaṃ devaṃ viditvā bhagavato kāyā bhoge viniveṭhetvā sakavaṇṇaṃ paṭisaṃharitvā māṇavakavaṇṇaṃ abhinimminitvā bhagavato purato aṭṭhāsi pañjaliko bhagavantaṃ namassamāno.
 
@@ -301,7 +299,7 @@ Asmimānassa yo vinayo etaṃ ve paramaṃ sukhanti.[^p148-2]
 
 ##### Rājasuttaṃ
 
-Evaṃ me suta: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme.
+Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme.
 
 Tena kho pana samayena sambahulānaṃ bhikkhūnaṃ pacchābhattaṃ piṇḍapātapaṭikkantānaṃ upaṭṭhānasālāyaṃ sannisinnānaṃ sannipatitānaṃ ayamantarākathā udapādi:
 
@@ -367,7 +365,7 @@ Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ ud�
 Gāme araññe sukhadukkhaphuṭṭho,  
 Nevattato no parato dahetha[^p152-2]  
 Phusanti phassā upadhiṃ paṭicca,  
-Nirūpadhiṃ kena phuseyyu phassāti.
+Nirūpadhiṃ kena phuseyyuṃ phassāti.
 
 
 <!-- BJT Page 154 -->
@@ -429,9 +427,9 @@ Jano janasmiṃ paṭibaddhacitto[^p156-3]ti.
 
 Evaṃ me sutaṃ – ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme.
 
-Tena kho pana samayena aññatarassa upāsakassa ekaputtako piyo manāpo kālaṅkato hoti. Atha kho sambahulā upāsakā allavatthā allakesā divā divassa yena bhagavā tenupasaṅkamiṃsu. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinne kho te upāsake bhagavā etadavoca: “kinnukho tumhe upāsakā, allavatthā allakesā idhūpasaṅkamantā divā divassā”ti.
+Tena kho pana samayena aññatarassa upāsakassa ekaputtako piyo manāpo kālaṅkato hoti. Atha kho sambahulā upāsakā allavatthā allakesā divā divassa yena bhagavā tenupasaṅkamiṃsu. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinne kho te upāsake bhagavā etadavoca: “kinnukho tumhe upāsakā, allavatthā allakesā idhūpasaṅkantā divā divassā”ti.
 
-Evaṃ vutte so upāsako bhagavantaṃ etadavoca: “mayhaṃ kho bhante ekaputtakosi piyo manāpo kālaṅkato. Tena mayaṃ allavatthā allakesā idhūpasaṅkamantā divā divassā”ti.
+Evaṃ vutte so upāsako bhagavantaṃ etadavoca: “mayhaṃ kho bhante ekaputtakosi piyo manāpo kālaṅkato. Tena mayaṃ allavatthā allakesā idhūpasaṅkantā divā divassā”ti.
 
 
 <!-- BJT Page 158 -->
@@ -455,7 +453,7 @@ Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **kuṇḍiyāyaṃ[^p158-2]** viha
 
 “sammāsambuddho vata so bhagavā yo imassa evarūpassa dukkhassa pahānāya dhammaṃ deseti, supaṭipanno vata tassa bhagavato sāvakasaṅgho, yo imassa evarūpassa dukkhassa pahānāya paṭipanno. Susukhaṃ vata taṃ nibbānaṃ yatthidaṃ[^p158-3] evarūpaṃ dukkhaṃ na saṃvijjatī”ti.
 
-Atha kho suppavāsā koliyadhītā sāmikaṃ āmantesi: “ehi tvaṃ ayyaputta, yena bhagavā tenupasaṅkama. Upasaṅkamitvā mama vacanena bhagavato pāde sirasā vandāhi. Appābādhaṃ appātaṅkaṃ lahuṭṭhānaṃ balaṃ phāsuvihāraṃ puccha: “suppavāsā bhante koliyadhītā bhagavato pāde sirasā vandati. Appābādhaṃ appātaṅkaṃ lahuṭṭhānaṃ balaṃ phāsuvihāraṃ pucchatī”ti. Evañca vadehi: “suppāvāsā bhante koliyadhītā sattavassāni gabbhaṃ dhāreti, sattāhaṃ mūḷhagabbhā. Sā dukkhāhi tibbāhi kharāhi kaṭukāhi vedanāhi phuṭṭhā tīhi vitakkehi adhivāseti: “sammāsambuddho vata so bhagavā, yo imassa evarūpassa dukkhassa pahānāya dhammaṃ deseti. Supaṭipanno vata tassa bhagavato sāvakasaṅgho, yo imassa evarūpassa dukkhassa pahānāya paṭipanno. Susukhaṃ vata taṃ nibbānaṃ yatthidaṃ evarūpaṃ dukkhaṃ na saṃvijjatī”’ti.
+Atha kho suppavāsā koliyadhītā sāmikaṃ āmantesi: “ehi tvaṃ ayyaputta, yena bhagavā tenupasaṅkama. Upasaṅkamitvā mama vacanena bhagavato pāde sirasā vandāhi. Appābādhaṃ appātaṅkaṃ lahuṭṭhānaṃ balaṃ phāsuvihāraṃ puccha: “suppavāsā bhante koliyadhītā bhagavato pāde sirasā vandati. Appābādhaṃ appātaṅkaṃ lahuṭṭhānaṃ balaṃ phāsuvihāraṃ pucchatī”ti. Evañca vadehi: “suppavāsā bhante koliyadhītā sattavassāni gabbhaṃ dhāreti, sattāhaṃ mūḷhagabbhā. Sā dukkhāhi tibbāhi kharāhi kaṭukāhi vedanāhi phuṭṭhā tīhi vitakkehi adhivāseti: “sammāsambuddho vata so bhagavā, yo imassa evarūpassa dukkhassa pahānāya dhammaṃ deseti. Supaṭipanno vata tassa bhagavato sāvakasaṅgho, yo imassa evarūpassa dukkhassa pahānāya paṭipanno. Susukhaṃ vata taṃ nibbānaṃ yatthidaṃ evarūpaṃ dukkhaṃ na saṃvijjatī”’ti.
 
 
 <!-- BJT Page 160 -->
@@ -463,13 +461,13 @@ Atha kho suppavāsā koliyadhītā sāmikaṃ āmantesi: “ehi tvaṃ ayyaputta
 
 ##### *[BJT Page 160]*
 
-3. Paramanti kho so koliyaputto suppavāsāya koliyadhītāya paṭissuṇitvā yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho koliyaputto bhagavantaṃ etadavoca:
+3. Paramanti kho so koliyaputto suppavāsāya koliyadhītāya paṭissuṇitvā yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho so koliyaputto bhagavantaṃ etadavoca:
 
-“suppavāsā bhante koliyadhītā bhagavato pāde sirasā vandati, appābādhaṃ appātaṅkaṃ lahuṭṭhānaṃ balaṃ phāsuvihāraṃ pucchatīti. Evañca vadeti: ‘suppavāsā bhante koliyadhītā sattavassāni gabbhaṃ dhāreti sattāhaṃ mūḷhagabbhā sā dukkhāhi tibbāhi kharāhi kaṭukāhi vedanāhi phuṭṭhā tīhi vitakkehi adhivāseti: ‘sammāsambuddho vata so bhagavā, yo imassa evarūpassa dukkhassa pahānāya dhammaṃ deseti. Supaṭipanno vata tassa bhagavato sāvakasaṅgho, yo imassa evarūpassa dukkhassa pahānāya paṭipanno. Susukhaṃ vata nibbānaṃ, yatthidaṃ evarūpaṃ dukkhaṃ na saṃvijjatī”ti.
+“suppavāsā bhante koliyadhītā bhagavato pāde sirasā vandati, appābādhaṃ appātaṅkaṃ lahuṭṭhānaṃ balaṃ phāsuvihāraṃ pucchatīti. Evañca vadeti: ‘suppavāsā bhante koliyadhītā sattavassāni gabbhaṃ dhāreti sattāhaṃ mūḷhagabbhā sā dukkhāhi tibbāhi kharāhi kaṭukāhi vedanāhi phuṭṭhā tīhi vitakkehi adhivāseti: ‘sammāsambuddho vata so bhagavā, yo imassa evarūpassa dukkhassa pahānāya dhammaṃ deseti. Supaṭipanno vata tassa bhagavato sāvakasaṅgho, yo imassa evarūpassa dukkhassa pahānāya paṭipanno. Susukhaṃ vata taṃ nibbānaṃ, yatthidaṃ evarūpaṃ dukkhaṃ na saṃvijjatī”ti.
 
 “sukhinī hotu suppavāsā koliyadhītā arogā, arogaṃ puttaṃ vijāyatū”ti. Saha vacanā ca pana bhagavato suppavāsā koliyadhītā sukhinī arogā arogaṃ puttaṃ vijāyi.
 
-‘evaṃ bhante’ti kho so koliyaputto bhagavato bhāsitaṃ abhinanditvā anumoditvā uṭṭhāyāsanā bhagavantaṃ abhivādetvā padakkhiṇaṃ katvā yena sakaṃ gharaṃ tena paccāyāsi.
+‘evaṃ bhante’ti kho so koliyaputto bhagavato bhāsitaṃ abhinanditvā anumoditvā uṭṭhāyāsanā bhagavantaṃ abhivādetvā padakkhiṇaṃ katvā sakaṃ gharaṃ paccāyāsi.
 
 Addasā kho koliyaputto suppavāsaṃ koliyadhītaraṃ sukhiniṃ arogaṃ, arogaṃ puttaṃ vijātaṃ. Disvānassa etadahosi: “acchariyaṃ vata bho, abbhutaṃ vata bho, tathāgatassa mahiddhikatā mahānubhāvatā, yatra hi nāmāyaṃ suppavāsā koliyadhītā saha vacanā ca pana bhagavato sukhinī arogā arogaṃ puttaṃ vijāyissatī”ti. Attamano pamudito pītisomanassajāto ahosi.
 
@@ -483,7 +481,7 @@ Atha kho suppavāsā koliyadhītā sāmikaṃ āmantesi: “ehi tvaṃ ayyaputta
 
 6. Paramanti kho so koliyaputto suppavāsāya koliyadhītāya paṭissuṇitvā yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho so koliyaputto bhagavantaṃ etadavoca: “suppavāsā bhante koliyadhītā bhagavato pāde sirasā vandati. Evañca vadeti: suppavāsā bhante koliyadhītā sattavassāni gabbhaṃ dhāresi. Sattāhaṃ mūḷhagabbhā. Sā etarahi sukhinī arogā arogaṃ puttaṃ vijātā. Sā sattāhaṃ buddhapamukhaṃ bhikkhusaṅghaṃ bhattena nimanteti. Adhivāsetu kira bhante bhagavā suppavāsāya koliyadhītāya satta bhattāni saddhiṃ bhikkhusaṅghenā”ti.
 
-7. Tena kho pana samayena aññatarena upāsakena buddhapamukho bhikkhusaṅgho svātanāya bhattena nimantito hoti. So ca upāsako āyasmato **mahāmoggallānassa** upaṭṭhāko hoti. Atha kho bhagavā āyasmantaṃ mahāmoggallānaṃ āmantesi: “ehi tvaṃ moggallāna, yena so upāsako tenupasaṅkameyyāsi:[^p162-1] upasaṅkamitvā taṃ upāsakaṃ evaṃ vadehi: “suppavāsā āvuso koliyadhītā sattavassāni gabbhaṃ dhāresi, sattāhaṃ mūḷhagabbhā. Sā etarahi sukhinī arogā arogaṃ puttaṃ vijātā. Sā sattāhaṃ buddhapamukhaṃ bhikkhusaṅghaṃ bhattena nimanteti. Karotu suppavāsā koliyadhītā sattabhattāni. Pacchā tvaṃ karissati.[^p162-2] tuyheso upaṭṭhāko”ti.
+7. Tena kho pana samayena aññatarena upāsakena buddhapamukho bhikkhusaṅgho svātanāya bhattena nimantito hoti. So ca upāsako āyasmato **mahāmoggallānassa** upaṭṭhāko hoti. Atha kho bhagavā āyasmantaṃ mahāmoggallānaṃ āmantesi: “ehi tvaṃ moggallāna, yena so upāsako tenupasaṅkameyyāsi:[^p162-1] upasaṅkamitvā taṃ upāsakaṃ evaṃ vadehi: “suppavāsā āvuso koliyadhītā sattavassāni gabbhaṃ dhāresi, sattāhaṃ mūḷhagabbhā. Sā etarahi sukhinī arogā arogaṃ puttaṃ vijātā. Sā sattāhaṃ buddhapamukhaṃ bhikkhusaṅghaṃ bhattena nimanteti. Karotu suppavāsā koliyadhītā sattabhattāni. Pacchā so karissati.[^p162-2] tuyheso upaṭṭhāko”ti.
 
 8. Evaṃ bhante’ti kho āyasmā mahāmoggallāno bhagavato paṭissuṇitvā yena so upāsako, tenupasaṅkami. Upasaṅkamitvā taṃ upāsakaṃ etadavoca: “suppavāsā āvuso koliyadhītā sattavassāni gabbhaṃ dhāresi. Sattāhaṃ mūḷhagabbhā sā etarahi sukhinī, arogā, arogaṃ puttaṃ vijātā. Sattāhaṃ buddhapamukhaṃ bhikkhusaṅghaṃ bhattena nimanteti. Karotu suppavāsā koliyadhītā sattabhattāni, pacchā tvaṃ karissasī[^p162-2]”ti. “sace me bhante ayyo mahāmoggallāno tiṇṇaṃ dhammānaṃ pāṭibhogo bhogānañca jīvitassa ca saddhāya ca, karotu suppavāsā koliyadhītā sattabhattāni. Pacchā ahaṃ karissāmī”ti. “dvinnaṃ kho te ahaṃ āvuso dhammānaṃ pāṭibhogo bhogānañca jīvitassa ca. Saddhāya pana tvaṃyeva pāṭibhogo”ti. “sace me bhante, ayyo mahāmoggallāno dvinnaṃ dhammānaṃ pāṭibhogo bhogānañca jīvitassa ca, karotu suppavāsā koliyadhītā sattabhattāni. Pacchā ahaṃ karissāmī”ti.
 
@@ -499,7 +497,7 @@ Atha kho āyasmā mahāmoggallāno taṃ upāsakaṃ saññāpetvā yena bhagav�
 
 9. Atha kho suppavāsā koliyadhītā sattāhaṃ buddhapamukhaṃ bhikkhusaṅghaṃ paṇītena khādanīyena bhojanīyena sahatthā santappesi, sampavāresi. Tañca dārakaṃ bhagavantaṃ vandāpesi, sabbañca bhikkhusaṅghaṃ.
 
-10. Atha kho āyasmā sāriputto taṃ dārakaṃ etadavoca: “kacci te dāraka, khamanīyaṃ, kacci yāpanīyaṃ, kacci na kiñci dukkha”nti. “kuto me bhante sāriputta, khamanīyaṃ. Kuto yāpanīya. Sattavassāni me lohitakumbhiyaṃ[^p164-1] vutthānī”ti.
+10. Atha kho āyasmā sāriputto taṃ dārakaṃ etadavoca: “kacci te dāraka, khamanīyaṃ, kacci yāpanīyaṃ, kacci na kiñci dukkha”nti. “kuto me bhante sāriputta, khamanīyaṃ. Kuto yāpanīyaṃ. Sattavassāni me lohitakumbhiyaṃ[^p164-1] vutthānī”ti.
 
 11. Atha kho suppavāsā koliyadhītā “putto me dhammasenāpatinā saddhiṃ mantetī”ti, attamanā pamuditā[^p164-2] pītisomanassajātā ahosi.
 
@@ -514,7 +512,7 @@ Dukkhaṃ sukhassa rūpena pamattamativattatī”ti.
 
 ##### Visākhāsuttaṃ
 
-1. Evaṃ me suta:– ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **pubbārāme migāramātupāsāde**. Tena kho pana samayena **visākhāya** migāramātuyā kocideva attho raññe pasenadimhi kosale paṭibaddho hoti. Taṃ rājā pasenadi kosalo na yathādhippāyaṃ tīreti.
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **pubbārāme migāramātupāsāde**. Tena kho pana samayena **visākhāya** migāramātuyā kocideva attho raññe pasenadimhi kosale paṭibaddho hoti. Taṃ rājā pasenadi kosalo na yathādhippāyaṃ tīreti.
 
 Atha kho visākhā migāramātā divādivassa yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinnaṃ kho visākhaṃ migāramātaraṃ bhagavā etadavoca: “handa kuto nu tvaṃ visākhe, āgacchasi divādivassā”ti.
 
@@ -528,14 +526,14 @@ Atha kho visākhā migāramātā divādivassa yena bhagavā tenupasaṅkami. Upa
 
 2. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
-“sabbaṃ paravasaṃ dukkha, sabbaṃ issariyaṃ sukhaṃ,  
+“sabbaṃ paravasaṃ dukkhaṃ sabbaṃ issariyaṃ sukhaṃ,  
 Sādhāraṇe vihaññanti yogā hi duratikkamā”ti.
 
 <p align="center">2. 10.</p>
 
 ##### Bhaddiyasuttaṃ
 
-1**. **evaṃ me suta: ekaṃ samayaṃ bhagavā **anupiyāyaṃ** viharati ambavane. Tena kho pana samayena āyasmā **bhaddiyo** kāḷigodhāya putto araññagato’pi rukkhamūlagato’pi suññāgāragato’pi abhikkhaṇaṃ udānaṃ udānesi: “aho sukhaṃ, aho sukha”nti. Assosuṃ kho sambahulā bhikkhū āyasmato bhaddiyassa kāḷigodhāya puttassa araññagatassa’pi rukkhamūlagatassa’pi suññāgāragatassa’pi abhikkhaṇaṃ udānaṃ udānentassa “aho sukhaṃ aho sukha”nti. Sutvāna nesaṃ etadahosi: “nissaṃsayaṃ kho āvuso āyasmā bhaddiyo kāḷigodhāya putto anabhirato brahmacariyaṃ carati, yaṃ’sa pubbe agāriyabhūtassa rajjasukhaṃ, so tamanussaramāno araññagato’pi rukkhamūlagato’pi suññāgāragato’pi abhikkhaṇaṃ udānaṃ udāneti: aho sukhaṃ aho sukha”nti
+1**. **evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **anupiyāyaṃ** viharati ambavane. Tena kho pana samayena āyasmā **bhaddiyo** kāḷigodhāya putto araññagato’pi rukkhamūlagato’pi suññāgāragato’pi abhikkhaṇaṃ udānaṃ udāneti: “aho sukhaṃ, aho sukha”nti. Assosuṃ kho sambahulā bhikkhū āyasmato bhaddiyassa kāḷigodhāya puttassa araññagatassa’pi rukkhamūlagatassa’pi suññāgāragatassa’pi abhikkhaṇaṃ udānaṃ udānentassa “aho sukhaṃ aho sukha”nti. Sutvāna nesaṃ etadahosi: “nissaṃsayaṃ kho āvuso āyasmā bhaddiyo kāḷigodhāya putto anabhirato brahmacariyaṃ carati, yaṃ’sa pubbe agāriyabhūtassa rajjasukhaṃ, so tamanussaramāno araññagato’pi rukkhamūlagato’pi suññāgāragato’pi abhikkhaṇaṃ udānaṃ udāneti: aho sukhaṃ aho sukha”nti
 
 2. Atha kho sambahulā bhikkhū yena bhagavā tenupasaṅkamiṃsu. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ: “āyasmā bhante bhaddiyo kāḷigodhāya putto araññagato’pi rukkhamūlagato’pi suññāgāragato’pi abhikkhaṇaṃ udānaṃ udāneti: ‘aho sukhaṃ aho sukha’nti. Nissaṃsayaṃ kho bhante āyasmā bhaddiyo kāḷigodhāya putto anabhirato brahmacariyaṃ carati. Yaṃ’sa pubbe agāriyabhūtassa rajjasukhaṃ, so tamanussaramāno araññagato’pi rukkhamūlagato’pi suññāgāragato’pi abhikkhaṇaṃ udānaṃ udāneti: “aho sukhaṃ aho sukha”nti.
 
@@ -551,13 +549,13 @@ Sādhāraṇe vihaññanti yogā hi duratikkamā”ti.
 
 “evamāvuso”ti kho āyasmā bhaddiyo kāḷigodhāya putto tassa bhikkhuno paṭissutvā yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinnaṃ kho āyasmantaṃ bhaddiyaṃ kāḷigodhāya puttaṃ bhagavā etadavoca: “saccaṃ kira tvaṃ bhaddiya, araññagato’pi rukkhamūlagato’pi suññāgāragato’pi abhikkhaṇaṃ udānaṃ udānesi: ‘aho sukhaṃ, aho sukha”nti. “evaṃ bhante”ti. “kiṃ pana tvaṃ bhaddiya, atthavasaṃ sampassamāno araññagato’pi rukkhamūlagato’pi suññāgāragato’pi abhikkhaṇaṃ udānaṃ udānesi: ‘aho sukhaṃ aho sukha”nti.
 
-“pubbe me bhante agāriyabhūtassa rajjaṃ kārentassa anto’pi antepure rakkhā susaṃvihitā ahosi, bahi’pi antepure rakkhā susaṃvihitā ahosi. Anto’pi nagare rakkhā susaṃvihitā ahosi, bahi’pi nagare rakkhā susaṃvihitā ahosi. Anto’pi janapade rakkhā susaṃvihitā ahosi bahi’pi janapade rakkhā susaṃvihitā ahosi. So kho aha, bhante evaṃ rakkhito gopito santo bhīto ubbiggo ussaṅkī utrāsī[^p168-1] vihāsiṃ. Etarahi kho panāhaṃ bhante araññagato’pi rukkhamūlagato’pi suññāgāragato’pi eko abhito anubbiggo anussaṅkī anutrāsī[^p168-2] appossukko pannalomo paradavutto[^p168-3] migabhūtena cetasā viharāmi. Idaṃ kho ahaṃ bhante atthavasaṃ sampassamāno araññagato’pi rukkhamūlagato’pi suññāgāragato’pi abhikkhaṇaṃ udānaṃ udānemi:[^p168-4] ‘aho sukhaṃ aho sukha”nti.
+“pubbe me bhante agāriyabhūtassa rajjaṃ kārentassa anto’pi antepure rakkhā susaṃvihitā ahosi, bahi’pi antepure rakkhā susaṃvihitā ahosi. Anto’pi nagare rakkhā susaṃvihitā ahosi, bahi’pi nagare rakkhā susaṃvihitā ahosi. Anto’pi janapade rakkhā susaṃvihitā ahosi bahi’pi janapade rakkhā susaṃvihitā ahosi. So kho ahaṃ bhante evaṃ rakkhito gopito santo bhīto ubbiggo ussaṅkī utrāsī[^p168-1] vihāsiṃ. Etarahi kho panāhaṃ bhante araññagato’pi rukkhamūlagato’pi suññāgāragato’pi eko abhito anubbiggo anussaṅkī anutrāsī[^p168-2] appossukko pannalomo paradavutto[^p168-3] migabhūtena cetasā viharāmi. Idaṃ kho ahaṃ bhante atthavasaṃ sampassamāno araññagato’pi rukkhamūlagato’pi suññāgāragato’pi abhikkhaṇaṃ udānaṃ udānemi:[^p168-4] ‘aho sukhaṃ aho sukha”nti.
 
 4. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
 “yassantarato na santi kopā  
 Iti bhavābhavatañca vītivatto,  
-Taṃ vigatabhayaṃ sukhiṃ asoka,  
+Taṃ vigatabhayaṃ sukhiṃ asokaṃ  
 Devā nānubhavanti dassanāyā”ti.
 
 <p align="center">Mucalindavaggo dutiyo.</p>
@@ -580,7 +578,7 @@ Kāḷigodhāya bhaddiyoti.
 
 ##### Kammasuttaṃ
 
-1. Evaṃ me suta: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena aññataro bhikkhu bhagavato avidūre nisinno hoti pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya purāṇakammavipākajaṃ dukkhaṃ tibbaṃ[^p170-1] kharaṃ kaṭukaṃ vedanaṃ adhivāsento sato sampajāno avihaññamāno.
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena aññataro bhikkhu bhagavato avidūre nisinno hoti pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya purāṇakammavipākajaṃ dukkhaṃ tibbaṃ[^p170-1] kharaṃ kaṭukaṃ vedanaṃ adhivāsento sato sampajāno avihaññamāno.
 
 2. Addasā kho bhagavā taṃ bhikkhuṃ avidūre nisinnaṃ pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya purāṇakammavipākajaṃ dukkhaṃ tibbaṃ1 kharaṃ kaṭukaṃ vedanaṃ adhivāsentaṃ sataṃ sampajānaṃ avihaññamānaṃ.
 
@@ -593,7 +591,7 @@ Amamassa ṭhitassa tādino attho natthi janaṃ lapetaveti.”
 
 ##### Nandasuttaṃ.
 
-1. Evaṃ me suta: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā **nando** bhagavato bhātā mātucchāputto sambahulānaṃ bhikkhūnaṃ evamāroceti: “anabhirato ahaṃ, āvuso, brahmacariyaṃ carāmi. Na sakkomi brahmacariyaṃ sandhāretuṃ, sikkhaṃ paccakkhāya hīnāyāvattissāmī”ti.
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā **nando** bhagavato bhātā mātucchāputto sambahulānaṃ bhikkhūnaṃ evamāroceti: “anabhirato ahaṃ, āvuso, brahmacariyaṃ carāmi. Na sakkomi brahmacariyaṃ sandhāretuṃ, sikkhaṃ paccakkhāya hīnāyāvattissāmī”ti.
 
 2. Atha kho aññataro bhikkhu yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho so bhikkhu bhagavantaṃ etadavoca: “āyasmā bhante nando bhagavato bhātā mātucchāputto sambahulānaṃ bhikkhūnaṃ evamāroceti. “anabhirato ahaṃ āvuso brahmacariyaṃ carāmi. Na sakkomi brahmacariyaṃ sandhāretuṃ. Sikkhaṃ paccakkhāya hīnāyāvattissāmī”ti.
 
@@ -611,7 +609,7 @@ Amamassa ṭhitassa tādino attho natthi janaṃ lapetaveti.”
 
 6. Tena kho pana samayena pañcamattāni accharāsatāni sakkassa devānamindassa upaṭṭhānaṃ āgatāni honti kakuṭapādāni. Atha kho bhagavā āyasmantaṃ nandaṃ āmantesi: “passasi no tvaṃ nanda, imāni pañca accharāsatāni kakuṭapādānī?”ti. “evaṃ, bhante”ti.
 
-7. Taṃ kiṃ maññasi nanda, katamā nu kho abhirūpatarā vā dassanīyatarā ca pāsādikatarā ca, sākiyānī vā janapadakalyāṇī imāni vā pañca accharāsatāni kakuṭapādānī?”ti.
+7. Taṃ kiṃ maññasi nanda, katamā nu kho abhirūpatarā ca dassanīyatarā ca pāsādikatarā ca, sākiyānī vā janapadakalyāṇī imāni vā pañca accharāsatāni kakuṭapādānī?”ti.
 
 “seyyathāpi bhante paluṭṭhamakkaṭī kaṇṇanāsacchinnā. Evameva kho bhante sākiyānī janapadakalyāṇī imesaṃ pañcannaṃ accharāsatānaṃ upanidhāya saṅkhampi na upeti, kalampi na upeti, kalabhāgampi na upeti,[^p172-3] upanidhimpi na upeti. Atha kho imāni pañca accharāsatāni abhirūpatarāni ce va dassanīyatarāni ca pāsādikatarānicā”ti.
 
@@ -625,11 +623,11 @@ Amamassa ṭhitassa tādino attho natthi janaṃ lapetaveti.”
 
 ##### *[BJT Page 174]*
 
-8. Atha kho bhagavā āyasmantaṃ nandaṃ bāhāyaṃ gahetvā seyyathāpi nāma balavā puriso sammiñjitaṃ vā bāhaṃ pasāreyya, pasāritaṃ vā bāhaṃ sammiñjeyya, evameva devesu tāvatiṃsesu antarahito jetavane pāturahosi.
+8. Atha kho bhagavā āyasmantaṃ nandaṃ bāhāya gahetvā seyyathāpi nāma balavā puriso sammiñjitaṃ vā bāhaṃ pasāreyya, pasāritaṃ vā bāhaṃ sammiñjeyya, evameva devesu tāvatiṃsesu antarahito jetavane pāturahosi.
 
 9. Assosuṃ kho bhikkhū “āyasmā kira nando bhagavato bhātā mātucchāputto accharānaṃ hetu brahmacariyaṃ carati, bhagavā kirassa pāṭibhogo pañcannaṃ accharāsatānaṃ paṭilābhāya kakuṭapādāna”nti. Atha kho āyasmato nandassa sahāyakā bhikkhū āyasmantaṃ nandaṃ bhatakavādena ca upakkitakavādena ca samudācaranti. “bhatako kirāyasmā nando, upakkitako kirāyasmā nando, accharānaṃ hetu brahmacariyaṃ carati. Bhagavā kirassa pāṭibhogo pañcannaṃ accharāsatānaṃ paṭilābhāya kakuṭapādāna”nti.
 
-10. Atha kho āyasmā nando sahāyakānaṃ bhikkhūnaṃ bhatakavādena ca upakkitakavādena ca aṭṭīyamāno harāyamāno jigucchamāno eko vūpakaṭṭho appamatto ātāpī pahitatto viharanto na cirasseva yassatthāya kulaputtā sammadeva agārasmā anagāriyaṃ pabbajanti. Tadanuttaraṃ brahmacariyapariyosānaṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja vihāsi. “khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyā”ti abbhaññāsi. Aññataro kho panāyasmā nando arahataṃ ahosi.
+10. Atha kho āyasmā nando sahāyakānaṃ bhikkhūnaṃ bhatakavādena ca upakkitakavādena ca aṭṭīyamāno harāyamāno jigucchamāno eko vūpakaṭṭho appamatto ātāpī pahitatto viharanto na cirasseva yassatthāya kulaputtā sammadeva agārasmā anagāriyaṃ pabbajanti. Tadanuttaraṃ brahmacariyapariyosānaṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja vihāsi. “khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyā”ti abbhaññāsi. Aññataro ca kho panāyasmā nando arahataṃ ahosi.
 
 11. Atha kho aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṃ jetavanaṃ obhāsetvā yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhitā kho sā devatā bhagavantaṃ etadavoca: “āyasmā bhante nando bhagavato bhātā mātucchāputto āsavānaṃ khayā anāsavaṃ cetovimuttiṃ paññāvimuttiṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharatī”ti. Bhagavato’pi kho ñāṇaṃ udapādi: “nando āsavānaṃ khayā anāsavaṃ cetovimuttiṃ paññāvimuttiṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharatī”ti.
 
@@ -670,7 +668,7 @@ Mohakkhayaṃ anuppatto sukhadukkhesu na vedhatī sa bhikkhū”ti.[^p176-3]
 
 “gacchatha bhikkhave, vo paṇāmemi. Na vo mama santike vatthabba”nti.
 
-“eva, bhante”ti kho te bhikkhū bhagavato paṭissutvā uṭṭhāyāsanā bhagavantaṃ abhivādetvā padakkhiṇaṃ katvā senāsanaṃ saṃsāmetvā pattacīvaramādāya yena **vajjī,** tena cārikaṃ pakkamiṃsu. Vajjīsu anupubbena cārikaṃ caramānā yena **vaggumudā** nadī, tenupasaṅkamiṃsu. Upasaṅkamitvā vaggumudāya nadiyā tīre paṇṇakuṭiyo karitvā vassaṃ upagacchiṃsu.
+“evaṃ bhante”ti kho te bhikkhū bhagavato paṭissutvā uṭṭhāyāsanā bhagavantaṃ abhivādetvā padakkhiṇaṃ katvā senāsanaṃ saṃsāmetvā pattacīvaramādāya yena **vajjī,** tena cārikaṃ pakkamiṃsu. Vajjīsu anupubbena cārikaṃ caramānā yena **vaggumudā** nadī, tenupasaṅkamiṃsu. Upasaṅkamitvā vaggumudāya nadiyā tīre paṇṇakuṭiyo karitvā vassaṃ upagacchiṃsu.
 
 3. Atha kho āyasmā yasojo vassūpagato bhikkhū āmantesi: “bhagavatā mayaṃ āvuso paṇāmitā atthakāmena hitesinā anukampakena anukampaṃ upādāya. Handa mayaṃ āvuso tathā vihāraṃ kappema, yathā no viharataṃ bhagavā attamano assā”ti.
 
@@ -694,7 +692,7 @@ Mohakkhayaṃ anuppatto sukhadukkhesu na vedhatī sa bhikkhū”ti.[^p176-3]
 
 6. Atha kho āyasmā ānando abhikkantāya rattiyā nikkhante paṭhame yāme uṭṭhāyāsanā ekaṃsaṃ cīvaraṃ karitvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca: “abhikkantā bhante ratti. Nikkhanto paṭhamo yāmo. Ciranisinnā āgantukā bhikkhū. Paṭisammodatu bhante bhagavā āgantukehi bhikkhūhī”ti.
 
-7. Evaṃ vutte bhagavā tuṇhī ahosi. Dutiyampi kho āyasmā ānando abhikkantāya rattiyā nikkhante majjhime yāme uṭṭhāyāsanā ekaṃsaṃ cīvaraṃ karitvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca:– “abhikkantā bhante ratti. Nikkhanto majjhimo yāmo. Ciranisinnā āgantukā bhikkhū, paṭisammodatu bhante bhagavā āgantukehi bhikkhūhī”ti. Dutiyampi kho bhagavā tuṇhī ahosi. Tatiyampi kho āyasmā ānando abhikkantāya rattiyā nikkhante pacchime yāme uddhate aruṇe nandimukhiyā rattiyā uṭṭhāyāsanā ekaṃsaṃ cīvaraṃ karitvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca: “abhikkantā bhante ratti. Nikkhanto pacchimo yāmo. Uddhasto aruṇo. Nandimukhī ratti. Ciranisinnā āgantukā bhikkhū, paṭisammodatu bhante bhagavā āgantukehi bhikkhūhī”ti.
+7. Evaṃ vutte bhagavā tuṇhī ahosi. Dutiyampi kho āyasmā ānando abhikkantāya rattiyā nikkhante majjhime yāme uṭṭhāyāsanā ekaṃsaṃ cīvaraṃ karitvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca:– “abhikkantā bhante ratti. Nikkhanto majjhimo yāmo. Ciranisinnā āgantukā bhikkhū, paṭisammodatu bhante bhagavā āgantukehi bhikkhūhī”ti. Dutiyampi kho bhagavā tuṇhī ahosi. Tatiyampi kho āyasmā ānando abhikkantāya rattiyā nikkhante pacchime yāme uddhate aruṇe nandimukhiyā rattiyā uṭṭhāyāsanā ekaṃsaṃ cīvaraṃ karitvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca: “abhikkantā bhante ratti. Nikkhanto pacchimo yāmo. Uddhato aruṇo. Nandimukhī ratti. Ciranisinnā āgantukā bhikkhū, paṭisammodatu bhante bhagavā āgantukehi bhikkhūhī”ti.
 
 Atha kho bhagavā tamhā samādhimhā vuṭṭhahitvā āyasmantaṃ ānandaṃ āmantesi: “sace kho tvaṃ ānanda jāneyyāsi, ettakampi te nappaṭibhāseyya. Ahañca ānanda, imāni ca pañca bhikkhusatāni sabbeva āneñjasamādhinā nisīdimhā”ti.
 
@@ -760,7 +758,7 @@ So brāhmaṇo so samaṇo sa bhikkhū”ti.
 
 ##### Kassapasuttaṃ.
 
-1. Evaṃ me suta:– ekaṃ samayaṃ bhagavā **rājagahe** viharati **veḷuvane** **kalandakanivāpe**. Tena kho pana samayena āyasmā **mahākassapo** pippaliguhāyaṃ[^p184-6] viharati. Sattāhaṃ ekapallaṅkena nisinno hoti aññataraṃ samādhiṃ samāpajjitvā.
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **rājagahe** viharati **veḷuvane** **kalandakanivāpe**. Tena kho pana samayena āyasmā **mahākassapo** pipphaliguhāyaṃ[^p184-6] viharati. Sattāhaṃ ekapallaṅkena nisinno hoti aññataraṃ samādhiṃ samāpajjitvā.
 
 
 <!-- BJT Page 186 -->
@@ -778,12 +776,12 @@ So brāhmaṇo so samaṇo sa bhikkhū”ti.
 
 6. ‘amhākampi bhante kassapa, puññena attho: amhākampi puññena karaṇīya”nti. Atha kho sakko devānamindo āyasmantaṃ mahākassapaṃ abhivādetvā padakkhiṇaṃ katvā vehāsaṃ abbhuggantvā ākāse antaḷikkhe tikkhattuṃ udānaṃ udānesi: “aho dānaṃ paramadānaṃ kassape suppatiṭṭhitaṃ, aho dānaṃ paramadānaṃ kassape suppatiṭṭhita”nti.
 
-7. Assosi kho bhagavā dibbāya sotadhātuyā visuddhāya atikkantamānusikāya[^p186-2] sakkassa devānamindassa vehāsaṃ abbhuggantvā ākāse antaḷikkhe tikkhattuṃ udānaṃ udānentassa “aho dānaṃ paramadānaṃ kassape suppatiṭṭhitaṃ, aho dānaṃ paramadānaṃ kassape suppatiṭṭhitaṃ, aho dānaṃ paramadānaṃ kassape suppatiṭṭhita”nti.
+7. Assosi kho bhagavā dibbāya sotadhātuyā visuddhāya atikkantamānusikāya[^p186-2] sakkassa devānamindassa vehāsaṃ abbhuggantvā ākāse antaḷikkhe tikkhattuṃ udānaṃ udānentassa “aho dānaṃ paramadānaṃ kassape suppatiṭṭhitaṃ, aho dānaṃ paramadānaṃ kassape suppatiṭṭhita”nti.
 
 8. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
 “piṇḍapātikassa bhikkhuno attabharassa anaññaposino,  
-Devā pihayanti tādino upasantassa sadā satimato”ti.
+Devā pihayanti tādino upasantassa sadā satīmato”ti.
 
 
 <!-- BJT Page 188 -->
@@ -795,7 +793,7 @@ Devā pihayanti tādino upasantassa sadā satimato”ti.
 
 ##### Piṇḍapātikasuttaṃ
 
-1. Evaṃ me suta:– ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena sambahulānaṃ bhikkhūnaṃ pacchābhattaṃ piṇḍapātapaṭikkantānaṃ karerimaṇḍalamāḷe sannisinnānaṃ sannipatitānaṃ ayamantarā kathā udapādi:
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena sambahulānaṃ bhikkhūnaṃ pacchābhattaṃ piṇḍapātapaṭikkantānaṃ karerimaṇḍalamāḷe sannisinnānaṃ sannipatitānaṃ ayamantarā kathā udapādi:
 
 “piṇḍapātiko āvuso bhikkhu piṇḍāya caranto labhati, kālena kālaṃ manāpike cakkhunā rūpe passituṃ. Labhati kālena kālaṃ manāpike sotena sadde sotuṃ. Labhati kālena kālaṃ manāpike ghānena gandhe ghāyituṃ. Labhati kālena kālaṃ manāpike jivhāya rase sāyituṃ. Labhati kālena kālaṃ manāpike kāyena phoṭṭhabbe phusituṃ. Piṇḍapātiko āvuso bhikkhu sakkato garukato mānito pūjito apacito piṇḍāya carati. Handā āvuso mayampi piṇḍapātikā homa. Mayampi lacchāma kālena kālaṃ manāpike cakkhunā rūpe passituṃ. Mayampi lacchāma kālena kālaṃ manāpike sotena sadde sotuṃ. Mayampi lacchāma kālena kālaṃ manāpike ghānena gandhe ghāyituṃ. Mayampi lacchāma kālena kālaṃ manāpike jivhāya rase sāyituṃ. Mayampi lacchāma kālena kālaṃ manāpike kāyena phoṭṭhabbe phusituṃ. Mayampi sakkatā garukatā mānitā pūjitā apacitā piṇḍāya carissāmā”ti. Ayañcarahi tesaṃ bhikkhūnaṃ antarākathā hoti vippakatā.
 
@@ -820,7 +818,7 @@ Devā pihayanti tādino no ce saddasilokanissito”ti.
 
 ##### Sippasuttaṃ
 
-1. Evaṃ me suta:– ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena sambahulānaṃ bhikkhūnaṃ pacchābhattaṃ piṇḍapātapaṭikkantānaṃ maṇḍalamāle sannisinnānaṃ sannipatitānaṃ ayamantarākathā udapādi: “ko nu kho āvuso sippaṃ jānāti, ko kiṃ sippaṃ sikkhi, kataraṃ sippaṃ sippānaṃ agga”nti.
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena sambahulānaṃ bhikkhūnaṃ pacchābhattaṃ piṇḍapātapaṭikkantānaṃ maṇḍalamāle sannisinnānaṃ sannipatitānaṃ ayamantarākathā udapādi: “ko nu kho āvuso sippaṃ jānāti, ko kiṃ sippaṃ sikkhi, kataraṃ sippaṃ sippānaṃ agga”nti.
 
 2. Tatthekacce evamāhaṃsu. “hatthisippaṃ sippānaṃ agga”nti. Ekacce evamāhaṃsu: “assasippaṃ sippānaṃ agga”nti. Ekacce evamāhaṃsu: “rathasippaṃ sippānaṃ agga”nti. Ekacce evamāhaṃsu: “dhanusippaṃ sippānaṃ agga”nti. Ekacce evamāhaṃsu: “tharusippaṃ sippānaṃ agga”nti. Ekacce evamāhaṃsu: “muddāsippaṃ sippānaṃ agga”nti. Ekacce evamāhaṃsu: “gaṇanasippaṃ sippānaṃ agga”nti. Ekacce evamāhaṃsu: “saṅkhānasippaṃ sippānaṃ agga”nti. Ekacce evamāhaṃsu: “lekhāsippaṃ sippānaṃ agga”nti. Ekacce evamāhaṃsu: “kāveyyasippaṃ sippānaṃ agga”nti. Ekacce evamāhaṃsu: “lokāyatasippaṃ sippānaṃ agga”nti. Ekacce evamāhaṃsu: “khattavijjāsippaṃ[^p190-1] sippānaṃ agga”nti. Ayañcarahi tesaṃ bhikkhūnaṃ antarākathā hoti vippakatā.
 
@@ -845,7 +843,7 @@ Anokasārī amamo nirāso hitvā mānaṃ ekacaro sa bhikkhū”ti.
 
 ##### Lokavolokanasuttaṃ.
 
-1. Evaṃ me suta: ekaṃ samayaṃ bhagavā **uruvelāyaṃ** viharati najjā **nerañjarāya** tīre bodhirukkhamūle paṭhamābhisambuddho. Tena kho pana samayena bhagavā sattāhaṃ ekapallaṅkena nisinno hoti vimuttisukhapaṭisaṃvedī.
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **uruvelāyaṃ** viharati najjā **nerañjarāya** tīre bodhirukkhamūle paṭhamābhisambuddho. Tena kho pana samayena bhagavā sattāhaṃ ekapallaṅkena nisinno hoti vimuttisukhapaṭisaṃvedī.
 
 2. Atha kho bhagavā tassa sattāhassa accayena tamhā samādhimhā vuṭṭhahitvā buddhacakkhunā lokaṃ volokesi. Addasā kho bhagavā buddhacakkhunā lokaṃ volokento satte anekehi santāpehi santappamāne, anekehi ca pariḷāhehi pariḍayhamāne rāgajehipi dosajehipi mohajehipiti.
 
@@ -912,13 +910,13 @@ Pilindi kassapo piṇḍo sippaṃ lokena te dasāti.
 
 ##### *[BJT Page 196]*
 
-2. Atha kho āyasmā meghiyo pubbanhasamayaṃ nivāsetvā pattacīvaramādāya jantugāmaṃ piṇḍāya pāvisi. Jantugāme piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkanto yena **kimikālāya** nadiyā tīraṃ tenupasaṅkami. Upasaṅkamitvā kimikālāya nadiyā tīre jaṅghāvihāraṃ anucaṅkamamāno anuvicaramāno addasā ko ambavanaṃ pāsādikaṃ manuññaṃ ramaṇīyaṃ. Disvānassa etadahosi: “pāsādikaṃ vatidaṃ ambavanaṃ ramaṇīyaṃ. Alaṃ vatidaṃ kulaputtassa padhānatthikassa padhānāya. Sace maṃ bhagavā anujāneyya, āgaccheyyāhaṃ imaṃ ambavanaṃ padhānāyā”ti.
+2. Atha kho āyasmā meghiyo pubbanhasamayaṃ nivāsetvā pattacīvaramādāya jantugāmaṃ piṇḍāya pāvisi. Jantugāme piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkanto yena **kimikālāya** nadiyā tīraṃ tenupasaṅkami. Upasaṅkamitvā kimikālāya nadiyā tīre jaṅghāvihāraṃ anucaṅkamamāno anuvicaramāno addasā kho ambavanaṃ pāsādikaṃ ramaṇīyaṃ. Disvānassa etadahosi: “pāsādikaṃ vatidaṃ ambavanaṃ ramaṇīyaṃ. Alaṃ vatidaṃ kulaputtassa padhānatthikassa padhānāya. Sace maṃ bhagavā anujāneyya, āgaccheyyāhaṃ imaṃ ambavanaṃ padhānāyā”ti.
 
 3. Atha kho āyasmā meghiyo yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā meghiyo bhagavantaṃ etadavoca: “idhāhaṃ bhante pubbanhasamayaṃ nivāsetvā pattacīvaramādāya jantugāmaṃ piṇḍāya pāvisiṃ. Jantugāme piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkanto yena kimikālāya nadiyā tīraṃ tenupasaṅkamiṃ. Upasaṅkamitvā kimikālāya nadiyā tīre jaṅghāvihāraṃ anucaṅkamamāno anuvicaramāno addasaṃ ambavanaṃ pāsādikaṃ ramaṇīyaṃ. Disvāna me etadahosi: ‘pāsādikaṃ vatidaṃ ambavanaṃ ramaṇīyaṃ. Alaṃ vatidaṃ kulaputtassa padhānatthikassa padhānāya. Sace maṃ bhagavā anujāneyya, āgaccheyyāhaṃ imaṃ ambavanaṃ padhānāyāti. Sace maṃ bhante bhagavā anujānāti, gaccheyyāhaṃ taṃ ambavanaṃ padhānāyā’ti.
 
-4. Evaṃ vutte bhagavā āyasmantaṃ meghiyaṃ etadavoca: ‘āgamehi tāva meghiya, ekakamhā yāva aññopi koci[^p196-1] bhikkhu āgacchatī”ti.[^p196-2] dutiyampi kho āyasmā meghiyo bhagavantaṃ etadavoca: “bhagavato bhante, natthi kiñci uttari[^p196-3] karaṇīyaṃ, natthi katassa vā paticayo. Mayhaṃ kho pana bhante, atthi uttari3 karaṇīyaṃ, atthi katassa paticayo. Sace maṃ bhante, bhagavā anujānāti gaccheyyāhaṃ taṃ ambavanaṃ padhānāyā”ti. Dutiyampi kho bhagavā āyasmantaṃ meghiyaṃ etadavoca: “āgamehi tāva meghiya, ekakamhā yāva añño koci4 bhikkhu āgacchatī”ti. Tatiyampi kho āyasmā meghiyo bhagavantaṃ etadavoca: “bhagavato bhante, natthi kiñci uttari3 karaṇīyaṃ, natthi katassa paticayo mayhaṃ kho pana bhante, atthi uttari3 karaṇīyaṃ, atthi katassa paticayo. Sace maṃ bhante, bhagavā anujānāti, gaccheyyāhaṃ taṃ ambavanaṃ padhānāyā”ti.
+4. Evaṃ vutte bhagavā āyasmantaṃ meghiyaṃ etadavoca: ‘āgamehi tāva meghiya, ekakamhā yāva añño koci[^p196-1] bhikkhu āgacchatī”ti.[^p196-2] dutiyampi kho āyasmā meghiyo bhagavantaṃ etadavoca: “bhagavato bhante, natthi kiñci uttari[^p196-3] karaṇīyaṃ, natthi katassa vā paticayo. Mayhaṃ kho pana bhante, atthi uttari3 karaṇīyaṃ, atthi katassa paticayo. Sace maṃ bhante, bhagavā anujānāti gaccheyyāhaṃ taṃ ambavanaṃ padhānāyā”ti. Dutiyampi kho bhagavā āyasmantaṃ meghiyaṃ etadavoca: “āgamehi tāva meghiya, ekakamhā yāva añño koci4 bhikkhu āgacchatī”ti. Tatiyampi kho āyasmā meghiyo bhagavantaṃ etadavoca: “bhagavato bhante, natthi kiñci uttari3 karaṇīyaṃ, natthi katassa vā paticayo mayhaṃ kho pana bhante, atthi uttari3 karaṇīyaṃ, atthi katassa paticayo. Sace maṃ bhante, bhagavā anujānāti, gaccheyyāhaṃ taṃ ambavanaṃ padhānāyā”ti.
 
-5. “padhānanti kho meghiya, vadamānaṃ kinti vadeyyāma? Yassadāni tvaṃ meghiya, kālaṃ maññasī”ti. Atha kho āyasmā meghiyo uṭṭhāyāsanā bhagavantaṃ abhivādetvā padakkhiṇaṃ katvā yena taṃ ambavanaṃ tenupasaṅkami. Upasaṅkamitvā ambavanaṃ ajjhogahetvā aññatarasmiṃ rukkhamūle divāvihāraṃ nisīdi. Atha kho āyasmato meghiyassa tasmiṃ ambavane viharantassa yebhuyyena tayo pāpakā akusalā vitakkā samudācaranti. Seyyathidaṃ? “kāmavitakko, byāpādavitakko, vihiṃsāvitakko”ti. Atha kho āyasmato meghiyassa etadahosi: “acchariyaṃ vata bho, abbhutaṃ vata bho saddhāya ca vatamhā agārasmā anagāriyaṃ pabbajito atha ca panimehi tīhi pāpakehi akusalehi vitakkehi anvāsattā seyyathidaṃ? “kāmavitakkena, byāpādavitakkena, vihiṃsāvitakkenā”ti.
+5. “padhānanti kho meghiya, vadamānaṃ kinti vadeyyāma? Yassadāni tvaṃ meghiya, kālaṃ maññasī”ti. Atha kho āyasmā meghiyo uṭṭhāyāsanā bhagavantaṃ abhivādetvā padakkhiṇaṃ katvā yena taṃ ambavanaṃ tenupasaṅkami. Upasaṅkamitvā ambavanaṃ ajjhogahetvā aññatarasmiṃ rukkhamūle divāvihāraṃ nisīdi. Atha kho āyasmato meghiyassa tasmiṃ ambavane viharantassa yebhuyyena tayo pāpakā akusalā vitakkā samudācaranti. Seyyathidaṃ? “kāmavitakko, byāpādavitakko, vihiṃsāvitakko”ti. Atha kho āyasmato meghiyassa etadahosi: “acchariyaṃ vata bho, abbhutaṃ vata bho saddhāya ca vatamhi agārasmā anagāriyaṃ pabbajito atha ca panimehi tīhi pāpakehi akusalehi vitakkehi anvāsattā seyyathidaṃ? “kāmavitakkena, byāpādavitakkena, vihiṃsāvitakkenā”ti.
 
 
 <!-- BJT Page 198 -->
@@ -926,7 +924,7 @@ Pilindi kassapo piṇḍo sippaṃ lokena te dasāti.
 
 ##### *[BJT Page 198]*
 
-6. Atha kho āyasmā meghiyo sāyanhasamayaṃ patisallānā vuṭṭhito yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā meghiyo bhagavantaṃ etadavoca: “idha mayhaṃ bhante, tasmiṃ ambavane viharantassa yebhuyyena tayo pāpakā akusalā vitakkā samudācaranti. Seyyathidaṃ: kāmavitakko, byāpādavitakko, vihiṃsāvitakkoti. Tassa mayhaṃ bhante, etadahosi: “acchariyaṃ vata bho, abbhutaṃ vata bho, saddhāya ca vatamhi agārasmā anagāriyaṃ pabbajito, atha ca panimehi tīhi pāpakehi akusalehi vitakkehi anvāsattā.[^p198-1] seyyathidaṃ – kāmavitakkena, byāpādavitakkena, vihiṃsāvitakkena”’.
+6. Atha kho āyasmā meghiyo sāyanhasamayaṃ patisallānā vuṭṭhito yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā meghiyo bhagavantaṃ etadavoca: “idha mayhaṃ bhante, tasmiṃ ambavane viharantassa yebhuyyena tayo pāpakā akusalā vitakkā samudācaranti. Seyyathidaṃ: kāmavitakko, byāpādavitakko, vihiṃsāvitakkoti. Tassa mayhaṃ bhante, etadahosi: “acchariyaṃ vata bho, abbhutaṃ vata bho, saddhāya ca vatamhi agārasmā anagāriyaṃ pabbajito, atha ca panimehi tīhi pāpakehi akusalehi vitakkehi anvāsattā.[^p198-1] seyyathidaṃ – kāmavitakkena, byāpādavitakkena, vihiṃsāvitakkenā”ti.
 
 
 
@@ -1002,7 +1000,7 @@ Thīnamiddhābhibhū bhikkhu sabbā duggatiyo jahe”ti.
 
 3. Atha kho bhagavā pubbanhasamayaṃ nivāsetvā pattacīvaramādāya saddhiṃ bhikkhusaṅghena yena tassa gopālakassa nivesanaṃ tenupasaṅkami. Upasaṅkamitvā paññatte āsane nisīdi. Atha kho so gopālako buddhapamukhaṃ bhikkhusaṅghaṃ appodakapāyāsena navena ca sappinā sahatthā santappesi sampavāresi. Atha kho so gopālako bhagavantaṃ bhuttāviṃ onītapattapāṇiṃ aññataraṃ nīcaṃ āsanaṃ gahetvā ekamantaṃ nisīdi. Ekamantaṃ nisinnaṃ kho taṃ gopālakaṃ bhagavā dhammiyā kathāya sandassetvā, samādapetvā, samuttejetvā, sampahaṃsetvā uṭṭhāyāsanā pakkāmi. Atha kho acirapakkantassa bhagavato taṃ gopālakaṃ aññataro puriso sīmantarikāya jīvitā voropesi.
 
-4. Atha kho sambahulā bhikkhū yena bhagavā tenupasaṅkamiṃsu. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ: “yena bhante, gopālakena ajja buddhapamukho bhikkhusaṅgho appodakapāyasena navena ca sappinā sahatthā santappito sampavārito, so kira bhante, gopālako aññatarena purisena simantarikāya jīvitā voropito”ti.
+4. Atha kho sambahulā bhikkhū yena bhagavā tenupasaṅkamiṃsu. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ: “yena bhante, gopālakena ajja buddhapamukho bhikkhusaṅgho appodakapāyāsena navena ca sappinā sahatthā santappito sampavārito, so kira bhante, gopālako aññatarena purisena simantarikāya jīvitā voropito”ti.
 
 5. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
@@ -1023,9 +1021,9 @@ Micchāpaṇihitaṃ cittaṃ pāpiyo naṃ tato kare”ti.
 
 2. Atha kho so yakkho taṃ yakkhaṃ anādiyitvā āyasmato sāriputtattherassa sīse pahāraṃ adāsi: tāva mahāpahāro ahosi, api tena pahārena sattaratanaṃ vā aḍḍhaṭṭharatanaṃ vā nāgaṃ osādeyya[^p206-1] mahantaṃ vā pabbatakūṭaṃ padāḷeyya. Atha ca pana so yakkho ‘ḍayhāmi, ḍayhāmī’ti tattheva mahānirayaṃ avatthāsi.[^p206-2]
 
-3. Addasā kho āyasmā mahāmoggallāno dibbena cakkhunā visuddhena atikkantamānusakena tena yakkhena āyasmato sāriputtassa sīse pahāraṃ dīyamānaṃ. Disvāna yenāyasmā sāriputto tenupasaṅkami, upasaṅkamitvā āyasmantaṃ sāriputtaṃ etadavoca: “kacci te āvuso khamanīyaṃ? Kacci yāpanīyaṃ? Kacci na’ kiñci dukkhaṃ?”ti “khamanīyaṃ me āvuso moggallāna, yāpanīyaṃ me āvuso moggallāna. Api ca me sīsaṃ thokaṃ dukkhaṃ”ti.
+3. Addasā kho āyasmā mahāmoggallāno dibbena cakkhunā visuddhena atikkantamānusakena tena yakkhena āyasmato sāriputtassa sīse pahāraṃ dīyamānaṃ. Disvāna yenāyasmā sāriputto tenupasaṅkami, upasaṅkamitvā āyasmantaṃ sāriputtaṃ etadavoca: “kacci te āvuso khamanīyaṃ? Kacci yāpanīyaṃ? Kacci na’ kiñci dukkhaṃ?”ti “khamanīyaṃ me āvuso moggallāna, yāpanīyaṃ me āvuso moggallāna. Api ca me sīse thokaṃ dukkhaṃ”ti.
 
-4. “acchariyaṃ āvuso sāriputta, abbhutaṃ āvuso sāriputta, yāva mahiddhiko āyasmā sāriputto mahānubhāvo. Idha te āvuso sāriputta, aññataro yakkho sīse pahāraṃ adāsi. Tāva mahāpahāro ahosi, api tena pahārena sattaratanaṃ vā aḍḍhaṭṭharatanaṃ vā nāgaṃ osādeyya[^p206-3] mahantaṃ vā pabbatakūṭaṃ padāḷeyya, atha ca panāyasmā sāriputto evamāha: “khamanīyaṃ me āvuso moggallāna, yāpanīyaṃ me āvuso moggallāna, api ca me sīsaṃ thokaṃ dukkhaṃ”ti. “acchariyaṃ āvuso moggallāna, abbhutaṃ āvuso moggallāna, yāva mahiddhiko āyasmā mahāmoggallāno mahānubhāvo. Yatra hi nāma yakkhampi passissati, mayaṃ panetarahi paṃsupisācakampi na passāmā”ti. Assosi kho bhagavā dibbāya sotadhātuyā visuddhāya atikkantamānusikāya tesaṃ ubhinnaṃ mahānāgānaṃ imaṃ evarūpaṃ kathāsallāpaṃ.
+4. “acchariyaṃ āvuso sāriputta, abbhutaṃ āvuso sāriputta, yāva mahiddhiko āyasmā sāriputto mahānubhāvo. Idha te āvuso sāriputta, aññataro yakkho sīse pahāraṃ adāsi. Tāva mahāpahāro ahosi, api tena pahārena sattaratanaṃ vā aḍḍhaṭṭharatanaṃ vā nāgaṃ osādeyya[^p206-3] mahantaṃ vā pabbatakūṭaṃ padāḷeyya, atha ca panāyasmā sāriputto evamāha: “khamanīyaṃ me āvuso moggallāna, yāpanīyaṃ me āvuso moggallāna, api ca me sīse thokaṃ dukkhaṃ”ti. “acchariyaṃ āvuso moggallāna, abbhutaṃ āvuso moggallāna, yāva mahiddhiko āyasmā mahāmoggallāno mahānubhāvo. Yatra hi nāma yakkhampi passissati, mayaṃ panetarahi paṃsupisācakampi na passāmā”ti. Assosi kho bhagavā dibbāya sotadhātuyā visuddhāya atikkantamānusikāya tesaṃ ubhinnaṃ mahānāgānaṃ imaṃ evarūpaṃ kathāsallāpaṃ.
 
 5. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
@@ -1049,9 +1047,9 @@ Yassevaṃ bhāvitaṃ cittaṃ kuto taṃ dukkhamessatī”ti.
 
 3. Atha kho bhagavā pubbanhasamayaṃ nivāsetvā pattacīvaramādāya kosambiyaṃ piṇḍāya pāvisi. Kosambiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkanto sāmaṃ senāsanaṃ saṃsāmetvā pattacīvaramādāya anāmantetvā upaṭṭhāke, anapaloketvā bhikkhusaṅghaṃ, eko adutiyo yena **pārileyyakaṃ** tena cārikaṃ pakkāmi. Anupubbena cārikaṃ caramāno yena pārileyyakaṃ tadavasari. Tatrasudaṃ bhagavā pārileyyake viharati, **rakkhitavanasaṇḍe** bhaddasālamūle.
 
-4. Aññataro’pi kho hatthināgo ākiṇṇo viharati, hatthihi hatthinīhi hatthikalabhehi hatthicchāpehi.[^p208-1] chinnaggāni ceva tiṇāni khādati. Obhaggobhaggañcassa sākhābhaṅgaṃ khādanti. Āvilāni ca pānīyāni pivati. Ogāhā cassa uttiṇṇassa hatthiniyo kāyaṃ upanighaṃsantiyo gacchanti. Ākiṇṇo dukkhaṃ, na phāsu viharati. Atha kho tassa hatthināgassa etadahosi: “ahaṃ kho etarahi ākiṇṇo viharāmi, hatthihi hatthinīhi hatthikalabhehi hatthicchāpehI.1 chinnaggāni ceva tiṇāni khādāmi. Obhaggobhaggañca me sākhābhaṅgaṃ khādanti. Āvilāni ca pānīyāni pivāmi. Ogāhā ca me uttiṇṇassa hatthiniyo kāyaṃ upanighaṃsantiyo gacchanti. Ākiṇṇo dukkhaṃ, na phāsu viharāmi. Yannūnāhaṃ eko gaṇamhā vūpakaṭṭho vihareyyaṃ”ti.
+4. Aññataro’pi kho hatthināgo ākiṇṇo viharati, hatthīhi hatthinīhi hatthikalabhehi hatthicchāpehi.[^p208-1] chinnaggāni ceva tiṇāni khādati. Obhaggobhaggañcassa sākhābhaṅgaṃ khādanti. Āvilāni ca pānīyāni pivati. Ogāhā cassa uttiṇṇassa hatthiniyo kāyaṃ upanighaṃsantiyo gacchanti. Ākiṇṇo dukkhaṃ, na phāsu viharati. Atha kho tassa hatthināgassa etadahosi: “ahaṃ kho etarahi ākiṇṇo viharāmi, hatthīhi hatthinīhi hatthikalabhehi hatthicchāpehI.1 chinnaggāni ceva tiṇāni khādāmi. Obhaggobhaggañca me sākhābhaṅgaṃ khādanti. Āvilāni ca pānīyāni pivāmi. Ogāhā ca me uttiṇṇassa hatthiniyo kāyaṃ upanighaṃsantiyo gacchanti. Ākiṇṇo dukkhaṃ, na phāsu viharāmi. Yannūnāhaṃ eko gaṇamhā vūpakaṭṭho vihareyyaṃ”ti.
 
-5. Atha kho so hatthināgo yūthā apakkamma yena pārileyyakaṃ rakkhitavanasaṇḍo bhaddasālamūlaṃ, yena bhagavā tenupasaṅkami. Tatra sudaṃ[^p208-2] so hatthināgo yasmiṃ padese bhagavā viharati, taṃ padesaṃ appabharitañca karoti, appaharitaṃ karoti, soṇḍāya bhagavato pānīyaṃ paribhojanīyañca upaṭṭhapeti.[^p208-3]
+5. Atha kho so hatthināgo yūthā apakkamma yena pārileyyakaṃ rakkhitavanasaṇḍo bhaddasālamūlaṃ, yena bhagavā tenupasaṅkami. Tatra sudaṃ[^p208-2] so hatthināgo yasmiṃ padese bhagavā viharati, taṃ padesaṃ appaharitañca karoti, soṇḍāya bhagavato pānīyaṃ paribhojanīyañca upaṭṭhapeti.[^p208-3]
 
 
 <!-- BJT Page 210 -->
@@ -1061,7 +1059,7 @@ Yassevaṃ bhāvitaṃ cittaṃ kuto taṃ dukkhamessatī”ti.
 
 6. Atha kho bhagavato rahogatassa patisallīnassa evaṃ cetaso parivitakko udapādi: “ahaṃ kho pubbe ākiṇṇo vihāsiṃ, bhikkhūhi bhikkhunīhi upāsakehi upāsikāhi rājūhi rājamahāmattehi titthiyehi titthiyasāvakehi, ākiṇṇo dukkhaṃ, na phāsu vihāsiṃ. So’mhi etarahi anākiṇṇo viharāmi, bhikkhūhi bhikkhunīhi upāsakehi upāsikāhi rājūhi rājamahāmattehi titthiyehi titthiyasāvakehi. Anākiṇṇo sukhaṃ phāsu viharāmī”ti.
 
-7. Tassapi kho hatthināgassa evaṃ cetaso parivitakko udapādi: ahaṃ kho pubbe ākiṇṇo vihāsiṃ, hatthihi hatthinīhi hatthikalabhehi hatthicchāpehi. Chinnaggāni ceva tiṇāni khādiṃ. Obhaggobhaggañca me sākhābhaṅgaṃ khādiṃsu. Āvilāni ca pānīyāni pivāsiṃ, ogāhā ca me uttiṇṇassa hatthiniyo kāyaṃ upanighaṃsantiyo agamaṃsu. Ākiṇṇo dukkhaṃ na phāsu vihāsiṃ. So’mhi etarahi anākiṇṇo viharāmi, hatthihi hatthinīhi hatthikalabhehi hatthicchāpehi. Acchinnaggāni ceva tiṇāni khādāmi, obhaggobhaggañca me sākhābhaṅgaṃ na khādanti. Anāvilāni ca pānīyāni pivāmi. Ogāhā ca me uttiṇṇassa hatthiniyo na kāyaṃ upanighaṃsantiyo gacchanti, anākiṇṇo sukhaṃ phāsu viharāmī”ti.
+7. Tassapi kho hatthināgassa evaṃ cetaso parivitakko udapādi: ahaṃ kho pubbe ākiṇṇo vihāsiṃ, hatthīhi hatthinīhi hatthikalabhehi hatthicchāpehi. Chinnaggāni ceva tiṇāni khādiṃ. Obhaggobhaggañca me sākhābhaṅgaṃ khādiṃsu. Āvilāni ca pānīyāni pivāsiṃ, ogāhā ca me uttiṇṇassa hatthiniyo kāyaṃ upanighaṃsantiyo agamaṃsu. Ākiṇṇo dukkhaṃ na phāsu vihāsiṃ. So’mhi etarahi anākiṇṇo viharāmi, hatthīhi hatthinīhi hatthikalabhehi hatthicchāpehi. Acchinnaggāni ceva tiṇāni khādāmi, obhaggobhaggañca me sākhābhaṅgaṃ na khādanti. Anāvilāni ca pānīyāni pivāmi. Ogāhā ca me uttiṇṇassa hatthiniyo na kāyaṃ upanighaṃsantiyo gacchanti, anākiṇṇo sukhaṃ phāsu viharāmī”ti.
 
 8. Atha kho bhagavā attano ca pavivekaṃ viditvā tassa ca hatthināgassa cetasā cetoparivitakkamaññāya tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
@@ -1072,7 +1070,7 @@ Sameti cittaṃ cittena yadeko ramate[^p210-1] vane”ti.
 
 ##### Piṇḍolasuttaṃ
 
-1. Evaṃ me suta: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā **piṇḍolabhāradvājo** bhagavato avidūre nisinno hoti pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya, āraññiko[^p210-2]. Piṇḍapātiko, paṃsukūliko, tecīvariko, appiccho, santuṭṭho, pavivitto, asaṃsaṭṭho, āraddhaviriyo, dhutavādo adhicittamanuyutto.
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā **piṇḍolabhāradvājo** bhagavato avidūre nisinno hoti pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya, āraññiko[^p210-2]. Piṇḍapātiko, paṃsukūliko, tecīvariko, appiccho, santuṭṭho, pavivitto, asaṃsaṭṭho, āraddhaviriyo, dhutavādo adhicittamanuyutto.
 
 2. Addasā kho bhagavā āyasmantaṃ piṇḍolabhāradvājaṃ avidūre nisinnaṃ pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya, āraññikaṃ, piṇḍapātikaṃ, paṃsukūlikaṃ, tecīvarikaṃ, appicchaṃ, santuṭṭhaṃ, pavivittaṃ, asaṃsaṭṭhaṃ, āraddhaviriyaṃ, dhutavādaṃ adhicittamanuyuttaṃ.
 
@@ -1115,9 +1113,9 @@ Sokā na bhavanti tādino upasantassa sadā satīmato”ti.
 
 3. “tena hi bhagini, abhikkhaṇaṃ jetavanaṃ gacchāhī”ti. “evamayyā”ti kho sundarī paribbājikā tesaṃ aññatitthiyānaṃ paribbājakānaṃ paṭissutvā abhikkhaṇaṃ jetavanaṃ agamāsi. Yadā te aññiṃsu” aññatitthiyā paribbājakā “vodiṭṭhā[^p214-1] kho sundarī paribbājikā bahujanena abhikkhaṇaṃ jetavanaṃ gacchatī”ti[^p214-2] atha naṃ jīvitā voropetvā tattheva jetavanassa parikhākūpe nikhaṇitvā[^p214-3] yena rājā pasenadi kosalo tenupasaṅkamiṃsu. Upasaṅkamitvā rājānaṃ pasenadiṃ kosalaṃ etadavocuṃ: “yā sā mahārāja, sundarī paribbājikā, sā no nadissatī”ti. “kattha pana tumhe āsaṅkathā”ti. “jetavane mahārājā”ti. “tena hi jetavanaṃ vicinathā”ti.
 
-4. Atha kho te aññatitthiyā paribbājakā jetavanaṃ vicinitvā yathā nikhaṇitaṃ parikhākūpā5 uddharitvā mañcakaṃ āropetvā sāvatthiṃ pavesetvā rathiyāya rathiyaṃ siṅghāṭakena siṅghāṭakaṃ upasaṅkamitvā manusse ujjhāpesuṃ:
+4. Atha kho te aññatitthiyā paribbājakā jetavanaṃ vicinitvā yathā nikhaṇitaṃ parikhākūpā5 uddharitvā mañcakaṃ āropetvā sāvatthiṃ pavesetvā rathiyā rathiyaṃ siṅghāṭakena siṅghāṭakaṃ upasaṅkamitvā manusse ujjhāpesuṃ:
 
-“passathayyā, samaṇānaṃ sakyaputtiyānaṃ kammaṃ, alajjino ime samaṇā sakyaputtiyā dussīlā pāpadhammā musāvādino abrahmacārino. Ime hi nāma dhammacārino samacārino brahmacārino saccavādino sīlavanto kalyāṇadhammā paṭijānissanti. Natthi imesaṃ sāmaññaṃ. Natthi imesaṃ brahmaññaṃ. Naṭṭhaṃ imesaṃ sāmañña. Naṭṭhaṃ imesaṃ brahmaññaṃ. Kuto imesaṃ sāmaññaṃ? Kuto imesaṃ brahmaññaṃ? Apagatā ime sāmaññā. Apagatā ime brahmaññā. Kathaṃ hi nāma puriso purisakiccaṃ karitvā itthiṃ jīvitā voropessatī”ti.
+“passathayyā, samaṇānaṃ sakyaputtiyānaṃ kammaṃ, alajjino ime samaṇā sakyaputtiyā dussīlā pāpadhammā musāvādino abrahmacārino. Ime hi nāma dhammacārino samacārino brahmacārino saccavādino sīlavanto kalyāṇadhammā paṭijānissanti. Natthi imesaṃ sāmaññaṃ. Natthi imesaṃ brahmaññaṃ. Naṭṭhaṃ imesaṃ sāmaññaṃ. Naṭṭhaṃ imesaṃ brahmaññaṃ. Kuto imesaṃ sāmaññaṃ? Kuto imesaṃ brahmaññaṃ? Apagatā ime sāmaññā. Apagatā ime brahmaññā. Kathaṃ hi nāma puriso purisakiccaṃ karitvā itthiṃ jīvitā voropessatī”ti.
 
 5. Tena kho pana samayena sāvatthiyaṃ manussā bhikkhū disvā asabbhāhi pharusāhi6 vācāhi akkosanti, paribhāsanti, rosenti[^p214-4] vihesenti: “alajjino ime samaṇā sakyaputtiyā dussīlā pāpadhammā musāvādino abrahmacārino. Ime hi nāma dhammacārino samacārino brahmacārino saccavādino sīlavanto kalyāṇadhammā paṭijānissanti. Natthi imesaṃ sāmaññaṃ, natthi imesaṃ brahmaññaṃ. Naṭṭhaṃ imesaṃ sāmaññaṃ, naṭṭhaṃ imesaṃ brahmaññaṃ. Kuto imesaṃ sāmaññaṃ? Kuto imesaṃ brahmaññaṃ? Apagatā ime sāmaññā, apagatā ime brahmaññā. Kathaṃ hi nāma puriso purisakiccaṃ karitvā itthiṃ jīvitā voropessatī?”ti.
 
@@ -1127,9 +1125,9 @@ Sokā na bhavanti tādino upasantassa sadā satīmato”ti.
 
 ##### *[BJT Page 216]*
 
-6. Atha kho sambahulā bhikkhū pubbanhasamayaṃ nivāsetvā pattacīvaramādāya sāvatthiṃ piṇḍāya pāvisiṃsu. Sāvatthiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkantā yena bhagavā tenupasaṅkamiṃsu. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ: “etarahi bhante, sāvatthiyaṃ manussā bhikkhū disvā asabbhāhi pharusāhi vācāhi akkosanti, paribhāsanti, rosenti, vihesenti. ‘alajjino ime samaṇā sakyaputtiyā dussīlā pāpadhammā musāvādino abrahmacārino. Ime hi nāma dhammacārino samacārino brahmacārino saccavādino sīlavanto kalyāṇadhammā paṭijānissanti. Natthi imesaṃ sāmaññaṃ. Natthi imesaṃ brahmaññaṃ. Naṭṭhaṃ imesaṃ sāmaññaṃ. Naṭṭhaṃ imesaṃ brahmaññaṃ. Kuto imesaṃ sāmaññaṃ? Kuto imesaṃ brahmaññaṃ? Apagatā ime sāmaññā. Apagatā ime brahmaññā. Kathaṃ hi nāma puriso purisakiccaṃ karitvā itthiṃ jīvitā voropessatī?”ti.
+6. Atha kho sambahulā bhikkhū pubbanhasamayaṃ nivāsetvā pattacīvaramādāya sāvatthiṃ piṇḍāya pavisiṃsu. Sāvatthiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkantā yena bhagavā tenupasaṅkamiṃsu. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ: “etarahi bhante, sāvatthiyaṃ manussā bhikkhū disvā asabbhāhi pharusāhi vācāhi akkosanti, paribhāsanti, rosenti, vihesenti. ‘alajjino ime samaṇā sakyaputtiyā dussīlā pāpadhammā musāvādino abrahmacārino. Ime hi nāma dhammacārino samacārino brahmacārino saccavādino sīlavanto kalyāṇadhammā paṭijānissanti. Natthi imesaṃ sāmaññaṃ. Natthi imesaṃ brahmaññaṃ. Naṭṭhaṃ imesaṃ sāmaññaṃ. Naṭṭhaṃ imesaṃ brahmaññaṃ. Kuto imesaṃ sāmaññaṃ? Kuto imesaṃ brahmaññaṃ? Apagatā ime sāmaññā. Apagatā ime brahmaññā. Kathaṃ hi nāma puriso purisakiccaṃ karitvā itthiṃ jīvitā voropessatī?”ti.
 
-7. Neso bhikkhave saddo ciraṃ bhavissati. Sattāhameva[^p216-1] bhavissati. Sattāhassa accayena antaradhāyissati. Tena hi bhikkhave ye manussā bhikkhū disvā asabbhāhi pharusāhi vācāhi akkosanti, paribhāsanti rosenti, vihesenti, te tumhe imāya gāthāya paṭivodetha:
+7. Neso bhikkhave saddo ciraṃ bhavissati. Sattāhameva[^p216-1] bhavissati. Sattāhassa accayena antaradhāyissati. Tena hi bhikkhave ye manussā bhikkhū disvā asabbhāhi pharusāhi vācāhi akkosanti, paribhāsanti rosenti, vihesenti, te tumhe imāya gāthāya paṭicodetha:
 
 “abhūtavādī nirayaṃ upeti  
 Yo cāpi katvā na karomi cāha,[^p216-2]  
@@ -1143,7 +1141,7 @@ Yo vāpi katvā na karomi cāha,[^p216-3]
 Ubho pi te pecca samā bhavanti  
 Nihīnakammā manujā paratthā”ti.
 
-9. Manussānaṃ etadahosi: “akārakā ime samaṇā sakyaputtiyā, nayimehi kataṃ, sapanti ime samaṇā sakyaputtiyā”ti. Neva so saddo ciraṃ ahosi. Sattāhameva ahosi, sattāhassa accayena antaradhāyi. Atha kho sambahulā bhikkhū yena bhagavā tenupasaṅkamiṃsu, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu, ekamantaṃ nisinnā kho te bhikkhū bhagavato etadavocuṃ: “acchariyaṃ bhante! Abbhutaṃ bhante! Yāva subhāsitañcidaṃ bhante, bhagavatā ‘neso bhikkhave saddo ciraṃ bhavissati. Sattāhameva bhavissati. Sattāhassa accayena antaradhāyissatī’ti. Antarahito so bhante, saddo”ti.
+9. Manussānaṃ etadahosi: “akārakā ime samaṇā sakyaputtiyā, nayimehi kataṃ, sapanti ime samaṇā sakyaputtiyā”ti. Neva so saddo ciraṃ ahosi. Sattāhameva ahosi, sattāhassa accayena antaradhāyi. Atha kho sambahulā bhikkhū yena bhagavā tenupasaṅkamiṃsu, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu, ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ: “acchariyaṃ bhante! Abbhutaṃ bhante! Yāva subhāsitañcidaṃ bhante, bhagavatā ‘neso bhikkhave saddo ciraṃ bhavissati. Sattāhameva bhavissati. Sattāhassa accayena antaradhāyissatī’ti. Antarahito so bhante, saddo”ti.
 
 
 <!-- BJT Page 218 -->
@@ -1232,7 +1230,7 @@ Tasmā na hiṃse paramattakāmo”ti.
 
 ##### Appāyukasuttaṃ.
 
-1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati, **jetavane** anāthapiṇḍikassa ārāme. Atha kho āyasmā **ānando** sāyanhasamayaṃ patisallānā vuṭṭhito yena bhagavā tenupasaṅkami, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā ānando bhagavantaṃ etadavoca: “acchariya! Bhante, abbhutaṃ! Bhante, yāva appāyukā hi bhante, bhagavato mātā ahosi. Sattāhajāte bhagavati bhagavato mātā kālamakāsi. Tusitaṃ kāyaṃ upapajjī”ti.[^p222-1] “evametaṃ ānanda, appāyukā hi ānanda, bodhisattamātaro honti, sattāhajātesu bodhisattesu bodhisattamātaro kālaṃ karonti, tusitaṃ kāyaṃ upapajjantī”ti.
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati, **jetavane** anāthapiṇḍikassa ārāme. Atha kho āyasmā **ānando** sāyanhasamayaṃ patisallānā vuṭṭhito yena bhagavā tenupasaṅkami, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā ānando bhagavantaṃ etadavoca: “acchariyaṃ! Bhante, abbhutaṃ! Bhante, yāva appāyukā hi bhante, bhagavato mātā ahosi. Sattāhajāte bhagavati bhagavato mātā kālamakāsi. Tusitaṃ kāyaṃ upapajjī”ti.[^p222-1] “evametaṃ ānanda, appāyukā hi ānanda, bodhisattamātaro honti, sattāhajātesu bodhisattesu bodhisattamātaro kālaṃ karonti, tusitaṃ kāyaṃ upapajjantī”ti.
 
 2. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
@@ -1259,7 +1257,7 @@ Taṃ sabbaṃ jāniṃ kusalo viditvā
 
 4. Addasā kho bhagavā suppabuddhaṃ kuṭṭhiṃ tassaṃ parisāyaṃ nisinnaṃ, disvānassa etadahosi: “ayaṃ kho idha bhabbo dhammaṃ viññātuṃ”ti. Suppabuddhaṃ kuṭṭhiṃ ārabbha ānupubbīkathaṃ[^p224-1] kathesi. Seyyathidaṃ? Dānakathaṃ, sīlakathaṃ, saggakathaṃ, kāmānaṃ ādīnavaṃ okāraṃ saṅkilesaṃ, nekkhamme ca2 ānisaṃsaṃ pakāsesi. Yadā bhagavā aññāsi, suppabuddhaṃ kuṭṭhiṃ kallacittaṃ muducittaṃ vinīvaraṇacittaṃ udaggacittaṃ pasannacittaṃ. Atha yā buddhānaṃ sāmukkaṃsikā dhammadesanā taṃ pakāsesi, dukkhaṃ samudayaṃ nirodhaṃ maggaṃ. Seyyathāpi nāma suddhaṃ vatthaṃ apagatakāḷakaṃ sammadeva rajanaṃ patigaṇheyya, evameva suppabuddhassa kuṭṭhissa tasmiṃ yeva āsane virajaṃ vītamalaṃ dhammacakkhuṃ udapādi: ‘yaṃ kiñci samudayadhammaṃ, sabbaṃ taṃ nirodhadhammanti.’
 
-5. Atha kho suppabuddho kuṭṭhī diṭṭhadhammo pattadhammo viditadhammo pariyogāḷhadhammo tiṇṇavicikiccho vigatakathaṃkatho vesārajjappatto aparappaccayo satthusāsane uṭṭhāyāsanā yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho suppabuddho kuṭṭhī bhagavantaṃ etadavoca: “abhikkantaṃ bhante, abhikkataṃ bhante, seyyathāpi bhante, nikkujjitaṃ vā ukkujjeyya, paṭicchannaṃ vā vivareyya, mūḷhassa vā maggaṃ ācikkheyya, andhakāre vā telapajjotaṃ dhāreyya cakkhumanto rūpāni dakkhantī”ti. Evamevaṃ bhagavatā anekapariyāyena dhammo pakāsito. Esāhaṃ bhante bhagavantaṃ saraṇaṃ gacchāmi, dhammañca bhikkhusaṅghañca. Upāsakaṃ maṃ bhagavā dhāretu, ajjatagge pāṇupetaṃ saraṇaṃ gata”nti.
+5. Atha kho suppabuddho kuṭṭhī diṭṭhadhammo pattadhammo viditadhammo pariyogāḷhadhammo tiṇṇavicikiccho vigatakathaṃkatho vesārajjappatto aparappaccayo satthusāsane uṭṭhāyāsanā yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho suppabuddho kuṭṭhī bhagavantaṃ etadavoca: “abhikkantaṃ bhante, abhikkantaṃ bhante, seyyathāpi bhante, nikkujjitaṃ vā ukkujjeyya, paṭicchannaṃ vā vivareyya, mūḷhassa vā maggaṃ ācikkheyya, andhakāre vā telapajjotaṃ dhāreyya cakkhumanto rūpāni dakkhintī”ti. Evameva bhagavatā anekapariyāyena dhammo pakāsito. Esāhaṃ bhante bhagavantaṃ saraṇaṃ gacchāmi, dhammañca bhikkhusaṅghañca. Upāsakaṃ maṃ bhagavā dhāretu, ajjatagge pāṇupetaṃ saraṇaṃ gata”nti.
 
 6. Atha kho suppabuddho kuṭṭhī bhagavatā dhammiyā kathāya sandassito, samādapito, samuttejito, sampahaṃsito, bhagavato bhāsitaṃ abhinanditvā anumoditvā uṭṭhāyāsanā bhagavantaṃ abhivādetvā padakkhiṇaṃ katvā pakkāmi.
 
@@ -1318,13 +1316,13 @@ Na vo dukkhā pamuttyatthi upeccapi palāyataṃ”ti.
 
 2. Atha kho āyasmato **mahāmoggallānassa** etadahosi: “kaṃ nu kho bhagavā puggalaṃ sandhāya evamāha: ‘aparisuddhā, ānanda, parisā’ti. Atha kho āyasmā mahāmoggallāno sabbāvantaṃ bhikkhusaṅghaṃ cetasā ceto paricca manasākāsi. Addasā kho āyasmā mahāmoggallāno taṃ puggalaṃ dussīlaṃ pāpadhammaṃ asucisaṅkassarasamācāraṃ paṭicchannakammantaṃ assamaṇaṃ samaṇapaṭiññaṃ abrahmacāriṃ brahmacārīpaṭiññaṃ antopūtiṃ avassutaṃ kasambujātaṃ majjhe bhikkhusaṅghassa nisinnaṃ. Disvāna uṭṭhāyāsanā yena so puggalo tenupasaṅkami. Upasaṅkamitvā taṃpuggalaṃ etadavoca: “uṭṭhehāvuso, diṭṭhosi bhagavatā. Natthi te bhikkhūhi saddhiṃ saṃvāso’ti. Atha kho so puggalo tuṇhī ahosi. Dutiyampi kho āyasmā mahāmoggallāno taṃ puggalaṃ etadavoca: “uṭṭhehāvuso, diṭṭhosi bhagavatā. Natthi te bhikkhūhi saddhiṃ saṃvāso’ti. Dutiyampi kho so puggalo tuṇhī ahosi. Tatiyampi kho āyasmā mahāmoggallāno taṃ puggalaṃ etadavoca: “uṭṭhehāvuso, diṭṭhosi bhagavatā. Natthi te bhikkhūhi saddhiṃ saṃvāso’ti. Tatiyampi kho so puggalo tuṇhī ahosi.
 
-3. Atha kho āyasmā mahāmoggallāno taṃ puggalaṃ bāhāyaṃ gahetvā bahidvārakoṭṭhakā nikkhāmetvā sūcighakaṃ datvā yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ etadavoca: “nikkhāmito bhante, so puggalo mayā. Parisuddhā parisā. Uddisatu bhante, bhagavā bhikkhūnaṃ pātimokkhaṃ”ti. “acchariyaṃ, moggallāna, abbhutaṃ moggallāna, yāva bāhā gahaṇāpi nāma so moghapuriso āgamessatī”ti.
+3. Atha kho āyasmā mahāmoggallāno taṃ puggalaṃ bāhāyaṃ gahetvā bahidvārakoṭṭhakā nikkhāmetvā sūcighaṭikaṃ datvā yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ etadavoca: “nikkhāmito bhante, so puggalo mayā. Parisuddhā parisā. Uddisatu bhante, bhagavā bhikkhūnaṃ pātimokkhaṃ”ti. “acchariyaṃ, moggallāna, abbhutaṃ moggallāna, yāva bāhā gahaṇāpi nāma so moghapuriso āgamessatī”ti.
 
 4. Atha kho bhagavā bhikkhū āmantesi: “na dānāhaṃ bhikkhave, itoparaṃ uposathaṃ karissāmi pātimokkhaṃ uddisissāmi. Tumheva dāni bhikkhave itoparaṃ uposathaṃ kareyyātha, pātimokkhaṃ uddiseyyātha. Aṭṭhānametaṃ bhikkhave anavakāso, yaṃ tathāgato aparisuddhāya parisāya uposathaṃ kareyya, pātimokkhaṃ uddiseyya.”
 
 5. Aṭṭhime, bhikkhave, mahāsamudde acchariyā abbhutā dhammā, ye disvā disvā asurā mahāsamudde abhiramanti. Katame aṭṭha[^p230-1]
 
-(1.) mahāsamuddo bhikkhave, anupubbaninno, anupubbapoṇo, anupubbapabbhāro, nāyatakeneva papāto. Yaṃ bhikkhave mahāsamuddo anupubbaninno, anupubbapoṇo, anupubbapabbhāro, nāyatakeneva papāto. Ayaṃ bhikkhave, mahāsamudde paṭhamo acchariyo abbhuto dhammo, yaṃ yaṃ disvā disvā asurā mahāsamudde abhiramanti.
+(1.) mahāsamuddo bhikkhave, anupubbaninno, anupubbapoṇo, anupubbapabbhāro, nāyatakeneva papāto. Yaṃ bhikkhave mahāsamuddo anupubbaninno, anupubbapoṇo, anupubbapabbhāro, nāyatakeneva papāto. Ayaṃ bhikkhave, mahāsamudde paṭhamo acchariyo abbhuto dhammo, yaṃ disvā disvā asurā mahāsamudde abhiramanti.
 
 (2.) puna caparaṃ bhikkhave, mahāsamuddo ṭhitadhammo velaṃ nātivattati. Yaṃ bhikkhave, mahāsamuddo ṭhitadhammo velaṃ nātivattati. Ayampi bhikkhave mahāsamudde dutiyo acchariyo abbhuto dhammo, yaṃ disvā disvā asurā mahāsamudde abhiramanti.
 
@@ -1334,11 +1332,11 @@ Na vo dukkhā pamuttyatthi upeccapi palāyataṃ”ti.
 
 ##### *[BJT Page 232]*
 
-(3.) puna caparaṃ bhikkhave, mahāsamuddo na matena kuṇapena saṃvasati. Yaṃ yaṃ hoti mahāsamudde mataṃ kuṇapaṃ, taṃ khippaññeva tīraṃ vāheti,[^p232-1] thalaṃ ussādeti[^p232-2]. Yaṃ bhikkhave mahāsamuddo na matena kuṇapena saṃvasati, yaṃ hoti mahāsamudde mataṃ kuṇapaṃ, taṃ khippaññeva tīraṃ vāheti, thalaṃ ussādeti. Ayampi bhikkhave, mahāsamudde tatiyo acchariyo abbhuto dhammo, yaṃ disvā disvā asurā mahāsamudde abhiramanti.
+(3.) puna caparaṃ bhikkhave, mahāsamuddo na matena kuṇapena saṃvasati. Yaṃ hoti mahāsamudde mataṃ kuṇapaṃ, taṃ khippaññeva tīraṃ vāheti,[^p232-1] thalaṃ ussādeti[^p232-2]. Yaṃ bhikkhave mahāsamuddo na matena kuṇapena saṃvasati, yaṃ hoti mahāsamudde mataṃ kuṇapaṃ, taṃ khippaññeva tīraṃ vāheti, thalaṃ ussādeti. Ayampi bhikkhave, mahāsamudde tatiyo acchariyo abbhuto dhammo, yaṃ disvā disvā asurā mahāsamudde abhiramanti.
 
 (4.) puna caparaṃ bhikkhave, yā kāci mahānadiyo, seyyathidaṃ: gaṅgā, yamunā, aciravatī, sarabhū, mahī. Tā mahāsamuddaṃ patvā jahanti purimāni nāmagottāni, mahāsamuddotveva saṅkhaṃ gacchanti. Yaṃ bhikkhave, yā kāci mahānadiyo, seyyathidaṃ: gaṅgā, yamunā, aciravatī, sarabhū, mahī. Tā mahāsamuddaṃ patvā jahanti purimāni nāmagottāni, mahāsamuddotveva saṅkhaṃ gacchanti. Ayampi bhikkhave mahāsamudde catuttho acchariyo abbhuto dhammo, yaṃ disvā disvā asurā mahāsamudde abhiramanti.
 
-(5.) puna caparaṃ bhikkhave, yā ca loke savantiyo mahāsamuddaṃ appenti, yā ca antalikkhā dhārā papatanti, na tena mahāsamuddassa ūnattaṃ vā pūrattaṃ vā paññāyati. Yaṃ bhikkhave, yā ca loke savantiyo mahāsamuddaṃ appenti, yā ca antaḷikkhā dhārā papatanti, na tena mahāsammuddassa ūnattaṃ vā pūrattaṃ vā paññāyati. Ayampi bhikkhave, mahāsamudde pañcamo acchariyo abbhutadhammo,[^p232-3] yaṃ disvā disvā asurā mahāsamudde abhiramanti.
+(5.) puna caparaṃ bhikkhave, yā ca loke savantiyo mahāsamuddaṃ appenti, yā ca antalikkhā dhārā papatanti, na tena mahāsamuddassa ūnattaṃ vā pūrattaṃ vā paññāyati. Yaṃ bhikkhave, yā ca loke savantiyo mahāsamuddaṃ appenti, yā ca antaḷikkhā dhārā papatanti, na tena mahāsamuddassa ūnattaṃ vā pūrattaṃ vā paññāyati. Ayampi bhikkhave, mahāsamudde pañcamo acchariyo abbhutadhammo,[^p232-3] yaṃ disvā disvā asurā mahāsamudde abhiramanti.
 
 (6.) puna caparaṃ bhikkhave, mahāsamuddo ekaraso loṇaraso. Yaṃ bhikkhave, mahāsamuddo ekaraso loṇaraso, ayampi bhikkhave, mahāsamudde chaṭṭho acchariyo abbhutadhammo, yaṃ disvā disvā asurā mahāsamudde abhiramanti.
 
@@ -1370,7 +1368,7 @@ Ime kho bhikkhave, mahāsamudde aṭṭha acchariyā abbhutadhammā[^p234-1] ye 
 
 Kiñcāpi so hoti majjhe bhikkhusaṅghassa nisinno, atha kho so ārakāva saṅghamhā, saṅgho ca tena. Yaṃ bhikkhave, yo so puggalo dussīlo, pāpadhammo asucisaṅkassarasamācāro paṭicchannakammanto assamaṇo samaṇapaṭiñño, abrahmacārī brahmacāripaṭiñño, antopūti, avassuto, kasambujāto, na tena saṅgho saṃvasati. Atha kho naṃ khippaññeva sannipatitvā ukkhipati, kiñcāpi so hoti majjhe bhikkhusaṅghassa nisinno, atha kho so ārakāva saṅghamhā, saṅgho ca tena. Ayampi bhikkhave, imasmiṃ dhammavinaye tatiyo acchariyo abbhutadhammo,[^p236-1] yaṃ disvā disvā bhikkhū imasmiṃ dhammavinaye abhiramanti.
 
-(4.) seyyathāpi bhikkhave, yā kāci mahānadiyo, seyyathidaṃ: gaṅgā, yamunā, aciravatī, sarabhū, mahī. Tā mahāsamuddaṃ patvā[^p236-2] jahanti purimāni nāmagottāni, mahāsamuddotveva saṅkhaṃ gacchanti. Evameva kho bhikkhave cattāro vaṇṇā khattiyā, brāhmaṇā, vessā, suddā te tathāgatappavedite dhammavinaye agārasmā anagāriyaṃ pabbajitvā jahanti purimāni nāmagottāni, samaṇā sakyaputtiyātveva saṅkhaṃ gacchanti. Yaṃ bhikkhave cattāro me vaṇṇā khattiyā, brāhmaṇā, vessā, suddā te tathāgatappavedite dhammavinaye agārasmā anagāriyaṃ pabbajitvā jahanti purimāni nāmagottāni, samaṇā sakyaputtiyātveva saṅkhaṃ gacchanti ayampi bhikkhave imasmiṃ dhammavinaye catuttho acchariyo abbhutadhammo, yaṃ disvā disvā bhikkhū imasmiṃ dhammavinaye abhiramanti.
+(4.) seyyathāpi bhikkhave, yā kāci mahānadiyo, seyyathidaṃ: gaṅgā, yamunā, aciravatī, sarabhū, mahī. Tā mahāsamuddaṃ patvā[^p236-2] jahanti purimāni nāmagottāni, mahāsamuddotveva saṅkhaṃ gacchanti. Evameva kho bhikkhave cattāro me vaṇṇā khattiyā, brāhmaṇā, vessā, suddā te tathāgatappavedite dhammavinaye agārasmā anagāriyaṃ pabbajitvā jahanti purimāni nāmagottāni, samaṇā sakyaputtiyātveva saṅkhaṃ gacchanti. Yaṃ bhikkhave cattāro me vaṇṇā khattiyā, brāhmaṇā, vessā, suddā te tathāgatappavedite dhammavinaye agārasmā anagāriyaṃ pabbajitvā jahanti purimāni nāmagottāni, samaṇā sakyaputtiyātveva saṅkhaṃ gacchanti ayampi bhikkhave imasmiṃ dhammavinaye catuttho acchariyo abbhutadhammo, yaṃ disvā disvā bhikkhū imasmiṃ dhammavinaye abhiramanti.
 
 (5.) seyyathāpi bhikkhave, yā ca loke savantiyo mahāsamuddaṃ appenti, yā ca antaḷikkhā dhārā papatanti, na tena mahāsamuddassa ūnattaṃ vā pūrattaṃ vā paññāyati. Eva meva kho bhikkhave, bahū cepi bhikkhū anupādisesāya nibbānadhātuyā parinibbāyanti. Na tena nibbānadhātuyā ūnattaṃ vā pūrattaṃ vā paññāyati. Yaṃ bhikkhave, bahū cepi bhikkhū anupādisesāya nibbānadhātuyā parinibbāyanti, na tena nibbānadhātuyā ūnattaṃ vā pūrattaṃ vā paññāyati. Ayampi bhikkhave, imasmiṃ dhammavinaye pañcamo acchariyo abbhutadhammo.[^p236-3] yaṃ disvā disvā bhikkhū imasmiṃ dhammavinaye abhiramanti.
 
@@ -1382,7 +1380,7 @@ Kiñcāpi so hoti majjhe bhikkhusaṅghassa nisinno, atha kho so ārakāva saṅ
 
 ##### *[BJT Page 238]*
 
-(7.) seyyathāpi bhikkhave, mahāsamuddo bahuratano anekaratano, tatrimāni ratanāni: seyyathidaṃ? Muttā, maṇi, veḷuriyo saṅkho, silā, pavāḷa, rajataṃ, jātarūpaṃ, lohitaṅko, masāragallaṃ. Evameva kho bhikkhave ayaṃ dhammavinayo bahuratano anekaratano, tatrimāni ratanāni: seyyathidaṃ? Cattāri satipaṭṭhānāni,[^p238-1] cattāri sammappadhānāni,[^p238-2] cattāro iddhipādā, pañcindriyāni, pañcabalāni, sattabojjhaṅgā, ariyo aṭṭhaṅgiko maggo. Yaṃ bhikkhave, ayaṃ dhammavinayo bahuratano, anekaratano tatrimāni ratanāni: seyyathidaṃ? Cattāri satipaṭṭhānāni, cattāri sammappadhānāni,[^p238-3] cattāro iddhipādā, pañcindriyāni, pañcabalāni, sattabojjhaṅgā, ariyo aṭṭhaṅgiko maggo. Ayampi bhikkhave imasmiṃ dhammavinaye sattamo acchariyo abbhutadhammo,[^p238-4] yaṃ disvā disvā bhikkhū imasmiṃ dhammavinaye abhiramanti.
+(7.) seyyathāpi bhikkhave, mahāsamuddo bahuratano anekaratano, tatrimāni ratanāni: seyyathidaṃ? Muttā, maṇi, veḷuriyo saṅkho, silā, pavāḷaṃ, rajataṃ, jātarūpaṃ, lohitaṅko, masāragallaṃ. Evameva kho bhikkhave ayaṃ dhammavinayo bahuratano anekaratano, tatrimāni ratanāni: seyyathidaṃ? Cattāri satipaṭṭhānāni,[^p238-1] cattāri sammappadhānāni,[^p238-2] cattāro iddhipādā, pañcindriyāni, pañcabalāni, sattabojjhaṅgā, ariyo aṭṭhaṅgiko maggo. Yaṃ bhikkhave, ayaṃ dhammavinayo bahuratano, anekaratano tatrimāni ratanāni: seyyathidaṃ? Cattāri satipaṭṭhānāni, cattāri sammappadhānāni,[^p238-3] cattāro iddhipādā, pañcindriyāni, pañcabalāni, sattabojjhaṅgā, ariyo aṭṭhaṅgiko maggo. Ayampi bhikkhave imasmiṃ dhammavinaye sattamo acchariyo abbhutadhammo,[^p238-4] yaṃ disvā disvā bhikkhū imasmiṃ dhammavinaye abhiramanti.
 
 (8.) seyyathāpi bhikkhave, mahāsamuddo mahataṃ bhūtānaṃ āvāso, tatrime bhūtā: timi, timiṅgalo, timirapiṅgalo, asurā, nāgā, gandhabbā, santi mahāsamudde yojanasatikāpi attabhāvā, dviyojanasatikāpi attabhāvā, tiyojanasatikāpi attabhāvā, catuyojanasatikāpi attabhāvā, pañcayojanasatikāpi attabhāvā. Evameva kho bhikkhave, ayaṃ dhammavinayo mahataṃ bhūtānaṃ āvāso. Tatrime bhūtā: sotāpanno, sotāpattiphalasacchikiriyāya paṭipanno, sakadāgāmi, sakadāgāmiphalasacchikiriyāya paṭipanno, anāgāmī, anāgāmiphalasacchikiriyāya paṭipanno, arahā, arahattaphalasacchikiriyāya[^p238-5] paṭipanno. Ayaṃ bhikkhave imasmiṃ dhammavinaye aṭṭhamo acchariyo abbhutadhammo,[^p238-6] yaṃ disvā disvā bhikkhū imasmiṃ dhammavinaye abhiramanti.
 
@@ -1397,7 +1395,7 @@ Tasmā channaṃ vivaretha evaṃ taṃ nātivassatī”ti.
 
 ##### Soṇasuttaṃ
 
-1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā **mahākaccāyano** **avantīsu** viharati **kuraraghare pavatte** pabbate. Tena kho pana samayena **soṇo** upāsako **kuṭikaṇṇo** āyasmato mahākaccānassa upaṭṭhāko hoti. Atha kho soṇassa upāsakassa kuṭikaṇṇassa rahogatassa patisallīnassa evaṃ cetaso parivitakko udapādi: “yathā yathā kho ayyo mahākaccāyano dhammaṃ deseti, nayidaṃ sukaraṃ agāraṃ ajjhāvasatā ekantaparipuṇṇaṃ ekantaparisuddhaṃ saṅkhalikhitaṃ brahmacariyaṃ carituṃ. Yannūnāhaṃ kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajeyyanti.
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā **mahākaccāyano** **avantīsu** viharati **kuraraghare pavatte** pabbate. Tena kho pana samayena **soṇo** upāsako **kuṭikaṇṇo** āyasmato mahākaccāyanassa upaṭṭhāko hoti. Atha kho soṇassa upāsakassa kuṭikaṇṇassa rahogatassa patisallīnassa evaṃ cetaso parivitakko udapādi: “yathā yathā kho ayyo mahākaccāyano dhammaṃ deseti, nayidaṃ sukaraṃ agāraṃ ajjhāvasatā ekantaparipuṇṇaṃ ekantaparisuddhaṃ saṅkhalikhitaṃ brahmacariyaṃ carituṃ. Yannūnāhaṃ kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajeyyanti.
 
 
 <!-- BJT Page 240 -->
@@ -1407,7 +1405,7 @@ Tasmā channaṃ vivaretha evaṃ taṃ nātivassatī”ti.
 
 2. Atha kho soṇo upāsako kuṭikaṇṇo yenāyasmā mahākaccāyano tenupasaṅkami, upasaṅkamitvā āyasmantaṃ mahākaccāyanaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho soṇo upāsako kuṭikaṇṇo āyasmantaṃ mahākaccāyanaṃ etadavoca: “idha mayhaṃ bhante, rahogatassa patisallīṇassa evaṃ cetaso parivitakko udapādi: ‘yathā yathā kho ayyo mahākaccāyano dhammaṃ deseti. Nayidaṃ sukaraṃ agāraṃ ajjhāvasatā ekantaparipuṇṇaṃ ekantaparisuddhaṃ saṅkhalikhitaṃ brahmacariyaṃ carituṃ. Yannūnāhaṃ kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajeyya’nti. Pabbājetu maṃ bhante, ayyo mahākaccāyano”ti.
 
-3. Evaṃ vutte āyasmā mahākaccāyano soṇaṃ upāsakaṃ kuṭikaṇṇaṃ etadavoca: “dukkaraṃ kho soṇa, yāvajīvaṃ ekabhattaṃ ekaseyyaṃ brahmacariyaṃ, iṅgha tvaṃ soṇa, tattheva āgārikabhūto samāno buddhānaṃ sāsanaṃ anuyuñja, kālayuttaṃ ekabhattaṃ ekaseyyaṃ brahmacariyaṃ”ti. Atha kho soṇassa upāsakassa kuṭikaṇṇassa yo ahosi pabbajjābhisaṅkhāro so paṭipassambhi.
+3. Evaṃ vutte āyasmā mahākaccāyano soṇaṃ upāsakaṃ kuṭikaṇṇaṃ etadavoca: “dukkaraṃ kho soṇa, yāvajīvaṃ ekabhattaṃ ekaseyyaṃ brahmacariyaṃ, iṅgha tvaṃ soṇa, tattheva agārikabhūto samāno buddhānaṃ sāsanaṃ anuyuñja, kālayuttaṃ ekabhattaṃ ekaseyyaṃ brahmacariyaṃ”ti. Atha kho soṇassa upāsakassa kuṭikaṇṇassa yo ahosi pabbajjābhisaṅkhāro so paṭippassambhi.
 
 4. Dutiyampi kho soṇassa upāsakassa kuṭikaṇṇassa rahogatassa patisallīnassa evaṃ cetaso parivitakko udapādi: “yathā yathā kho ayyo mahākaccāyano dhammaṃ deseti. Nayidaṃ sukaraṃ agāraṃ ajjhāvasatā ekantaparipuṇṇaṃ ekantaparisuddhaṃ saṅkhalikhitaṃ brahmacariyaṃ carituṃ. Yannūnāhaṃ kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajeyya”nti. Dutiyampi kho soṇo upāsako kuṭikaṇṇo yenāyasmā mahākaccāyano tenupasaṅkami, upasaṅkamitvā āyasmantaṃ mahākaccāyanaṃ etadavoca: “idha mayhaṃ bhante, rahogatassa patisallīnassa evaṃ cetaso parivitakko udapādi: ‘yathā yathā kho ayyo mahākaccāyano dhammaṃ deseti nayidaṃ sukaraṃ agāraṃ ajjhāvasatā ekantaparipuṇṇaṃ ekantaparisuddhaṃ saṅkhalikhitaṃ brahmacariyaṃ carituṃ. Yannūnāhaṃ kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajeyya”nti. “pabbājetu maṃ bhante, ayyo mahākaccāyano”ti.
 
@@ -1421,13 +1419,13 @@ Tasmā channaṃ vivaretha evaṃ taṃ nātivassatī”ti.
 
 6. Tatiyampi kho soṇassa upāsakassa kuṭikaṇṇassa rahogatassa patisallīṇassa evaṃ cetaso parivitakko udapādi: ‘yathā yathā kho ayyo mahākaccāyano dhammaṃ deseti. Nayidaṃ sukaraṃ agāraṃ ajjhāvasatā ekantaparipuṇṇaṃ ekantaparisuddhaṃ saṅkhalikhitaṃ brahmacariyaṃ carituṃ, yannūnāhaṃ kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajeyya”nti.
 
-Tatiyampi kho soṇo upāsako kuṭikaṇṇo yenāyasmā mahākaccāyano tenupasaṅkami, upasaṅkamitvā āyasmantānaṃ mahākaccāyanaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho soṇo upāsako kuṭikaṇṇo āyasmantaṃ mahākaccāyanaṃ etadavoca: “idha mayhaṃ bhante, rahogatassa patisallīṇassa evaṃ cetaso parivitakko udapādi: “yathā yathā kho ayyo mahākaccāyano dhammaṃ deseti. Nayidaṃ sukaraṃ agāraṃ ajjhāvasatā ekantaparipuṇṇaṃ ekantaparisuddhaṃ saṅkhalikhitaṃ brahmacariyaṃ carituṃ, yannūnāhaṃ kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajeyya”nti. “pabbājetu maṃ bhante, ayyo mahākaccāyano”ti.
+Tatiyampi kho soṇo upāsako kuṭikaṇṇo yenāyasmā mahākaccāyano tenupasaṅkami, upasaṅkamitvā āyasmantaṃ mahākaccāyanaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho soṇo upāsako kuṭikaṇṇo āyasmantaṃ mahākaccāyanaṃ etadavoca: “idha mayhaṃ bhante, rahogatassa patisallīṇassa evaṃ cetaso parivitakko udapādi: “yathā yathā kho ayyo mahākaccāyano dhammaṃ deseti. Nayidaṃ sukaraṃ agāraṃ ajjhāvasatā ekantaparipuṇṇaṃ ekantaparisuddhaṃ saṅkhalikhitaṃ brahmacariyaṃ carituṃ, yannūnāhaṃ kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajeyya”nti. “pabbājetu maṃ bhante, ayyo mahākaccāyano”ti.
 
 7. Atha kho āyasmā mahākaccāyano soṇaṃ upāsakaṃ kuṭikaṇṇaṃ pabbājesi. Tena kho pana samayena avantidakkhiṇāpatho appabhikkhuko hoti. Atha kho āyasmā mahākaccāyano tiṇṇaṃ vassānaṃ accayena kicchena kasirena tato tato dasavaggaṃ bhikkhusaṅghaṃ sannipātetvā āyasmantaṃ soṇaṃ upasampādesi.
 
 8. Atha kho āyasmato soṇassa vassaṃ vutthassa rahogatassa patisallīṇassa evaṃ cetaso parivitakko udapādi: “na kho me so bhagavā sammukhā diṭṭho, api ca suto yeva me so bhagavā ‘īdiso ca īdiso cā’ti. Sace maṃ upajjhāyo anujāneyya, gaccheyyāhaṃ taṃ bhagavantaṃ dassanāya arahantaṃ sammāsambuddha”nti.
 
-Atha kho āyasmā soṇo sāyanhasamayaṃ paṭisallānā vuṭṭhito yenāyasmā mahākaccāyano tenupasaṅkami. Upasaṅkamitvā āyasmantaṃ mahākaccānaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā soṇo āyasmantaṃ mahākaccānaṃ etadavoca: idha mayhaṃ bhante, rahogatassa patisallīṇassa evaṃ cetaso parivitakko udapādi, “na kho me so bhagavā sammukhā diṭṭho, api ca suto yeva me so bhagavā īdiso ca īdiso cā’ti. Sace maṃ upajjhāyo anujāneyya, gaccheyyāhaṃ taṃ bhagavantaṃ dassanāya arahantaṃ sammāsambuddhanti “sādhu sādhu, soṇa, gaccha tvaṃ soṇa, taṃ bhagavantaṃ dassanāya arahantaṃ sammāsambuddha”nti.
+Atha kho āyasmā soṇo sāyanhasamayaṃ paṭisallānā vuṭṭhito yenāyasmā mahākaccāyano tenupasaṅkami. Upasaṅkamitvā āyasmantaṃ mahākaccāyanaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā soṇo āyasmantaṃ mahākaccāyanaṃ etadavoca: idha mayhaṃ bhante, rahogatassa patisallīṇassa evaṃ cetaso parivitakko udapādi, “na kho me so bhagavā sammukhā diṭṭho, api ca suto yeva me so bhagavā īdiso ca īdiso cā’ti. Sace maṃ upajjhāyo anujāneyya, gaccheyyāhaṃ taṃ bhagavantaṃ dassanāya arahantaṃ sammāsambuddhanti “sādhu sādhu, soṇa, gaccha tvaṃ soṇa, taṃ bhagavantaṃ dassanāya arahantaṃ sammāsambuddha”nti.
 
 
 <!-- BJT Page 244 -->
@@ -1506,7 +1504,7 @@ Adassanaṃ maccurājassa gacche”ti.
 
 <p align="center">Soṇavaggo pañcamo.</p>
 
-**tassuddāna:**
+**tassuddānaṃ:**
 
 Rājā appāyukā kuṭṭhī kumārakā ca uposatho  
 Soṇo ca revato nando saddhāya panthakena cāti.
@@ -1535,13 +1533,13 @@ Dutiyampi kho bhagavā āyasmantaṃ ānandaṃ āmantesi: ‘ramaṇīyā -pe- 
 
 ##### *[BJT Page 252]*
 
-3. Atha kho **māro** pāpimā acirapakkante āyasmante ānando yena bhagavā tenupasaṅkami. Upasaṅkamitvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhito kho māro pāpimā bhagavantaṃ etadavoca: ‘parinibbātu[^p252-1] bhante, bhagavā. Parinibbātu sugato. Parinibbānakālo’dāni bhante bhagavato. Bhāsitā kho panesā bhante bhagavatā vācā: na tāvāhaṃ pāpima, parinibbāyissāmi yāva me bhikkhū na sāvakā bhavissanti, viyattā vinītā visāradā yogakkhemā bahussutā dhammadharā dhammānudhammappaṭipannā sāmīcippaṭipannā anudhammacārino sakaṃ[^p252-2] ācariyakaṃ uggahetvā ācikkhissanti desessanti paññapessanti paṭṭhapessanti vivarissanti vibhajissanti uttānī karissanti uppannaṃ parappavādaṃ sahadhammena suniggahitaṃ niggahetvā sappāṭihāriyaṃ dhammaṃ desessantī’ti.
+3. Atha kho **māro** pāpimā acirapakkante āyasmante ānande yena bhagavā tenupasaṅkami. Upasaṅkamitvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhito kho māro pāpimā bhagavantaṃ etadavoca: ‘parinibbātu[^p252-1] bhante, bhagavā. Parinibbātu sugato. Parinibbānakālo’dāni bhante bhagavato. Bhāsitā kho panesā bhante bhagavatā vācā: na tāvāhaṃ pāpima, parinibbāyissāmi yāva me bhikkhū na sāvakā bhavissanti, viyattā vinītā visāradā yogakkhemā bahussutā dhammadharā dhammānudhammapaṭipannā sāmīcipaṭipannā anudhammacārino sakaṃ[^p252-2] ācariyakaṃ uggahetvā ācikkhissanti desessanti paññapessanti paṭṭhapessanti vivarissanti vibhajissanti uttānī karissanti uppannaṃ parappavādaṃ sahadhammena suniggahitaṃ niggahetvā sappāṭihāriyaṃ dhammaṃ desessantī’ti.
 
-Santi kho pana bhante etarahi bhikkhū bhagavato sāvakā viyattā vinītā visāradā yogakkhemā bahussutā dhammadharā dhammānudhammappaṭipannā sāmīcipaṭipannā anudhammacārino, sakaṃ ācariyakaṃ uggahetvā ācikkhanti desenti paññapenti paṭṭhapenti vivaranti vibhajanti uttāniṃ karonti uppannaṃ parappavādaṃ sahadhammena suniggahitaṃ niggahetvā sappāṭihāriyaṃ dhammaṃ desenti. Parinibbātu[^p252-3] bhante, bhagavā. Parinibbātu sugato. Parinibbānakālo’dāni, bhante, bhagavato.
+Santi kho pana bhante etarahi bhikkhū bhagavato sāvakā viyattā vinītā visāradā yogakkhemā bahussutā dhammadharā dhammānudhammapaṭipannā sāmīcipaṭipannā anudhammacārino, sakaṃ ācariyakaṃ uggahetvā ācikkhanti desenti paññapenti paṭṭhapenti vivaranti vibhajanti uttāniṃ karonti uppannaṃ parappavādaṃ sahadhammena suniggahitaṃ niggahetvā sappāṭihāriyaṃ dhammaṃ desenti. Parinibbātu[^p252-3] bhante, bhagavā. Parinibbātu sugato. Parinibbānakālo’dāni, bhante, bhagavato.
 
-4. Bhāsitā kho panesā bhante bhagavatā vācā: ‘na tāvāhaṃ pāpima, parinibbāyissāmi, yāva me bhikkhuniyo na sāvikā bhavissanti viyattā -pe- anudhammacāriniyo -pe- sappāṭihāriyaṃ dhammaṃ desessantī’ti. Santi kho pana bhante, etarahi bhikkhuniyo bhagavato sāvikā viyattā -pe- sappāṭihāriyaṃ dhammaṃ desenti. Parinibbātu -pe- vācā: na tāvāhaṃ pāpima, parinibbāyissāmi, yā va me upāsakā na sāvakā bhavissanti viyattā -pe- sappaṭihāriyaṃ dhammaṃ desessantī’ti. Santi kho pana bhante, etarahi upāsakā bhagavato sāvakā viyattā -pe- sappaṭihāriyaṃ dhammaṃ desenti. Parinibbātu -pe-.
+4. Bhāsitā kho panesā bhante bhagavatā vācā: ‘na tāvāhaṃ pāpima, parinibbāyissāmi, yāva me bhikkhuniyo na sāvikā bhavissanti viyattā -pe- anudhammacāriniyo -pe- sappāṭihāriyaṃ dhammaṃ desessantī’ti. Santi kho pana bhante, etarahi bhikkhuniyo bhagavato sāvikā viyattā -pe- sappāṭihāriyaṃ dhammaṃ desenti. Parinibbātu -pe- vācā: na tāvāhaṃ pāpima, parinibbāyissāmi, yā va me upāsakā na sāvakā bhavissanti viyattā -pe- sappāṭihāriyaṃ dhammaṃ desessantī’ti. Santi kho pana bhante, etarahi upāsakā bhagavato sāvakā viyattā -pe- sappāṭihāriyaṃ dhammaṃ desenti. Parinibbātu -pe-.
 
-5. Bhāsitā kho panesā bhagavato vācā: na tāvāhaṃ pāpima, parinibbāyissāmi, yāva me upāsikā na sāvakā bhavissanti viyattā -pe- anudhammacāriniyo -pe- sappāṭihāriyaṃ dhammaṃ desessantī’ti. Santi kho pana bhante, etarahi upāsikā bhagavato sāvikā viyattā -pe- anudhammacāriniyo -pe- sappāṭihāriyaṃ dhammaṃ desenti. Parinibbātu -pe-.
+5. Bhāsitā kho panesā bhagavato vācā: na tāvāhaṃ pāpima, parinibbāyissāmi, yāva me upāsikā na sāvikā bhavissanti viyattā -pe- anudhammacāriniyo -pe- sappāṭihāriyaṃ dhammaṃ desessantī’ti. Santi kho pana bhante, etarahi upāsikā bhagavato sāvikā viyattā -pe- anudhammacāriniyo -pe- sappāṭihāriyaṃ dhammaṃ desenti. Parinibbātu -pe-.
 
 
 <!-- BJT Page 254 -->
@@ -1578,7 +1576,7 @@ Atha kho rājā **pasenadi** kosalo yena bhagavā tenupasaṅkami. Upasaṅkamit
 
 “dujjānaṃ kho panetaṃ mahārāja, tayā gihinā kāmabhoginā puttasambādhasayanaṃ ajjhāvasantena kāsikacandanaṃ paccanubhontena mālāgandhavilepanaṃ dhārayantena jātarūparajataṃ sādiyantena: ime vā arahanto ime vā arahattamaggaṃ samāpannā’ti. Saṃvāsena kho mahārāja, sīlaṃ veditabbaṃ. Tañca kho dīghena addhunā. Na ittarena, manasikarotā no amanasikarotā. Paññavatā no duppaññena. Saṃvohārena[^p256-2] kho mahārāja, soceyyaṃ veditabbaṃ, tañca kho dīghena addhunā -pe- no duppaññena. Āpadāsu kho mahārāja, thāmo veditabbo. So ca kho dīghena addhunā -pe- no duppaññena. Sākacchāya kho mahārāja, paññā veditabbā, sā ca kho dīghena addhunā -pe- no duppaññenā”ti .
 
-4. “acchariyaṃ! Bhante, abbhutaṃ! Bhante, yāva subhāsitañcidaṃ bhante, bhagavatā: dujjānaṃ kho panetaṃ -pe- arahattamaggaṃ samāpannā’ti, saṃvāsena -pe- no duppaññenā’ti. Ete bhante, mama purisā corā ocarakā janapadaṃ ocaritvā āgacchanti[^p256-3]. Tehi paṭhamaṃ ociṇṇaṃ ahaṃ pacchā osarissāmi[^p256-4]. Idāni te bhante, taṃ rajojallaṃ pavāhetvā nahātā suvilittā kappitakesamassū odātavatthavasanā pañcahi kāmaguṇehi samappitā samaṅgibhūtā paricāressantī’ti.
+4. “acchariyaṃ! Bhante, abbhutaṃ! Bhante, yāva subhāsitañcidaṃ bhante, bhagavatā: dujjānaṃ kho panetaṃ -pe- arahattamaggaṃ samāpannā’ti, saṃvāsena -pe- no duppaññenā’ti. Ete bhante, mama purisā corā ocarakā janapadaṃ ocaritvā āgacchanti[^p256-3]. Tehi paṭhamaṃ otiṇṇaṃ ahaṃ pacchā otarissāmi[^p256-4]. Idāni te bhante, taṃ rajojallaṃ pavāhetvā nahātā suvilittā kappitakesamassū odātavatthavasanā pañcahi kāmaguṇehi samappitā samaṅgibhūtā paricāressantī’ti.
 
 5. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
@@ -1636,13 +1634,13 @@ Santi paneke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino ‘neva hoti 
 
 Te bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṃ mukhasattīhi vitudantā viharanti ‘ediso dhammo nediso dhammo. Nediso dhammo, ediso dhammo’ti.
 
-2. Atha kho sambahulā bhikkhū pubbanhasamayaṃ nivāsetvā pattacīvaramādāya sāvatthiṃ piṇḍāya pāvisiṃsu. Sāvatthiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkantā yena bhagavā tenupasaṅkamiṃsu, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu, ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ: idha bhante, sambahulā nānātitthiyā samaṇabrāhmaṇa[^p260-1] paribbājakā sāvatthiyaṃ paṭivasanti nānādiṭṭhikā nānākhantikā nānārucikā nānādiṭṭhinissayanissitā. Santeke -pe- nediso dhammo ediso dhammo’ti.
+2. Atha kho sambahulā bhikkhū pubbanhasamayaṃ nivāsetvā pattacīvaramādāya sāvatthiṃ piṇḍāya pavisiṃsu. Sāvatthiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkantā yena bhagavā tenupasaṅkamiṃsu, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu, ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ: idha bhante, sambahulā nānātitthiyā samaṇabrāhmaṇa[^p260-1] paribbājakā sāvatthiyaṃ paṭivasanti nānādiṭṭhikā nānākhantikā nānārucikā nānādiṭṭhinissayanissitā. Santeke -pe- nediso dhammo ediso dhammo’ti.
 
 
 
 3. Aññatitthiyā bhikkhave, paribbājakā andhā, acakkhukā, atthaṃ na jānanti[^p260-2] anatthaṃ na jānanti, dhammaṃ na jānanti, adhammaṃ na jānanti. Te atthaṃ ajānantā anatthaṃ ajānantā, dhammaṃ ajānantā, adhammaṃ ajānantā bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṃ mukhasattīhi vitudantā viharanti: ‘ediso dhammo nediso dhammo, nediso dhammo ediso dhammo’ti.
 
-4. Bhūtapubbaṃ bhikkhave, imissāyeva sāvatthiyā aññataro rājā ahosi. Atha kho bhikkhave, so rājā aññataraṃ purisaṃ āmantesi: ehi tvaṃ ambho purisa, yāvatakā[^p260-3] sāvatthiyā[^p260-4] jaccandhā te sabbe ekajjhaṃ sannipātehī’ti. ‘evaṃ devā’ti kho bhikkhave, so puriso tassa rañño paṭissutvā yāvatakā sāvatthiyā jaccandhā, te sabbe gahetvā yena so rājā tenupasaṅkami, upasaṅkamitvā taṃ rājānaṃ etadavoca: ‘sannipātitā[^p260-5] kho te, deva, yāvatakā sāvatthiyā jaccandhā’ti. ‘tena hi bhaṇe, jaccandhānaṃ hatthiṃ dassehī’ti. ‘evaṃ devā’ti kho bhikkhave, so puriso tassa rañño paṭissutvā jaccandhānaṃ hatthiṃ dassesi. Ediso jaccandhā, hatthiti:
+4. Bhūtapubbaṃ bhikkhave, imissāyeva sāvatthiyā aññataro rājā ahosi. Atha kho bhikkhave, so rājā aññataraṃ purisaṃ āmantesi: ehi tvaṃ ambho purisa, yāvatakā[^p260-3] sāvatthiyā[^p260-4] jaccandhā te sabbe ekajjhaṃ sannipātehī’ti. ‘evaṃ devā’ti kho bhikkhave, so puriso tassa rañño paṭissutvā yāvatakā sāvatthiyā jaccandhā, te sabbe gahetvā yena so rājā tenupasaṅkami, upasaṅkamitvā taṃ rājānaṃ etadavoca: ‘sannipātitā[^p260-5] kho te, deva, yāvatakā sāvatthiyaṃ jaccandhā’ti. ‘tena hi bhaṇe, jaccandhānaṃ hatthiṃ dassehī’ti. ‘evaṃ devā’ti kho bhikkhave, so puriso tassa rañño paṭissutvā jaccandhānaṃ hatthiṃ dassesi. Ediso jaccandhā, hatthīti:
 
 
 <!-- BJT Page 262 -->
@@ -1650,11 +1648,11 @@ Te bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṃ mukhasattīhi
 
 ##### *[BJT Page 262]*
 
-Ekaccānaṃ jaccandhānaṃ hatthissa sīsaṃ dassesi. ‘ediso jaccandhā, hatthi’ti. Ekaccānaṃ jaccandhānaṃ hatthissa kaṇṇaṃ dassesi, ‘ediso jaccandhā, hatthi’ti. Ekaccānaṃ jaccandhānaṃ hatthissa dantaṃ dassesi, ‘ediso jaccandhā hatthi’ti. Ekaccānaṃ jaccandhānaṃ hatthissa soṇḍaṃ dassesi, ‘ediso jaccandhā hatthi’ti. Ekaccānaṃ jaccandhānaṃ hatthissa kāyaṃ dassesi, ‘ediso jaccandhā hatthi’ti. Ekaccānaṃ jaccandhānaṃ hatthissa pādaṃ dassesi, ‘ediso jaccandhā hatthi’ti. Ekaccānaṃ jaccandhānaṃ hatthissa satthiṃ[^p262-1] dassesi, ‘ediso jaccandhā, hatthi’ti. Ekaccānaṃ jaccandhānaṃ hatthissa naṅguṭṭhaṃ dassesi, ‘ediso jaccandhā, hatthi’ti. Ekaccānaṃ jaccandhānaṃ hatthissa vāladhiṃ dassesi, ‘ediso jaccandhā, hatthi’ti.
+Ekaccānaṃ jaccandhānaṃ hatthissa sīsaṃ dassesi. ‘ediso jaccandhā, hatthī’ti. Ekaccānaṃ jaccandhānaṃ hatthissa kaṇṇaṃ dassesi, ‘ediso jaccandhā, hatthī’ti. Ekaccānaṃ jaccandhānaṃ hatthissa dantaṃ dassesi, ‘ediso jaccandhā hatthī’ti. Ekaccānaṃ jaccandhānaṃ hatthissa soṇḍaṃ dassesi, ‘ediso jaccandhā hatthī’ti. Ekaccānaṃ jaccandhānaṃ hatthissa kāyaṃ dassesi, ‘ediso jaccandhā hatthī’ti. Ekaccānaṃ jaccandhānaṃ hatthissa pādaṃ dassesi, ‘ediso jaccandhā hatthī’ti. Ekaccānaṃ jaccandhānaṃ hatthissa satthiṃ[^p262-1] dassesi, ‘ediso jaccandhā, hatthī’ti. Ekaccānaṃ jaccandhānaṃ hatthissa naṅguṭṭhaṃ dassesi, ‘ediso jaccandhā, hatthī’ti. Ekaccānaṃ jaccandhānaṃ hatthissa vāladhiṃ dassesi, ‘ediso jaccandhā, hatthī’ti.
 
-Atha kho bhikkhave, so puriso jaccandhānaṃ hatthiṃ dassetvā yena so rājā tenupasaṅkami. Upasaṅkamitvā taṃ rājānaṃ etadavoca: ‘diṭṭho kho tehi deva, jaccandhehi hatthi, yassa’dāni kālaṃ maññasī’ti.
+Atha kho bhikkhave, so puriso jaccandhānaṃ hatthiṃ dassetvā yena so rājā tenupasaṅkami. Upasaṅkamitvā taṃ rājānaṃ etadavoca: ‘diṭṭho kho tehi deva, jaccandhehi hatthi, yassa’dāni devo kālaṃ maññasī’ti.
 
-5. Atha kho bhikkhave so rājā yena te jaccandhā tenupasaṅkami. Upasaṅkamitvā te jaccandhe etadavoca: ‘diṭṭho vo jaccandhā hatthi’ti. ‘evaṃ deva, diṭṭho no hatthi’ti. Vadetha jaccandhā, ‘ediso[^p262-2] hatthi’ti. Yehi bhikkhave jaccandhehi hatthissa sīsaṃ diṭṭhaṃ ahosi, te evamāhaṃsu: ‘ediso deva, hatthi, seyyathāpi kumbho’ti. Yehi bhikkhave jaccandhehi hatthissa kaṇṇo diṭṭho ahosi, te evamāhaṃsu, ‘ediso deva hatthi seyyathāpi suppaṃ[^p262-3]’ti. Yehi bhikkhave jaccandhehi hatthissa danto diṭṭho ahosi, te evamāhaṃsu, ‘ediso deva hatthi seyyathāpi phālo’ti. Yehi bhikkhave jaccandhehi hatthissa soṇḍo diṭṭho ahosi, te evamāhaṃsu, ‘ediso deva hatthi seyyathāpi naṅgalīsā’ti. Yehi bhikkhave jaccandhehi hatthissa kāyo diṭṭho ahosi, te evamāhaṃsu, ‘ediso deva hatthi seyyathāpi koṭṭho’ti. Yehi bhikkhave jaccandhehi hatthissa pādo diṭṭho ahosi, te evamāhaṃsu ‘ediso deva hatthi seyyathāpi thūno’ti. Yehi bhikkhave jaccandhehi hatthissa satthi[^p262-4] diṭṭhā ahosi, te evamāhaṃsu: ‘ediso deva hatthi seyyathāpi udukkhalo’ti. Yehi bhikkhave jaccandhehi hatthissa naṅguṭṭhaṃ diṭṭhaṃ ahosi, te evamāhaṃsu ‘ediso deva hatthi seyyathāpi musalo’ti. Yehi bhikkhave jaccandhehi hatthissa vāladhi diṭṭho ahosi, te evamāhaṃsu ‘ediso deva hatthi seyyathāpi sammajjanī’ti. Te ‘ediso hatthi nediso hatthi, nediso hatthi ediso hatthi’ti. Aññamaññaṃ muṭṭhīhi saṃkhubhiṃsu.[^p262-5] tena ca pana bhikkhave so rājā attamano ahosi.
+5. Atha kho bhikkhave so rājā yena te jaccandhā tenupasaṅkami. Upasaṅkamitvā te jaccandhe etadavoca: ‘diṭṭho vo jaccandhā hatthī’ti. ‘evaṃ deva, diṭṭho no hatthī’ti. Vadetha jaccandhā, ‘ediso[^p262-2] hatthī’ti. Yehi bhikkhave jaccandhehi hatthissa sīsaṃ diṭṭhaṃ ahosi, te evamāhaṃsu: ‘ediso deva, hatthi, seyyathāpi kumbho’ti. Yehi bhikkhave jaccandhehi hatthissa kaṇṇo diṭṭho ahosi, te evamāhaṃsu, ‘ediso deva hatthi seyyathāpi suppaṃ[^p262-3]’ti. Yehi bhikkhave jaccandhehi hatthissa danto diṭṭho ahosi, te evamāhaṃsu, ‘ediso deva hatthi seyyathāpi phālo’ti. Yehi bhikkhave jaccandhehi hatthissa soṇḍo diṭṭho ahosi, te evamāhaṃsu, ‘ediso deva hatthi seyyathāpi naṅgalīsā’ti. Yehi bhikkhave jaccandhehi hatthissa kāyo diṭṭho ahosi, te evamāhaṃsu, ‘ediso deva hatthi seyyathāpi koṭṭho’ti. Yehi bhikkhave jaccandhehi hatthissa pādo diṭṭho ahosi, te evamāhaṃsu ‘ediso deva hatthi seyyathāpi thūno’ti. Yehi bhikkhave jaccandhehi hatthissa satthi[^p262-4] diṭṭhā ahosi, te evamāhaṃsu: ‘ediso deva hatthi seyyathāpi udukkhalo’ti. Yehi bhikkhave jaccandhehi hatthissa naṅguṭṭhaṃ diṭṭhaṃ ahosi, te evamāhaṃsu ‘ediso deva hatthi seyyathāpi musalo’ti. Yehi bhikkhave jaccandhehi hatthissa vāladhi diṭṭho ahosi, te evamāhaṃsu ‘ediso deva hatthi seyyathāpi sammajjanī’ti. Te ‘ediso hatthi nediso hatthi, nediso hatthi ediso hatthī’ti. Aññamaññaṃ muṭṭhīhi saṃkhubhiṃsu.[^p262-5] tena ca pana bhikkhave so rājā attamano ahosi.
 
 Evameva kho bhikkhave, aññatitthiyā paribbājakā andhā acakkhukā -pe- nediso dhammo ediso dhammo’ti.
 
@@ -1707,7 +1705,7 @@ Santi paneke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino: ‘neva sass
 
 Santeke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino: ‘sayaṃkataṃ sukhadukkhaṃ attā ca loko ca idameva saccaṃ moghamañña’nti. (13)
 
-Santi paneke samaṇabrāhmaṇā evaṃvādino evadiṭṭhino: ‘paraṃkataṃ sukhadukkhaṃ attā ca loko ca idameva saccaṃ moghamañña’nti. (14)
+Santi paneke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino: ‘paraṃkataṃ sukhadukkhaṃ attā ca loko ca idameva saccaṃ moghamañña’nti. (14)
 
 Santeke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino: ‘sayaṃkataṃ paraṃkataṃ[^p266-1] sukhadukkhaṃ attā ca loko ca idameva saccaṃ moghamañña’nti. (15)
 
@@ -1715,7 +1713,7 @@ Santi paneke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino: ‘asayaṃk
 
 Te bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṃ mukhasattīhi vitudantā viharanti: ‘ediso dhammo, nediso dhammo. Nediso dhammo, ediso dhammo’ti.
 
-2. Atha kho sambahulā bhikkhū pubbanhasamayaṃ nivāsetvā pattacīvaramādāya sāvatthiṃ piṇḍāya pāvisiṃsu. Sāvatthiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkantā yena bhagavā tenupasaṅkamiṃsu, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ:
+2. Atha kho sambahulā bhikkhū pubbanhasamayaṃ nivāsetvā pattacīvaramādāya sāvatthiṃ piṇḍāya pavisiṃsu. Sāvatthiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkantā yena bhagavā tenupasaṅkamiṃsu, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ:
 
 Idha bhante sambahulā nānātitthiyā samaṇabrāhmaṇa[^p266-2] paribbājakā sāvatthiyaṃ paṭivasanti nānādiṭṭhikā nānākhantikā nānārucikā nānādiṭṭhinissayanissitā. Santeke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino: ‘sassato attā ca loko ca idameva saccaṃ moghamañña’nti -pe- ‘nediso dhammo ediso dhammo’ti.
 
@@ -1724,7 +1722,7 @@ Idha bhante sambahulā nānātitthiyā samaṇabrāhmaṇa[^p266-2] paribbājak�
 4. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
 “imesu kira sajjanti eke samaṇabrāhmaṇā,  
-Antarāva visīdanti apatvāva matogadhaṃ”ti.
+Antarāva visīdanti apatvāva tamogadhaṃ”ti.
 
 <p align="center">6. 6.</p>
 
@@ -1782,7 +1780,7 @@ Te bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṃ mukhasattīhi
 
 Idha bhante sambahulā nānātitthiyā samaṇabrāhmaṇa[^p270-1] paribbājakā sāvatthiyaṃ paṭivasanti nānādiṭṭhikā nānākhantikā nānārucikā nānādiṭṭhinissayanissitā. Santeke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino: ‘sassato attā ca loko ca, idameva saccaṃ moghamañña’nti. -pe- te bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṃ mukhasattīhi vitudantā viharanti ‘ediso dhammo nediso dhammo, nediso dhammo ediso dhammo’ti.
 
-Aññatitthiyā bhikkhave paribbājakā andhā acakkhukā te atthaṃ na jānanti[^p270-2] anatthaṃ na jānanti dhammaṃ na jānanti adhammaṃ na jānanti. Te atthaṃ ajānantā anatthaṃ ajānantā dhammaṃ ajānantā adhammaṃ ajānantā bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṃ mukhasattīhi vitudantā viharanti: ‘ediso dhammo nediso dhammo, nediso dhammo ediso dhammo’ti.
+Aññatitthiyā bhikkhave paribbājakā andhā acakkhukā atthaṃ na jānanti[^p270-2] anatthaṃ na jānanti dhammaṃ na jānanti adhammaṃ na jānanti. Te atthaṃ ajānantā anatthaṃ ajānantā dhammaṃ ajānantā adhammaṃ ajānantā bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṃ mukhasattīhi vitudantā viharanti: ‘ediso dhammo nediso dhammo, nediso dhammo ediso dhammo’ti.
 
 3. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
@@ -1806,7 +1804,7 @@ Diṭṭhīsu sārambhakathā saṃsāraṃ nātivattatī”ti.
 
 ##### Subhūtisuttaṃ
 
-1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā **subhūti** bhagavato avidūre nisinno hoti, pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya avitakka samādhiṃ[^p272-1] samāpajjitvā. Addasā kho bhagavā āyasmantaṃ subhūtiṃ avidūre nisinnaṃ pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya avitakkaṃ samādhiṃ[^p272-2] samāpannaṃ.
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā **subhūti** bhagavato avidūre nisinno hoti, pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya avitakkasamādhiṃ[^p272-1] samāpajjitvā. Addasā kho bhagavā āyasmantaṃ subhūtiṃ avidūre nisinnaṃ pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya avitakkaṃ samādhiṃ[^p272-2] samāpannaṃ.
 
 2. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
@@ -1891,7 +1889,7 @@ Gaṇikā[^p276-6] upāti navamo uppajjanti’ti tedasa.
 
 ##### Paṭhamabhaddiyasuttaṃ
 
-1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā **sāriputto** āyasmantaṃ **lakuṇṭakabhaddiyaṃ** anekapariyāyena dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṃseti. Atha kho āyasmato lakuṇṭakabhaddiyassa āyasmatā sāriputtena anekapariyāyena dhammiyā kathāya sandassiyamānassa samādapiyamānassa samuttejiyamānassa sampahaṃsiyamānassa anupādāya āsavehi cittaṃ vimucci. Addasā kho bhagavā āyasmantaṃ lakuṇṭakabhaddiyaṃ āyasmatā sāriputtena anekapariyāyena dhammiyā kathāya sandassiyamānaṃ samādapiyamānaṃ samuttejiyamānaṃ sampahaṃsiyamānaṃ, anupādāya āsavehi cittaṃ vimuttaṃ vimuñcamānaṃ.[^p278-1]
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā **sāriputto** āyasmantaṃ **lakuṇṭakabhaddiyaṃ** anekapariyāyena dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṃseti. Atha kho āyasmato lakuṇṭakabhaddiyassa āyasmatā sāriputtena anekapariyāyena dhammiyā kathāya sandassiyamānassa samādapiyamānassa samuttejiyamānassa sampahaṃsiyamānassa anupādāya āsavehi cittaṃ vimucci. Addasā kho bhagavā āyasmantaṃ lakuṇṭakabhaddiyaṃ āyasmatā sāriputtena anekapariyāyena dhammiyā kathāya sandassiyamānaṃ samādapiyamānaṃ samuttejiyamānaṃ sampahaṃsiyamānaṃ, anupādāya āsavehi cittaṃ vimuñcamānaṃ.[^p278-1]
 
 2. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
@@ -1921,7 +1919,7 @@ Chinnaṃ vaṭṭaṃ na vattati esevanto dukkhassā’ti.
 
 ##### Sattasuttaṃ
 
-1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena sāvatthiyā manussā yebhuyyena kāmesu ativelaṃ sattā[^p280-1] rattā giddhā gathitā[^p280-2] mucchitā ajjhopannā sammattakajātā[^p280-3] kāmesu viharanti. Atha kho sambahulā bhikkhū pubbanhasamayaṃ nivāsetvā pattacīvaramādāya sāvatthiyaṃ piṇḍāya pavisiṃsu. Sāvatthiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkantā yena bhagavā tenupasaṅkamiṃsu, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu, ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ: idha bhante sāvatthiyā manussā yebhuyyena kāmesu ativelaṃ sattā1 rattā giddhā gathitā2 mucchitā ajjhopannā sammattakajātā3 kāmesu viharantī’ti.
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena sāvatthiyā manussā yebhuyyena kāmesu ativelaṃ sattā[^p280-1] rattā giddhā gathitā[^p280-2] mucchitā ajjhopannā sammattakajātā[^p280-3] kāmesu viharanti. Atha kho sambahulā bhikkhū pubbanhasamayaṃ nivāsetvā pattacīvaramādāya sāvatthiṃ piṇḍāya pavisiṃsu. Sāvatthiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkantā yena bhagavā tenupasaṅkamiṃsu, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu, ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ: idha bhante sāvatthiyā manussā yebhuyyena kāmesu ativelaṃ sattā1 rattā giddhā gathitā2 mucchitā ajjhopannā sammattakajātā3 kāmesu viharantī’ti.
 
 2. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
@@ -2016,13 +2014,13 @@ Anupubbavihāri tattha so kāleneva tare visattikaṃ”ti.
 
 1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **mallesu** cārikaṃ caramāno mahatā bhikkhusaṅghena saddhiṃ yena **thūṇaṃ**[^p286-1] nāma mallānaṃ brāhmaṇagāmo tadavasari. Assosuṃ kho, thūneyyakā brāhmaṇagahapatikā ‘samaṇo khalu bho gotamo sakyaputto sakyakulā pabbajito mallesu cārikaṃ caramāno mahatā bhikkhusaṅghena saddhiṃ thūṇaṃ anuppatto’ti. Udapānaṃ tiṇassa ca bhusassa ca yāva mukhato pūresuṃ’mā te muṇḍakā samaṇakā pānīyaṃ apaṃsū”ti.
 
-2. Atha kho bhagavā maggā okkamma yena rukkhamūlaṃ tenupasaṅkami. Upasaṅkamitvā paññatte āsane nisīdi. Nisajja kho bhagavā āyasmantaṃ **ānandaṃ** āmantesi: ‘iṅgha me tvaṃ ānanda, etamhā udapānā pānīyaṃ āharā’ti. Evaṃ vutte āyasmā ānando bhagavantaṃ etadavoca: idāni so bhante, udapāno thūneyyakehi brāhmaṇagahapatikehi tiṇassa ca bhusassa ca yāva mukhato pūrito, ‘mā te muṇḍakā samaṇakā pānīyaṃ apaṃsū’ti. Dutiyampi kho bhagavā āyasmantaṃ ānandaṃ āmantesi: iṅgha -pe- apaṃsūti. Tatiyampi kho bhagavā āyasmantaṃ ānandaṃ āmantesi: ‘iṅgha me tvaṃ ānanda etamhā udapānā pānīyaṃ āharā’ti. ‘evaṃ bhante’ti kho āyasmā ānando bhagavato paṭissutvā pattaṃ gahetvā yena so udapāno tenupasaṅkami.
+2. Atha kho bhagavā maggā okkamma yena aññataraṃ rukkhamūlaṃ tenupasaṅkami. Upasaṅkamitvā paññatte āsane nisīdi. Nisajja kho bhagavā āyasmantaṃ **ānandaṃ** āmantesi: ‘iṅgha me tvaṃ ānanda, etamhā udapānā pānīyaṃ āharā’ti. Evaṃ vutte āyasmā ānando bhagavantaṃ etadavoca: idāni so bhante, udapāno thūneyyakehi brāhmaṇagahapatikehi tiṇassa ca bhusassa ca yāva mukhato pūrito, ‘mā te muṇḍakā samaṇakā pānīyaṃ apaṃsū’ti. Dutiyampi kho bhagavā āyasmantaṃ ānandaṃ āmantesi: iṅgha -pe- apaṃsūti. Tatiyampi kho bhagavā āyasmantaṃ ānandaṃ āmantesi: ‘iṅgha me tvaṃ ānanda etamhā udapānā pānīyaṃ āharā’ti. ‘evaṃ bhante’ti kho āyasmā ānando bhagavato paṭissutvā pattaṃ gahetvā yena so udapāno tenupasaṅkami.
 
 3. Atha kho so udapāno āyasmante ānande upasaṅkamante sabbaṃ taṃ tiṇañca bhusañca mukhato ovamitvā acchassa udakassa anāvilassa vippasannassa yāva mukhato pūrito vissandento maññe aṭṭhāsi. Atha kho āyasmato ānandassa etadahosi: acchariyaṃ vata! Bho, abbhutaṃ vata! Bho, tathāgatassa mahiddhikatā mahānubhāvatā. Ayaṃ hi so udapāno mayi upasaṅkamante sabbaṃ taṃ tiṇañca bhusañca mukhato ovamitvā acchassa udakassa anāvilassa vippasannassa yāva mukhato pūrito vissandento maññe aṭṭhāsī ti. Pattena pānīyaṃ ādāya yena bhagavā tenupasaṅkami, upasaṅkamitvā bhagavantaṃ etadavoca: acchariyaṃ’ bhante, abbhutaṃ’ bhante. Tathāgatassa mahiddhikatā mahānubhāvatā. Ayaṃ hi so bhante udapāno mayi upasaṅkamante sabbaṃ taṃ tiṇañca bhusañca mukhato ovamitvā acchassa udakassa anāvilassa vippasannassa yāva mukhato pūrito vissandento[^p286-2] maññe aṭṭhāsi. Pivatu bhagavā pānīyaṃ, pivatu sugato pānīyaṃ”ti.
 
 4. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
-“kiṃ kayirā udapānena āpā ve[^p286-3] sabbadā siyuṃ,  
+“kiṃ kayirā udapānena āpā ce[^p286-3] sabbadā siyuṃ,  
 Taṇhāya mūlato chetvā kissa pariyesanaṃ care”ti.[^p286-4]
 
 
@@ -2035,7 +2033,7 @@ Taṇhāya mūlato chetvā kissa pariyesanaṃ care”ti.[^p286-4]
 
 ##### Udenasuttaṃ
 
-1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **kosambiyaṃ** viharati **ghositārāme**. Tena kho pana samayena rañño **udenassa** uyyānagatassa antepuraṃ daḍḍhaṃ hoti, pañca ca itthisatāni kālaṅkatāni honti sāmāvatippamukhāni. Atha kho sambahulā bhikkhū pubbanhasamayaṃ nivāsetvā pattacīvaramādāya kosambiṃ piṇḍāya pavisiṃsu. Kosambiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkantā yena bhagavā tenupasaṅkamiṃsu, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu, ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ: idha bhante rañño udenassa uyyānagatassa antepuraṃ daḍḍhaṃ, pañca ca itthisatāni kālaṅkatāni sāmāvatippamukhāni. Tāsaṃ bhante, upāsikānaṃ kā gati, ko abhisamparāyo’ti.
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **kosambiyaṃ** viharati **ghositārāme**. Tena kho pana samayena rañño **udenassa** uyyānagatassa antepuraṃ daḍḍhaṃ hoti, pañca ca itthisatāni kālaṅkatāni honti sāmāvatippamukhāni. Atha kho sambahulā bhikkhū pubbanhasamayaṃ nivāsetvā pattacīvaramādāya kosambiṃ piṇḍāya pavisiṃsu. Kosambiyaṃ piṇḍāya caritvā pacchābhattaṃ piṇḍapātapaṭikkantā yena bhagavā tenupasaṅkamiṃsu, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu, ekamantaṃ nisinnā kho te bhikkhū bhagavantaṃ etadavocuṃ: idha bhante rañño udenassa uyyānagatassa antepuraṃ daḍḍhaṃ, pañca ca itthisatāni kālaṅkatāni honti sāmāvatippamukhāni. Tāsaṃ bhante, upāsikānaṃ kā gati, ko abhisamparāyo’ti.
 
 2. Santettha bhikkhave, upāsikāyo sotāpannā, santi sakadāgāminiyo, santi anāgāminiyo, sabbā[^p288-1] tā bhikkhave upāsikāyo anipphalā kālaṅkatā’ti.[^p288-2]
 
@@ -2064,7 +2062,7 @@ Papañcakhayo ca kaccāno udapānañca udeno”ti.
 
 ##### Paṭhamanibbānasuttaṃ
 
-1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena bhagavā bhikkhū nibbānapaṭisaṃyuttāya dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṃseti. Te ca bhikkhū aṭṭhiṃ katvā[^p290-1] manasi katvā sabbaṃ cetaso[^p290-2] samannāharitvā ohitasotā dhammaṃ suṇanti.
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena bhagavā bhikkhū nibbānapaṭisaṃyuttāya dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṃseti. Te ca bhikkhū aṭṭhi katvā[^p290-1] manasi katvā sabbaṃ cetaso[^p290-2] samannāharitvā ohitasotā dhammaṃ suṇanti.
 
 2. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
@@ -2078,7 +2076,7 @@ Papañcakhayo ca kaccāno udapānañca udeno”ti.
 
 2. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
-“duddasaṃ antaṃ[^p290-3] nāma na hi saccaṃ sudassanaṃ,  
+“duddasaṃ anataṃ[^p290-3] nāma na hi saccaṃ sudassanaṃ,  
 Paṭividdhā taṇhā jānato passato natthi kiñcanaṃ”ti.
 
 
@@ -2091,7 +2089,7 @@ Paṭividdhā taṇhā jānato passato natthi kiñcanaṃ”ti.
 
 ##### Tatiyanibbānasuttaṃ
 
-1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena bhagavā bhikkhū nibbānapaṭisaṃyuttāya dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṃseti. Te ca bhikkhū aṭṭhiṃ katvā manasi katvā sabbaṃ cetaso samannāharitvā, ohitasotā dhammaṃ suṇanti.
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena bhagavā bhikkhū nibbānapaṭisaṃyuttāya dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṃseti. Te ca bhikkhū aṭṭhi katvā manasi katvā sabbaṃ cetaso samannāharitvā, ohitasotā dhammaṃ suṇanti.
 
 2. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
@@ -2101,7 +2099,7 @@ Paṭividdhā taṇhā jānato passato natthi kiñcanaṃ”ti.
 
 ##### Catutthanibbānasuttaṃ
 
-1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ **viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena bhagavā bhikkhū nibbānapaṭisaṃyuttāya dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṃseti. Te ca bhikkhū aṭṭhiṃ katvā manasi katvā sabbaṃ cetaso samannāharitvā ohitasotā dhammaṃ suṇanti.
+1. Evaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ **viharati **jetavane** anāthapiṇḍikassa ārāme. Tena kho pana samayena bhagavā bhikkhū nibbānapaṭisaṃyuttāya dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṃseti. Te ca bhikkhū aṭṭhi katvā manasi katvā sabbaṃ cetaso samannāharitvā ohitasotā dhammaṃ suṇanti.
 
 2. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
@@ -2153,7 +2151,7 @@ Gacchāmahaṃ kusināraṃ nagaranti.”[^p296-1]
 
 ##### *[BJT Page 298]*
 
-9. Atha kho bhagavā maggā okkamma yena aññataraṃ rukkhamūlaṃ tenupasaṅkami. Upasaṅkamitvā āyasmantaṃ ānandaṃ āmantesi: “iṅgha me tvaṃ ānanda, catugguṇaṃ saṅghāṭiṃ paññāpehi. Kilanto’smi ānanda, nisīdissāmī”ti. Evaṃ bhante’ti kho āyasmā ānando bhagavato paṭissutvā catugguṇaṃ saṅghāṭiṃ paññāpesi. Nisīdi bhagavā paññatte āsane. Nisajja kho bhagavā āyasmantaṃ ānandaṃ āmantesi: “iṅgha me tvaṃ ānanda, pānīyaṃ āhara, pipāsito’smi ānanda, pivissāmī’ti. Evaṃ vutte āyasmā ānando bhagavantaṃ etadavoca: idāni bhante, pañcamattāni sakaṭasatāni atikkantāni. Taṃ cakkacchinnaṃ udakaṃ parittaṃ luḷitaṃ āvilaṃ sandati. Ayaṃ bhante **kukutthā** nadī avidūre acchodakā sātodakā sītodakā setodakā supatitthā ramaṇīyā. Ettha bhagavā pānīyañca pivissati gattāni ca sītī karissatīti. Dutiyampi kho bhagavā āyasmantaṃ ānandaṃ āmantesi: ‘iṅgha me tvaṃ ānanda, pānīyaṃ āhara. Pipāsito’smi ānanda, pivissāmī’ti. Dutiyampi kho -pe- sitīṃ karissatī’ti. Tatiyampi kho bhagavā āyasmantaṃ ānandaṃ āmantesi: ‘iṅgha me tvaṃ ānanda, pānīyaṃ āhara, pipāsito’smi ānanda, pivissāmī’ti. Evaṃ bhante’ti kho āyasmā ānando bhagavato paṭissutvā pattaṃ gahetvā yena sā nadī tenupasaṅkami.
+9. Atha kho bhagavā maggā okkamma yenaññataraṃ rukkhamūlaṃ tenupasaṅkami. Upasaṅkamitvā āyasmantaṃ ānandaṃ āmantesi: “iṅgha me tvaṃ ānanda, catugguṇaṃ saṅghāṭiṃ paññāpehi. Kilanto’smi ānanda, nisīdissāmī”ti. Evaṃ bhante’ti kho āyasmā ānando bhagavato paṭissutvā catugguṇaṃ saṅghāṭiṃ paññāpesi. Nisīdi bhagavā paññatte āsane. Nisajja kho bhagavā āyasmantaṃ ānandaṃ āmantesi: “iṅgha me tvaṃ ānanda, pānīyaṃ āhara, pipāsito’smi ānanda, pivissāmī’ti. Evaṃ vutte āyasmā ānando bhagavantaṃ etadavoca: idāni bhante, pañcamattāni sakaṭasatāni atikkantāni. Taṃ cakkacchinnaṃ udakaṃ parittaṃ luḷitaṃ āvilaṃ sandati. Ayaṃ bhante **kukutthā** nadī avidūre acchodakā sātodakā sītodakā setodakā supatitthā ramaṇīyā. Ettha bhagavā pānīyañca pivissati gattāni ca sītiṃ karissatīti. Dutiyampi kho bhagavā āyasmantaṃ ānandaṃ āmantesi: ‘iṅgha me tvaṃ ānanda, pānīyaṃ āhara. Pipāsito’smi ānanda, pivissāmī’ti. Dutiyampi kho -pe- sītiṃ karissatī’ti. Tatiyampi kho bhagavā āyasmantaṃ ānandaṃ āmantesi: ‘iṅgha me tvaṃ ānanda, pānīyaṃ āhara, pipāsito’smi ānanda, pivissāmī’ti. Evaṃ bhante’ti kho āyasmā ānando bhagavato paṭissutvā pattaṃ gahetvā yena sā nadī tenupasaṅkami.
 
 10. Atha kho sā nadī cakkacchinnā parittā luḷitā āvilā sandamānā āyasmante ānande upasaṅkamante acchā vippasannā anāvilā sandati. Atha kho āyasmato ānandassa etadahosi: acchariyaṃ vata bho, abbhutaṃ vata bho, tathāgatassa mahiddhikatā mahānubhāvatā. Ayañhi sā nadī cakkacchinnā parittā luḷitā āvilā sandamānā mayi upasaṅkamante acchā vippasannā anāvilā sandatīti. Pattena pānīyaṃ ādāya yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ etadavoca: acchariyaṃ bhante, abbhutaṃ, bhante, tathāgatassa mahiddhikatā mahānubhāvatā. Ayañhi sā bhante nadī cakkacchinnā parittā luḷitā āvilā sandamānā. Mayi upasaṅkamante acchā vippasannā anāvilā sandati. Pivatu bhagavā pānīyaṃ. Pivatu sugato pānīyanti. Atha kho bhagavā pānīyaṃ apāsi.
 
@@ -2171,14 +2169,14 @@ Ogāhi satthā sukilantarūpo
 Tathāgato appaṭimo’dha loke.
 
 Nahātvā ca pītvā[^p300-1] cudatāri satthā  
-Purakkhato bhikkhugaṇassa majjhe,  
+Purekkhato bhikkhugaṇassa majjhe,  
 Satthā pavattā bhagavā‘dha dhamme  
 Upāgami ambavanaṃ mahesi.
 
 Āmantayi cundakaṃ nāma bhikkhuṃ  
 Catugguṇaṃ patthara me nipajjaṃ,[^p300-2]  
 So codito bhāvitattena cundo  
-Catugguṇaṃ panthari khippameva.
+Catugguṇaṃ patthari khippameva.
 
 Nipajji satthā sukilantarūpo  
 Cundopi tattha pamukhe nisīdī”ti.[^p300-3]
@@ -2193,7 +2191,7 @@ Cundopi tattha pamukhe nisīdī”ti.[^p300-3]
 
 ##### *[BJT Page 302]*
 
-“dadato puññaṃ pavaḍḍhati saṃyamato veraṃ na cīyati,  
+“dadato puññaṃ pavaḍḍhati saññamato veraṃ na cīyati,  
 Kusalo ca jahāti pāpakaṃ rāgadosamohakkhayā sa nibbuto”ti.[^p302-1]
 
 <p align="center">8. 6.</p>
@@ -2210,7 +2208,7 @@ Kusalo ca jahāti pāpakaṃ rāgadosamohakkhayā sa nibbuto”ti.[^p302-1]
 
 Idha gahapatayo, dussīlo sīlavipanno pamādādhikaraṇaṃ mahatiṃ bhogajāniṃ nigacchati. Ayaṃ paṭhamo ādīnavo dussīlassa sīlavipattiyā.
 
-Puna capara, gahapatayo, dussīlassa sīlavipannassa pāpako kittisaddo abbhuggacchati. Ayaṃ dutiyo ādīnavo dussīlassa sīlavipattiyā.
+Puna caparaṃ gahapatayo, dussīlassa sīlavipannassa pāpako kittisaddo abbhuggacchati. Ayaṃ dutiyo ādīnavo dussīlassa sīlavipattiyā.
 
 
 <!-- BJT Page 304 -->
@@ -2218,11 +2216,11 @@ Puna capara, gahapatayo, dussīlassa sīlavipannassa pāpako kittisaddo abbhugga
 
 ##### *[BJT Page 304]*
 
-Puna caparaṃ gahapatayo, dussīlo sīlavipanno yaññadeva parisaṃ upasaṅkamati yadi khattiyaparisaṃ yadi brāhmaṇaparisaṃ yadi gahapatiparisaṃ yadi samaṇaparisaṃ avisārado upasaṅkamati maṅkubhūto. Ayaṃ tatiyo ādīnavo dussīlassi sīlavipattiyā.
+Puna caparaṃ gahapatayo, dussīlo sīlavipanno yaññadeva parisaṃ upasaṅkamati yadi khattiyaparisaṃ yadi brāhmaṇaparisaṃ yadi gahapatiparisaṃ yadi samaṇaparisaṃ avisārado upasaṅkamati maṅkubhūto. Ayaṃ tatiyo ādīnavo dussīlassa sīlavipattiyā.
 
 Puna caparaṃ gahapatayo, dussīlo sīlavipanno sammūḷho kālaṃ karoti. Ayaṃ catuttho ādīnavo dussīlassa sīlavipattiyā.
 
-Puna caparaṃ gahapatayo, dussīlo sīlavipanno kāyassa bhedā parammaraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati. Ayaṃ pañcamo ādīnavo dussīlassa sīlavipattiyā.
+Puna caparaṃ gahapatayo, dussīlo sīlavipanno kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati. Ayaṃ pañcamo ādīnavo dussīlassa sīlavipattiyā.
 
 Ime kho gahapatayo, pañca ādīnavā dussīlassa sīlavipattiyā’ti.
 
@@ -2283,7 +2281,7 @@ Tā pūjitā pūjayanti, mānitā mānayanti naṃ.
 Tato naṃ anukampanti mātā puttaṃ’va orasaṃ,  
 Devatānukampito poso sadā bhadrāni passatī”ti.
 
-14. Atha kho bhagavā sunīdhavassakārānaṃ magadhamahāmattānaṃ imāhi gāthāhi anumoditvā uṭṭhāyāsanā pakkāmi. Tena kho pana samayena sunīdhavassakārā magadhamahāmattā bhagavantaṃ piṭṭhito piṭṭhito anubandhā honti: yenajja samaṇo gotamo dvārena nikkhamissati taṃ **gotamadvāraṃ** nāma bhavissati. Yena titthena gaṅgaṃ nadiṃ tarissati taṃ **gotamatitthaṃ** nāma bhavissatī’ti.
+14. Atha kho bhagavā sunīdhavassakārānaṃ magadhamahāmattānaṃ imāhi gāthāhi anumoditvā uṭṭhāyāsanā pakkāmi. Tena kho pana samayena sunīdhavassakārā magadhamahāmattā bhagavantaṃ piṭṭhito piṭṭhito anubaddhā honti: yenajja samaṇo gotamo dvārena nikkhamissati taṃ **gotamadvāraṃ** nāma bhavissati. Yena titthena gaṅgaṃ nadiṃ tarissati taṃ **gotamatitthaṃ** nāma bhavissatī’ti.
 
 
 <!-- BJT Page 310 -->
@@ -2291,7 +2289,7 @@ Devatānukampito poso sadā bhadrāni passatī”ti.
 
 ##### *[BJT Page 310]*
 
-15. Atha kho bhagavā yena dvārena nikkhami, taṃ gotamadvāraṃ nāma ahosi. Atha kho bhagavā yena gaṅgā nadī tenupasaṅkami. Tena kho pana samayena gaṅgā nadī pūrā hoti samatittikā kākapeyyā, appekacce manussā nāvaṃ pariyesanti, appekacce uḷumpaṃ pariyesanti, appekacce kullaṃ bandhanti apārāpāraṃ[^p310-1] gantukāmā. Atha kho bhagavā seyyathāpi nāma balavā puriso sammiñjitaṃ vā bāhaṃ pasāreyya pasāritaṃ vā bāhaṃ samiñjeyya, evameva[^p310-2] gaṅgāya nadiyā orimatīre orimatīre antarahito pārimatīre paccuṭṭhāsi saddhiṃ bhikkhusaṅghena. Addasā kho bhagavā te manusse appekacce nāvaṃ pariyesante, appekacce uḷumpaṃ pariyesante, appekacce kullaṃ bandhante apārāpāraṃ gantukāme.
+15. Atha kho bhagavā yena dvārena nikkhami, taṃ gotamadvāraṃ nāma ahosi. Atha kho bhagavā yena gaṅgā nadī tenupasaṅkami. Tena kho pana samayena gaṅgā nadī pūrā hoti samatittikā kākapeyyā, appekacce manussā nāvaṃ pariyesanti, appekacce uḷumpaṃ pariyesanti, appekacce kullaṃ bandhanti apārāpāraṃ[^p310-1] gantukāmā. Atha kho bhagavā seyyathāpi nāma balavā puriso sammiñjitaṃ vā bāhaṃ pasāreyya pasāritaṃ vā bāhaṃ sammiñjeyya, evameva[^p310-2] gaṅgāya nadiyā orimatīre antarahito pārimatīre paccuṭṭhāsi saddhiṃ bhikkhusaṅghena. Addasā kho bhagavā te manusse appekacce nāvaṃ pariyesante, appekacce uḷumpaṃ pariyesante, appekacce kullaṃ bandhante apārāpāraṃ gantukāme.
 
 16. Atha kho bhagavā etamatthaṃ viditvā tāyaṃ velāyaṃ imaṃ udānaṃ udānesi:
 
@@ -2321,9 +2319,9 @@ Vidvā pajahāti pāpakaṃ koñco khīrapako’va ninnaga”nti.
 
 ##### Visākhāsuttaṃ
 
-1. Evaṃ me sutaṃ ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **pubbārāme** migāramātupāsāde. Tena kho pana samayena **visākhāya** migāramātuyā nattā kālaṅkatā hoti piyā manāpā. Atha kho visākhā migāramātā allavatthā allakesā divādivassa yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinnaṃ kho visākhaṃ migāramātaraṃ bhagavā etadavoca: ‘handa kuto nu tvaṃ visākhe āgacchasi allavatthā allakesā idhūpasaṅkantā divādivassā?Ti.
+1. Evaṃ me sutaṃ ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **pubbārāme** migāramātupāsāde. Tena kho pana samayena **visākhāya** migāramātuyā nattā kālakatā hoti piyā manāpā. Atha kho visākhā migāramātā allavatthā allakesā divādivassa yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinnaṃ kho visākhaṃ migāramātaraṃ bhagavā etadavoca: ‘handa kuto nu tvaṃ visākhe āgacchasi allavatthā allakesā idhūpasaṅkantā divādivassā?Ti.
 
-“nattā me bhante piyā manāpā kālaṅkatā tenāhaṃ allavatthā allakesā idhūpasaṅkantā divādivassā”ti.
+“nattā me bhante piyā manāpā kālakatā tenāhaṃ allavatthā allakesā idhūpasaṅkantā divādivassā”ti.
 
 “iccheyyāsi tvaṃ visākhe yāvatikā sāvatthiyā manussā tāvatike putte ca nattāro cā”ti.
 
@@ -2396,7 +2394,7 @@ Nibbānā caturo vuttā cundo pāṭaligāmiyo,
 Dvidhā patho visākhā ca dabbehi dvīhi[^p316-2] te dasā’ti.
 
 Vaggamidaṃ paṭhamaṃ vara bodhi vaggamidaṃ dutiyaṃ mucalindo,  
-Nandakavaggavaro tatiyo tu meghīyavaggavaro ca catuttho.
+Nandakavaggavaro tatiyo tu meghiyavaggavaro ca catuttho.
 
 Pañcamavaggavarantidha soṇo chaṭṭhamavaggavaraṃ jaccandho,[^p316-3]  
 Sattamavaggavaranti ca cūllo pāṭaligāmavaraṭṭhamavaggo.

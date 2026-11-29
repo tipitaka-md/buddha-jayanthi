@@ -1,6 +1,4 @@
-# 9. Navakanipāto
-
-**Suttapiṭaka / Aṅguttaranikāyo**
+# an-9
 
 > **Source:** Buddha Jayanthi Tripitaka (`an-9.json`)
 > **BJT Book:** Vol. 26

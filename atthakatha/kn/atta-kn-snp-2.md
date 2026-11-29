@@ -1,6 +1,4 @@
-# 2. Cullavaggo
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Suttanipāta-aṭṭhakathā**
+# atta-kn-snp-2
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-snp-2.json`)
 > **BJT Book:** Vol. 21

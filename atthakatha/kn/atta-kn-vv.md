@@ -1,6 +1,4 @@
-# Vimānavatthu-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā**
+# atta-kn-vv
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-vv.json`)
 > **BJT Book:** Vol. 22

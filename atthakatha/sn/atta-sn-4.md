@@ -1,6 +1,4 @@
-# Saḷāyatanavagga-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Saṃyuttanikāyo aṭṭhakathā**
+# atta-sn-4
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-sn-4.json`)
 > **BJT Book:** Vol. 13

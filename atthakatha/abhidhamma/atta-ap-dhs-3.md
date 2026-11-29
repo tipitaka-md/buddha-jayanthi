@@ -1,6 +1,4 @@
-# 2. Rūpakaṇḍo
-
-**Abhidhamma aṭṭhakathā / Dhammasaṅgaṇī-aṭṭhakathā**
+# atta-ap-dhs-3
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-ap-dhs-3.json`)
 > **BJT Book:** Vol. 41

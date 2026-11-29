@@ -1,6 +1,4 @@
-# 17. Cattālīsanipāto
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Jātaka-aṭṭhakathā**
+# atta-kn-jat-17
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-jat-17.json`)
 > **BJT Book:** Vol. 32

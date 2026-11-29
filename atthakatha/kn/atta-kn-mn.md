@@ -1,6 +1,4 @@
-# Mahāniddesa-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā**
+# atta-kn-mn
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-mn.json`)
 > **BJT Book:** Vol. 34

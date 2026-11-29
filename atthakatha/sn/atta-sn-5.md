@@ -1,6 +1,4 @@
-# Mahāvagga-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Saṃyuttanikāyo aṭṭhakathā**
+# atta-sn-5
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-sn-5.json`)
 > **BJT Book:** Vol. 13

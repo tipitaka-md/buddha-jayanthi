@@ -1,6 +1,4 @@
-# Sagāthavaggo
-
-**Suttapiṭaka / Saṃyuttanikāyo**
+# sn-1
 
 > **Source:** Buddha Jayanthi Tripitaka (`sn-1.json`)
 > **BJT Book:** Vol. 16
@@ -772,7 +770,7 @@ Samūlaṃ taṇhaṃ abbuyha evaṃ yātrā bhavissatī’ti.
 
 <p align="center">1. 3. 10.</p>
 
-##### Eṇijaṅgasuttaṃ.
+##### Eṇijaṅghasuttaṃ.
 
 30. **sāvatthiyaṃ–**
 
@@ -799,7 +797,7 @@ Catucakkena navamaṃ eṇijaṅghena te dasāti.
 
 <p align="center">1. 4. 1.</p>
 
-##### Sab_hisuttaṃ
+##### Sabbhisuttaṃ
 
 31. Evaṃ me sutaṃ ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme.
 
@@ -1002,7 +1000,7 @@ Nibbāṇamevajjhagamuṃ sapaññāti.
 
 ##### *[BJT Page 42]*
 
-Atha kho sambahulā **satullapakāyikā** devatāyo abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṃ jetavanaṃ obhāsetvā yena bhagavā tenupasaṅkamiṃsu. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhaṃsu. Ekamantaṃ ṭhitā kho ekā devatā bhagavato santike imaṃ gāthāyo abhāsi:
+Atha kho sambahulā **satullapakāyikā** devatāyo abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṃ jetavanaṃ obhāsetvā yena bhagavā tenupasaṅkamiṃsu. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhaṃsu. Ekamantaṃ ṭhitā kho ekā devatā bhagavato santike imā gāthāyo abhāsi:
 
 Na santi kāmā manujesu niccā santīdha kamanīyāni yesu baddho,  
 Yesu pamatto apunāgamanaṃ anāgantā puriso maccudheyyāti.  
@@ -1780,7 +1778,7 @@ Taṇhāya ekadhammassa sabbeva vasamanvagūti.
 [devatā:]
 
 64. Kiṃsu saṃyojano loko kiṃsu tassa vicāraṇaṃ,  
-Kissassa[^p72-3] vippahāṇena nibbaṇemiti vuccatīti.
+Kissassa[^p72-3] vippahāṇena nibbāṇamiti vuccatīti.
 
 
 <!-- BJT Page 74 -->
@@ -2098,7 +2096,7 @@ Vuṭṭhiṃ bhūtūpajīvanti ye pāṇā paṭhaviṃsitāti.
 81. Ke sūdha araṇā loke kesaṃ vusitaṃ na nassati,  
 Kedha icchaṃ parijānanti kesaṃ bhojissiyaṃ[^p84-2] sadā.
 
-Kiṃ su mātā pitā bhātā vandantī naṃ patiṭṭhitaṃ,  
+Kiṃ su mātā pitā bhātā vandanti naṃ patiṭṭhitaṃ,  
 Kiṃ su idha jātihīnaṃ abhivādenti khattiyāti.
 
 [bhagavā:]
@@ -2191,7 +2189,7 @@ Vadhaṃ ariyā pasaṃsanti taṃ hi jhatvā na socatīti.
 Ekamantaṃ ṭhito kho māgadho devaputto bhagavantaṃ gāthāya ajjhabhāsi:
 
 Kati lokasmiṃ pajjotā yehi loko pakāsati,  
-Bhavantaṃ puṭṭhumāgamma kathaṃ jānemu taṃ mayanti.
+Bhagavantaṃ puṭṭhumāgamma kathaṃ jānemu taṃ mayanti.
 
 [bhagavā:]
 
@@ -2381,7 +2379,7 @@ Atha kho bhagavā suriyaṃ[^p96-1] devaputtaṃ ārabbha rāhuṃ asurindaṃ g
 “tathāgataṃ arahantaṃ suriyo[^p96-1] saraṇaṃ gato,  
 Rāhu suriyaṃ[^p96-1] pamuñcassu buddhā lokānukampakāti.
 
-Yo andhakāre tamasī[^p96-3] pabhaṅkaro verocano maṇḍalī uggatejo,
+Yo andhakāre tamasi[^p96-3] pabhaṅkaro verocano maṇḍalī uggatejo,
 Mā rāhu gilī caraṃ antalikkhe[^p96-4] pajaṃ mama rāhu pamuñca sūriyanti.”
 
 Atha kho rāhu asurindo suriyaṃ[^p96-1] devaputtaṃ muñcitvā taramānarūpo yena vepacitti asurindo tenupasaṅkami. Upasaṅkamitvā saṃviggo lomahaṭṭhajāto ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhitaṃ kho rāhuṃ asurindaṃ vepacitti asurindo gāthāya ajjhabhāsi:
@@ -2584,7 +2582,7 @@ Anandiṃ anaghaṃ bhikkhuṃ tiṇṇaṃ loke visattikanti.
 
 ##### Uttarasuttaṃ.
 
-100.** rājageha –**
+100.** rājagahe –**
 
 Ekamantaṃ ṭhito kho uttaro devaputto bhagavato santike imaṃ gāthaṃ abhāsi:
 
@@ -2760,7 +2758,7 @@ Puññāni paralokasmiṃ patiṭṭhā honti pāṇinanti.”
 
 Bhūtapubbāhaṃ bhante seri nāma rājā ahosiṃ dāyako dānapati dānassa vaṇṇavādī. Tassa mayhaṃ bhante catusu[^p112-1] dvāresu dānaṃ dīyittha samaṇabrāhmaṇakapaṇaddhika vaṇibbakayācakānaṃ. Atha kho maṃ bhante itthāgāraṃ upasaṅkamitvā etadavoca: devasseva[^p112-2] kho dānaṃ dīyati amhākaṃ dānaṃ na dīyati. Sādhu mayampi devaṃ nissāya dānāni dadeyyāma puññāni kareyyāmāti.
 
-Tassa mayhaṃ bhante etadahosi: ahaṃ khosmi dāyako dānapati dānassa vaṇṇavādī. Dānaṃ dassāmāti vadanattānaṃ[^p112-3] kinti vadeyyanti. So khvāhaṃ bhante paṭhamaṃ dvāraṃ itthāgārassa adāsiṃ. Tattha itthāgārassa dānaṃ dīyittha, mama dānaṃ paṭikkami.
+Tassa mayhaṃ bhante etadahosi: ahaṃ khosmi dāyako dānapati dānassa vaṇṇavādī. Dānaṃ dassāmāti vadantānaṃ[^p112-3] kinti vadeyyanti. So khvāhaṃ bhante paṭhamaṃ dvāraṃ itthāgārassa adāsiṃ. Tattha itthāgārassa dānaṃ dīyittha, mama dānaṃ paṭikkami.
 
 Atha kho maṃ bhante khattiyā anuyuttā[^p112-4] upasaṅkamitvā maṃ etadavocuṃ: devassa kho dānaṃ dīyati, itthāgārassa dānaṃ dīyati, amhākaṃ dānaṃ na dīyati. Sādhu mayampi devaṃ nissāya dānāni dadeyyāma, puññāni kareyyāmāti.
 
@@ -2805,7 +2803,7 @@ Rāgadosaparikkhīṇā tiṇṇā loke visattikanti.
 
 [bhagavā:]
 
-Ke ca te ataruṃ saṅghaṃ maccudheyyaṃ suduttaraṃ,  
+Ke ca te ataruṃ saṅgaṃ maccudheyyaṃ suduttaraṃ,  
 Ke hitvā mānusaṃ dehaṃ dibbaṃ yogaṃ upaccagunti.
 
 [devaputto:]
@@ -2940,7 +2938,7 @@ Etaṃ bhayaṃ maraṇe pekkhamāno puññāni kayirātha sukhāvahānīti.
 [bhagavā:]
 
 Accenti kālā tarayanti rattiyo vayoguṇā anupubbaṃ jahanti,  
-Yaṃ maraṇe pekkhamāno lokāmisaṃ pajahe santipekkhoti.
+Etaṃ bhayaṃ maraṇe pekkhamāno lokāmisaṃ pajahe santipekkhoti.
 
 <p align="center">2. 3. 8.</p>
 

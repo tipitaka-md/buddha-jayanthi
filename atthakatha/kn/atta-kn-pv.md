@@ -1,6 +1,4 @@
-# Petavatthu-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā**
+# atta-kn-pv
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-pv.json`)
 > **BJT Book:** Vol. 23

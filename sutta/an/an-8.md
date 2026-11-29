@@ -1,6 +1,4 @@
-# 8. Aṭṭhakanipāto
-
-**Suttapiṭaka / Aṅguttaranikāyo**
+# an-8
 
 > **Source:** Buddha Jayanthi Tripitaka (`an-8.json`)
 > **BJT Book:** Vol. 26
@@ -1542,7 +1540,7 @@ Etehi gacchati devalokanti.
 
 Aṭṭhimāni bhikkhave, dānavatthūni, katamāni aṭṭha:
 
-Chandā dānaṃ deti, dosā dānaṃ deti, mohā dānaṃ deti, garahā dānaṃ deti,[^p150-1] dinnapubbaṃ katapubbaṃ pitupitāmahegi nārahāmi porāṇaṃ[^p150-2] kulavaṃsaṃ hāpetunti dānaṃ deti, imāhaṃ dānaṃ datvā kāyassa bhedā parammaraṇā sugatiṃ saggaṃ lokaṃ uppajjissāmīti dānaṃ deti, imaṃ me dānaṃ dadato cittaṃ pasīdati attamanataṃ somanassaṃ upajāyatīti dānaṃ deti, cittālaṅkāracittaparikkhāratthaṃ dānaṃ deti. Imāni kho bhikkhave aṭṭha dānavatthunīti.
+Chandā dānaṃ deti, dosā dānaṃ deti, mohā dānaṃ deti, garahā dānaṃ deti,[^p150-1] dinnapubbaṃ katapubbaṃ pitupitāmahehi nārahāmi porāṇaṃ[^p150-2] kulavaṃsaṃ hāpetunti dānaṃ deti, imāhaṃ dānaṃ datvā kāyassa bhedā parammaraṇā sugatiṃ saggaṃ lokaṃ uppajjissāmīti dānaṃ deti, imaṃ me dānaṃ dadato cittaṃ pasīdati attamanataṃ somanassaṃ upajāyatīti dānaṃ deti, cittālaṅkāracittaparikkhāratthaṃ dānaṃ deti. Imāni kho bhikkhave aṭṭha dānavatthunīti.
 
 
 <!-- BJT Page 152 -->

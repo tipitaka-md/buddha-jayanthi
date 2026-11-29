@@ -1,6 +1,4 @@
-# Udāna-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā**
+# atta-kn-ud
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-ud.json`)
 > **BJT Book:** Vol. 19

@@ -1,6 +1,4 @@
-# Apadāna-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā**
+# atta-kn-ap
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-ap.json`)
 > **BJT Book:** Vol. 37

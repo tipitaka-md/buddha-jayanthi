@@ -1,6 +1,4 @@
-# 6. Jarāsuttaniddesavaṇṇanā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Mahāniddesa-aṭṭhakathā**
+# atta-kn-mn-6
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-mn-6.json`)
 > **BJT Book:** Vol. 34

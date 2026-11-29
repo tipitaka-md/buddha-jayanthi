@@ -1,6 +1,4 @@
-# 4. Mahāsudassanasuttavaṇṇanā
-
-**Sutta aṭṭhakathā / Dīghanikāya aṭṭhakathā / Mahāvaggaṭṭhakathā**
+# atta-dn-2-4
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-dn-2-4.json`)
 > **BJT Book:** Vol. 5

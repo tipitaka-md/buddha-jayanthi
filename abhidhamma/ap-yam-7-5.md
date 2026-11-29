@@ -1,6 +1,4 @@
-# 4. Pariññāvāro
-
-**Abhidhammapiṭaka / Yamakappakaraṇaṃ / 7. Anusayayamakaṃ**
+# ap-yam-7-5
 
 > **Source:** Buddha Jayanthi Tripitaka (`ap-yam-7-5.json`)
 > **BJT Book:** Vol. 53
@@ -174,7 +172,7 @@ Yato vā pana bhavarāgānusayaṃ parijānāti tato mānānusayaṃ parijānāt
 
 51. Yato mānānusayaṃ parijānāti tato avijjānusayaṃ parijānātīti: āmantā.
 
-Yato vā pana avijjānusayaṃ parijānāti tato mānānusayaṃ parijānātitī: dukkhāya vedanāya tato avijjānusayaṃ parijānāti, no ca tato mānānusayaṃ parijānāti. Kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tato avijjānusayañca parijānāti, mānānusayañca parijānāti.
+Yato vā pana avijjānusayaṃ parijānāti tato mānānusayaṃ parijānātīti: dukkhāya vedanāya tato avijjānusayaṃ parijānāti, no ca tato mānānusayaṃ parijānāti. Kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tato avijjānusayañca parijānāti, mānānusayañca parijānāti.
 
 52-54. Yato diṭṭhānusayaṃ parijānāti tato vicikicchānusayaṃ parijānātīti: āmantā.
 
@@ -200,7 +198,7 @@ Yato vā pana avijjānusayaṃ parijānāti tato bhavarāgānusayaṃ parijānā
 
 ##### *[BJT Page 406]*
 
-Yato vā pana mānunusayaṃ parijānāti tato kāmarāgānusayañca paṭighānusayañca parijānātīti: rūpadhātuyā arūpadhātuyā tato mānānusayaṃ parijānāti, no ca tato kāmarāgānusayañca paṭighānusayañca parijānāti, kāmadhātuyā dvīsu vedanāsu tato mānānusayañca kāmarāgānusayañca parijānāti, no ca tato paṭighānusayaṃ parijānāti.
+Yato vā pana mānānusayaṃ parijānāti tato kāmarāgānusayañca paṭighānusayañca parijānātīti: rūpadhātuyā arūpadhātuyā tato mānānusayaṃ parijānāti, no ca tato kāmarāgānusayañca paṭighānusayañca parijānāti, kāmadhātuyā dvīsu vedanāsu tato mānānusayañca kāmarāgānusayañca parijānāti, no ca tato paṭighānusayaṃ parijānāti.
 
 59-60. Yato kāmarāgānusayañca paṭighānusayañca parijānāti tato diṭṭhānusayaṃ -pe- vicikicchānusayaṃ parijānātīti: natthi.
 
@@ -240,7 +238,7 @@ Yato vā pana avijjānusayaṃ parijānāti tato kāmarāgānusayañca paṭigh�
 
 ##### *[BJT Page 410]*
 
-Yato vā pana vicikichānusayaṃ parijānāti tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca parijānātīti: rūpadhātuyā arūpadhātuyā tato vicikicchānusayañca mānānusayañca diṭṭhānusayañca parijānāti, no ca tato kāmarāgānusayañca paṭighānusayañca parijānāti. Kāmadhātuyā dvīsu vedanāsu tato vicikicchānusayañca kāmarāgānusayañca mānānusayañca diṭṭhānusayañca parijānāti, no ca tato paṭighānusayaṃ parijānāti. Dukkhāya vedanāya tato vicikicchānusayañca paṭighānusayañca diṭṭhānusayañca parijānāti, no ca tato kāmarāgānusayañca mānānusayañca parijānāti. -pe- (catukkamūlakaṃ)
+Yato vā pana vicikicchānusayaṃ parijānāti tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca parijānātīti: rūpadhātuyā arūpadhātuyā tato vicikicchānusayañca mānānusayañca diṭṭhānusayañca parijānāti, no ca tato kāmarāgānusayañca paṭighānusayañca parijānāti. Kāmadhātuyā dvīsu vedanāsu tato vicikicchānusayañca kāmarāgānusayañca mānānusayañca diṭṭhānusayañca parijānāti, no ca tato paṭighānusayaṃ parijānāti. Dukkhāya vedanāya tato vicikicchānusayañca paṭighānusayañca diṭṭhānusayañca parijānāti, no ca tato kāmarāgānusayañca mānānusayañca parijānāti. -pe- (catukkamūlakaṃ)
 
 70. Yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca parijānāti tato bhavarāgānusayaṃ parijānātīti: natthi.
 
@@ -270,7 +268,7 @@ Yo vā pana yato paṭighānusayaṃ parijānāti so tato kāmarāgānusayaṃ p
 
 Yo vā pana yato mānānusayaṃ parijānāti so tato kāmarāgānusayaṃ parijānātīti: no.
 
-75. 76. Yo yato kāmarāgānusayaṃ parijānāti so tato diṭṭhānusayaṃ -pe- vicikicchānusayaṃ parijānātīti: no.
+75-76. Yo yato kāmarāgānusayaṃ parijānāti so tato diṭṭhānusayaṃ -pe- vicikicchānusayaṃ parijānātīti: no.
 
 Yo vā pana yato vicikicchānusayaṃ parijānāti so tato kāmarāgānusayaṃ parijānātīti: aṭṭhamako dukkhāya vedanāya rūpadhātuyā arūpadhātuyā so tato vicikicchānusayaṃ parijānāti, no ca so tato kāmarāgānusayaṃ parijānāti, sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayaṃ parijānāti, kāmarāgānusayaṃ tadekaṭṭhaṃ parijānāti.
 
@@ -284,7 +282,7 @@ Yo vā pana yato vicikicchānusayaṃ parijānāti so tato kāmarāgānusayaṃ 
 
 Yo vā pana yato bhavarāgānusayaṃ parijānāti so tato kāmarāgānusayaṃ parijānātīti: no.
 
-78. Yo yato kāmarāgānusayaṃ parijānāti se tato avijjānusayaṃ parijānātīti: tadekaṭṭhaṃ parijānāti.
+78. Yo yato kāmarāgānusayaṃ parijānāti so tato avijjānusayaṃ parijānātīti: tadekaṭṭhaṃ parijānāti.
 
 Yo vā pana yato avijjānusayaṃ parijānāti so tato kāmarāgānusayaṃ parijānātīti: no.
 
@@ -350,7 +348,7 @@ Yo vā pana yato mānānusayaṃ parijānāti so tato kāmarāgānusayañca pa�
 
 95-96. Yo yato kāmarāgānusayañca paṭighānusayañca parijānāti so tato diṭṭhānusayaṃ -pe- vicikicchānusayaṃ parijānātīti: natthi.
 
-Yo vā pana yato vicikicchānusayaṃ parijānāti so tato kāmarāgānusayañca paṭighānusayañca parijānātīti: aṭṭhamako rūpadhātuyā arūpadhātuyā so tato vicikicchānusayaṃ parijānāti, no ca so tato kāmarāgānusayañca paṭighānusayañca parijānāti, sveva puggalo kāmadhātuyā dvīsu vedanāsu se tato vicikicchānusayañca parijānāti, kāmarāgānusayañca tadekaṭṭhaṃ parijānāti, no ca so tato paṭighānusayaṃ parijānāti, sveva puggalo dukkhāya vedanāya so tato vicikicchānusayañca parijānāti, paṭighānusayañca tadekaṭṭhaṃ parijānāti, no ca so tato kāmarāgānusayaṃ parijānāti.
+Yo vā pana yato vicikicchānusayaṃ parijānāti so tato kāmarāgānusayañca paṭighānusayañca parijānātīti: aṭṭhamako rūpadhātuyā arūpadhātuyā so tato vicikicchānusayaṃ parijānāti, no ca so tato kāmarāgānusayañca paṭighānusayañca parijānāti, sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayañca parijānāti, kāmarāgānusayañca tadekaṭṭhaṃ parijānāti, no ca so tato paṭighānusayaṃ parijānāti, sveva puggalo dukkhāya vedanāya so tato vicikicchānusayañca parijānāti, paṭighānusayañca tadekaṭṭhaṃ parijānāti, no ca so tato kāmarāgānusayaṃ parijānāti.
 
 97. Yo yato kāmarāgānusayañca paṭighānusayañca parijānāti so tato bhavarāgānusayaṃ parijānātīti: natthi.
 
@@ -368,7 +366,7 @@ Yo vā pana yato avijjānusayaṃ parijānāti so tato kāmarāgānusayañca pa�
 
 99-100. Yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca parijānāti so tato diṭṭhānusayaṃ -pe- vicikicchānusayaṃ parijānātīti: natthi.
 
-Yo vā pana yato vicikicchānusayaṃ parijānāti se tato kāmarāgānusayañca parighānusayañca mānānusayañca parijānātīti: aṭṭhamako rūpadhātuyā arūpadhātuyā so tato vicikicchānusayañca parijānāti, mānānusayañca tadekaṭṭhaṃ parijānāti, no ca so tato kāmarāgānusayañca paṭighānusayañca parijānāti, sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayañca parijānāti, kāmarāgānusayañca mānānusayañca tadekaṭṭhaṃ parijānāti, no ca so tato paṭighānusayaṃ parijānāti, sveva puggalo dukkhāya vedanāya so tato vicikicchānusayañca parijānāti, paṭighānusayañca tadekaṭṭhaṃ parijānāti, no ca so tato kāmarāgānusayañca mānānusayañca parijānāti.
+Yo vā pana yato vicikicchānusayaṃ parijānāti so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca parijānātīti: aṭṭhamako rūpadhātuyā arūpadhātuyā so tato vicikicchānusayañca parijānāti, mānānusayañca tadekaṭṭhaṃ parijānāti, no ca so tato kāmarāgānusayañca paṭighānusayañca parijānāti, sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayañca parijānāti, kāmarāgānusayañca mānānusayañca tadekaṭṭhaṃ parijānāti, no ca so tato paṭighānusayaṃ parijānāti, sveva puggalo dukkhāya vedanāya so tato vicikicchānusayañca parijānāti, paṭighānusayañca tadekaṭṭhaṃ parijānāti, no ca so tato kāmarāgānusayañca mānānusayañca parijānāti.
 
 101. Yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca parijānāti so tato bhavarāgānusayaṃ parijānātīti: natthi.
 
@@ -386,7 +384,7 @@ Yo vā pana yato avijjānusayaṃ parijānāti so tato kāmarāgānusayañca pa�
 
 103-105. Yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca parijānāti so tato vicikicchānusayaṃ parijānātīti: natthi.
 
-Yo vā pana yato vicikicchānusayaṃ parijānāti se tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca parijānātīti: aṭṭhamako rūpadhātuyā arūpadhātuyā so tato vicikicchānusayañca diṭṭhānusayañca parijānāti, mānānusayañca tadekaṭṭhaṃ parijānāti, no ca so tato kāmarāgānusayañca paṭighānusayañca parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayañca diṭṭhānusayañca parijānāti, kāmarāgānusayañca mānānusayañca tadekaṭṭhaṃ parijānāti, no ca so tato paṭighānusayaṃ parijānāti. Sveva puggalo dukkhāya vedanāya so tato vicikicchānusayañca diṭṭhānusayañca parijānāti, paṭighānusayañca tadekaṭṭhaṃ parijānāti, no ca so tato kāmarāgānusayañca mānānusayañca parijānāti. -pe- (catukkamūlakaṃ)
+Yo vā pana yato vicikicchānusayaṃ parijānāti so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca parijānātīti: aṭṭhamako rūpadhātuyā arūpadhātuyā so tato vicikicchānusayañca diṭṭhānusayañca parijānāti, mānānusayañca tadekaṭṭhaṃ parijānāti, no ca so tato kāmarāgānusayañca paṭighānusayañca parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayañca diṭṭhānusayañca parijānāti, kāmarāgānusayañca mānānusayañca tadekaṭṭhaṃ parijānāti, no ca so tato paṭighānusayaṃ parijānāti. Sveva puggalo dukkhāya vedanāya so tato vicikicchānusayañca diṭṭhānusayañca parijānāti, paṭighānusayañca tadekaṭṭhaṃ parijānāti, no ca so tato kāmarāgānusayañca mānānusayañca parijānāti. -pe- (catukkamūlakaṃ)
 
 106. Yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca parijānāti so tato bhavarāgānusayaṃ parijānātīti: natthi.
 
@@ -394,7 +392,7 @@ Yo vā pana yato bhavarāgānusayaṃ parijānāti so tato kāmarāgānusayañca
 
 107. Yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca parijānāti so tato avijjānusayaṃ parijānātīti: natthi.
 
-Yo vā pana yato avijjānusayaṃ parijānāti so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca parijānātīti: aggamaggasaṅgī dukkhāya vedanāya so tato avijjānusayaṃ parijānāti, no ca so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato avijjānusayañca mānānusayañca parijānāti, no ca so tato kāmarāgānusayañca paṭighānusayañca diṭṭhānusayañca vicikicchānusayañca parijānāti (pañcakamūlakaṃ)
+Yo vā pana yato avijjānusayaṃ parijānāti so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca parijānātīti: aggamaggasamaṅgī dukkhāya vedanāya so tato avijjānusayaṃ parijānāti, no ca so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato avijjānusayañca mānānusayañca parijānāti, no ca so tato kāmarāgānusayañca paṭighānusayañca diṭṭhānusayañca vicikicchānusayañca parijānāti (pañcakamūlakaṃ)
 
 
 <!-- BJT Page 424 -->
@@ -470,7 +468,7 @@ Yo vā pana vicikicchānusayaṃ na parijānāti so diṭṭhānusayaṃ na pari
 
 127-128. Yo vicikicchānusayaṃ na parijānāti so bhavarāgānusayaṃ -pe- avijjānusayaṃ na parijānātīti: aggamaggasamaṅgī vicikicchānusayaṃ na parijānāti, no ca so avijjānusayaṃ na parijānāti. Aggamaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā vicikicchānusayañca na parijānanti, avijjānusayañca na parijānanti.
 
-Yo vā pana avijjānusayaṃ parijānāti so vicikicchānusayaṃ na parijānātīti: aṭṭhamako avijjānusayaṃ na parijānāti, no ca so vicikicchānusayaṃ na parijānāti, aggamaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā avijjānusayañca na parijānanti, vicikicchānusayañca na parijānanti.
+Yo vā pana avijjānusayaṃ na parijānāti so vicikicchānusayaṃ na parijānātīti: aṭṭhamako avijjānusayaṃ na parijānāti, no ca so vicikicchānusayaṃ na parijānāti, aggamaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā avijjānusayañca na parijānanti, vicikicchānusayañca na parijānanti.
 
 129. Yo bhavarāgānusayaṃ na parijānāti so avijjānusayaṃ na parijānātīti: āmantā.
 
@@ -570,7 +568,7 @@ Yato vā pana vicikicchānusayaṃ na parijānāti tato paṭighānusayaṃ na p
 
 154. Yato paṭighānusayaṃ na parijānāti tato bhavarāgānusayaṃ na parijānātīti: rūpadhātuyā arūpadhātuyā tato paṭighānusayaṃ na parijānāti, no ca tato bhavarāgānusayaṃ na parijānāti, kāmadhātuyā dvīsu vedanāsu apariyāpanne tato paṭighānusayañca na parijānāti. Bhavarāgānusayañca na parijānāti.
 
-Yato vā pana bhavarāgānusayaṃ na parijānāti tato paṭighānusayaṃ na parijānātīti: dukkhāya vedanāya tato bhavarāgānusayaṃ na parijānāti, kāmadhātuyā dvīsu vedanāsu apariyāpanne tato bhavarāgānusayañca na parijānāti, paṭighānusayañca na parijānāti.
+Yato vā pana bhavarāgānusayaṃ na parijānāti tato paṭighānusayaṃ na parijānātīti: dukkhāya vedanāya tato bhavarāgānusayaṃ na parijānāti, no ca tato paṭighānusayaṃ na parijānāti. Kāmadhātuyā dvīsu vedanāsu apariyāpanne tato bhavarāgānusayañca na parijānāti, paṭighānusayañca na parijānāti.
 
 155. Yato paṭighānusayaṃ na parijānāti tato avijjānusayaṃ na parijānātīti: kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tato paṭighānusayaṃ na parijānāti, no ca tato avijjānusayaṃ na parijānāti, apariyāpanne tato paṭighānusayañca na parijānāti, avijjānusayañca na parijānāti.
 
@@ -640,7 +638,7 @@ Yato vā pana avijjānusayaṃ na parijānāti tato kāmarāgānusayañca paṭi
 
 171-172. Yato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti tato diṭṭhānusayaṃ -pe- vicikicchānusayaṃ na parijānātīti: āmantā.
 
-Yato vā pana vacikicicchānusayaṃ na parijānāti tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānātīti: āmantā.
+Yato vā pana vicikicchānusayaṃ na parijānāti tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānātīti: āmantā.
 
 173. Yato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti tato bhavarāgānusayaṃ na parijānātīti: āmantā.
 
@@ -696,7 +694,7 @@ Yo vā pana yato mānānusayaṃ na parijānāti so tato kāmarāgānusayaṃ na
 
 183-184. Yo yato kāmarāgānusayaṃ na parijānāti so tato diṭṭhānusayaṃ -pe- vicikicchānusayaṃ na parijānātīti: aṭṭhamako kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayaṃ na parijānāti, no ca so tato vicikicchānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato kāmarāgānusayañca na parijānāti, vicikicchānusayañca na parijānāti. Anāgāmimaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca na parijānanti, vicikicchānusayañca na parijānanti.
 
-Yo vā pana yato vicikicchānusayaṃ na parijānāti so tato kāmarāgānusayaṃ na parijānātīti: anāgāmimaggasamaṅgī kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayaṃ na parijānāti, no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo dukkhāya vedanāya rūpadhātuyā arūpadhātuyā apariyāpane so tato vicikicchānusayañca na parijānāti, kāmarāgānusayañca na parijānāti. Anāgāmimaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha vicikicchānusayañca na parijānanti, kāmarāgānusayañca na parijānanti.
+Yo vā pana yato vicikicchānusayaṃ na parijānāti so tato kāmarāgānusayaṃ na parijānātīti: anāgāmimaggasamaṅgī kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayaṃ na parijānāti, no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo dukkhāya vedanāya rūpadhātuyā arūpadhātuyā apariyāpanne so tato vicikicchānusayañca na parijānāti, kāmarāgānusayañca na parijānāti. Anāgāmimaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha vicikicchānusayañca na parijānanti, kāmarāgānusayañca na parijānanti.
 
 
 <!-- BJT Page 454 -->
@@ -704,7 +702,7 @@ Yo vā pana yato vicikicchānusayaṃ na parijānāti so tato kāmarāgānusaya�
 
 ##### *[BJT Page 454]*
 
-185. Yo yato kāmarāgānusayaṃ na parijānāti so tato bhavarāgānusayaṃ na parijānātīti: aggamaggasamaṅgī rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayaṃ na parijānāti, no ca so tato bhavarānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā tīsu vedanāsu apariyāpanne so tato kāmarāgānusayañca na parijānāti, bhavarāgānusayañca na parijānāti, dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca na parijānanti. Bhavarāgānusayañca na parijānanti.
+185. Yo yato kāmarāgānusayaṃ na parijānāti so tato bhavarāgānusayaṃ na parijānātīti: aggamaggasamaṅgī rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayaṃ na parijānāti, no ca so tato bhavarāgānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā tīsu vedanāsu apariyāpanne so tato kāmarāgānusayañca na parijānāti, bhavarāgānusayañca na parijānāti, dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca na parijānanti. Bhavarāgānusayañca na parijānanti.
 
 Yo vā pana yato bhavarāgānusayaṃ na parijānāti so tato kāmarāgānusayaṃ na parijānātīti: anāgāmimaggasamaṅgī kāmadhātuyā dvīsu vedanāsu so tato bhavarāgānusayaṃ na parijānāti, no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo dukkhāya vedanāya rūpadhātuyā arūpadhātuyā apariyāpanne so tato bhavarāgānusayañca na parijānāti, kāmarāgānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha bhavarāgānusayañca na parijānanti, kāmarāgānusayañca na parijānanti.
 
@@ -756,7 +754,7 @@ Yo vā pana yato bhavarāgānusayaṃ na parijānāti so tato mānānusayaṃ na
 
 195. Yo yato mānānusayaṃ na parijānāti so tato avijjānusayaṃ na parijānātīti: aggamaggasamaṅgī dukkhāya vedanāya so tato mānānusayaṃ na parijānāti, no ca so tato avijjānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato mānānusayañca na parijānāti avijjānusayañca na parijānāti, aggamaggasamaṅgiṃ ṭhapetvā avasesā puggalā sabbattha mānānusayañca na parijānanti, avijjānusayañca na parijānanti.
 
-Yo vā pana yato avijjānusayaṃ na parijānāti se tato mānānusayaṃ na parijānātīti: āmantā.
+Yo vā pana yato avijjānusayaṃ na parijānāti so tato mānānusayaṃ na parijānātīti: āmantā.
 
 
 <!-- BJT Page 462 -->
@@ -770,7 +768,7 @@ Yo vā pana yato vicikicchānusayaṃ na parijānāti so tato diṭṭhānusaya�
 
 199. Yo yato vicikicchānusayaṃ na parijānāti so tato bhavarāgānusayaṃ na parijānātīti: aggamaggasamaṅgī rūpadhātuyā arūpadhātuyā so tato vicikicchānusayaṃ na parijānāti, no ca so tato bhavarāgānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā tīsu vedanāsu apariyāpanne so tato vicikicchānusayañca na parijānāti, bhavarāgānusayañca na parijānāti, aggamaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha vicikicchānusayañca na parijānanti, bhavarāgānusayañca na parijānanti.
 
-Yo vā pana yato bhavarāgānusayaṃ na parijānāti so tato vicikicchānusayaṃ na parijānātīti: aṭṭhamako kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato bhavarāgānānusayaṃ na parijānāti, no ca so tato vicikicchānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato bhavarāgānusayañca na parijānāti, vicikicchānusayañca na parijānāti. Aggamaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha bhavarāgānusayañca na parijānanti, vicikicchānusayañca na parijānanti.
+Yo vā pana yato bhavarāgānusayaṃ na parijānāti so tato vicikicchānusayaṃ na parijānātīti: aṭṭhamako kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato bhavarāgānusayaṃ na parijānāti, no ca so tato vicikicchānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato bhavarāgānusayañca na parijānāti, vicikicchānusayañca na parijānāti. Aggamaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha bhavarāgānusayañca na parijānanti, vicikicchānusayañca na parijānanti.
 
 200. Yo yato vicikicchānusayaṃ na parijānāti so tato avijjānusayaṃ na parijānātīti: aggamaggasamaṅgī kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato vicikicchānusayaṃ na parijānāti, no ca so tato avijjānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato vicikicchānusayañca na parijānāti, avijjānusayañca na parijānāti. Aggamaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha vicikicchānusayañca na parijānanti, avijjānusayañca na parijānanti.
 
@@ -784,7 +782,7 @@ Yo vā pana yato avijjānusayaṃ na parijānāti so tato vicikicchānusayaṃ n
 
 201. Yo yato bhavarāgānusayaṃ na parijānāti so tato avijjānusayaṃ na parijānātīti: aggamaggasamaṅgī kāmadhātuyā tīsu vedanāsu so tato bhavarāgānusayaṃ na parijānāti, no ca so tato avijjānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato bhavarāgānusayañca na parijānāti, avijjānusayañca na parijānāti. Aggamaggasamaṅgiṃ ṭhapetvā avasesā puggalā sabbattha bhavarāgānusayañca na parijānanti, avijjānusayañca na parijānanti.
 
-Yo vā pana yato avijjānusayaṃ na parijānāti se tato bhavarāgānusayaṃ na parijānātīti: āmantā. (ekakamūlakaṃ)
+Yo vā pana yato avijjānusayaṃ na parijānāti so tato bhavarāgānusayaṃ na parijānātīti: āmantā. (ekakamūlakaṃ)
 
 202. Yo yato kāmarāgānusayañca paṭighānusayañca na parijānāti so tato mānānusayaṃ na parijānātīti: aggamaggasamaṅgī kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayañca paṭighānusayañca na parijānāti, no ca so tato mānānusayaṃ na parijānāti. Sveva puggalo dukkhāya vedanāya apariyāpanne so tato kāmarāgānusayañca paṭighānusayañca na parijānāti, mānānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca paṭighānusayañca na parijānanti, mānānusayañca na parijānanti.
 
@@ -796,7 +794,7 @@ Yo vā pana yato mānānusayaṃ na parijānāti so tato kāmarāgānusayañca p
 
 ##### *[BJT Page 466]*
 
-203-204. Yo yato kāmarāgānusayañca paṭighānusayañca na parijānāti so tato diṭṭhānusayaṃ -pe- vicikicchānusayaṃ na parijānātīti: aṭṭhamako kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā se tato kāmarāgānusayañca paṭighānusayañca na parijānāti, no ca so tato vicikicchānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato kāmarāgānusayañca paṭighānusayañca na parijānāti, vicikicchānusayañca na parijānāti. Anāgāmimaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca paṭighānusayañca na parijānanti, vicikacichānusayañca na parijānanti.
+203-204. Yo yato kāmarāgānusayañca paṭighānusayañca na parijānāti so tato diṭṭhānusayaṃ -pe- vicikicchānusayaṃ na parijānātīti: aṭṭhamako kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayañca paṭighānusayañca na parijānāti, no ca so tato vicikicchānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato kāmarāgānusayañca paṭighānusayañca na parijānāti, vicikicchānusayañca na parijānāti. Anāgāmimaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca paṭighānusayañca na parijānanti, vicikicchānusayañca na parijānanti.
 
 Yo vā pana yato vicikicchānusayaṃ na parijānāti so tato kāmarāgānusayañca paṭighānusayañca na parijānātīti: anāgāmimaggasamaṅgī dukkhāya vedanāya so tato vicikicchānusayañca kāmarāgānusayañca na parijānāti, no ca so tato paṭighānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayañca paṭighānusayañca na parijānāti, no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato vicikicchānusayañca na parijānāti, kāmarāgānusayañca paṭighānusayañca na parijānāti. Anāgāmimaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha vicikicchānusayañca na parijānanti, kāmarāgānusayañca paṭighānusayañca na parijānanti.
 
@@ -828,7 +826,7 @@ Yo vā pana yato vicikicchānusayaṃ na parijānāti so tato kāmarāgānusaya�
 
 209. Yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti so tato bhavarāgānusayaṃ na parijānātīti: āmantā.
 
-Yo vā pana yato bhavarāgānusayaṃ na parijānāti so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānātīti: anāgāmimaggasamaṅgī dukkhāya vedanāya so tato bhavarāgānusayañca kāmarāgānusayañca mānānusayañca na parijānāti, no ca so tato paṭighānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato bhavarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti, no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato bhavarāgānusayañca na parijānāti, kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti. Aggamaggasamaṅgī kāmadhātuyā dvīsu vedanāsu so tato bhavarāgānusayañca kāmarāgānusayañca paṭighānusayañca na parijānāti, no ca so tato mānānusayaṃ na parijānāti. Sveva puggalo dukkhāya vedanāya apariyāpanne so tato bhavarāgānusayañca na parijānāti, kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnañca ṭhapetvā avasesā puggalā sabbattha bhavarāgānusayañca na parijānanti, kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānanti.
+Yo vā pana yato bhavarāgānusayaṃ na parijānāti so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānātīti: anāgāmimaggasamaṅgī dukkhāya vedanāya so tato bhavarāgānusayañca kāmarāgānusayañca mānānusayañca na parijānāti, no ca so tato paṭighānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato bhavarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti, no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato bhavarāgānusayañca na parijānāti, kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti. Aggamaggasamaṅgī kāmadhātuyā dvīsu vedanāsu so tato bhavarāgānusayañca kāmarāgānusayañca paṭighānusayañca na parijānāti, no ca so tato mānānusayaṃ na parijānāti. Sveva puggalo dukkhāya vedanāya apariyāpanne so tato bhavarāgānusayañca na parijānāti, kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha bhavarāgānusayañca na parijānanti, kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānanti.
 
 
 <!-- BJT Page 472 -->
@@ -836,7 +834,7 @@ Yo vā pana yato bhavarāgānusayaṃ na parijānāti so tato kāmarāgānusaya�
 
 ##### *[BJT Page 472]*
 
-210. Yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti so tato avijjānusayaṃ na parijānātīti: aggamaggasamaṅgī dukkhāya vedanāya so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti, no ca so tato avijjānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti, avijjānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca paṭighānusayañca mānānāsayañca na parijānanti, avijjānusayañca na parijānanti.
+210. Yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti so tato avijjānusayaṃ na parijānātīti: aggamaggasamaṅgī dukkhāya vedanāya so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti, no ca so tato avijjānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti, avijjānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānanti, avijjānusayañca na parijānanti.
 
 Yo vā pana yato avijjānusayaṃ na parijānāti so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānātīti: anāgāmimaggasamaṅgī dukkhāya vedanāya so tato avijjānusayañca kāmarāgānusayañca mānānusayañca na parijānāti, no ca so tato paṭighānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato avijjānusayañca paṭighānusayañca mānānusayañca na parijānāti, no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato avijjānusayañca na parijānāti, kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha avijjānusayañca na parijānanti, kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānanti. (tikamūlakaṃ)
 
@@ -864,7 +862,7 @@ Yo vā pana yato bhavarāgānusayaṃ na parijānāti so tato kāmarāgānusaya�
 
 Kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti. Aggamaggasamaṅgī kāmadhātuyā dvīsu vedanāsu so tato bhavarāgānusayañca kāmarāgānusayañca paṭighānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti, no ca so tato mānānusayaṃ na parijānāti. Sveva puggalo dukkhāya vedanāya apariyāpanne so tato bhavarāgānusayañca na parijānāti, kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnañca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha bhavarāgānusayañca na parijānanti, kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānanti.
 
-215. Yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti so tato avijjānusayaṃ na parijānātīti: aggamaggasamaṅgī dukkhāya vedanāya so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti, no ca so tato avijjānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato kāmarāgānusayañca parighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti, avijjānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnañca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānanti avijjānusayañca na parijānanti.
+215. Yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti so tato avijjānusayaṃ na parijānātīti: aggamaggasamaṅgī dukkhāya vedanāya so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti, no ca so tato avijjānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti, avijjānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnañca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānanti avijjānusayañca na parijānanti.
 
 Yo vā pana yato avijjānusayaṃ na parijānāti so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānātīti: aṭṭhamako kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato avijjānusayañca kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti, no ca so tato diṭṭhānusayañca vicikicchānusayañca na parijānāti. Sveva puggalo apariyāpanne so tato avijjānusayañca na parijānāti. Kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti. Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato avijjānusayañca kāmarāgānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti, no ca so tato paṭighānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato avijjānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti,
 
@@ -970,7 +968,7 @@ Yassa vā pana mānānusayo pahīno tassa kāmarāgānusayo ca paṭighānusayo 
 
 Yassa vā pana vicikicchānusayo pahīno tassa kāmarāgānusayo ca paṭighānusayo ca pahīnāti; dvinnaṃ puggalānaṃ vicikicchānusayo pahīnā, no ca tesaṃ kāmarāgānusayo ca paṭighānusayo ca pahīnā, dvinnaṃ puggalānaṃ vicikicchānusayo ca pahīno, kāmarāgānusayo ca paṭighānusayo ca pahīnā.
 
-25-26. Yassa kāmarāgānusayo ca paṭighānusayo ca pahīnā tassa bhavarāgānusayo -pe- avijjānusayo pahīnoti: ānāgāmissa kāmarāgānusayo ca paṭighānusayo ca pahīnā, no ca tassa avijjānusayo pahīno. Arahato kāmarāgānusayo ca paṭighānusayo ca pahīnā, avijjānusayo ca pahīno.
+25-26. Yassa kāmarāgānusayo ca paṭighānusayo ca pahīnā tassa bhavarāgānusayo -pe- avijjānusayo pahīnoti: anāgāmissa kāmarāgānusayo ca paṭighānusayo ca pahīnā, no ca tassa avijjānusayo pahīno. Arahato kāmarāgānusayo ca paṭighānusayo ca pahīnā, avijjānusayo ca pahīno.
 
 Yassa vā pana avijjānusayo pahīno tassa kāmarāgānusayo ca paṭighānusayo ca pahīnāti: āmantā. (dukamūlakaṃ).
 
@@ -1040,7 +1038,7 @@ Yattha vā pana mānānusayo pahīno tattha paṭighānusayo pahīnoti: na vatta
 
 44-45. Yattha paṭighānusayo pahīno tattha diṭṭhānusayo -pe- vicikicchānusayo pahīnoti: āmantā.
 
-Yattha vā pana vicikicchānusayo pahīno tattha paṭighānusayo pahīnoti: kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā ettha vicikicchānusayo pahīno, paṭighānusayena vattabbo pahīnoti vā appahīnoti vā. Dukkhāya vedanāya ettha vicikicchānusayo ca pahīno, paṭighānusayo ca pahīno.
+Yattha vā pana vicikicchānusayo pahīno tattha paṭighānusayo pahīnoti: kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā ettha vicikicchānusayo pahīno, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Dukkhāya vedanāya ettha vicikicchānusayo ca pahīno, paṭighānusayo ca pahīno.
 
 46. Yattha paṭighānusayo pahīno tattha bhavarāgānusayo pahīnoti: na vattabbo pahīnoti vā appahīnoti vā.
 
@@ -1104,7 +1102,7 @@ Yattha vā pana bhavarāgānusayo pahīno tattha kāmarāgānusayo ca paṭighā
 
 62. Yattha kāmarāgānusayo ca paṭighānusayo ca pahīnā tattha avijjānusayo pahīnoti: natthi.
 
-Yattha vā pana avijjānusayo pahīno tata kāmarāgānusayo ca paṭighānusayo ca pahīnāti: rūpadhātuyā arūpadhātuyā ettha avijjānusayo ca pahīno, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Kāmadhātuyā dvīsu vedanāsu ettha avijjānusayo ca kāmarāgānusayo ca pahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Dukkhāya vedanāya ettha avijjānusayo ca paṭighānusayo ca pahīnā, kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā. (dukamūlakaṃ)
+Yattha vā pana avijjānusayo pahīno tattha kāmarāgānusayo ca paṭighānusayo ca pahīnāti: rūpadhātuyā arūpadhātuyā ettha avijjānusayo pahīno, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Kāmadhātuyā dvīsu vedanāsu ettha avijjānusayo ca kāmarāgānusayo ca pahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Dukkhāya vedanāya ettha avijjānusayo ca paṭighānusayo ca pahīnā, kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā. (dukamūlakaṃ)
 
 
 <!-- BJT Page 498 -->
@@ -1132,7 +1130,7 @@ Yattha vā pana avijjānusayo pahīno tattha kāmarāgānusayo ca paṭighānusa
 
 ##### *[BJT Page 500]*
 
-Yattha vā pana vicikicchānusayo pahīno, tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca pahīnāti: rūpadhātuyā arūpadhātuyā ettha vicikicchānusayo ca mānānusayo ca diṭṭhānusayo ca pahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Kamādhātuyā dvīsu vedanāsu ettha vicikicchānusayo ca kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca pahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Dukkhāya vedanāya ettha vicikicchānusayo ca paṭighānusayo ca diṭṭhānusayo ca pahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. (catukkamūlakaṃ)
+Yattha vā pana vicikicchānusayo pahīno, tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca pahīnāti: rūpadhātuyā arūpadhātuyā ettha vicikicchānusayo ca mānānusayo ca diṭṭhānusayo ca pahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Kāmadhātuyā dvīsu vedanāsu ettha vicikicchānusayo ca kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca pahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Dukkhāya vedanāya ettha vicikicchānusayo ca paṭighānusayo ca diṭṭhānusayo ca pahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. (catukkamūlakaṃ)
 
 70. Yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca pahīnā tattha bhavarāgānusayo pahīnoti: natthi.
 
@@ -1188,7 +1186,7 @@ Yassa vā pana yattha bhavarāgānusayo pahīno tassa tattha kāmarāgānusayo p
 
 78. Yassa yattha kāmarāgānusayo pahīno tassa tattha avijjānusayo pahīnoti: anāgāmissa kāmadhātuyā dvīsu vedanāsu tassa tattha kāmarāgānusayo pahīno, no ca tassa tattha avijjānusayo pahīno. Arahato kāmadhātuyā dvīsu vedanāsu tassa tattha kāmarāgānusayo ca pahīno, avijjānusayo ca pahīno.
 
-Yassa vā pana yattha avijjānusayo pahīno tassa tattha kāmarāgānusayo pahīnoti: arahato dukkhāya vedanāya rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo pahīno, kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tesaṃ tattha avijjānusayo ca pahīno. Kāmarāgānusayo ca pahīno.
+Yassa vā pana yattha avijjānusayo pahīno tassa tattha kāmarāgānusayo pahīnoti: arahato dukkhāya vedanāya rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo pahīno, kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca pahīno. Kāmarāgānusayo ca pahīno.
 
 79. Yassa yattha paṭighānusayo pahīno tassa tattha mānānusayo pahīnoti: na vattabbo pahīnoti vā appahīnoti vā.
 
@@ -1200,7 +1198,7 @@ Yassa vā pana yattha vicikicchānusayo pahīno tassa tattha paṭighānusayo pa
 
 82. Yassa yattha paṭighānusayo pahīno tassa tattha bhavarāgānusayo pahīnoti: na vattebbā pahīnoti vā appahīnoti vā,
 
-Yassa vā pana yattha bhavarāgānusayo pahīno tassa tattha paṭighānusayo pahīnoti: na vattabbā pahīnoti vā appahīnoti vā.
+Yassa vā pana yattha bhavarāgānusayo pahīno tassa tattha paṭighānusayo pahīnoti: na vattabbo pahīnoti vā appahīnoti vā.
 
 
 <!-- BJT Page 508 -->
@@ -1210,7 +1208,7 @@ Yassa vā pana yattha bhavarāgānusayo pahīno tassa tattha paṭighānusayo pa
 
 83. Yassa yattha paṭighānusayo pahīno tassa tattha avijjānusayo pahīnoti: anāgāmissa dukkhāya vedanāya tassa tattha paṭighānusayo pahīno, no ca tassa tattha avijjānusayo pahīno. Arahato dukkhāya vedanāya tassa tattha paṭighānusayo ca pahīno, avijjānusayo ca pahīno.
 
-Yassa vā pana yatthi avijjānusayo pahīno tassa tattha paṭighānusayo pahīnoti: arahato kāmādhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo pahīno, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo ca pahīno, paṭighānusayo ca pahīno.
+Yassa vā pana yattha avijjānusayo pahīno tassa tattha paṭighānusayo pahīnoti: arahato kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo pahīno, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo ca pahīno, paṭighānusayo ca pahīno.
 
 84-85. Yassa tattha mānānusayo pahīno tassa tattha diṭṭhānusayo -pe- vicikicchānusayo pahīnoti: āmantā.
 
@@ -1238,7 +1236,7 @@ Yassa vā pana tattha vicikicchānusayo pahīno tassa tattha diṭṭhānusayo p
 
 Yassa vā pana yattha bhavarāgānusayo pahīno tassa tattha vicikicchānusayo pahīnoti: āmantā.
 
-92. Yassa yattha vicikicchānusayo pahīno tassa tattha avijjānusayo pahīnoti: tiṇṇaṃ puggalānaṃ kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā tesaṃ tattha vicikicchānusayo pahīno, ne ca tesaṃ tattha avijjānusayo pahīno. Arahato kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha vicikicchānusayo ca pahīno, avijjānusayo ca pahīno.
+92. Yassa yattha vicikicchānusayo pahīno tassa tattha avijjānusayo pahīnoti: tiṇṇaṃ puggalānaṃ kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā tesaṃ tattha vicikicchānusayo pahīno, no ca tesaṃ tattha avijjānusayo pahīno. Arahato kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha vicikicchānusayo ca pahīno, avijjānusayo ca pahīno.
 
 Yassa vā pana tattha avijjānusayo pahīno tassa tattha vicikicchānusayo pahīnoti: āmantā.
 
@@ -1254,11 +1252,11 @@ Yassa vā pana yattha avijjānusayo pahīno tassa tattha bhavarāgānusayo pahī
 
 94. Yassa yattha kāmarāgānusayo ca paṭighānusayo ca pahīnā tassa tattha mānānusayo pahīnoti: natthi.
 
-Yassa vā pana yattha mānānusayo pahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca pahīnāti: arahato rūpadhātuyā arūpadhātuyā tassa tattha mānānusayo pahīno, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā ppahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha mānānusayo ca kāmarāgānusayo ca pahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā.
+Yassa vā pana yattha mānānusayo pahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca pahīnāti: arahato rūpadhātuyā arūpadhātuyā tassa tattha mānānusayo pahīno, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha mānānusayo ca kāmarāgānusayo ca pahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā.
 
 95-96. Yassa yattha kāmarāgānusayo ca paṭighānusayo ca pahīnā tassa tattha diṭṭhānusayo -pe- vicikicchānusayo pahīnoti: natthi.
 
-Yassa vā pana yattha vicikicchānusayo pahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca pahīnoti: dvinnaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha vicikicchānusayo pahīno, kāmarāgānusayo ca paṭighānusayo ca na vattabbo pahīnāti vā appahīnoti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha vicikicchānusayo pahīno, no ca tesaṃ tattha kāmarāgānusayo pahīno, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha vicikicchānusayo pahīno, no ca tesaṃ tattha paṭighānusayo pahīno, kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā. Dvinnaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha vicikicchānusayo pahīno, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha vicikicchānusayo ca kāmarāgānusayo ca pahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha vicikicchānusayo ca paṭighānusayo ca pahīnā, kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā.
+Yassa vā pana yattha vicikicchānusayo pahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca pahīnāti: dvinnaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha vicikicchānusayo pahīno, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnoti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha vicikicchānusayo pahīno, no ca tesaṃ tattha kāmarāgānusayo pahīno, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha vicikicchānusayo pahīno, no ca tesaṃ tattha paṭighānusayo pahīno, kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā. Dvinnaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha vicikicchānusayo pahīno, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha vicikicchānusayo ca kāmarāgānusayo ca pahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha vicikicchānusayo ca paṭighānusayo ca pahīnā, kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā.
 
 97. Yassa yattha kāmarāgānusayo ca paṭighānusayo ca pahīnā tassa tattha bhavarāgānusayo pahīnoti: natthi.
 
@@ -1270,7 +1268,7 @@ Yassa vā pana yattha bhavarāgānusayo pahīno tassa tattha kāmarāgānusayo c
 
 ##### *[BJT Page 514]*
 
-98. Yassa yata kāmarāgānusayo ca paṭighānusayo ca pahīnā tassa tattha avijjānusayo pahīnoti: natthi.
+98. Yassa yattha kāmarāgānusayo ca paṭighānusayo ca pahīnā tassa tattha avijjānusayo pahīnoti: natthi.
 
 Yassa vā pana yattha avijjānusayo pahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca pahīnāti: arahato rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo pahīno, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca kāmarāgānusayo ca pahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo ca paṭighānusayo ca pahīnā, kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā (dukamūlakaṃ)
 
@@ -1304,7 +1302,7 @@ Yassa vā pana yattha vicikicchānusayo pahīno tassa tattha kāmarāgānusayo c
 
 ##### *[BJT Page 518]*
 
-No ca tesaṃ tattha mānānusayo pahīno. Kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha vicikicchānusayo ca diṭṭhānusayo ca pahīnā, no ca tesaṃ tattha kāmarāgānusayo ca mānānusayo ca pahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tesaññeva dukkhāya vedanāya tesaṃ tattha vicikicchānusayo ca diṭṭhānusayo ca pahīnā, no ca tesaṃ tattha paṭighānusayo pahīno, kāmarāgānusayo ca mānunusayo ca na vattabbā pahīnāti vā appahīnāti vā. Anāgāmissa rūpadhātuyā arūpadhātuyā tassa tattha vicikicchānusayo ca diṭṭhānusayo ca pahīnā, no ca tassa tattha mānānusayo pahīno, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha vicikicchānusayo ca kāmarāgānusayo ca diṭṭhānusayo ca pahīnā, no ca tassa tattha mānānusayo pahīno, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha vicikicchānusayo ca paṭighānusayo ca diṭṭhānusayo ca pahīnā. Kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Arahato rūpadhātuyā arūpadhātuyā tassa tattha vicikicchānusayo ca mānānusayo ca diṭṭhānusayo ca pahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha vicikicchānusayo ca kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca pahīnā. Paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha vicikicchānusayo ca paṭighānusayo ca diṭṭhānusayo ca pahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. -pe- (catukkamūlakaṃ)
+No ca tesaṃ tattha mānānusayo pahīno. Kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha vicikicchānusayo ca diṭṭhānusayo ca pahīnā, no ca tesaṃ tattha kāmarāgānusayo ca mānānusayo ca pahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tesaññeva dukkhāya vedanāya tesaṃ tattha vicikicchānusayo ca diṭṭhānusayo ca pahīnā, no ca tesaṃ tattha paṭighānusayo pahīno, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Anāgāmissa rūpadhātuyā arūpadhātuyā tassa tattha vicikicchānusayo ca diṭṭhānusayo ca pahīnā, no ca tassa tattha mānānusayo pahīno, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha vicikicchānusayo ca kāmarāgānusayo ca diṭṭhānusayo ca pahīnā, no ca tassa tattha mānānusayo pahīno, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha vicikicchānusayo ca paṭighānusayo ca diṭṭhānusayo ca pahīnā. Kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Arahato rūpadhātuyā arūpadhātuyā tassa tattha vicikicchānusayo ca mānānusayo ca diṭṭhānusayo ca pahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha vicikicchānusayo ca kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca pahīnā. Paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha vicikicchānusayo ca paṭighānusayo ca diṭṭhānusayo ca pahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. -pe- (catukkamūlakaṃ)
 
 106. Yassa yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca pahīnā tassa tattha bhavarāgānusayo pahīnoti: natthi.
 
@@ -1318,7 +1316,7 @@ Yassa vā pana yattha bhavarāgānusayo pahīno tassa tattha kāmarāgānusayo c
 
 107. Yassa yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca pahīnā tassa tattha avijjānusayo pahīnoti: natthi.
 
-Yassa vā pana yattha avijjānusayo pahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca pahīnāti: arahato rūpadhātuyā arūpadhātuyā tesaṃ tattha avijjānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca pahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca pahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo ca paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca pahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. (pañcakamūlakaṃ)
+Yassa vā pana yattha avijjānusayo pahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca pahīnāti: arahato rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca pahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca pahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo ca paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca pahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. (pañcakamūlakaṃ)
 
 108. Yassa yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca bhavarāgānusayo ca pahīnā tassa tattha avijjānusayo pahīnoti: natthi.
 
@@ -1366,7 +1364,7 @@ Yassa vā pana vicikicchānusayo appahīno tassa paṭighānusayo appahīnoti: �
 
 118-119. Yassa paṭighānusayo appahīno tassa bhavarāgānusayo -pe- avijjānusayo appahīnoti: āmantā.
 
-Yassa vā na avijjānusayo appahīno tassa paṭighānusayo appahīnoti: anāgāmissa avijjānusayo appahīno, no ca tassa paṭighānusayo appahīno. Tiṇṇaṃ puggalānaṃ avijjānusayo ca appahīno, paṭighānusayo. Ca appahīno.
+Yassa vā pana avijjānusayo appahīno tassa paṭighānusayo appahīnoti: anāgāmissa avijjānusayo appahīno, no ca tassa paṭighānusayo appahīno. Tiṇṇaṃ puggalānaṃ avijjānusayo ca appahīno, paṭighānusayo. Ca appahīno.
 
 120-121. Yassa mānānusayo appahīno tassa diṭṭhānusayo -pe- vicikicchānusayo appahīnoti: tiṇṇaṃ puggalānaṃ mānānusayo appahīno, no ca tesaṃ vicikicchānusayo appahīno. Puthujjanassa mānānusayo ca appahīno. Vicikicchānusayo ca appahīno.
 
@@ -1450,7 +1448,7 @@ Yattha vā pana mānānusayo appahīno tattha kāmarāgānusayo appahīnoti: rū
 
 147-148. Yattha kāmarāgānusayo appahīno tattha diṭṭhānusayo -pe- vicikicchānusayo appahīnoti: āmantā.
 
-Yattha vā pana vicikicchānusayo appahīno tattha kāmarāgānusayo appahīnoti: dukkhāya vedanāya rūpadhātuyā arūpadhātuyā ettha vicikicchānusayo appahīno, kāmarāgānusayo na vattabbo pahīnoti vā vā appahīnoti vā, kāmadhātuyā dvīsu vedanāsu ettha vicikicchānusayo ca appahīno, kāmarāgānusayo ca appahīno.
+Yattha vā pana vicikicchānusayo appahīno tattha kāmarāgānusayo appahīnoti: dukkhāya vedanāya rūpadhātuyā arūpadhātuyā ettha vicikicchānusayo appahīno, kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā, kāmadhātuyā dvīsu vedanāsu ettha vicikicchānusayo ca appahīno, kāmarāgānusayo ca appahīno.
 
 149. Yattha kāmarāgānusayo appahīno tattha bhavarāgānusayo appahīnoti: na vattabbo pahīnoti vā appahīnoti vā.
 
@@ -1544,7 +1542,7 @@ Yattha vā pana avijjānusayo appahīno tattha kāmarāgānusayo ca paṭighānu
 
 ##### *[BJT Page 538]*
 
-171-172. Yattha kāmarāgānusayo ca paṭighanāsayo ca mānānusayo ca appahīnā tattha diṭṭhānusayo -pe- vicikicchānusayo appahīnoti: natthi.
+171-172. Yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca appahīnā tattha diṭṭhānusayo -pe- vicikicchānusayo appahīnoti: natthi.
 
 Yattha vā pana vicikicchānusayo appahīno tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca appahīnāti: rūpadhātuyā arūpadhātuyā ettha vicikicchānusayo ca mānānusayo ca appahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Kāmadhātuyā dvīsu vedanāsu ettha vicikicchānusayo ca kāmarāgānusayo ca mānānusayo ca appahīnā. Paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Dukkhāya vedanāya ettha vicikicchānusayo ca paṭighānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā.
 
@@ -1554,7 +1552,7 @@ Yattha vā pana bhavarāgānusayo appahīno tattha kāmarāgānusayo ca paṭigh
 
 174. Yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca appahīnā tattha avijjānusayo appahīnoti: natthi.
 
-Yattha vā pana vicikicchānusayo appahīno tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca appahīnāti: rūpadhātuyā arūpadhātuyā ettha vicikicchānusayo ca mānānusayo ca appahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Kāmadhātuyā dvīsu vedanāsu ettha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca appahīnā. Paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Dukkhāya vedanāya ettha avijjānusayo ca paṭighānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. (tikamūlakaṃ)
+Yattha vā pana avijjānusayo appahīno tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca appahīnāti: rūpadhātuyā arūpadhātuyā ettha avijjānusayo ca mānānusayo ca appahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Kāmadhātuyā dvīsu vedanāsu ettha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca appahīnā. Paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Dukkhāya vedanāya ettha avijjānusayo ca paṭighānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. (tikamūlakaṃ)
 
 175-177. Yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca appahīnā tattha vicikicchānusayo appahīnoti: natthi.
 
@@ -1592,7 +1590,7 @@ Yassa vā pana yattha paṭighānusayo appahīno tassa tattha kāmarāgānusayo 
 
 182. Yassa yattha kāmarāgānusayo appahīno tassa tattha mānānusayo appahīnoti: āmantā.
 
-Yassa vā na yattha mānānusayo appahīno tassa tattha kāmarāgānusayo appahīnoti: anāgāmissa rūpadhātuyā arūpadhātuyā tassa tattha mānānusayo appahīno. Kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha mānānusayo appahīno, no ca tassa tattha kāmarāgānusayo appahīno. Tiṇṇaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha mānānusayo appahīno, kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha mānānusayo ca appahīno, kāmarāgānusayo ca appahīno.
+Yassa vā pana yattha mānānusayo appahīno tassa tattha kāmarāgānusayo appahīnoti: anāgāmissa rūpadhātuyā arūpadhātuyā tassa tattha mānānusayo appahīno. Kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha mānānusayo appahīno, no ca tassa tattha kāmarāgānusayo appahīno. Tiṇṇaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha mānānusayo appahīno, kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha mānānusayo ca appahīno, kāmarāgānusayo ca appahīno.
 
 
 <!-- BJT Page 544 -->
@@ -1652,7 +1650,7 @@ Yassa vā pana yattha bhavarāgānusayo appahīno tassa tattha mānānusayo appa
 
 Yassa vā pana yattha avijjānusayo appahīno tassa tattha mānānusayo appahīnoti: catunnaṃ puggalānaṃ dukkhāya vedanāya tesaṃ tattha avijjānusayo appahīno, mānānusayo na vattabbo pahīnoti vā appahīnoti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tesaṃ tattha avijjānusayo ca appahīno, mānānusayo ca appahīno.
 
-196-198. Yassa yattha diṭṭhānusayo appahīno tassa tattha vicikicchānusayo appahīnoti: āmantā. -pe-
+196-198. Yassa yattha diṭṭhānusayo appahīno tassa tattha vicikicchānusayo appahīnoti: āmantā.
 
 Yassa vā pana yattha vicikicchānusayo appahīno tassa tattha diṭṭhānusayo appahīnoti: āmantā. -pe-
 
@@ -1676,7 +1674,7 @@ Yassa vā pana yattha avijjānusayo appahīno tassa tattha bhavarāgānusayo app
 
 202. Yassa yattha kāmarāgānusayo ca paṭighānusayo ca appahīno tassa tattha mānānusayo appahīnoti: natthi.
 
-Yassa vā na yattha mānānusayo appahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca appahīnoti: anāgāmissa rūpadhātuyā arūpadhātuyā tassa tattha mānānusayo appahīno. Kāmarāgānusayo ca paṭighānusayo ca na vattabbo pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha mānānusayo appahīno, no ca tassa tattha kāmarāgānusayo appahīno. Paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tiṇṇaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha mānānusayo appahīno, kāmarāgānusayo ca paṭighānusayo ca na vattabbo pahīnāti vā appahīnāti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha mānānusayo ca kāmarāgānusayo ca appahīno, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā.
+Yassa vā pana yattha mānānusayo appahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca appahīnoti: anāgāmissa rūpadhātuyā arūpadhātuyā tassa tattha mānānusayo appahīno. Kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha mānānusayo appahīno, no ca tassa tattha kāmarāgānusayo appahīno. Paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tiṇṇaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha mānānusayo appahīno, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha mānānusayo ca kāmarāgānusayo ca appahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā.
 
 203-204. Yassa yattha kāmarāgānusayo ca paṭighānusayo ca appahīnā tassa tattha diṭṭhānusayo -pe- vicikicchānusayo appahīnoti: natthi.
 
@@ -1694,7 +1692,7 @@ Yassa vā pana yattha bhavarāgānusayo appahīno tassa tattha kāmarāgānusayo
 
 206. Yassa yattha kāmarāgānusayo ca paṭighānusayo ca appahīnā tassa tattha avijjānusayo appahīnoti: natthi.
 
-Yassa vā na yattha avijjānusayo appahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca appahīnāti: anāgāmissa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo appahīno. Kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo appahīno, no ca tassa tattha kāmarāgānusayo appahīno. Paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo appahīno, no ca tassa tattha paṭighānusayo appahīno. Kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā. Tiṇṇaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha avijjānusayo appahīno, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha avijjānusayo ca kāmarāgānusayo ca appahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha avijjānusayo ca paṭighānusayo ca appahīnā, kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā. (dukamūlakaṃ)
+Yassa vā pana yattha avijjānusayo appahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca appahīnāti: anāgāmissa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo appahīno. Kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo appahīno, no ca tassa tattha kāmarāgānusayo appahīno. Paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo appahīno, no ca tassa tattha paṭighānusayo appahīno. Kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā. Tiṇṇaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha avijjānusayo appahīno, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha avijjānusayo ca kāmarāgānusayo ca appahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha avijjānusayo ca paṭighānusayo ca appahīnā, kāmarāgānusayo na vattabbo pahīnoti vā appahīnoti vā. (dukamūlakaṃ)
 
 
 <!-- BJT Page 554 -->
@@ -1704,7 +1702,7 @@ Yassa vā na yattha avijjānusayo appahīno tassa tattha kāmarāgānusayo ca pa
 
 207-208. Yassa yattha kāmarāgānusayo ca paṭighānusayo ca appahīnā tassa tattha diṭṭhānusayo -pe- mānānusayo vicikicchānusayo appahīnāti: natthi.
 
-Yassa vā pana yattha vicikicchānusayo appahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca appahīnāti: puthujjanassa rūpadhātuyā arūpadhātuyā tassa tattha vicikicchānusayo ca mānānusayo ca appahīnā. Kāmarāgānusayo ca paṭighānusayo ca na vattabbo pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha vicikicchānusayo ca mānānusayo ca appahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha vicikicchānusayo ca paṭighānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā.
+Yassa vā pana yattha vicikicchānusayo appahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca appahīnāti: puthujjanassa rūpadhātuyā arūpadhātuyā tassa tattha vicikicchānusayo ca mānānusayo ca appahīnā. Kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha vicikicchānusayo ca mānānusayo ca appahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha vicikicchānusayo ca paṭighānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā.
 
 209. Yassa yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca appahīnā tassa tattha bhavarāgānusayo appahīnoti: natthi.
 
@@ -1736,9 +1734,9 @@ Yassa vā pana yattha bhavarāgānusayo appahīno tassa tattha kāmarāgānusayo
 
 ##### *[BJT Page 558]*
 
-215. Yassa yattha kāmārāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā tassa tattha avijjānusayo appahīnoti: natthi.
+215. Yassa yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā tassa tattha avijjānusayo appahīnoti: natthi.
 
-Yassa vā pana yattha avijjānusayo appahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnāti: anāgāmissa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca appahīnā, no ca tassa tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca mānānusayo ca appahīnā, no ca tassa tattha kāmarāgānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo appahīno, no ca tassa tattha paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Dvinnaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha avijjānusayo ca mānānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo vicikicchānusayo ca appahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha avijjānusayo ca paṭighānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Puthujjanassa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā, tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo ca paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. (pañcakamūlakaṃ)
+Yassa vā pana yattha avijjānusayo appahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnāti: anāgāmissa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca appahīnā, no ca tassa tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca mānānusayo ca appahīnā, no ca tassa tattha kāmarāgānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo appahīno, no ca tassa tattha paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Dvinnaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha avijjānusayo ca mānānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha avijjānusayo ca paṭighānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Puthujjanassa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā, tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, paṭighānusayo na vattabbo pahīnoti vā appahīnoti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo ca paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca na vattabbā pahīnāti vā appahīnāti vā. (pañcakamūlakaṃ)
 
 216. Yassa yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca bhavarāgānusayo ca appahīnā tassa tattha avijjānusayo appahīnoti: natthi.
 
@@ -1748,7 +1746,7 @@ Yassa vā pana yattha avijjānusayo appahīno tassa tattha kāmarāgānusayo ca 
 
 ##### *[BJT Page 560]*
 
-Yassa vā pana yattha avijjānusayo appahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca bhavarāgānusayo ca appahīnāti: anāgāmissa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca bhavarāgānusayo ca appahīnā, no ca tassa tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca mānānusayo ca appahīnā, no ca tassa tattha kāmarāgānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, paṭighānusayo ca bhavarāgānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo appahīno, no ca tassa tattha paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca bhavarāgānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Dvinnaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha avijjānusayo ca mānānusayo ca bhavarāgānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā, paṭighānusayo ca bhavarāgānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha avijjānusayo ca paṭighānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca bhavarāgānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Puthujjanassa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca bhavarāgānusayo ca appahīnā. Kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, paṭighānusayo ca bhavarāgānusayo ca na vattabbo pahīnāti vā appahīnāti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo ca paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca bhavarāgānusayo ca na vattabbā pahīnāti vā appahīnāti vā. (chakkamūlakaṃ)
+Yassa vā pana yattha avijjānusayo appahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca bhavarāgānusayo ca appahīnāti: anāgāmissa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca bhavarāgānusayo ca appahīnā, no ca tassa tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca mānānusayo ca appahīnā, no ca tassa tattha kāmarāgānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, paṭighānusayo ca bhavarāgānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo appahīno, no ca tassa tattha paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca bhavarāgānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Dvinnaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha avijjānusayo ca mānānusayo ca bhavarāgānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā, paṭighānusayo ca bhavarāgānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha avijjānusayo ca paṭighānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca bhavarāgānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Puthujjanassa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca bhavarāgānusayo ca appahīnā. Kāmarāgānusayo ca paṭighānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, paṭighānusayo ca bhavarāgānusayo ca na vattabbā pahīnāti vā appahīnāti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo ca paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā, kāmarāgānusayo ca mānānusayo ca bhavarāgānusayo ca na vattabbā pahīnāti vā appahīnāti vā. (chakkamūlakaṃ)
 
 ##### $$paṭilomapuggalokāsaṃ.$$
 
@@ -1770,7 +1768,7 @@ Yassa vā pana paṭighānusayo uppajjati tassa kāmarāgānusayo uppajjatīti: 
 
 Yassa kāmarāgānusayo uppajjati tassa mānānusayo uppajjatīti: āmantā.
 
-Yassa vā pana mānānusayo uppajjati tassa kāmarāgānusayo uppajjatīti: anāgāmissa mānānusayayo uppajjati, no ca tassa kāmarāgānusayo uppajjati, tiṇṇaṃ puggalānaṃ mānānusayo ca uppajjati, kāmarāgānusayo ca uppajjati. (vitthāretabbaṃ)
+Yassa vā pana mānānusayo uppajjati tassa kāmarāgānusayo uppajjatīti: anāgāmissa mānānusayo uppajjati, no ca tassa kāmarāgānusayo uppajjati, tiṇṇaṃ puggalānaṃ mānānusayo ca uppajjati, kāmarāgānusayo ca uppajjati. (vitthāretabbaṃ)
 
 109-216. Yassa kāmarāgānusayo nūppajjati tassa paṭighānusayo nūppajjatīti: āmantā.
 
@@ -1792,7 +1790,7 @@ Yassa vā pana mānānusayo nūppajjati tassa kāmarāgānusayo nūppajjatīti: 
 
 1. Kāmadhātuyā cutassa kāmadhātuṃ upapajjantassa kati anusayā anusenti: kati anusayā nānusenti: kati anusayā bhaṅgā:
 
-2. Kāmadhātuyā cutassa rūpadhātuṃ upapajjantassa kati anusayā anusenti: kati anusayā nānusenti: kati anusayo bhaṅgā:
+2. Kāmadhātuyā cutassa rūpadhātuṃ upapajjantassa kati anusayā anusenti: kati anusayā nānusenti: kati anusayā bhaṅgā:
 
 3. Kāmadhātuyā cutassa arūpadhātuṃ upapajjantassa kati anusayā anusenti: kati anusayā nānusenti: kati anusayā bhaṅgā:
 
@@ -1848,7 +1846,7 @@ Yassa vā pana mānānusayo nūppajjati tassa kāmarāgānusayo nūppajjatīti: 
 
 23. Arūpadhātuyā cutassa na rūpadhātuṃ upapajjantassa kati anusayā anusenti: kati anusayā nānusenti: kati anusayā bhaṅgā:
 
-24. Arūpadhātuyā cutassa ka arūpadhātuṃ upapajjantassa kati anusayā anusenti: kati anusayā nānusenti: kati anusayā bhaṅgā:
+24. Arūpadhātuyā cutassa na arūpadhātuṃ upapajjantassa kati anusayā anusenti: kati anusayā nānusenti: kati anusayā bhaṅgā:
 
 25. Arūpadhātuyā cutassa na kāmadhātuṃ na arūpadhātuṃ upapajjantassa kati anusayā anusenti: kati anusayā nānusenti: kati anusayā bhaṅgā:
 
@@ -1872,7 +1870,7 @@ Yassa vā pana mānānusayo nūppajjati tassa kāmarāgānusayo nūppajjatīti: 
 
 32. Na kāmadhātuyā cutassa na rūpadhātuṃ upapajjantassa kati anusayā anusenti: kati anusayā nānusenti: kati anusayā bhaṅgā:
 
-33. Na kāmadhātuyā cutassa na rūpadhātuṃ upapajjantassa kati anusayā anusenti: kati anusayā nānusenti: kati anusayā bhaṅgā:
+33. Na kāmadhātuyā cutassa na arūpadhātuṃ upapajjantassa kati anusayā anusenti: kati anusayā nānusenti: kati anusayā bhaṅgā:
 
 34. Na kāmadhātuyā cutassa na kāmadhātuṃ na arūpadhātuṃ upapajjantassa kati anusayā anusenti: kati anusayā nānusenti: kati anusayā bhaṅgā:
 
@@ -1958,7 +1956,7 @@ Yassa vā pana mānānusayo nūppajjati tassa kāmarāgānusayo nūppajjatīti: 
 
 66. Na rūpadhātuyā na arūpadhātuyā cutassa arūpadhātuṃ upapajjantassa kati anusayā anusenti: kati anusayā nānusenti: kati anusayā bhaṅgā:
 
-67. Na rūpadhātuyā na arūpadhātuyā cutassa kāmadhātuṃ upapajjantassa kati anusayā anusenti: kati anusayā nānusenti: kati anusayā bhaṅgā:
+67. Na rūpadhātuyā na arūpadhātuyā cutassa na kāmadhātuṃ upapajjantassa kati anusayā anusenti: kati anusayā nānusenti: kati anusayā bhaṅgā:
 
 68. Na rūpadhātuyā na arūpadhātuyā cutassa na rūpadhātuṃ upapajjantassa kati anusayā anusenti: kati anusayā nānusenti: kati anusayā bhaṅgā:
 
@@ -2020,7 +2018,7 @@ Yassa vā pana mānānusayo nūppajjati tassa kāmarāgānusayo nūppajjatīti: 
 
 5. Kāmadhātuyā cutassa na rūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
 
-6. Kāmadhātuyā cutassa na rūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
+6. Kāmadhātuyā cutassa na arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
 
 7. Kāmadhātuyā cutassa na kāmadhātuṃ na arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
 
@@ -2038,7 +2036,7 @@ Yassa vā pana mānānusayo nūppajjati tassa kāmarāgānusayo nūppajjatīti: 
 
 11. Rūpadhātuyā cutassa kāmadhātuṃ upapajjantassa satteva anusayā anusenti, anusayā bhaṅgā natthi.
 
-12. Rūpadhātuyā cutassa rūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
+12. Rūpadhātuyā cutassa arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
 
 13. Rūpadhātuyā cutassa na kāmadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
 
@@ -2098,7 +2096,7 @@ Yassa vā pana mānānusayo nūppajjati tassa kāmarāgānusayo nūppajjatīti: 
 
 35. Na kāmadhātuyā cutassa na rūpadhātuṃ na arūpadhātuṃ upapajjantassa satteva anusayā anusenti, anusayā bhaṅgā natthi.
 
-36. Na kāmadhātuyā cutassa na kāmadhātuṃ na arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi. (na kāmadhātumūlakaṃ)
+36. Na kāmadhātuyā cutassa na kāmadhātuṃ na rūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi. (na kāmadhātumūlakaṃ)
 
 37. Na rūpadhātuyā cutassa kāmadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, anusayā bhaṅgā natthi.
 
@@ -2108,7 +2106,7 @@ Yassa vā pana mānānusayo nūppajjati tassa kāmarāgānusayo nūppajjatīti: 
 
 ##### *[BJT Page 590]*
 
-38. Na rūpadhātuyā cutassa na rūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
+38. Na rūpadhātuyā cutassa rūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
 
 39. Na rūpadhātuyā cutassa arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
 
@@ -2140,7 +2138,7 @@ Yassa vā pana mānānusayo nūppajjati tassa kāmarāgānusayo nūppajjatīti: 
 
 50. Na arūpadhātuyā cutassa na rūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
 
-51. Na arūpadhātuyā cutassa arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
+51. Na arūpadhātuyā cutassa na arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
 
 52. Na arūpadhātuyā cutassa na kāmadhātuṃ na arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
 
@@ -2172,7 +2170,7 @@ Yassa vā pana mānānusayo nūppajjati tassa kāmarāgānusayo nūppajjatīti: 
 
 63. Na kāmadhātuyā na arūpadhātuyā cutassa na kāmadhātuṃ na rūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi. (na kāma na arūpadhātumūlakaṃ)
 
-64. Na rūpadhātuyā na arūpadhātuyā cutassa na kāmadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, anusayā bhaṅgā natthi.
+64. Na rūpadhātuyā na arūpadhātuyā cutassa kāmadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, anusayā bhaṅgā natthi.
 
 
 <!-- BJT Page 596 -->
@@ -2180,13 +2178,13 @@ Yassa vā pana mānānusayo nūppajjati tassa kāmarāgānusayo nūppajjatīti: 
 
 ##### *[BJT Page 596]*
 
-65. Na rūpadhātuyā na arūpadhātuyā cutassa rūpadhātuṃ uppajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
+65. Na rūpadhātuyā na arūpadhātuyā cutassa rūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
 
 66. Na rūpadhātuyā na arūpadhātuyā cutassa arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
 
 67. Na rūpadhātuyā na arūpadhātuyā cutassa na kāmadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
 
-68. Na rūpadhātuyā na arūpadhātuyā cutassa na arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
+68. Na rūpadhātuyā na arūpadhātuyā cutassa na rūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
 
 69. Na rūpadhātuyā na arūpadhātuyā cutassa na arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi.
 
@@ -2202,7 +2200,7 @@ Yassa vā pana mānānusayo nūppajjati tassa kāmarāgānusayo nūppajjatīti: 
 
 ##### *[BJT Page 598]*
 
-73. Na kāmadhātuyā na rūpadhātuyā cutassa kāmadhātuṃ upapajjantassa satteva anusayā anusenti, anusenti, anusayā bhaṅgā natthi.
+73. Na kāmadhātuyā na rūpadhātuyā cutassa kāmadhātuṃ upapajjantassa satteva anusayā anusenti, anusayā bhaṅgā natthi.
 
 74. Na kāmadhātuyā na rūpadhātuyā cutassa rūpadhātuyā upapatti nāma natthi. Heṭṭhā upapajjamāno kāmadhātuṃyeva upapajjati. Satteva anusayā anusenti, anusayā bhaṅgā natthi.
 
@@ -2216,7 +2214,7 @@ Yassa vā pana mānānusayo nūppajjati tassa kāmarāgānusayo nūppajjatīti: 
 
 79. Na kāmadhātuyā na rūpadhātuyā cutassa na kāmadhātuyā na arūpadhātuyā upapatti nāma natthi. Heṭṭhā upapajjamāno kāmadhātuṃyeva upapajjati. Satteva anusayā anusenti, anusayā bhaṅgā natthi.
 
-80. Na kāmadhātuyā na rūpadhātuyā cutassa rūpadhātuṃ na rūpadhātuṃ na arūpadhātuṃ upapajjantassa satteva anusayā anusenti, anusayā bhaṅgā natthi.
+80. Na kāmadhātuyā na rūpadhātuyā cutassa na rūpadhātuṃ na arūpadhātuṃ upapajjantassa satteva anusayā anusenti, anusayā bhaṅgā natthi.
 
 81. Na kāmadhātuyā na rūpadhātuyā cutassa na kāmadhātuṃ na rūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti, anusayā bhaṅgā natthi. (na kāma na rūpadhātumūlakaṃ)
 

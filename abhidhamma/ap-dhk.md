@@ -1,6 +1,4 @@
-# Dhātukathāppakaraṇaṃ
-
-**Abhidhammapiṭaka**
+# ap-dhk
 
 > **Source:** Buddha Jayanthi Tripitaka (`ap-dhk.json`)
 > **BJT Book:** Vol. 51
@@ -32,11 +30,11 @@ Saṅgahitena sampayuttaṃ vippayuttaṃ, sampayuttena saṅgahitaṃ asaṅgah
 
 <p align="center">2. Abbhantaramātikā.</p>
 
-Pañcakkhandhā, dvādasāyatanāni, aṭṭhārasadhātuyo. Cattāri saccāni, bāvīsatindriyāni, paṭiccasamuppādo, cattāro satipaṭṭhānā, cattāro sammappadhānā, cattāro iddhipādā, cattāri jhānāni, catasso appamaññāyo, pañcīndriyāni, pañcabalāni, sattabojjhaṅgā ariyo aṭṭhaṅgiko maggo. Phasso, vedanā saññā, cetanā, cittaṃ, adhimokkho, manasikāro.
+Pañcakkhandhā, dvādasāyatanāni, aṭṭhārasadhātuyo. Cattāri saccāni, bāvīsatindriyāni, paṭiccasamuppādo, cattāro satipaṭṭhānā, cattāro sammappadhānā, cattāro iddhipādā, cattāri jhānāni, catasso appamaññāyo, pañcindriyāni, pañcabalāni, sattabojjhaṅgā ariyo aṭṭhaṅgiko maggo. Phasso, vedanā saññā, cetanā, cittaṃ, adhimokkho, manasikāro.
 
 <p align="center">3. Nayamukhamātikā.</p>
 
-Tīhi saṅgaho, tīhi asaṅgaho, catuhi sampayogo, catuhi vippayogo.
+Tīhi saṅgaho, tīhi asaṅgaho, catūhi sampayogo, catuhi vippayogo.
 
 
 <!-- BJT Page 4 -->
@@ -72,13 +70,13 @@ Katihi asaṅgahito: catūhi khandhehi, ekenāyatanena, sattahi dhātūhi asaṅ
 
 Vedanākkhandho ekena khandhena ekenā’yatanena ekāya dhātuyā saṅgahito.
 
-Katihi asaṅgahito: catuhi khandhehi ekādasahā’yatanehi sattarasahi dhātūhi asaṅgahito.
+Katihi asaṅgahito: catūhi khandhehi ekādasahā’yatanehi sattarasahi dhātūhi asaṅgahito.
 
 3. Saññākkhandho katihi khandhehi katihā’yatanehi katihi dhātūhi saṅgahito:
 
-Saññākkhandho ekena khandhena ekenāyatanehi ekāya dhātuyā saṅgahito.
+Saññākkhandho ekena khandhena ekenāyatanena ekāya dhātuyā saṅgahito.
 
-Katihi asaṅgahito: catūhi khandhehi ekādāsahā’yatanehi sattarasahi dhātūhi asaṅgahito.
+Katihi asaṅgahito: catūhi khandhehi ekādasahā’yatanehi sattarasahi dhātūhi asaṅgahito.
 
 4. Saṅkhārakkhandho katihi khandhehi katihāyatanehi katihi dhātūhi saṅgahito:
 
@@ -94,7 +92,7 @@ Katihi asaṅgahito: catūhi khandhehi ekādasahā’yatanehi sattarasahi dhāt�
 
 5. Viññāṇakkhandho katihi khandhehi katihā’yatanehi katihi dhātūhi saṅgahito.
 
-Viññāṇakkhandho ekena khandhena ekenāyatanehana sattahi dhātūhi saṅgahito.
+Viññāṇakkhandho ekena khandhena ekenāyatanena sattahi dhātūhi saṅgahito.
 
 Katihi asaṅgahito: catūhi khandhehi ekādasahā’yatanehi ekādasahi dhātūhi asaṅgahito.
 
@@ -102,7 +100,7 @@ Katihi asaṅgahito: catūhi khandhehi ekādasahā’yatanehi ekādasahi dhātū
 
 Rūpakkhandho ca vedanākkhandho ca dvīhi khandhehi ekādasahāyatanehi ekādasahi dhātūhi saṅgahitā.
 
-Katihi asaṅgahitā: tīhi khandhehi ekenāhatanena sattahi dhātūhi asaṅgahitā.
+Katihi asaṅgahitā: tīhi khandhehi ekenāyatanena sattahi dhātūhi asaṅgahitā.
 
 7. Rūpakkhandho ca saññākkhandho ca -pe- dvīhi khandhehi ekādasahāyatanehi ekādasahi dhātūhi saṅgahitā.
 
@@ -136,7 +134,7 @@ Katīhi asaṅgahitā: dvīhi khandhehi ekenāyatanena sattahi dhātūhi asaṅg
 
 Katihi asaṅgahitā: dvīhi khandhehi na kehici āyatanehi na kāhici dhātūhi asaṅgahitā.
 
-13. Rūpakkhandho ca vedanākkhandho ca saññākkhandho ca saṅkhārakkhandho ca katīhi khandhehi katihāyatayehi katīhi dhātūhi saṅgahitā:
+13. Rūpakkhandho ca vedanākkhandho ca saññākkhandho ca saṅkhārakkhandho ca katīhi khandhehi katihāyatanehi katīhi dhātūhi saṅgahitā:
 
 Rūpakkhandho ca vedanākkhandho ca saññākkhandho ca saṅkhārakkhandho ca catūhi khandhehi ekādasahāyatanehi ekādasahi dhātūhi saṅgahitā.
 
@@ -158,7 +156,7 @@ Rūpakkhandho ca vedanākkhandho ca saññākkhandho ca saṅkhārakkhandho ca v
 
 Katīhi asaṅgahitā: na kehici khandhehi na kehici āyatanehi na kāhici dhātūhi asaṅgahitā.
 
-16. Pañcakkhandho katīhi khandhehi katihāyatanehi katīhi dhātūhi saṅgahitā: pañcakkhandhā pañcahi khandhehi dvādasahāyatanehi aṭṭhārasahi dhātūhi saṅgahitā.
+16. Pañcakkhandhā katīhi khandhehi katihāyatanehi katīhi dhātūhi saṅgahitā: pañcakkhandhā pañcahi khandhehi dvādasahāyatanehi aṭṭhārasahi dhātūhi saṅgahitā.
 
 Katīhi asaṅgahitā: na kehici khandhehi na kehici āyatanehi na kāhici dhātūhi asaṅgahitā.
 
@@ -186,7 +184,7 @@ Katīhi asaṅgahitaṃ: ekena khandhena ekādasahāyatanehi sattarasahi dhātū
 
 29. Cakkhāyatanaṃ ca sotāyatanaṃ ca -pe- ekena khandhena dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
 
-Katīhi asaṅgahitā: catūhi khandhehi dasahātanehi soḷasahi dhātūhi asaṅgahitā.
+Katīhi asaṅgahitā: catūhi khandhehi dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.
 
 30-37. Cakkhāyatanañca ghānāyatanañca -pe- cakkhāyatanañca jivhāyatanañca - cakkhāyatanañca kāyāyatanañca - cakkhāyatanañca rūpāyatanañca - cakkhāyatanañca saddāyatanañca - cakkhāyatanañca gandhāyatanañca - cakkhāyatanañca rasāyatanañca - cakkhāyatanañca phoṭṭhabbāyatanañca ekena khandhena dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
 
@@ -214,13 +212,13 @@ Katihi asaṅgahitā: na kehici khandhehi na kehici āyatanehi na kāhici dhāt�
 
 41. Cakkhudhātu katihi khandhehi katihāyatanehi katihi dhātūhi saṅgahitā: cakkhudhātu ekena khandhena ekenāyatanena ekāya dhātuyā saṅgahitā.
 
-Katihi asaṅgahitā: catuhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitā.
+Katihi asaṅgahitā: catūhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitā.
 
 42-57. Sotadhātu -pe- ghānadhātu - jivhādhātu - kāyadhātu - rūpadhātu - saddadhātu - gandhadhātu - rasadhātu - phoṭṭhabbadhātu - cakkhuviññāṇadhātu - sotaviññāṇadhātu - ghānaviññāṇadhātu - jivhāviññāṇadhātu - kāyaviññāṇadhātu - manodhātu - manoviññāṇadhātu ekena khandhena - ekenāyatanena ekāya dhātuyā saṅgahitā.
 
-Katihi asaṅgahitā: catuhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitā.
+Katihi asaṅgahitā: catūhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitā.
 
-58. Dhammadhātu -pe- asaṅkhataṃ khandhato ṭhapetvā catuhi khandhehi ekenāyatanena ekāya dhātuyā saṅgahitā.
+58. Dhammadhātu -pe- asaṅkhataṃ khandhato ṭhapetvā catūhi khandhehi ekenāyatanena ekāya dhātuyā saṅgahitā.
 
 Katihi asaṅgahitā: ekena khandhena ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitā.
 
@@ -234,7 +232,7 @@ Katihi asaṅgahitā: catūhi khandhehi dasahāyatanehi soḷasahi dhātūhi asa
 
 ##### *[BJT Page 18]*
 
-60-67. Cakukhudhātu ca ghāna dhātu ca -pe- cakkhudhātu ca jivhādhātu ca - cakkhudhātu ca kāyadhātu ca - cakkhudhātu ca rūpadhātu ca - cakkhudhātu ca saddadhātu ca - cakkhudhātu ca gandhadhātu ca - cakkhudhātu ca rasadhātu ca - cakkhudhātu ca phoṭṭhabbadhātu ca ekena khandhena dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
+60-67. Cakkhudhātu ca ghāna dhātu ca -pe- cakkhudhātu ca jivhādhātu ca - cakkhudhātu ca kāyadhātu ca - cakkhudhātu ca rūpadhātu ca - cakkhudhātu ca saddadhātu ca - cakkhudhātu ca gandhadhātu ca - cakkhudhātu ca rasadhātu ca - cakkhudhātu ca phoṭṭhabbadhātu ca ekena khandhena dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
 
 Katihi asaṅgahitā: catūhi khandhehi dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.
 
@@ -336,7 +334,7 @@ Katihi asaṅgahitaṃ: catūhi khandhehi ekādasahāyatanehi ekādasahi dhātū
 
 Katihi asaṅgahitaṃ: tīhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitaṃ.
 
-97-109. Sukhindriyaṃ -pe- dukkhindriyaṃ - somanassindriyaṃ - domanassindriyaṃ - upekkhindriyaṃ - saddhindriyaṃ - viriyindriyaṃ - satindriyaṃ - samādhindriyaṃ - paññindriyaṃ - anaññātaññassāmītindriyaṃ - aññindriyaṃ - aññātāvindriyaṃ - ekena khandhena ekenāyatanena ekāya dhātuhā saṅgahitaṃ.
+97-109. Sukhindriyaṃ -pe- dukkhindriyaṃ - somanassindriyaṃ - domanassindriyaṃ - upekkhindriyaṃ - saddhindriyaṃ - viriyindriyaṃ - satindriyaṃ - samādhindriyaṃ - paññindriyaṃ - anaññātaññassāmītindriyaṃ - aññindriyaṃ - aññātāvindriyaṃ - ekena khandhena ekenāyatanena ekāya dhātuyā saṅgahitaṃ.
 
 Katihi asaṅgahitaṃ: catūhi khandhehi ekādasahāyatanehi satta rasahi dhātūhi asaṅgahitaṃ.
 
@@ -344,7 +342,7 @@ Katihi asaṅgahitaṃ: catūhi khandhehi ekādasahāyatanehi satta rasahi dhāt
 
 Katihi asaṅgahitā: catūhi khandhehi dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.
 
-111-115. Cakkhundriyañca ghānindriyañca -pe- cakkhundriyañca jivhindriyañca - cakkhundriyañca kāyindriyiñca - cakkhundriyañca itthindriyañca - cakkhundriyañca purisindriyañca - ekena khandhena dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
+111-115. Cakkhundriyañca ghānindriyañca -pe- cakkhundriyañca jivhindriyañca - cakkhundriyañca kāyindriyañca - cakkhundriyañca itthindriyañca - cakkhundriyañca purisindriyañca - ekena khandhena dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
 
 Katihi asaṅgahitā: catūhi khandhehi dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.
 
@@ -416,7 +414,7 @@ Katihi asaṅgahito: na kehici khandhehi ekenāyatanena ekāya dhātuyā asaṅg
 
 Katihi asaṅgahito: na kehici khandhehi sattahāyatanehi dasahi dhātūhi asaṅgahito.
 
-147-149. Arūpabhavo -pe- nevasaññānāsaññābhavo, catuvokārabhāvo - catuhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahito.
+147-149. Arūpabhavo -pe- nevasaññānāsaññābhavo, catuvokārabhavo - catūhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahito.
 
 Katihi asaṅgahito: ekena khandhena dasahāyatanehi soḷasahi dhātūhi asaṅgahito.
 
@@ -540,7 +538,7 @@ Katihi asaṅgahitā: dvīhi khandhehi dasahāyatanehi ekādasahi dhātūhi asa�
 
 Katihi asaṅgahitā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.
 
-204-207. Neva dassanena na bhāvanāya pahātabbā dhammā -pe- neva dassanena na bhāvanāya pahātabbahetukā dhammā - nevācayagāmī nāpavayagāmīno dhammā - nevasekkhānāsekkhā[^p38-1] dhammā - asaṅkhataṃ khandhato ṭhapetvā pañcahi khandhehi dvādasahāyatanehi aṭṭhārasahi dhātūhi saṅgahitā.
+204-207. Neva dassanena na bhāvanāya pahātabbā dhammā -pe- neva dassanena na bhāvanāya pahātabbahetukā dhammā - nevācayagāmī nāpacayagāmino dhammā - nevasekkhānāsekkhā[^p38-1] dhammā - asaṅkhataṃ khandhato ṭhapetvā pañcahi khandhehi dvādasahāyatanehi aṭṭhārasahi dhātūhi saṅgahitā.
 
 Katihi asaṅgahitā: na kehici khandhehi na kehici āyatanehi na kāhici dhātūhi asaṅgahitā.
 
@@ -562,7 +560,7 @@ Katihi asaṅgahitā: ekena khandhena dasahāyatanehi dasahi dhātūhi asaṅgah
 
 ##### *[BJT Page 40]*
 
-211-220. Mahaggatārammaṇā dhammā -pe- appamāṇārammaṇā dhammā - hīnā dhammā - micchattaniyatā dhammā - sammattaniyatā dhammā - maggārammaṇā dhammā - maggahetukā dhammā - maggādhipatino dhammā - catuhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
+211-220. Mahaggatārammaṇā dhammā -pe- appamāṇārammaṇā dhammā - hīnā dhammā - micchattaniyatā dhammā - sammattaniyatā dhammā - maggārammaṇā dhammā - maggahetukā dhammā - maggādhipatino dhammā - catūhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
 
 Katihi asaṅgahitā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.
 
@@ -610,9 +608,9 @@ Katihi asaṅgahitā: ekena khandhena dasahāyatanehi dasahi dhātūhi asaṅgah
 
 239. Sanidassanasappaṭighā dhammā ekena khandhena ekenāyatanena ekāya dhātuyā saṅgahitā.
 
-Katihi asaṅgahitā: ekena khandhena ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitā.
+Katihi asaṅgahitā: catūhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitā.
 
-240. Anidassanasappaṭighā dhammā -pe- ekena khandhena navahāya tanehi navagi dhātūhi saṅgahitā.
+240. Anidassanasappaṭighā dhammā -pe- ekena khandhena navahāya tanehi navahi dhātūhi saṅgahitā.
 
 Katihi asaṅgahitā: catūhi khandhehi tīhāyatanehi navahi dhātūhi asaṅgahitā.
 
@@ -626,7 +624,7 @@ Katihi asaṅgahitā: catūhi khandhehi tīhāyatanehi navahi dhātūhi asaṅga
 
 Katihi asaṅgahitā: na kehici khandhehi dasahāyatanehi dasahi dhātūhi asaṅgahitā.
 
-242-244. Hetu dhammā -pe- hetūceva sahetukā ca dhammā - hetū ceva hetusampayuttā ca dhammā - ekena bandhena ekenāyatanena ekāya dhātuyā saṅgahitā.
+242-244. Hetu dhammā -pe- hetūceva sahetukā ca dhammā - hetū ceva hetusampayuttā ca dhammā - ekena khandhena ekenāyatanena ekāya dhātuyā saṅgahitā.
 
 Katihi asaṅgahitā: catūhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitā.
 
@@ -634,9 +632,9 @@ Katihi asaṅgahitā: catūhi khandhehi ekādasahāyatanehi sattarasahi dhātūh
 
 Katihi asaṅgahitā: na kehici khandhehi na kehici āyatanehi na kāhici dhātūhi asaṅgahitā.
 
-249-253. Sahetukā dhammā -pe- hetusampayuttā dhammā - sahetukāceva na ca hetu dhammā - hetusampayuttā ceva na ca hetu dhammā - na hetu sahetukā dhammā - catūhi khandhehi dvihāyatakehi dvīhi dhātūhi saṅgahitā.
+249-253. Sahetukā dhammā -pe- hetusampayuttā dhammā - sahetukāceva na ca hetu dhammā - hetusampayuttā ceva na ca hetu dhammā - na hetu sahetukā dhammā - catūhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
 
-Katīhi asaṅgahitā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.
+Katihi asaṅgahitā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.
 
 254-255. Sappaccayā dhammā -pe- saṅkhatā dhammā - pañcahi khandhehi dvādasahāyatanehi aṭṭhārasahi dhātūhi saṅgahitā.
 
@@ -668,7 +666,7 @@ Katihi asaṅgahitā: catūhi khandhehi dvīhāyatanehi aṭṭhahi dhātūhi as
 
 Katihi asaṅgahitā: na kehici khandhehi dasahāyatanehi dasahi dhātūhi asaṅgahitā.
 
-261. Rūpino dhammā -pe- ekena bandhena ekādasahāyatanehi ekādasahi dhātūhi saṅgahitā.
+261. Rūpino dhammā -pe- ekena khandhena ekādasahāyatanehi ekādasahi dhātūhi saṅgahitā.
 
 Katihi asaṅgahitā: catūhi khandhehi ekenāyatanena sattahi dhātūhi asaṅgahitā.
 
@@ -772,7 +770,7 @@ Katihi asaṅgahitā: dvīhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi
 
 ##### *[BJT Page 54]*
 
-301. Acetasikā dhammā -pe- asaṅkhataṃ khandhato ṭhapetvā dvīhi khandhehi dvādasahāyatanehi aṭṭhārasahi dhātuyā saṅgahitā.
+301. Acetasikā dhammā -pe- asaṅkhataṃ khandhato ṭhapetvā dvīhi khandhehi dvādasahāyatanehi aṭṭhārasahi dhātūhi saṅgahitā.
 
 Katihi asaṅgahitā: tīhi khandhehi na kehici āyatanehi na kāhici dhātūhi asaṅgahitā.
 
@@ -836,7 +834,7 @@ Katihi asaṅgahitā: na kehici khandhehi ekenāyatanena ekāya dhātuyā asaṅ
 
 Katihi asaṅgahitā: na kehici khandhehi pañcahāyatanehi dasahi dhātūhi asaṅgahitā.
 
-320-324. Upādānā dhammā -pe- kilesā dhammā - kilesā ceva saṃkilesikā ca dhammā - kilesā ceva saṃkiliṭṭhā ca dhammā - kilesāceva kilesasampayuttā dhammā - ekena bandhena ekenāyatanena ekāya dhātuyā saṅgahitā.
+320-324. Upādānā dhammā -pe- kilesā dhammā - kilesā ceva saṃkilesikā ca dhammā - kilesā ceva saṃkiliṭṭhā ca dhammā - kilesāceva kilesasampayuttā dhammā - ekena khandhena ekenāyatanena ekāya dhātuyā saṅgahitā.
 
 Katihi asaṅgahitā: catūhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitā.
 
@@ -888,7 +886,7 @@ Katihi asaṅgahitā: na kehici khandhehi na kehici āyatanehi ekāya dhātuyā 
 
 Katihi asaṅgahitā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.
 
-351-353. Appītikā dhammā -pe- pītisahagatā dhammā - na sukhasahagatā dhammā - asaṅkhatā khandhato ṭhapetvā pañcahi khandhehi dvādasahā’yatanehi aṭṭhārasahi dhātūhi saṅgahitā.
+351-353. Appītikā dhammā -pe- na pītisahagatā dhammā - na sukhasahagatā dhammā - asaṅkhataṃ khandhato ṭhapetvā pañcahi khandhehi dvādasahā’yatanehi aṭṭhārasahi dhātūhi saṅgahitā.
 
 Katihi asaṅgahitā: na kehici khandhehi na kehici āyatanehi na kāhici dhātūhi asaṅgahitā.
 
@@ -914,7 +912,7 @@ Katihi asaṅgahitā: na kehici khandhehi na kehici āyatanehi na kāhici dhāt�
 
 ##### *[BJT Page 64]*
 
-360-362. Na kāmāmacarā dhammā -pe- apariyāpannā dhammaanuttarā dhammā - asaṅkhataṃ khandhato ṭhapetvā catūhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
+360-362. Na kāmāvacarā dhammā -pe- apariyāpannā dhammāanuttarā dhammā - asaṅkhataṃ khandhato ṭhapetvā catūhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
 
 Katihi asaṅgahitā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.
 
@@ -922,7 +920,7 @@ Katihi asaṅgahitā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi asa�
 
 Katihi asaṅgahitā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.
 
-368-372. Na rūpāvacarā dhammā -pe- na arūpāvacarā dhammā - aniyyānikā dhammā - aniyatā dhammā - araṇā dhammā katihi khandhehi katihāhatanehi katihi dhātūhi saṅgahitā:
+368-372. Na rūpāvacarā dhammā -pe- na arūpāvacarā dhammā - aniyyānikā dhammā - aniyatā dhammā - araṇā dhammā katihi khandhehi katihāyatanehi katihi dhātūhi saṅgahitā:
 
 Araṇā dhammā asaṅkhataṃ khandhato ṭhapetvā pañcahi khandhehi dvādasahā’yatanehi aṭṭhārasahi dhātūhi saṅgahitā.
 
@@ -940,7 +938,7 @@ Katihi asaṅgahitā: na kehici khandhehi na kehici āyatanehi na kāhici dhāt�
 
 1. Cakkhāyatanena ye dhammā -pe- phoṭṭhabbāyatanena ye dhammā - cakkhudhātuyā ye dhammā - phoṭṭhabbadhātuyā ye dhammā khandha saṅgahena saṅgahitā, āyatanasaṅgahena asaṅgahitā, dhātusaṅgahena asaṅgahitā, te dhammā katihi khandhehi katihāyatanehi katihi dhātūhi asaṅgahitā: te dhammā catūhi khandhehi dvīhāyatanehi aṭṭhahi dhātūhi asaṅgahitā.
 
-2. Cakkhuviññāṇadhātuyā ye dhammā -pe- sotaviññādhātuyā ye dhammā - ghānaviññāṇadhātuyā ye dhammā - jivhāviññāṇadhātuyā ye dhammā - kāya viññāṇadhātuyā ye dhammā - mano dhātuyā ye dhammā - mano viññāṇadhātuyā ye dhammā khandhasaṅgagena saṅgahitā, āyatana saṅgahena asaṅgahitā, dhātu saṅgahena asaṅgahitā te dhammā -pe- catūhi khandhehi ekādasahāyatanehi dvādasahi dhātūhi asaṅgahitā.
+2. Cakkhuviññāṇadhātuyā ye dhammā -pe- sotaviññāṇadhātuyā ye dhammā - ghānaviññāṇadhātuyā ye dhammā - jivhāviññāṇadhātuyā ye dhammā - kāya viññāṇadhātuyā ye dhammā - mano dhātuyā ye dhammā - mano viññāṇadhātuyā ye dhammā khandhasaṅgagena saṅgahitā, āyatana saṅgahena asaṅgahitā, dhātu saṅgahena asaṅgahitā te dhammā -pe- catūhi khandhehi ekādasahāyatanehi dvādasahi dhātūhi asaṅgahitā.
 
 3. Cakkhundriyena ye dhammā -pe- sotindriyena ye dhammā - ghānindriyena ye dhammā - jivhindriyena ye dhammā - kāyindriyena ye dhammā - itthīndriyena ye dhammā - purisindriyena ye dhammā khandha saṅgahena saṅgahitā, āyatana saṅgahena asaṅgahitā, dhātusaṅgahena asaṅgahitā te dhammā -pe- catūhi khandhehi dvīhāyatanehi aṭṭhahi dhātūhi asaṅgahitā.
 
@@ -978,7 +976,7 @@ Anidassanaṃ punadeva[^p68-2] - sappaṭighaṃ upādā’ti.
 
 ##### 3. Asaṅgahitena saṅgahita pada niddeso
 
-1. Vedanākkhandhena ye dhammā -pe- saññākkhandhena ye dhammā - saṅkhārakkhandhena ye dhammā - samudayasaccena ye dhammā - maggasaccayena ye dhammā khandhasaṅgahena asaṅgahitā, āyatanasaṅgahena saṅgahitā, dhātu saṅgahena saṅgahitā, te dhammā katīhi khandhehi katihāyatanehi katihi dhātūhi saṅgahitā: te dhammā asaṅkhataṃ khandhato ṭhapetvā tīhi khandhehi ekenāyatanena ekāya dhātuyā saṅgahitā,
+1. Vedanākkhandhena ye dhammā -pe- saññākkhandhena ye dhammā - saṅkhārakkhandhena ye dhammā - samudayasaccena ye dhammā -maggasaccena ye dhammā khandhasaṅgahena asaṅgahitā, āyatanasaṅgahena saṅgahitā, dhātu saṅgahena saṅgahitā, te dhammā katīhi khandhehi katihāyatanehi katihi dhātūhi saṅgahitā: te dhammā asaṅkhataṃ khandhato ṭhapetvā tīhi khandhehi ekenāyatanena ekāya dhātuyā saṅgahitā,
 
 2. Nirodhasaccena ye dhammā khandhasaṅgahena asaṅgahitā āyatanasaṅgahena saṅgahitā, dhātusaṅgahena saṅgahitā -pe- te dhammā catūhi khandhehi ekenāyatanena ekāya dhātuyā saṅgahitā
 
@@ -1008,7 +1006,7 @@ Anidassanaṃ punadeva[^p68-2] - sappaṭighaṃ upādā’ti.
 
 9. Saññojanehi -pe- ganthehi - oghohi - yogehi - nīvaraṇehi - parāmāsehi dhammehi ye dhammā - parāmāsehi ceva parāmaṭṭhehi ca dhammehi ye dhammā khandhasaṅgahena asaṅgahitā āyatanasaṅgahena saṅgahitā dhātusaṅgahena saṅgahitā, -pe- te dhammā asaṅkhataṃ khandhato ṭhapetvā tīhi khandhehi ekenāyatanena ekāya dhātuyā saṅgahitā.
 
-10. Cetasikehi dhammehi ye dhammā - cittasampayuttehi dhammehi ye dhammā - cittasaṃsaṭṭhehi dhammehi ye dhammā - cittassa saṭṭhasamuṭṭhānehi dhammehi ye dhammā - cittasaṃsaṭṭhasamuṭṭhānasahabhūhi dhammehi ye dhammā - cittasaṃsaṭṭhasamuṭṭhānānuparivattīhi dhammehi ye dhammā khandhasaṅgahena asaṅgahitā āyatanasaṅgahena saṅgahitā, dhātusaṅgahena saṅgahitā, -pe- te dhammā asaṅkhataṃ khandhato ṭhapetvā ekena khandhena ekenāyatanena ekāya dhātuyā saṅgahitā.
+10. Cetasikehi dhammehi ye dhammā - cittasampayuttehi dhammehi ye dhammā - cittasaṃsaṭṭhehi dhammehi ye dhammā - cittasa saṭṭhasamuṭṭhānehi dhammehi ye dhammā - cittasaṃsaṭṭhasamuṭṭhānasahabhūhi dhammehi ye dhammā - cittasaṃsaṭṭhasamuṭṭhānānuparivattīhi dhammehi ye dhammā khandhasaṅgahena asaṅgahitā āyatanasaṅgahena saṅgahitā, dhātusaṅgahena saṅgahitā, -pe- te dhammā asaṅkhataṃ khandhato ṭhapetvā ekena khandhena ekenāyatanena ekāya dhātuyā saṅgahitā.
 
 11. Cittasahabhūhi dhammehi ye dhammā -pe- cittānuparivattīhi dhammehi ye dhammā khandhasaṅgahena asaṅgahitā āyatana saṅgahena saṅgahitā dhātusaṅgahena saṅgahitā. -pe- te dhammā na kehici khandhehi ekenāyatanena ekāya dhātuyā saṅgahitā.
 
@@ -1156,9 +1154,9 @@ Pītisahagatehi dhammehi ye dhammā - sukhasahagatehi dhammehi ye dhammā - upek
 
 28. Saṃyojanehi dhammehi ye dhammā -pe- ganthehi dhammehi ye dhammā - oghehi dhammehi ye dhammā - yogehi dhammehi ye dhammā - nīvaraṇehi dhammehi ye dhammā - parāmāsehi dhammehi ye dhammā - parāmāsehi ceva parāmaṭṭhehi ca dhammehi ye dhammā- khandhasaṅgahena asaṅgahitā, āyatanasaṅgahena asaṅgahitā, dhātusaṅgahena asaṅgahitā tehi dhammehi ye dhammā -pe- te dhammā dvīhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitā.
 
-29. Aparāmaṭṭhehi dhammehi ye dhammā -pe- aparāmasampayuttehi dhammehi ye dhammā - parāmāsavippayuttehi aparāmaṭṭhehi dhammehi ye dhammā - sārammaṇehi dhammehi ye dhammā khandhasaṅgahena asaṅgahitā, āyatatanasaṅgahena asaṅgahitā, dhātusaṅgahena asaṅgahitā tehi dhammehi ye dhammā -pe- te dhammā ekena khandhena dasahāyatanehi dasahi dhātūhi asaṅgahitā.
+29. Aparāmaṭṭhehi dhammehi ye dhammā -pe- aparāmāsasampayuttehi dhammehi ye dhammā - parāmāsavippayuttehi aparāmaṭṭhehi dhammehi ye dhammā - sārammaṇehi dhammehi ye dhammā khandhasaṅgahena asaṅgahitā, āyatanasaṅgahena asaṅgahitā, dhātusaṅgahena asaṅgahitā tehi dhammehi ye dhammā -pe- te dhammā ekena khandhena dasahāyatanehi dasahi dhātūhi asaṅgahitā.
 
-30. Anārammaṇehi dhammehi ye dhammā -pe- no cittehi dhammehi ye dhammā - cittavippayuttehi dhamemhi ye dhammācittavisaṃsaṭṭhehi dhammehi ye dhammā - cittasamuṭṭhānehi dhammehi ye dhammā - cittasahabhūhi dhammehi ye dhammā - cittānuparivattīhi dhammehi ye dhammā - bāhirehi dhammehi ye dhammā - upādāhi dhammehi[^p92-1]. Ye dhammā - khandhasaṅgahena asaṅgahitā, āyatanasaṅgahena asaṅgahitā, dhātusaṅgahena asaṅgahitā tehi dhammehi ye dhammā -pe- te dhammā ekena khandhena ekenāyatanena sattahi dhātūhi asaṅgahitā.
+30. Anārammaṇehi dhammehi ye dhammā -pe- no cittehi dhammehi ye dhammā - cittavippayuttehi dhammehi ye dhammācittavisaṃsaṭṭhehi dhammehi ye dhammā - cittasamuṭṭhānehi dhammehi ye dhammā - cittasahabhūhi dhammehi ye dhammā - cittānuparivattīhi dhammehi ye dhammā - bāhirehi dhammehi ye dhammā - upādāhi dhammehi[^p92-1]. Ye dhammā - khandhasaṅgahena asaṅgahitā, āyatanasaṅgahena asaṅgahitā, dhātusaṅgahena asaṅgahitā tehi dhammehi ye dhammā -pe- te dhammā ekena khandhena ekenāyatanena sattahi dhātūhi asaṅgahitā.
 
 
 <!-- BJT Page 94 -->
@@ -1182,14 +1180,11 @@ Pītisahagatehi dhammehi ye dhammā - sukhasahagatehi dhammehi ye dhammā - upek
 
 ##### *[BJT Page 96]*
 
-Rūpāvacarehi dhammehi ye dhammā - arūpāvacarehi dhammehi ye dhammā apariyāpannehi dhammehi ye dhammā - nīyyānikehi dhammehi ye dhammā - niyatehi dhammehi ye dhammā - anuttarehi dhammehi ye dhammā - saraṇehi dhammehi ye dhammā khandhasaṅgahena asaṅgahitā, āyatana saṅgahena asaṅgahitā, dhātusaṅgahena asaṅgahitā tehi dhammehi ye dhammā khandhasaṅgahena asaṅgahitā, āyatanasaṅgahena asaṅgahitā, dhātusaṅgahena asaṅgahitā: te dhammā katīhi khandhehi katīhāyatanehi katīhi dhātūhi asaṅgahitā. Te dhammā ekena khandhena dasahāyatanehi dasahi dhātūhi asaṅgahitā.
+Rūpāvacarehi dhammehi ye dhammā - arūpāvacarehi dhammehi ye dhammā apariyāpannehi dhammehi ye dhammā - niyyānikehi dhammehi ye dhammā - niyatehi dhammehi ye dhammā - anuttarehi dhammehi ye dhammā - saraṇehi dhammehi ye dhammā khandhasaṅgahena asaṅgahitā, āyatana saṅgahena asaṅgahitā, dhātusaṅgahena asaṅgahitā tehi dhammehi ye dhammā khandhasaṅgahena asaṅgahitā, āyatanasaṅgahena asaṅgahitā, dhātusaṅgahena asaṅgahitā: te dhammā katīhi khandhehi katīhāyatanehi katīhi dhātūhi asaṅgahitā. Te dhammā ekena khandhena dasahāyatanehi dasahi dhātūhi asaṅgahitā.
 
 
 
-Rūpañca dhammāyatanaṃ dhammadhātu -  
-Itthīpumaṃ jīvitaṃ nāmarūpaṃ,  
-Dve bhavā jātijarāmaccurūpaṃ,  
-Anārammaṇā no cittena vippayuttaṃ.
+Rūpañca dhammāyatanaṃ dhammadhātu -itthipumaṃ jīvitaṃ nāmarūpaṃ, dve bhavā jātijarāmaccurūpaṃ, anārammaṇā no cittena vippayuttaṃ.
 
 Visaṃsaṭṭhaṃ[^p96-1] samuṭṭhānasahabhūhi anuparivatti,  
 Bāhiraṃ upādā dve vīsati[^p96-2] esa nayo subuddho,
@@ -1203,7 +1198,7 @@ Gocchake sattati dve ca satta cūlantare padā.
 Mahantare padā vuttā aṭṭhārasa tato paraṃ,  
 Aṭṭhāraseva ñātabbā sesā idha na bhāsitā ti.][^p96-3]
 
-<p align="center">Asaṅgahitena asaṅgahitā pada niddeso niṭṭhito.</p>
+<p align="center">Asaṅgahitena asaṅgahita pada niddeso niṭṭhito.</p>
 
 
 <!-- BJT Page 98 -->
@@ -1273,7 +1268,7 @@ Katīhi vippayuttaṃ: ekena khandhena dasahāyatanehi soḷasahi dhātūhi vipp
 
 Katīhi vippayuttaṃ: ekena khandhena dasahāyatanehi ekādasahi dhātūhi vippayuttaṃ, ekenāyatanena ekāya dhātuyā kehici vippayuttaṃ.
 
-13. Saddhindriyaṃ -pe- viriyindriyaṃ - satindriyaṃ - samādhindriyaṃ - paññindriyaṃ - anaññātaññāssāmītindriyaṃ - aññindriyaṃ - aññātāvindriyaṃ - avijjā - avijjāpaccayā saṅkhārā - tīhi khandhehi ekenāyatanena ekāya dhātuyā sampayuttā. Ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā.
+13. Saddhindriyaṃ -pe- viriyindriyaṃ - satindriyaṃ - samādhindriyaṃ - paññindriyaṃanaññātaññassāmītindriyaṃ - aññindriyaṃ - aññātāvindriyaṃ - avijjā - avijjāpaccayā saṅkhārā - tīhi khandhehi ekenāyatanena ekāya dhātuyā sampayuttā. Ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
 Katīhi vippayuttā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
@@ -1293,7 +1288,7 @@ Katīhi vippayutto: ekena khandhena dasahāyatanehi dasahi dhātūhi vippayutto.
 
 16. Phassapaccayā vedanā -pe- tīhi khandhehi ekenāyatanena sattahi dhātūhi sampayuttā. Ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
-Katīhi vippayutto: ekena khandhena dasahāyatanehi dasahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuyā kehici vippayuttā.
+Katīhi vippayuttā: ekena khandhena dasahāyatanehi dasahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
 17. Vedanāpaccayā taṇhā -pe- taṇhā paccayā upādānaṃ - kammabhavo - tīhi khandhehi ekenāyatanena ekāya dhātuyā sampayutto, ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayutto.
 
@@ -1367,7 +1362,7 @@ Katihi vippayutto: ekena khandhena dasahāyatanehi paṇṇarasahi dhātūhi vip
 
 30. Kusalā dhammā -pe- akusalā dhammā - katīhi khandhehi katihāyatanehi katīhi dhātūhi sampayuttāti: natthī.
 
-Katīhi vippayutto: ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuyā kehici vippayuttā.
+Katīhi vippayuttā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
 31. Sukhāya vedanāya sampayuttā dhammā -pe- dukkhāya vedanāya sampayuttā dhammā - ekena khandhena sampayuttā. Ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
@@ -1423,7 +1418,7 @@ Katīhi vippayuttā: ekena khandhena dasahāyatanehi paṇṇarasahi dhātūhi v
 
 41. Upekkhāsahagatā dhammā -pe- ekena khandhena sampayuttā. Ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
-Katīhi vippayuttā: ekena khandhena dasahāyatanehi ekādasahi dhātūhi vippayuttā. Ekenāyatanehi ekāya dhātuyā kehici vippayuttā.
+Katīhi vippayuttā: ekena khandhena dasahāyatanehi ekādasahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
 
 <!-- BJT Page 116 -->
@@ -1433,7 +1428,7 @@ Katīhi vippayuttā: ekena khandhena dasahāyatanehi ekādasahi dhātūhi vippay
 
 42. Dassanena pahātabbā dhammā -pe- bhāvanāya pahātabbā dhammā - dassanena pahātabbahetukā dhammā - bhāvanāya pahātabbahetukā dhammā - ācayagāmino dhammā - apacayagāmino dhammā - sekkhā dhammā - asekkhā dhammā - mahaggatā dhammā - sampayuttāti: natthī.
 
-Katīhi vippayuttā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā. Ekenāyatanehi ekāya dhātuyā kehici vippayuttā.
+Katīhi vippayuttā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
 43. Appamāṇā dhammā -pe- paṇītā dhammā - sampayuttāti: natthī.
 
@@ -1443,7 +1438,7 @@ Katīhi vippayuttā: na kehici khandhehi na kehici āyatanehi chahi dhātūhi vi
 
 Katīhi vippayuttā: ekena khandhena dasahāyatanehi dasahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
-45. Mahaggatārammaṇā -pe- appamāṇārammaṇā dhammā - hīnā dhammā - micchattaniyatā dhammā - sammattaniyatā dhammā - maggārammaṇā dhammā - maggahetukā dhammā - maggādhipatino dhammā - sampayuttā’ti: natthī.
+45. Mahaggatārammaṇā dhammā -pe- appamāṇārammaṇā dhammā - hīnā dhammā - micchattaniyatā dhammā - sammattaniyatā dhammā - maggārammaṇā dhammā - maggahetukā dhammā - maggādhipatino dhammā - sampayuttā’ti: natthī.
 
 Katīhi vippayuttā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
@@ -1465,7 +1460,7 @@ Katīhi vippayuttā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippay
 
 Katīhi vippayuttā: ekena khandhena dasahāyatanehi dasahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
-49. Sanidassanasappaṭighā dhammā -pe- anidassanappaṭighā dhammā - sampayuttāti: natthī.
+49. Sanidassanasappaṭighā dhammā -pe- anidassanasappaṭighā dhammā - sampayuttāti: natthi.
 
 Katīhi vippayuttā: catūhi khandhehi ekenāyatanena sattahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
@@ -1483,7 +1478,7 @@ Katīhi vippayuttā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippay
 
 ##### *[BJT Page 120]*
 
-52. Sahetukā ce’ca na ca hetu dhammā -pe- hetusampayuttā ce’ca na ca hetū dhammā - na hetū sahetukā dhammā - ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā.
+52. Sahetukā ce’ca na ca hetu dhammā -pe- hetusampayuttā ce’va na ca hetū dhammā - na hetū sahetukā dhammā - ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
 Katīhi vippayuttā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
@@ -1537,7 +1532,7 @@ Katīhi vippayuttā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippay
 
 62. Sārammaṇā dhammā -pe- sampayuttāti: natthī.
 
-Katīhi vippayuttā: ekena khandhena dasahāyatanehi dasahi dhātūhi vippayuttā. Ekenāyatanehi ekāya dhātuyā kehici vippayuttā.
+Katīhi vippayuttā: ekena khandhena dasahāyatanehi dasahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
 63. Anārammaṇā dhammā -pe- cittavippayuttā dhammā - cittavisaṃsaṭṭhā dhammā: upādā dhammā - sampayuttāti: natthī.
 
@@ -1587,7 +1582,7 @@ Katīhi vippayuttā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippay
 
 ##### *[BJT Page 128]*
 
-72. Savitakkā dhammā -pe- savicārā dhammā - ekena khandhena ekenāyatane ekāya dhātuyā kehici sampayuttā.
+72. Savitakkā dhammā -pe- savicārā dhammā - ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
 Katīhi vippayuttā: ekena khandhena dasahāyatanehi paṇṇarasahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
@@ -1711,13 +1706,13 @@ Samucchede na labbhanti moghapucchakena ca.
 
 1. Vedanākkhandhena ye dhammā -pe- saññākkhandhena ye dhammā - saṅkhārakkhandhena ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā. Te dhammā katīhi khandhehi katihāyatanehi katīhi dhātūhi sampayuttā: te dhammā tīhi khandhehi ekenāyatanena sattahi dhātūhi sampayuttā, ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
-2. Viññāṇakkhandhena ye dhammā -pe- manāyatanena ye dhammā - cakkhuviññāṇadhātuyā ye dhammā - manodhātuyā ye dhammā - manoviññāṇadhātuyā ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi sampayuttā, ekenāyatatanena ekāya dhātuyā kehici sampayuttā.
+2. Viññāṇakkhandhena ye dhammā -pe- manāyatanena ye dhammā - cakkhuviññāṇadhātuyā ye dhammā - manodhātuyā ye dhammā - manoviññāṇadhātuyā ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi sampayuttā, ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
 3. Samudayasaccena ye dhammā -pe- maggasaccena ye dhammā -pe- sampayuttā, tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi ekenāyatanena ekāya dhātuyā sampayuttā, ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
 4. Manindriyena ye dhammā sampayuttā. Tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi sampayuttā, ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
-5. Sukhindriyena ye dhammā -pe- dukkhindriyena ye dhammā - somanassindriyena ye dhammā - domanassindriyena ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi ekenāyatanena ekāya dhātuyā sampayuttā, ekenāyatanena ekāya dhātuyā kehici sampayuttā.
+5. Sukhindriyena ye dhammā -pe- dukkhindriyena ye dhammā - somanassindriyena ye dhammā - domanassindriyena ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi ekenāyatanena ekāya dhātuyā sampayuttā.
 
 6. Upekkhindriyena ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi ekenāyatanena chahi dhātūhi sampayuttā, ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
@@ -1753,7 +1748,7 @@ Samucchede na labbhanti moghapucchakena ca.
 
 16. Appamaññāya ye dhammā -pe- pañcahi indriyehi ye dhammā - pañcahi balehi ye dhammā - sattahi bojjhaṅgehi ye dhammā - ariyena aṭṭhaṅgikena maggena ye dhammā sampayuttā. Tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi ekenāyatanena ekāya dhātuyā sampayuttā, ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
-17. Phassena ye dhammā -pe- cetanāya ye dhammā - manasikārena ye dhammā sampayuttā. Tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi ekenāyatanena sattahi dhātūhi sampayuttā ekena khandhena ekenāyatanena ekāya dhātuyā sampayuttā.
+17. Phassena ye dhammā -pe- cetanāya ye dhammā - manasikārena ye dhammā sampayuttā. Tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi ekenāyatanena sattahi dhātūhi sampayuttā ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
 
 <!-- BJT Page 144 -->
@@ -1761,11 +1756,11 @@ Samucchede na labbhanti moghapucchakena ca.
 
 ##### *[BJT Page 144]*
 
-18. Vedanāya ye dhammā -pe- saññāya ye dhammā sampayuttā. Tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi ekenāyatanehi sattahi dhātūhi sampayuttā, ekenāyatanena ekāya dhātuyā kehici sampayuttā.
+18. Vedanāya ye dhammā -pe- saññāya ye dhammā sampayuttā. Tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi ekenāyatanena sattahi dhātūhi sampayuttā, ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
 19. Cittena ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi sampayuttā, ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
-20. Adhimokkhena ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi ekenāyatane dvīhi dhātūhi sampayuttā. Ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā.
+20. Adhimokkhena ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi ekenāyatanena dvīhi dhātūhi sampayuttā. Ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
 21. Sukhāya vedanāya sampayuttehi dhammehi ye dhammā -pe- dukkhāya vedanāya sampayuttehi dhammehi ye dhammā - adukkhamasukhāya vedanāya sampayuttehi dhammehi ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā -pe- te dhammā ekena khandhena sampayuttā, ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
@@ -1779,7 +1774,7 @@ Samucchede na labbhanti moghapucchakena ca.
 
 ##### *[BJT Page 146]*
 
-24. Hetūhi dhammehi ye dhammā -pe- hetūhi ce’va sahetukehi ca dhammehi ye dhammā - hetūhi ce’va hetusampayuttehi ca dhammehi ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi ekenāyatanena ekāya dhātuyā sampayuttā, ekena khandhena ekenāyatane ekāya dhātuyā kehici sampayuttā.
+24. Hetūhi dhammehi ye dhammā -pe- hetūhi ce’va sahetukehi ca dhammehi ye dhammā - hetūhi ce’va hetusampayuttehi ca dhammehi ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi ekenāyatanena ekāya dhātuyā sampayuttā, ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
 25. Sahetukehi ce’va na ca hetūhi dhammehi ye dhammā -pe- hetu sampayuttehi ceva na ca hetūhi dhammehi ye dhammā - na hetūhi sahetukehi dhammehi ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā -pe- te dhammā ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
@@ -1787,7 +1782,7 @@ Samucchede na labbhanti moghapucchakena ca.
 
 27. Āsavasampayuttehi ce’va no ca āsavehi dhammehi ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā -pe- te dhammā ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
-28. Saññojanehi -pe- ganthehi - oghehi - yogehi - nīvaraṇehi - parāmāsehi dhammehi ye dhammā - parāmāsehi ceva parāmaṭṭhehi ca dhammehi ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi ekenāyatanena ekāya dhātuyā sampayuttā, ekena bandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā.
+28. Saññojanehi -pe- ganthehi - oghehi - yogehi - nīvaraṇehi - parāmāsehi dhammehi ye dhammā - parāmāsehi ceva parāmaṭṭhehi ca dhammehi ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā -pe- te dhammā tīhi khandhehi ekenāyatanena ekāya dhātuyā sampayuttā, ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
 
 <!-- BJT Page 148 -->
@@ -1850,7 +1845,7 @@ Navamassa padassete niddese saṅgahaṃ gatā’ti.
 
 6. Manindriyena ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā ekena khandhena dasahāyatanehi dasahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
-7. Sukhindriyena ye dhammā - dukkhindriyena ye dhammā - somanassindriyena ye dhammā - domanassindriyena ye dhamma vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā.
+7. Sukhindriyena ye dhammā - dukkhindriyena ye dhammā - somanassindriyena ye dhammā - domanassindriyena ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
 8. Upekkhindriyena ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā ekena khandhena dasahāyatanehi ekādasahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
@@ -1868,7 +1863,7 @@ Navamassa padassete niddese saṅgahaṃ gatā’ti.
 
 12. Rūpabhavena ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā na kehici khandhehi na kehici āyatanehi tīhi dhātūhi vippayuttā.
 
-13. Asaññābhavena ye dhammā -pe- ekavokāra bhavena ye dhammā - paridevena ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā catūhi khandhehi ekenāyatanehi sattahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā.
+13. Asaññābhavena ye dhammā -pe- ekavokāra bhavena ye dhammā - paridevena ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā catūhi khandhehi ekenāyatanena sattahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
 14. Arūpabhavena ye dhammā -pe- nevasaññānāsaññābhavena ye dhammā - catuvokārabhavena ye dhammā - sokena ye dhammā - dukkhena ye dhammā - domanassena ye dhammā - upāyāsena ye dhammā - satipaṭṭhānena ye dhammā - sammappadhānena ye dhammā - iddhipādena ye dhammā - jhānena ye dhammā - appamaññāya ye dhammā - pañcahi indriyehi ye dhammā - pañcahi balehi ye dhammā - sattahi bojjhaṅgehi ye dhammā - ariyena aṭṭhaṅgikena maggena ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
@@ -1890,7 +1885,7 @@ Navamassa padassete niddese saṅgahaṃ gatā’ti.
 
 20. Vipākehi dhammehi ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā ekena khandhena dasahāyatanehi dasahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
-21. Vipākadhammehi ye dhammā -pe- saṃkiliṭṭhasaṃkilesikehi dhammehi ye dhammā vippayuttā tehi dhammehi ye dhammā vippayuttā -pe- te dhammā ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā.
+21. Vipākadhammadhammehi ye dhammā -pe- saṃkiliṭṭhasaṃkilesikehi dhammehi ye dhammā vippayuttā tehi dhammehi ye dhammā vippayuttā -pe- te dhammā ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
 22. Nevavipākanavipākadhammadhammehi ye dhammā -pe- anupādinnupādāniyehi dhammehi ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā na kehici khandhehi na kehici āyatanehi, pañcahi dhātūhi vippayuttā.
 
@@ -1924,7 +1919,7 @@ Navamassa padassete niddese saṅgahaṃ gatā’ti.
 
 31. Parittārammaṇehi dhammehi ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā ekena khandhena dasahāyatanehi dasahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
-32. Mahaggatārammaṇehi dhammehi ye dhammā -pe- appamāṇārammaṇehi dhammehi ye dhammā - hīnehi dhammehi ye dhammā - micchattaniyatehi dhammehi ye dhammā - sammattaniyatehi dhammehi ye dhammā - maggārammaṇehi dhammehi ye dhammā - maggahetukehi dhammehi ye dhammā - maggādhipatīhi dhammehi ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuhā kehici vippayuttā.
+32. Mahaggatārammaṇehi dhammehi ye dhammā -pe- appamāṇārammaṇehi dhammehi ye dhammā - hīnehi dhammehi ye dhammā - micchattaniyatehi dhammehi ye dhammā - sammattaniyatehi dhammehi ye dhammā - maggārammaṇehi dhammehi ye dhammā - maggahetukehi dhammehi ye dhammā - maggādhipatīhi dhammehi ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
 33. Anuppannehi dhammehi ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā na kehici khandhehi na kehici āyatanehi, pañcahi dhātūhi vippayuttā.
 
@@ -1942,7 +1937,7 @@ Navamassa padassete niddese saṅgahaṃ gatā’ti.
 
 37. Hetūhi dhammehi ye dhammā -pe- sahetukehi dhammehi ye dhammā - hetusampayuttehi dhammehi ye dhammā - hetūhi ce’va sahetukehi ca dhammehi ye dhammā - sahetukehi ceva na ca hetūhi dhammehi ye dhammā - hetūhi ceva hetusampayuttehi ca dhammehi ye dhammā - hetu sampayuttehi ce’va na ca hetūhi dhammehi ye dhammā - na hetūhi sahetukehi dhammehi ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
-38. Appaccayehi dhammehi ye dhammā -pe- asaṅkhatehi dhammehi ye dhammā - sanidassanehi dhammehi naneya dhammā - sappaṭighehi dhammehi ye dhammā - rūpīhi dhammehi ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā catūhi khandhehi ekenāyatanena sattahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā.
+38. Appaccayehi dhammehi ye dhammā -pe- asaṅkhatehi dhammehi ye dhammā - sanidassanehi dhammehi ye dhammā - sappaṭighehi dhammehi ye dhammā - rūpīhi dhammehi ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā catūhi khandhehi ekenāyatanena sattahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
 39. Lokuttarehi dhammehi ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā na kehici khandhehi na kehici āyatanehi, chahi dhātūhi vippayuttā.
 
@@ -1994,7 +1989,7 @@ Navamassa padassete niddese saṅgahaṃ gatā’ti.
 
 54. Upekkhāsahagatehi dhammehi ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā ekena khandhena dasahāyatanehi ekādasahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
-55. Na kāmāvacarehi dhammehi ye dhammā -pe- apariyāpannehi dhammehi ye dhammā - anuttarehi dhammehi ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayrattā -pe- te dhammā na kehici khandhehi na kehici āyatanehi, chahi dhātūhi vippayuttā.
+55. Na kāmāvacarehi dhammehi ye dhammā -pe- apariyāpannehi dhammehi ye dhammā - anuttarehi dhammehi ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā -pe- te dhammā na kehici khandhehi na kehici āyatanehi, chahi dhātūhi vippayuttā.
 
 56. Rūpāvacarehi dhammehi ye dhammā -pe- arūpāvacarehi dhammehi ye dhammā - niyyānikehi dhammehi ye dhammā - niyatehi dhammehi ye dhammā - saraṇehi dhammehi ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā te dhammā katīhi khandhehi katihāyatanehi katīhi dhātūhi vippayuttā: te dhammā ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
@@ -2076,7 +2071,7 @@ Uddhaṃ puna ekādasa gocchakapadamettha tiṃsavidhā ti
 
 ##### 12. Sampayuttena saṅgahita asaṅgahita pada niddeso
 
-1. Vedanākkhandhena ye dhammā -pe- saññākkhandhena ye dhammā - saṅkhārakkhandhena ye dhammā sampayuttā, te dhammā katihi khandhehi katihāyatanehi katihi saṅgahitā: te dhammā tīhi khandhehi dvīhāyatanehi aṭṭhahi dhātūhi saṅgahitā.
+1. Vedanākkhandhena ye dhammā -pe- saññākkhandhena ye dhammā - saṅkhārakkhandhena ye dhammā sampayuttā, te dhammā katihi khandhehi katihāyatanehi katihi dhātūhi saṅgahitā: te dhammā tīhi khandhehi dvīhāyatanehi aṭṭhahi dhātūhi saṅgahitā.
 
 Katihi asaṅgahitā: dvīhi khandhehi dasahāyatanehi dasahi dhātūhi asaṅgahitā.
 
@@ -2154,7 +2149,7 @@ Katihi asaṅgahitā dvīhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi 
 
 Katihi asaṅgahitā: dvīhi khandhehi dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.
 
-16. Appamaññāya ye dhammā -pe- pañcahi indriyena ye dhammā - pañcahi balehi ye dhammā - sattahi bojjhaṅgehi ye dhammā - ariyena aṭṭhaṅgikena maggena ye dhammā sampayuttā -pe- te dhammā catūhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
+16. Appamaññāya ye dhammā -pe- pañcahi indriyehi ye dhammā - pañcahi balehi ye dhammā - sattahi bojjhaṅgehi ye dhammā - ariyena aṭṭhaṅgikena maggena ye dhammā sampayuttā -pe- te dhammā catūhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
 
 Katihi asaṅgahitā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.
 
@@ -2174,7 +2169,7 @@ Katihi asaṅgahitā: dvīhi khandhehi dasahāyatanehi dasahi dhātūhi asaṅga
 
 ##### *[BJT Page 186]*
 
-Katīhi asaṅgahitā dvīhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitā.
+Katihi asaṅgahitā dvīhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitā.
 
 20. Adhimokkhena ye dhammā sampayuttā -pe- te dhammā catūhi khandhehi dvīhāyatanehi tīhi dhātūhi saṅgahitā.
 
@@ -2184,7 +2179,7 @@ Katihi asaṅgahitā: ekena khandhena dasahāyatanehi paṇṇarasahi dhātūhi 
 
 Katihi asaṅgahitā: catūhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitā.
 
-22. Hetūhi dhammehi ye dhammā -pe- hetūhi ceva hetukehi ca dhammehi ye dhammā - hetūhi ceva hetusampayuttehi ca dhammehi ye dhammā sampayuttā -pe- te dhammā catūhi khandhehi dvīhi dhātūhi saṅgahitā.
+22. Hetūhi dhammehi ye dhammā -pe- hetūhi ceva sahetukehi ca dhammehi ye dhammā - hetūhi ceva hetusampayuttehi ca dhammehi ye dhammā sampayuttā -pe- te dhammā catūhi khandhehi dvīhi dhātūhi saṅgahitā.
 
 Katīhi asaṅgahitā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.
 
@@ -2206,7 +2201,7 @@ Katihi asaṅgahitā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi asa�
 
 Katihi asaṅgahitā: catūhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitā.
 
-26. Saññojanehi dhammehi ye dhammā -pe- ganthehi dhammehi ye dhammā - oghehi dhammehi ye dhammā - yogehi dhammehi ye dhammā - nīvaraṇehi dhammehi ye dhammā - parāmāsehi dhammehi ye dhammā - parāmāsehi ceva parāmaṭṭhehi ca dhammehi ye dhammā sampayuttā, -pe- te dhammā catūhi khandhehi dvīhāyatanehi dhātūhi saṅgahitā.
+26. Saññojanehi dhammehi ye dhammā -pe- ganthehi dhammehi ye dhammā - oghehi dhammehi ye dhammā - yogehi dhammehi ye dhammā - nīvaraṇehi dhammehi ye dhammā - parāmāsehi dhammehi ye dhammā - parāmāsehi ceva parāmaṭṭhehi ca dhammehi ye dhammā sampayuttā, -pe- te dhammā catūhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
 
 Katihi asaṅgahitā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.
 
@@ -2244,12 +2239,7 @@ Katihi asaṅgahitā: catūhi khandhehi ekādasahāyatanehi sattarasahi dhātūh
 
 
 
-Arūpakkhandhā cattāro manāyatanameva ca,  
-Viññāṇa dhātuyo satta dve saccā vuccasindriyā.  
-Paccaye dvādasa padā tato upari soḷasa,  
-Tikesu aṭṭha gocchake tevatta ḷīsameva ca.  
-Mahantaraduke sattapadā piṭṭhidukesu cha.[^p192-1]  
-Navamassa padassete niddese saṅgahaṃ gatā’ti.
+Arūpakkhandhā cattāro manāyatanameva ca, viññāṇa dhātuyo satta dve saccā cuddasindriyā. Paccaye dvādasa padā tato upari soḷasa, tikesu aṭṭha gocchake tevatta ḷīsameva ca. Mahantaraduke sattapadā piṭṭhidukesu cha.[^p192-1] navamassa padassete niddese saṅgahaṃ gatā’ti.
 
 <p align="center">Sampayuttena saṅgahita asaṅgahitapadaniddeso niṭṭhito.</p>
 
@@ -2305,7 +2295,7 @@ Katīhi vippayuttā: catūhi khandhehi ekenāyatanena sattahi dhātūhi vippayut
 
 7. Anārammaṇehi dhammehi ye dhammā -pe- no cittehi dhammehi ye dhammā - cittavippayuttehi dhammehi ye dhammā - cittavisaṃsaṭṭhehi dhammehi ye dhammā - cittasamuṭṭhānehi dhammehi ye dhammā - cittasahabhūhi dhammehi ye dhammā - cittānuparivattīhi dhammehi ye dhammā - bāhirehi dhammehi ye dhammā - upādādhammehi ye dhammā khandhasaṅgahena asaṅgahitā, āyatanasaṅgahena asaṅgahitā, dhātusaṅgahena asaṅgahitā, te dhammā katihi khandhehi katīhāyatanehi katihi dhātūhi sampayuttā: te dhammā tīhi khandhehi sampayuttā, ekenāyatanena ekāya dhātuyā kehici sampayuttā.
 
-Katihi vippayuttā: ekena khandhena dasahāyatanehi dasahi dhātūhi vippayuttā. Ekenāyanena ekāya dhātuyā kehici vippayuttā.
+Katihi vippayuttā: ekena khandhena dasahāyatanehi dasahi dhātūhi vippayuttā. Ekenāyatanena ekāya dhātuyā kehici vippayuttā.
 
 8. Anupādāniyehi dhammehi ye dhammā -pe- upādānasampayuttehi dhammehi ye dhammā - upādānasampayuttehi ceva no ca upādānehi dhammehi ye dhammā - upādānavippayuttehi anupādāniyehi dhammehi ye dhammā - asaṃkilesikehi dhammehi ye dhammā - saṃkiliṭṭhehi dhammehi ye dhammā - kilesasampayuttehi dhammehi ye dhammā - saṃkiliṭṭhehi ceva no ca kilesehi dhammehi ye dhammā - kilesasampayuttehi ceva no ca kilesehi dhammehi ye dhammā - kilesavippayuttehi asaṃkilesikehi dhammehi ye dhammā - dassanena pahātabbehi dhammehi ye dhammā - bhāvanāya pahātabbehi dhammehi ye dhammā - dassanena pahātabba hetukehi dhammehi ye dhammā - bhāvanāya pahātabbahetukehi dhammehi ye dhammā - savitakkehi dhammehi ye dhammā - savicārehi dhammehi ye dhammā - sappītikehi dhammehi ye dhammā - pītisahagatehi dhammehi ye dhammā - sukhasahagatehi dhammehi ye dhammā - upekkhā sahagatehi dhammehi ye dhammā - na kāmāvacarehi dhammehi ye dhammā - rūpāvacarehi dhammehi ye dhammā - arūpāvacarehi dhammehi ye dhammā - apariyāpannehi dhammehi ye dhammā - niyyānikehi dhammehi ye dhammā - niyatehi dhammehi ye dhammā - anuttarehi dhammehi ye dhammā - saraṇehi dhammehi ye dhammā khandhasaṅgahena asaṅgahitā, āyatanasaṅgahena asaṅgahitā, dhātu saṅgahena asaṅgahitā: te dhammā katīhi khandhehi katihāyatanehi katīhi dhātūhi sampayuttā’ti: natthī.
 
@@ -2319,11 +2309,7 @@ Katīhi vippayuttā catūhi khandhehi ekenāyatanena sattahi dhātūhi vippayutt
 
 
 
-Rūpañca dhammāyatanaṃ dhammadhātu itthī pumaṃ,  
-Jīvitaṃ nāmarūpaṃ dve bhavā jāti jarā ca[^p202-1]  
-Maccu ca rūpī[^p202-2] anārammaṇaṃ no cittaṃ cittena[^p202-3] vippayuttaṃ  
-Visaṃsaṭṭhasamuṭṭhānaṃ[^p202-4] sahabhū anuparivatti,  
-Bāhirūpādā[^p202-5]. Dve visayo esanayo subuddho.
+Rūpañca dhammāyatanaṃ dhammadhātu itthi pumaṃ, jīvitaṃ nāmarūpaṃ dve bhavā jāti jarā ca[^p202-1] maccu ca rūpī[^p202-2] anārammaṇaṃ no cittaṃ cittena[^p202-3] vippayuttaṃ visaṃsaṭṭhasamuṭṭhānaṃ[^p202-4] sahabhū anuparivatti, bāhirūpādā[^p202-5]. Dve visayo esanayo subuddho.
 
 <p align="center">Asaṅgahitena sampayutta vippayuttapadaniddeso niṭṭhito.</p>
 
@@ -2339,7 +2325,7 @@ Bāhirūpādā[^p202-5]. Dve visayo esanayo subuddho.
 
 Katīhi asaṅgahitā: ekena khandhena dasahāyatanehi dasahi dhātūhi asaṅgahitā.
 
-2. Vedanākkhandhena ye dhammā -pe- saññākkhandhena ye dhammā - saṅkhārakkhandhena ye dhammā - viññāṇakkhandhena ye dhammā - manāyatanena ye dhammā - manindriyena ye dhammā vippayuttā, te dhammā katīhi khandhehi katihāyatanehi katīhi dhātūhi saṅgahitā: te dhammā asaṅkhataṃ khandhato ṭhapetvā ekena khandhena ekādahāyatanehi ekādasahi dhātūhi saṅgahitā.
+2. Vedanākkhandhena ye dhammā -pe- saññākkhandhena ye dhammā - saṅkhārakkhandhena ye dhammā - viññāṇakkhandhena ye dhammā - manāyatanena ye dhammā - manindriyena ye dhammā vippayuttā, te dhammā katīhi khandhehi katihāyatanehi katīhi dhātūhi saṅgahitā: te dhammā asaṅkhataṃ khandhato ṭhapetvā ekena khandhena ekādasahāyatanehi ekādasahi dhātūhi saṅgahitā.
 
 Katīhi asaṅgahitā: catūhi khandhehi ekenāyatanena sattahi dhātūhi asaṅgahitā.
 
@@ -2347,7 +2333,7 @@ Katīhi asaṅgahitā: catūhi khandhehi ekenāyatanena sattahi dhātūhi asaṅ
 
 Katīhi asaṅgahitā: ekena khandhena dasahāyatanehi dasahi dhātūhi asaṅgahitā.
 
-4. Cakkhuviññāṇadhātuyā ye dhammā -pe- sotaviññāṇadhātuyā ye dhammā - ghānaviññādhātuyā ye dhammā - jivhāviññāṇadhātuyā ye dhammā - kāyaviññāṇadhātuyā ye dhammā - manodhātuyā ye dhammā - manoviññāṇadhātuyā ye dhammā vippayuttā, -pe- te dhammā asaṅkhataṃ khandhato ṭhapetvā pañcahi khandhehi dvādasahāyatanehi sattarasahi dhātūhi saṅgahitā.
+4. Cakkhuviññāṇadhātuyā ye dhammā -pe- sotaviññāṇadhātuyā ye dhammā - ghānaviññāṇadhātuyā ye dhammā - jivhāviññāṇadhātuyā ye dhammā - kāyaviññāṇadhātuyā ye dhammā - manodhātuyā ye dhammā - manoviññāṇadhātuyā ye dhammā vippayuttā, -pe- te dhammā asaṅkhataṃ khandhato ṭhapetvā pañcahi khandhehi dvādasahāyatanehi sattarasahi dhātūhi saṅgahitā.
 
 
 <!-- BJT Page 206 -->
@@ -2405,7 +2391,7 @@ Katihi asaṅgahitā: na kehici khandhehi na kehici āyatanehi na kāhici dhāt�
 
 Katihi asaṅgahitā: ekena khandhena dasahāyatanehi paṇṇarasahi dhātūhi asaṅgahitā.
 
-14. Kāmabhavena ye dhammā vippayuttā -pe- te dhammā catūhi khandhena dvīhāyatanehi pañcahi dhātūhi saṅgahitā.
+14. Kāmabhavena ye dhammā vippayuttā -pe- te dhammā catūhi khandhehi dvīhāyatanehi pañcahi dhātūhi saṅgahitā.
 
 Katihi asaṅgahitā: ekena khandhena dasahāyatanehi terasahi dhātūhi asaṅgahitā.
 
@@ -2427,7 +2413,7 @@ Katihi asaṅgahitā: na kehici khandhehi na kehici āyatanehi na kāhici dhāt�
 
 Katihi asaṅgahitā catūhi khandhehi ekenāyatanena sattahi dhātūhi asaṅgahitā.
 
-18. Adhimokkhena ye dhammā vippayuttā -pe- te dhammā asaṅkhataṃ khandhato ṭhapetvā pañcahi khandhehi dvādasahāyatanehi sattasarasahi dhātūhi saṅgahitā.
+18. Adhimokkhena ye dhammā vippayuttā -pe- te dhammā asaṅkhataṃ khandhato ṭhapetvā pañcahi khandhehi dvādasahāyatanehi sattarasahi dhātūhi saṅgahitā.
 
 Katihi asaṅgahitā: na kehici khandhehi na kehici āyatanehi ekāya dhātuyā asaṅgahitā.
 
@@ -2545,7 +2531,7 @@ Katīhi asaṅgahitā: na kehici khandhehi na kehici āyatanehi, chahi dhātūhi
 
 Katīhi asaṅgahitā: na kehici khandhehi na kehici āyatanehi na kāhici dhātūhi asaṅgahitā.
 
-40. Ahetukehi dhammehi ye dhammā -pe- hetuvippayuttehi dhammehi ye dhammā - na hetu ahetukehi ye dhammā vippayuttā, -pe- te dhammā catūhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
+40. Ahetukehi dhammehi ye dhammā -pe- hetuvippayuttehi dhammehi ye dhammā - na hetuahetukehi dhammehi ye dhammā vippayuttā, -pe- te dhammā catūhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
 
 
 <!-- BJT Page 224 -->
@@ -2679,7 +2665,7 @@ Katīhi asaṅgahitā: na kehici khandhehi na kehici āyatanehi na kāhici dhāt
 
 ##### *[BJT Page 236]*
 
-63. Na rūpāvacarehi dhammehi ye dhammā -pe- na arūpāvacarehi dhammehi ye dhammā - aniyyāṇikehi dhammehi ye dhammā - aniyatehi dhammehi ye dhammā - araṇehi dhammehi ye dhammā vippayuttā, te dhammā katīhi khandhehi katihāyatanehi katīhi dhātūhi saṅgahitā: te dhammā katīhi khandhehi katihāyatanehi katīhi dhātūhi saṅgahitā: te dhammā catūhi khandhehi dvīhāyatanehi dvīhi saṅgahitā.
+63. Na rūpāvacarehi dhammehi ye dhammā -pe- na arūpāvacarehi dhammehi ye dhammā - aniyyāṇikehi dhammehi ye dhammā - aniyatehi dhammehi ye dhammā - araṇehi dhammehi ye dhammā vippayuttā, te dhammā katīhi khandhehi katihāyatanehi katīhi dhātūhi saṅgahitā: te dhammā catūhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahitā.
 
 Katīhi asaṅgahitā: ekena khandhena dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.
 

@@ -1,6 +1,4 @@
-# Chakkanipāta-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Aṅguttaranikāyo aṭṭhakathā**
+# atta-an-6
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-an-6.json`)
 > **BJT Book:** Vol. 15

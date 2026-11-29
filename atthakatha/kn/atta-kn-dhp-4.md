@@ -1,6 +1,4 @@
-# 4. Pupphavaggo
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Dhammapada-aṭṭhakathā**
+# atta-kn-dhp-4
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-dhp-4.json`)
 > **BJT Book:** Vol. 17

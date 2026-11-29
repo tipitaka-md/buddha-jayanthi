@@ -1,6 +1,4 @@
-# Dasakanipāta-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Aṅguttaranikāyo aṭṭhakathā**
+# atta-an-10
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-an-10.json`)
 > **BJT Book:** Vol. 15

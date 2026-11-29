@@ -1,6 +1,4 @@
-# 8. Cittayamakaṃ
-
-**Abhidhammapiṭaka / Yamakappakaraṇaṃ**
+# ap-yam-8
 
 > **Source:** Buddha Jayanthi Tripitaka (`ap-yam-8.json`)
 > **BJT Book:** Vol. 53
@@ -66,19 +64,19 @@ Yassa vā pana cittaṃ na uppajjittha tassa cittaṃ na uppajjati:
 
 9. Yassa cittaṃ uppajjati tassa cittaṃ uppajjissati:
 
-Yassa vā pana cittaṃ uppajjissati tssa cittaṃ uppajjati:
+Yassa vā pana cittaṃ uppajjissati tassa cittaṃ uppajjati:
 
 10. Yassa cittaṃ na uppajjati tassa cittaṃ na uppajjissati:
 
 Yassa vā pana cittaṃ na uppajjissati tassa cittaṃ na uppajjati:
 
-11. Yassa cittaṃ uppajjittha tassa cittaṃ upajjissati:
+11. Yassa cittaṃ uppajjittha tassa cittaṃ uppajjissati:
 
 Yassa vā pana cittaṃ uppajjissati tassa cittaṃ uppajjittha:
 
 12. Yassa cittaṃ na uppajjittha tassa cittaṃ na uppajjissati:
 
-Yassa vā pana cittaṃ uppajjissati tassa cittaṃ na uppajjittha:
+Yassa vā pana cittaṃ na uppajjissati tassa cittaṃ na uppajjittha:
 
 ##### Uppādavāro.
 
@@ -92,7 +90,7 @@ Yassa vā pana cittaṃ na nirujjhittha tassa cittaṃ na nirujjhati:
 
 15. Yassa cittaṃ nirujjhati tassa cittaṃ nirujjhissati:
 
-Yassa vā pana cittaṃ nirujjhittha tassa cittaṃ nirujjhati:
+Yassa vā pana cittaṃ nirujjhissati tassa cittaṃ nirujjhati:
 
 
 <!-- BJT Page 604 -->
@@ -170,7 +168,7 @@ Yassa vā pana cittaṃ na uppannaṃ tassa cittaṃ na uppajjamānaṃ:
 
 Yassa vā pana cittaṃ uppannaṃ tassa cittaṃ nirujjhamānaṃ:
 
-30 yassa cittaṃ na nirujjhamānaṃ tassa cittaṃ na uppajannaṃ:
+30 yassa cittaṃ na nirujjhamānaṃ tassa cittaṃ na uppannaṃ:
 
 Yassa vā pana cittaṃ na uppannaṃ tassa cittaṃ na nirujjhamānaṃ:
 
@@ -314,7 +312,7 @@ Yaṃ vā pana cittaṃ na uppajjissati taṃ cittaṃ na uppajjittha:
 
 Yaṃ vā pana cittaṃ nirujjhittha taṃ cittaṃ nirujjhati:
 
-56. Yaṃ cittaṃ na nirujjhati taṃ cittaṃ nirujjhittha:
+56. Yaṃ cittaṃ na nirujjhati taṃ cittaṃ na nirujjhittha:
 
 Yaṃ vā pana cittaṃ na nirujjhittha taṃ cittaṃ na nirujjhati:
 
@@ -322,7 +320,7 @@ Yaṃ vā pana cittaṃ na nirujjhittha taṃ cittaṃ na nirujjhati:
 
 Yaṃ vā pana cittaṃ nirujjhissati taṃ cittaṃ nirujjhati:
 
-58. Yaṃ cittaṃ nirujjhati taṃ cittaṃ nirujjhissati:
+58. Yaṃ cittaṃ na nirujjhati taṃ cittaṃ na nirujjhissati:
 
 Yaṃ vā pana cittaṃ na nirujjhissati taṃ cittaṃ na nirujjhati:
 
@@ -344,7 +342,7 @@ Yaṃ vā pana cittaṃ na nirujjhissati taṃ cittaṃ na nirujjhittha:
 
 61. Yaṃ cittaṃ uppajjati taṃ cittaṃ nirujjhittha:
 
-Yaṃ vā pana cittaṃ nirujjhittha taṃ cittaṃ uppajjatī:
+Yaṃ vā pana cittaṃ nirujjhittha taṃ cittaṃ uppajjati:
 
 62. Yaṃ cittaṃ na uppajjati taṃ cittaṃ nirujjhittha:
 
@@ -456,7 +454,7 @@ Yaṃ vā pana cittaṃ nirujjhamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ at
 
 84. Yaṃ cittaṃ na uppajjamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ na nirujjhamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ taṃ cittaṃ:
 
-Yaṃ vā pana cittaṃ na nirujjhamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ uppajjamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ taṃ cittaṃ:
+Yaṃ vā pana cittaṃ na nirujjhamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ na uppajjamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ taṃ cittaṃ:
 
 ##### Atikkantakālavāro.
 
@@ -472,7 +470,7 @@ Yassa vā pana yaṃ cittaṃ nirujjhissati na uppajjissati tassa taṃ cittaṃ
 
 86. Yassa yaṃ cittaṃ na uppajjati nirujjhati tassa taṃ cittaṃ na nirujjhissati uppajjissati:
 
-Yassa vā pana yaṃ cittaṃ nirujjhissati uppajjissati tassa taṃ cittaṃ na uppajjati na nirujjhati:
+Yassa vā pana yaṃ cittaṃ na nirujjhissati uppajjissati tassa taṃ cittaṃ na uppajjati nirujjhati:
 
 ##### Uppādanirodhakālasambhedavāro.
 
@@ -534,7 +532,7 @@ Yassa vā pana yaṃ cittaṃ nirujjhittha tassa taṃ cittaṃ nirujjhati:
 
 98. Yassa yaṃ cittaṃ na nirujjhati tassa taṃ cittaṃ na nirujjhittha:
 
-Yassa vā pana yaṃ cittaṃ nirujjhittha tassa taṃ cittaṃ na nirujjhati:
+Yassa vā pana yaṃ cittaṃ na nirujjhittha tassa taṃ cittaṃ na nirujjhati:
 
 99. Yassa yaṃ cittaṃ nirujjhati tassa taṃ cittaṃ nirujjhissati:
 
@@ -564,9 +562,9 @@ Yassa vā pana yaṃ cittaṃ na nirujjhissati tassa taṃ cittaṃ na nirujjhit
 
 Yassa vā pana yaṃ cittaṃ nirujjhittha tassa taṃ cittaṃ uppajjati:
 
-104. Yassa yaṃ cittaṃ uppajjati tassa taṃ cittaṃ na nirujjhittha:
+104. Yassa yaṃ cittaṃ na uppajjati tassa taṃ cittaṃ na nirujjhittha:
 
-Yassa vā pana yaṃ cittaṃ nirujjhittha tassa taṃ cittaṃ na uppajjati:
+Yassa vā pana yaṃ cittaṃ na nirujjhittha tassa taṃ cittaṃ na uppajjati:
 
 105. Yassa yaṃ cittaṃ uppajjati tassa taṃ cittaṃ nirujjhissati:
 
@@ -736,13 +734,13 @@ Yassa vā pana cittaṃ uppannaṃ tassa cittaṃ nirujjhatīti: cittassa uppād
 
 6. Yassa cittaṃ na nirujjhati tassa cittaṃ na uppannanti: cittassa uppādakkhaṇe tesaṃ cittaṃ na nirujjhati, no ca tesaṃ cittaṃ na uppannaṃ, nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ cittaṃ na ceva nirujjhati na ca uppannaṃ.
 
-Yassa vā pana cittaṃ nā uppannaṃ tassa cittaṃ na nirujjhatīti: āmantā.
+Yassa vā pana cittaṃ na uppannaṃ tassa cittaṃ na nirujjhatīti: āmantā.
 
 ##### Nirodhuppannavāro.
 
 7. Yassa cittaṃ uppajjati tassa cittaṃ uppajjitthāti: āmantā.
 
-Yassa vā pana cittaṃ uppajjittha tassa cittaṃ uppajjatīti: cittassa bhaṅgakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ cittaṃ uppajjittha, no ca tesaṃ cittaṃ upapajjati, cittassa uppādakkhaṇe tesaṃ cittaṃ uppajjittha ceva uppajjati ca.
+Yassa vā pana cittaṃ uppajjittha tassa cittaṃ uppajjatīti: cittassa bhaṅgakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ cittaṃ uppajjittha, no ca tesaṃ cittaṃ uppajjati, cittassa uppādakkhaṇe tesaṃ cittaṃ uppajjittha ceva uppajjati ca.
 
 8. Yassa cittaṃ na uppajjati tassa cittaṃ na uppajjitthāti: uppajjittha.
 
@@ -762,7 +760,7 @@ Yassa vā pana cittaṃ na uppajjissati tassa cittaṃ na uppajjatīti: pacchima
 
 ##### *[BJT Page 636]*
 
-11. Yassa cittaṃ uppajjati tassa cittaṃ uppajjissatīti: pacchimacittasamaṅgīnaṃ tesaṃ cittaṃ uppajjati, no ca tesaṃ cittaṃ uppajjissati, itaresaṃ tesaṃ cittaṃ uppajjittha ceva uppajjissati ca.
+11. Yassa cittaṃ uppajjittha tassa cittaṃ uppajjissatīti: pacchimacittasamaṅgīnaṃ tesaṃ cittaṃ uppajjittha, no ca tesaṃ cittaṃ uppajjissati, itaresaṃ tesaṃ cittaṃ uppajjittha ceva uppajjissati ca.
 
 Yassa vā pana cittaṃ uppajjissati tassa cittaṃ uppajjitthāti: āmantā.
 
@@ -784,7 +782,7 @@ Yassa vā pana cittaṃ na nirujjhittha tassa cittaṃ na nirujjhatīti: natthi.
 
 Yassa vā pana cittaṃ nirujjhissati, tassa cittaṃ nirujjhatīti, cittassa uppādakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ cittaṃ nirujjhissati, no ca tesaṃ cittaṃ nirujjhati. Cittassa bhaṅgakkhaṇe tesaṃ cittaṃ nirujjhissati ceva nirujjhati ca.
 
-16. Yassa cittaṃ na nirujjhati tassa citta na nirujjhissatīti: nirujjhissati.
+16. Yassa cittaṃ na nirujjhati tassa cittaṃ na nirujjhissatīti: nirujjhissati.
 
 Yassa vā pana cittaṃ na nirujjhissati tassa cittaṃ na nirujjhatīti: nirujjhati.
 
@@ -920,7 +918,7 @@ Na uppajjamānaṃ na uppannanti: bhaṅgakkhaṇe na uppajjamānaṃ no ca na u
 
 Nirujjhamānaṃ niruddhanti: no.
 
-40. Na niruddhaṃ na nirujjhamānanti: bhaṅgakkhaṇe na niruddhaṃ no ca na nirujjhamānaṃ. Uppādakkhaṇe anāgatañca cittaṃ naṃ ceva niruddhaṃ, na ca nirujjhamānaṃ.
+40. Na niruddhaṃ na nirujjhamānanti: bhaṅgakkhaṇe na niruddhaṃ no ca na nirujjhamānaṃ. Uppādakkhaṇe anāgatañca cittaṃ na ceva niruddhaṃ, na ca nirujjhamānaṃ.
 
 Na nirujjhamānaṃ, na niruddhanti: atītaṃ cittaṃ na nirujjhamānaṃ, no ca na niruddhaṃ, uppādakkhaṇe anāgataṃ ca cittaṃ na ceva nirujjhamānaṃ na ca niruddhaṃ.
 
@@ -952,7 +950,7 @@ Yaṃ vā pana cittaṃ nirujjhissati na uppajjissati taṃ cittaṃ uppajjati n
 
 Yaṃ vā pana cittaṃ na nirujjhissati uppajjissati taṃ cittaṃ na uppajjati nirujjhatīti: natthi.
 
-##### Uppāda nirodhakālasamhedavāro.
+##### Uppāda nirodhakālasambhedavāro.
 
 45. Yaṃ cittaṃ uppajjati taṃ cittaṃ uppannanti: āmantā.
 
@@ -966,7 +964,7 @@ Yaṃ vā pana cittaṃ uppannaṃ taṃ cittaṃ uppajjatīti, bhaṅgakkhaṇe
 
 46. Yaṃ cittaṃ na uppajjati taṃ cittaṃ na uppannanti: bhaṅgakkhaṇe cittaṃ na uppajjati, no ca taṃ cittaṃ na uppannaṃ, atītānāgataṃ cittaṃ na ceva uppajjati, na ca uppannaṃ.
 
-Yaṃ vā pana cittaṃ na uppannaṃ ta cittaṃ na uppajjatīti: āmantā.
+Yaṃ vā pana cittaṃ na uppannaṃ taṃ cittaṃ na uppajjatīti: āmantā.
 
 ##### Uppāduppannavāro.
 
@@ -982,7 +980,7 @@ Yaṃ vā pana cittaṃ na uppannaṃ taṃ cittaṃ na nirujjhatīti: āmantā.
 
 49. Yaṃ cittaṃ uppajjati taṃ cittaṃ uppajjitthāti: no.
 
-Yaṃ vā na cittaṃ uppajjittha taṃ cittaṃ uppajjatīti: no.
+Yaṃ vā pana cittaṃ uppajjittha taṃ cittaṃ uppajjatīti: no.
 
 50. Yaṃ cittaṃ na uppajjati taṃ cittaṃ na uppajjitthāti: atītaṃ cittaṃ na uppajjati, no ca taṃ cittaṃ na uppajjittha, bhaṅgakkhaṇe anāgataṃ cittaṃ na ceva uppajjati, na ca uppajjittha.
 
@@ -1008,7 +1006,7 @@ Yaṃ vā pana cittaṃ uppajjissati taṃ cittaṃ uppajjitthāti: no.
 
 54. Yaṃ cittaṃ na uppajjittha taṃ cittaṃ na uppajjissatīti: anāgataṃ cittaṃ na uppajjittha, no ca taṃ cittaṃ na uppajjissati. Paccuppannaṃ cittaṃ na ceva uppajjittha, na ca uppajjissati.
 
-Yaṃ vā pana cittaṃ na uppajjissati taṃ cittaṃ naṃ uppajjitthāti: atītaṃ cittaṃ na uppajjissati, no ca taṃ cittaṃ na uppajjittha, paccuppannaṃ cittaṃ na ceva uppajjissati, na ca uppajjittha.
+Yaṃ vā pana cittaṃ na uppajjissati taṃ cittaṃ na uppajjitthāti: atītaṃ cittaṃ na uppajjissati, no ca taṃ cittaṃ na uppajjittha, paccuppannaṃ cittaṃ na ceva uppajjissati, na ca uppajjittha.
 
 ##### Uppādavāro.
 
@@ -1158,7 +1156,7 @@ Yaṃ vā pana cittaṃ na uppajjissati no ca taṃ cittaṃ na uppannaṃ taṃ
 
 ##### Niruddhanirujjhamānavāro.
 
-83. Yaṃ cittaṃ uppajjamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ, nirujjhamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ taṃ cittanti: bhaṅgakkhaṇe cittaṃ uppādakkhaṇaṃ vītikkantaṃ bhaṅgakkhaṇaṃ atikkantaṃ, atītaṃ cittaṃ uppādakkhaṇaṃ ca vītikkantaṃ bhaṅgakkhaṇaṃ ca vītikkantaṃ.
+83. Yaṃ cittaṃ uppajjamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ, nirujjhamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ taṃ cittanti: bhaṅgakkhaṇe cittaṃ uppādakkhaṇaṃ vītikkantaṃ bhaṅgakkhaṇaṃ avītikkantaṃ, atītaṃ cittaṃ uppādakkhaṇaṃ ca vītikkantaṃ bhaṅgakkhaṇaṃ ca vītikkantaṃ.
 
 Yaṃ vā pana cittaṃ nirujjhamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ, uppajjamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ taṃ cittanti: atītaṃ cittaṃ.
 
@@ -1226,7 +1224,7 @@ Yassa vā pana yaṃ cittaṃ uppajjissati tassa taṃ cittaṃ uppajjatīti: no
 
 94. Yassa yaṃ cittaṃ na uppajjati tassa taṃ cittaṃ na uppajjissatīti: anāgataṃ cittaṃ na uppajjati, no ca tassa taṃ cittaṃ na uppajjissati, bhaṅgakkhaṇe atītaṃ ca cittaṃ na ceva uppajjati, na ca uppajjissati.
 
-Yassa vā pana yaṃ cittaṃ na uppajjissati tassa taṃ cittaṃ na uppajjatīti: uppādakkhaṇe cittaṃ na uppajjisasti, no ca tassa taṃ cittaṃ na uppajjati, bhaṅgakkhaṇe atītaṃ ca cittaṃ na ceva uppajjissati. Na ca uppajjati.
+Yassa vā pana yaṃ cittaṃ na uppajjissati tassa taṃ cittaṃ na uppajjatīti: uppādakkhaṇe cittaṃ na uppajjissati, no ca tassa taṃ cittaṃ na uppajjati, bhaṅgakkhaṇe atītaṃ ca cittaṃ na ceva uppajjissati. Na ca uppajjati.
 
 95. Yassa yaṃ cittaṃ uppajjittha tassa taṃ cittaṃ uppajjissatīti: no.
 
@@ -1594,7 +1592,7 @@ Na dhammā na kusalā dhammāti: āmantā.
 
 Na dhammā na akusalā dhammāti: āmantā.
 
-24. Na abyākatā na dhammāti: abyākataṃ ṭhapetvā avasesā dhammā na abyākatā dhammā. Abyākatañca dhamme ca ṭhapetvā avasesā na ceca abyākatā na ca dhammā.
+24. Na abyākatā na dhammāti: abyākataṃ ṭhapetvā avasesā dhammā na abyākatā dhammā. Abyākatañca dhamme ca ṭhapetvā avasesā na ceva abyākatā na ca dhammā.
 
 Na dhammā na abyākatā dhammāti: āmantā. (paccanīkaṃ)
 
@@ -1678,7 +1676,7 @@ Yassa vā pana abyākatā dhammā uppajjanti tassa kusalā dhammā uppajjantī�
 
 3. Yassa akusalā dhammā uppajjanti tassa abyākatā dhammā uppajjantī’ti: arūpe akusalānaṃ uppādakkhaṇe tesaṃ akusalā dhammā uppajjanti. No ca tesaṃ abyākatā dhammā uppajjanti. Pañcavokāre akusalānaṃ uppādakkhaṇe tesaṃ akusalā ca dhammā uppajjanti. Abyākatā ca dhammā uppajjanti.
 
-Yassa vā pana abyākatā dhammā uppajjanti tassa akusalā dhammā uppajjantīti: sabbesaṃ uppajjantānaṃ pavatte kusalavippayuttacittassa uppādakkhaṇe tesaṃ abyākatā dhammā uppajjanti. No ca tesaṃ akusalā dhammā uppajjanti. Pañcavokāre akusalānaṃ uppādakkhaṇe tesaṃ abyākatā ca dhammā uppajjanti. Akusalā ca dhammā uppajjanti. (anulomapuggala)
+Yassa vā pana abyākatā dhammā uppajjanti tassa akusalā dhammā uppajjantīti: sabbesaṃ uppajjantānaṃ pavatte akusalavippayuttacittassa uppādakkhaṇe tesaṃ abyākatā dhammā uppajjanti. No ca tesaṃ akusalā dhammā uppajjanti. Pañcavokāre akusalānaṃ uppādakkhaṇe tesaṃ abyākatā ca dhammā uppajjanti. Akusalā ca dhammā uppajjanti. (anulomapuggala)
 
 4. Yattha kusalā dhammā uppajjanti. Tattha akusalā dhammā uppajjantī’ti: āmantā.
 
@@ -1804,7 +1802,7 @@ Yassa vā pana yattha abyākatā dhammā uppajjittha tassa tattha kusalā dhamm�
 
 27. Yassa yattha akusalā dhammā uppajjittha tassa tattha abyākatā dhammā uppajjitthāti: āmantā.
 
-Yassa vā pana yattha abyākatā dhammā uppajjittha tassa tattha akusalā dhammā uppajjitthāti: suddhāvāsānaṃ dutiye citte vattamāne, asaññasattānaṃ tesaṃ tattha abyākatā dhammā uppajjittha, no ca tesaṃ tattha kusalā dhammā upapajjittha. Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha abyākatā ca dhammā uppajjittha, akusalā ca dhammā uppajjittha. (anulomapuggalokāsa)
+Yassa vā pana yattha abyākatā dhammā uppajjittha tassa tattha akusalā dhammā uppajjitthāti: suddhāvāsānaṃ dutiye citte vattamāne, asaññasattānaṃ tesaṃ tattha abyākatā dhammā uppajjittha, no ca tesaṃ tattha akusalā dhammā uppajjittha. Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha abyākatā ca dhammā uppajjittha, akusalā ca dhammā uppajjittha. (anulomapuggalokāsa)
 
 28. Yassa kusalā dhammā na uppajjittha tassa akusalā dhammā na uppajjitthāti: natthi.
 
@@ -1844,7 +1842,7 @@ Yassa vā pana yattha akusalā dhammā na uppajjittha tassa tattha kusalā dhamm
 
 Yassa vā pana yattha abyākatā dhammā na uppajjittha tassa tattha kusalā dhammā na uppajjitthāti: āmantā.
 
-36. Yassa yattha kusalā dhammā na uppajjittha tassa tattha abyākatā dhammā na uppajjitthāti: suddhāvāsānaṃ dutiye citte vattamāne asaññasattānaṃ tesaṃ tattha akusalā dhammā na uppajjittha, no ca tesaṃ tattha abyākatā dhammā na uppajjittha. Suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha akusalā ca dhammā na uppajjittha, abyākatā ca dhammā na uppajjittha.
+36. Yassa yattha akusalā dhammā na uppajjittha tassa tattha abyākatā dhammā na uppajjitthāti: suddhāvāsānaṃ dutiye citte vattamāne asaññasattānaṃ tesaṃ tattha akusalā dhammā na uppajjittha, no ca tesaṃ tattha abyākatā dhammā na uppajjittha. Suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha akusalā ca dhammā na uppajjittha, abyākatā ca dhammā na uppajjittha.
 
 Yassa vā pana yattha abyākatā dhammā na uppajjittha tassa tattha akusalā dhammā na uppajjitthāti: āmantā. (paccanīkapuggalokāsa)
 
@@ -1878,7 +1876,7 @@ Yattha vā pana abyākatā dhammā uppajjissanti tattha kusalā dhammā uppajjis
 
 42. Yattha akusalā dhammā uppajjissanti tattha abyākatā dhammā uppajjissantīti: āmantā.
 
-Yattha vā pana abyākatā dhammā upajjissanti tattha akusalā dhammā uppajjissantīti: asaññasatte tattha abyākatā dhammā uppajjissanti, no ca tattha akusalā dhammā uppajjissanti. Catuvokāre pañcavokāre tattha abyākatā ca dhammā uppajjissanti, akusalā ca dhammā uppajjissanti. (anulomaokāsa)
+Yattha vā pana abyākatā dhammā uppajjissanti tattha akusalā dhammā uppajjissantīti: asaññasatte tattha abyākatā dhammā uppajjissanti, no ca tattha akusalā dhammā uppajjissanti. Catuvokāre pañcavokāre tattha abyākatā ca dhammā uppajjissanti, akusalā ca dhammā uppajjissanti. (anulomaokāsa)
 
 
 <!-- BJT Page 698 -->
@@ -1892,7 +1890,7 @@ Yassa vā pana yattha akusalā dhammā uppajjissanti tassa tattha kusalā dhamm�
 
 44. Yassa yattha kusalā dhammā uppajjissanti tassa tattha abyākatā dhammā uppajjissantīti: āmantā.
 
-Yassa vā pana yattha abyākatā dhammā uppajjissanti tassa tattha kusalā dhammā uppajjissantīti: aggamaggasamaṅgīnaṃ, arahantānaṃ asaññasattānaṃ tesaṃ tattha abyākatā dhammā uppajjissanti, no ca tesaṃ tattha kusalā dhammā uppajjissanti. Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ abyākatā ca dhammā uppajjissanti. Kusalā ca dhammā uppajjissanti.
+Yassa vā pana yattha abyākatā dhammā uppajjissanti tassa tattha kusalā dhammā uppajjissantīti: aggamaggasamaṅgīnaṃ, arahantānaṃ asaññasattānaṃ tesaṃ tattha abyākatā dhammā uppajjissanti, no ca tesaṃ tattha kusalā dhammā uppajjissanti. Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha abyākatā ca dhammā uppajjissanti. Kusalā ca dhammā uppajjissanti.
 
 45. Yassa yattha akusalā dhammā uppajjissanti tassa tattha abyākatā dhammā uppajjissantīti: āmantā.
 
@@ -1900,7 +1898,7 @@ Yassa vā pana yattha abyākatā dhammā uppajjissanti tassa tattha akusalā dha
 
 46. Yassa kusalā dhammā na uppajjissanti tassa akusalā dhammā na uppajjissantīti: āmantā.
 
-Yassa vā pana akusalā dhammā na uppajjissanti tassa akusalā dhammā na uppajjissantīti: yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ akusalā dhammā na uppajjissanti, no ca tesaṃ kusalā dhammā na uppajjissanti. Aggamaggasamaṅgīnaṃ arahantānaṃ tesaṃ akusalā ca dhammā na uppajjissanti, kusalā ca dhammā na uppajjissanti.
+Yassa vā pana akusalā dhammā na uppajjissanti tassa kusalā dhammā na uppajjissantīti: yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ akusalā dhammā na uppajjissanti, no ca tesaṃ kusalā dhammā na uppajjissanti. Aggamaggasamaṅgīnaṃ arahantānaṃ tesaṃ akusalā ca dhammā na uppajjissanti, kusalā ca dhammā na uppajjissanti.
 
 47. Yassa kusalā dhammā na uppajjissanti tassa abyākatā dhammā na uppajjissantīti: aggamaggasamaṅgīnaṃ, arahantānaṃ tesaṃ kusalā dhammā na uppajjissanti, no ca tesaṃ abyākatā dhammā na uppajjissanti. Pacchimacittasamaṅgīnaṃ tesaṃ kusalā ca dhammā na uppajjissanti, abyākatā ca dhammā na uppajjissanti.
 
@@ -1960,7 +1958,7 @@ Yassa vā pana abyākatā dhammā uppajjittha tassa kusalā dhammā uppajjantīt
 
 Yassa vā pana abyākatā dhammā uppajjittha tassa akusalā dhammā uppajjantīti: sabbesaṃ cittassa bhaṅgakkhaṇe, akusalavippayuttacittassa uppādakkhaṇe, nirodhasamāpannānaṃ, asaññasattānaṃ tesaṃ abyākatā dhammā uppajjittha, no ca tesaṃ akusalā dhammā uppajjanti. Akusalānaṃ uppādakkhaṇe tesaṃ abyākatā ca dhammā uppajjittha, akusalā ca dhammā uppajjanti. (anulomapuggala)
 
-58-60. Yattha kusalā dhammā uppajjanti tattha akusalā dhammā uppajjitthāti. -pe-(anulomaokāsa)
+58-60. Yattha kusalā dhammā uppajjanti tattha akusalā dhammā uppajjitthāti. -pe- (anulomaokāsa)
 
 
 <!-- BJT Page 704 -->
@@ -2074,7 +2072,7 @@ Yassa vā pana abyākatā dhammā na uppajjissanti tassa akusalā dhammā na upp
 
 88. Yassa yattha kusalā dhammā na uppajjanti, tassa tattha akusalā dhammā na uppajjissantīti: sabbesaṃ cittassa bhaṅgakkhaṇe, kusalavippayuttacittassa uppādakkhaṇe tesaṃ tattha kusalā dhammā na uppajjanti, no ca tesaṃ tattha akusalā dhammā na uppajjissanti. Aggamaggassa bhaṅgakkhaṇe, arahantānaṃ, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe, asaññasattānaṃ tesaṃ tattha kusalā ca dhammā na uppajjanti, akusalā ca dhammā na uppajjissanti.
 
-Yassa vā na yattha akusalā dhammā na uppajjissanti tassa tattha kusalā dhammā na uppajjantīti: aggamaggassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe tesaṃ tattha akusalā dhammā na uppajjissanti, no ca tesaṃ tattha kusalā dhammā na uppajjanti. Aggamaggassa bhaṅgakkhaṇe, arahantānaṃ, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe, asaññasattānaṃ tesaṃ tattha akusalā ca dhammā na uppajjissanti, kusalā ca dhammā na uppajjanti.
+Yassa vā pana yattha akusalā dhammā na uppajjissanti tassa tattha kusalā dhammā na uppajjantīti: aggamaggassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe tesaṃ tattha akusalā dhammā na uppajjissanti, no ca tesaṃ tattha kusalā dhammā na uppajjanti. Aggamaggassa bhaṅgakkhaṇe, arahantānaṃ, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe, asaññasattānaṃ tesaṃ tattha akusalā ca dhammā na uppajjissanti, kusalā ca dhammā na uppajjanti.
 
 89. Yassa yattha kusalā dhammā na uppajjanti tassa tattha abyākatā dhammā na uppajjissantīti: sabbesaṃ cittassa bhaṅgakkhaṇe, kusalavippayuttacittassa uppādakkhaṇe, asaññasattānaṃ tesaṃ tattha kusalā dhammā na uppajjanti, no ca tesaṃ tattha abyākatā dhammā na uppajjissanti. Pacchimacittasamaṅgīnaṃ tesaṃ tattha kusalā ca dhammā na uppajjanti, abyākatā ca dhammā na uppajjissanti.
 
@@ -2082,7 +2080,7 @@ Yassa vā pana yattha abyākatā dhammā na uppajjissanti tassa tattha kusalā d
 
 90. Yassa yattha akusalā dhammā na uppajjanti tassa tattha abyākatā dhammā na uppajjissantīti: sabbesaṃ cittassa bhaṅgakkhaṇe, akusalavippayuttacittassa uppādakkhaṇe, asaññasattānaṃ tesaṃ tattha akusalā dhammā na uppajjanti, no ca tesaṃ tattha abyākatā dhammā na uppajjissanti. Pacchimacittasamaṅgīnaṃ tesaṃ tattha akusalā ca dhammā na uppajjanti, abyākatā ca dhammā na uppajjissanti.
 
-Yassa vā na yattha abyākatā dhammā na uppajjissanti tassa tattha akusalā dhammā na uppajjantīti: āmantā. (paccanīkapuggalokāsa)
+Yassa vā pana yattha abyākatā dhammā na uppajjissanti tassa tattha akusalā dhammā na uppajjantīti: āmantā. (paccanīkapuggalokāsa)
 
 ##### Paccuppannānāgatavāro.
 
@@ -2094,13 +2092,13 @@ Yassa vā na yattha abyākatā dhammā na uppajjissanti tassa tattha akusalā dh
 
 91. Yassa kusalā dhammā uppajjittha tassa akusalā dhammā uppajjissantīti: aggamaggasamaṅgīnaṃ, arahantānaṃ, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ kusalā dhammā uppajjittha, no ca tesaṃ akusalā dhammā uppajjissanti. Itaresaṃ tesaṃ kusalā ca dhammā uppajjittha, akusalā ca dhammā uppajjissanti.
 
-Yassa vā na akusalā dhammā uppajjissanti tassa kusalā dhammā uppajjitthāti: āmantā.
+Yassa vā pana akusalā dhammā uppajjissanti tassa kusalā dhammā uppajjitthāti: āmantā.
 
-92. Yassa kusalā dhammā uppajjittha, tassa abyākatā dhammā uppajjissantīti: pacchimacitasamaṅgīnaṃ, tesaṃ kusalā dhammā uppajjittha, no ca tesaṃ abyākatā dhammā uppajjissanti. Itaresaṃ tesaṃ kusalā ca dhammā uppajjittha, abyākatā ca dhammā uppajjissanti.
+92. Yassa kusalā dhammā uppajjittha, tassa abyākatā dhammā uppajjissantīti: pacchimacittasamaṅgīnaṃ, tesaṃ kusalā dhammā uppajjittha, no ca tesaṃ abyākatā dhammā uppajjissanti. Itaresaṃ tesaṃ kusalā ca dhammā uppajjittha, abyākatā ca dhammā uppajjissanti.
 
 Yassa vā pana abyākatā dhammā uppajjissanti tassa kusalā dhammā uppajjitthāti: āmantā.
 
-93. Yassa akusalā dhammā uppajjittha, tassa abyākatā dhammā uppajjissantīti: pacchimacitasamaṅgīnaṃ, tesaṃ kusalā dhammā uppajjittha, no ca tesaṃ abyākatā dhammā uppajjissanti. Itaresaṃ tesaṃ akusalā ca dhammā uppajjittha, abyākatā ca dhammā uppajjissanti.
+93. Yassa akusalā dhammā uppajjittha, tassa abyākatā dhammā uppajjissantīti: pacchimacittasamaṅgīnaṃ, tesaṃ kusalā dhammā uppajjittha, no ca tesaṃ abyākatā dhammā uppajjissanti. Itaresaṃ tesaṃ akusalā ca dhammā uppajjittha, abyākatā ca dhammā uppajjissanti.
 
 Yassa vā pana abyākatā dhammā uppajjissanti tassa akusalā dhammā uppajjitthāti: āmantā. (anulomapuggala)
 
@@ -2184,7 +2182,7 @@ Yattha vā pana akusalā dhammā nirujjhanti tattha kusalā dhammā nirujjhantī
 
 5. Yattha kusalā dhammā nirujjhanti tattha abyākatā dhammā nirujjhantīti: āmantā.
 
-Yattha vā pana abyākatā dhammā nirujjhanti tattha kusalā dhammā nirujjhantīti: asaññasatte tattha abyākatā dhammā nirujjhanti, no ca tattha tusalā dhammā nirujjhanti. Catuvokāre pañcavokāre tattha abyākatā ca dhammā nirujjhanti, kusalā ca dhammā nirujjhanti.
+Yattha vā pana abyākatā dhammā nirujjhanti tattha kusalā dhammā nirujjhantīti: asaññasatte tattha abyākatā dhammā nirujjhanti, no ca tattha kusalā dhammā nirujjhanti. Catuvokāre pañcavokāre tattha abyākatā ca dhammā nirujjhanti, kusalā ca dhammā nirujjhanti.
 
 
 <!-- BJT Page 722 -->
@@ -2200,7 +2198,7 @@ Yattha vā pana abyākatā dhammā nirujjhanti tattha akusalā dhammā nirujjhan
 
 Yassa vā pana yattha akusalā dhammā nirujjhanti tassa tattha kusalā dhammā nirujjhantīti: no.
 
-8. Yassa yattha kusalā dhammā nirujjhanti tassa tattha abyākatā dhammā nirujjhantīti: arūpe kusalānaṃ bhaṅgakkhaṇe tesaṃ tattha kusalā dhammā nirujjhanti, no ca tesaṃ tattha abyākatā dhammā nirujjhanti. Pañcavokāre kusalānaṃ bhaṅgakkhaṇe tesaṃ tattha kusalā va dhammā nirujjhanti, abyākatā ca dhammā nirujjhanti.
+8. Yassa yattha kusalā dhammā nirujjhanti tassa tattha abyākatā dhammā nirujjhantīti: arūpe kusalānaṃ bhaṅgakkhaṇe tesaṃ tattha kusalā dhammā nirujjhanti, no ca tesaṃ tattha abyākatā dhammā nirujjhanti. Pañcavokāre kusalānaṃ bhaṅgakkhaṇe tesaṃ tattha kusalā ca dhammā nirujjhanti, abyākatā ca dhammā nirujjhanti.
 
 Yassa vā pana yattha abyākatā dhammā nirujjhanti tassa tattha kusalā dhammā nirujjhantīti: sabbesaṃ cavantānaṃ, pavatte kusalavippayuttacittassa bhaṅgakkhaṇe tesaṃ tattha abyākatā dhammā nirujjhanti, no ca tesaṃ tattha kusalā dhammā nirujjhanti. Pañcavokāre kusalānaṃ bhaṅgakkhaṇe tesaṃ tattha abyākatā ca dhammā nirujjhanti, kusalā ca dhammā nirujjhanti.
 
@@ -2278,9 +2276,9 @@ Yassa vā pana abyākatā dhammā nirujjhittha tassa kusalā dhammā nirujjhitth
 
 ##### *[BJT Page 730]*
 
-21. Yassa akusalā dhammā nirujjhittha tassa abyākatā dhammā nirujjhitthāti: āmanta.
+21. Yassa akusalā dhammā nirujjhittha tassa abyākatā dhammā nirujjhitthāti: āmantā.
 
-Yassa vā pana abyākatā dhammā nirujdhittha tassa akusalā dhammā nirujjhitthāti: āmantā. (anulomapuggala)
+Yassa vā pana abyākatā dhammā nirujjhittha tassa akusalā dhammā nirujjhitthāti: āmantā. (anulomapuggala)
 
 22. Yattha kusalā dhammā nirujjhittha tattha akusalā dhammā nirujjhitthāti: āmantā.
 
@@ -2356,7 +2354,7 @@ Yassa vā pana yattha abyākatā dhammā na nirujjhittha tassa tattha akusalā d
 
 ##### Atītavāro.
 
-37. Yassa kusalā dhammā nirujjhissanti tassa akusalā dhammā nirujjhissantīti: aggamaggassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ kusalā dhammā nirujjhissanti, no ca tesaṃ akusalā dhammā nirujjhissanti. Itaresaṃ tesaṃ kusala ca dhammā nirujjhissanti, akusalā ca dhammā nirujjhissanti.
+37. Yassa kusalā dhammā nirujjhissanti tassa akusalā dhammā nirujjhissantīti: aggamaggassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ kusalā dhammā nirujjhissanti, no ca tesaṃ akusalā dhammā nirujjhissanti. Itaresaṃ tesaṃ kusalā ca dhammā nirujjhissanti, akusalā ca dhammā nirujjhissanti.
 
 Yassa vā pana akusalā dhammā nirujjhissanti tassa kusalā dhammā nirujjhissantīti: āmantā.
 
@@ -2404,11 +2402,11 @@ Yassa vā pana abyākatā dhammā na nirujjhissanti tassa kusalā dhammā na nir
 
 48. Yassa akusalā dhammā na nirujjhissanti tassa abyākatā dhammā na nirujjhissantīti: aggamaggasamaṅgīnaṃ, arahantānaṃ, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ akusalā dhammā na nirujjhissanti, no ca tesaṃ abyākatā dhammā na nirujjhissanti. Pacchimacittassa bhaṅgakkhaṇe tesaṃ akusalā ca dhammā na nirujjhissanti, abyākatā ca dhammā na nirujjhissanti.
 
-Yassa vā pana abyākatā dhammā na nirujjhissanti tassa akusalā dhammā na nirujjhissatintī: āmantā. (paccanīkapuggala)
+Yassa vā pana abyākatā dhammā na nirujjhissanti tassa akusalā dhammā na nirujjhissantīti: āmantā. (paccanīkapuggala)
 
 49-51. Yattha kusalā dhammā na nirujjhissanti tattha akusalā dhammā na nirujjhissantīti: -pe- (paccanīkaokāsa)
 
-52. Yassa yattha kusalā dhammā na nirujjhissantī tassa tattha akusalā dhammā na nirujjhissantīti: āmantā.
+52. Yassa yattha kusalā dhammā na nirujjhissanti tassa tattha akusalā dhammā na nirujjhissantīti: āmantā.
 
 
 <!-- BJT Page 740 -->
@@ -2424,13 +2422,13 @@ Yassa vā pana yattha abyākatā dhammā na nirujjhissanti tassa tattha kusalā 
 
 54. Yassa yattha akusalā dhammā na nirujjhissanti tassa tattha abyākatā dhammā na nirujjhissantīti: aggamaggasamaṅgīnaṃ, arahantānaṃ, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti, asaññasattānaṃ tesaṃ tattha akusalā dhammā na nirujjhissanti, no ca tesaṃ tattha abyākatā dhammā na nirujjhissanti. Pacchimacittassa bhaṅgakkhaṇe tesaṃ tattha akusalā ca dhammā na nirujjhissanti, abyākatā ca dhammā na nirujjhissanti.
 
-Yassa vā na yattha abyākatā dhammā na nirujjhissanti tassa tattha akusalā dhammā na nirujjhissantīti: āmantā. (paccanīkapuggalokāsa)
+Yassa vā pana yattha abyākatā dhammā na nirujjhissanti tassa tattha akusalā dhammā na nirujjhissantīti: āmantā. (paccanīkapuggalokāsa)
 
 ##### Anāgatavāro.
 
 55. Yassa kusalā dhammā nirujjhanti tassa akusalā dhammā nirujjhitthāti: āmantā.
 
-Yassa vā pana yattha akusalā dhammā nirujjhittha tassa kusalā dhammā na nirujjhissantīti: sabbesaṃ cittassa uppādakkhaṇe kusalavippayuttacittassa bhaṅgakkhaṇe, nirodhasamāpannānaṃ, asaññasattānaṃ tesaṃ akusalā dhammā nirujjhittha, no ca tesaṃ kusalā dhammā nirujjhanti, kusalānaṃ bhaṅgakkhaṇe, tesaṃ akusalā ca dhammā nirujjhittha, kusalā ca dhammā nirujjhanti.
+Yassa vā pana akusalā dhammā nirujjhittha tassa kusalā dhammā nirujjhantīti: sabbesaṃ cittassa uppādakkhaṇe kusalavippayuttacittassa bhaṅgakkhaṇe, nirodhasamāpannānaṃ, asaññasattānaṃ tesaṃ akusalā dhammā nirujjhittha, no ca tesaṃ kusalā dhammā nirujjhanti, kusalānaṃ bhaṅgakkhaṇe, tesaṃ akusalā ca dhammā nirujjhittha, kusalā ca dhammā nirujjhanti.
 
 
 <!-- BJT Page 742 -->
@@ -2494,7 +2492,7 @@ Yassa vā pana yattha abyākatā dhammā na nirujjhittha, tassa tattha kusalā d
 
 ##### *[BJT Page 746]*
 
-72. Yassa yattha akusalā dhammā na nirujjhanti tassa tattha abyākatā dhammā na nirujjhitthāti: sabbesaṃ cittassa uppādakkhaṇe, akusalavippayuttacittassa bhaṅgakkhaṇe, asaññasattānaṃ tesaṃ tattha akusalā dhammā na nirujjhanti, no ca tesaṃ tattha abyākatā dhammā na nirujjhittha. Suddhāvāsaṃ uppajjantānaṃ tesaṃ tattha akusalā ca dhammā na nirujjhissanti, abyākatā ca dhammā na nirujjhittha.
+72. Yassa yattha akusalā dhammā na nirujjhanti tassa tattha abyākatā dhammā na nirujjhitthāti: sabbesaṃ cittassa uppādakkhaṇe, akusalavippayuttacittassa bhaṅgakkhaṇe, asaññasattānaṃ tesaṃ tattha akusalā dhammā na nirujjhanti, no ca tesaṃ tattha abyākatā dhammā na nirujjhittha. Suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha akusalā ca dhammā na nirujjhissanti, abyākatā ca dhammā na nirujjhittha.
 
 Yassa vā pana yattha abyākatā dhammā na nirujjhittha tassa tattha akusalā dhammā na nirujjhantīti: āmantā. (paccanīkapuggalokāsa)
 
@@ -2502,7 +2500,7 @@ Yassa vā pana yattha abyākatā dhammā na nirujjhittha tassa tattha akusalā d
 
 73. Yassa kusalā dhammā nirujjhanti tassa akusalā dhammā nirujjhissantīti: aggamaggassa bhaṅgakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe tesaṃ kusalā dhammā nirujjhanti, no ca tesaṃ akusalā dhammā nirujjhissanti. Itaresaṃ kusalānaṃ bhaṅgakkhaṇe tesaṃ kusalā ca dhammā nirujjhanti, akusalā ca dhammā nirujjhissanti.
 
-Yassa vā pana akusalā dhammā nirujjhissanti tassa kusalā dhammā nirujjhantīti: sabbesaṃ cittassa uppādakkhaṇe, kusalavippayuttacittassa bhaṅgakkhaṇe nirodhasamāpannānaṃ, asaññasattānaṃ tesaṃ akusalā dhammā nirujjhissanti, no ca tesaṃ kusalā dhammā nirujjhanti. Kusalānaṃ bhaṅgakkhaṇe tesaṃ akusalā ca dhammā nirujjhissanti, kusalā ca dhammā na nirujjhinti.
+Yassa vā pana akusalā dhammā nirujjhissanti tassa kusalā dhammā nirujjhantīti: sabbesaṃ cittassa uppādakkhaṇe, kusalavippayuttacittassa bhaṅgakkhaṇe nirodhasamāpannānaṃ, asaññasattānaṃ tesaṃ akusalā dhammā nirujjhissanti, no ca tesaṃ kusalā dhammā nirujjhanti. Kusalānaṃ bhaṅgakkhaṇe tesaṃ akusalā ca dhammā nirujjhissanti, kusalā ca dhammā nirujjhanti.
 
 74. Yassa kusalā dhammā nirujjhanti tassa abyākatā dhammā nirujjhissantīti: āmantā.
 
@@ -2520,7 +2518,7 @@ Yassa vā pana abyākatā dhammā nirujjhissanti tassa akusalā dhammā nirujjha
 
 76-78. Yattha kusalā dhammā nirujjhanti tattha akusalā dhammā nirujjhissantīti: -pe- (anulomaokāsa)
 
-79. Yassa yattha kusalā dhammā nirujjhanti tassa tattha akusalā dhammā nirujjhissantīti: aggamaggassa bhaṅgakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissnti tassa cittassa bhaṅgakkhaṇe tesaṃ tattha kusalā dhammā nirujjhanti, no ca tesaṃ tattha akusalā dhammā nirujjhissanti. Itaresaṃ kusalānaṃ bhaṅgakkhaṇe tesaṃ tattha kusalā ca dhammā nirujjhanti, akusalā ca dhammā nirujjhissanti.
+79. Yassa yattha kusalā dhammā nirujjhanti tassa tattha akusalā dhammā nirujjhissantīti: aggamaggassa bhaṅgakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe tesaṃ tattha kusalā dhammā nirujjhanti, no ca tesaṃ tattha akusalā dhammā nirujjhissanti. Itaresaṃ kusalānaṃ bhaṅgakkhaṇe tesaṃ tattha kusalā ca dhammā nirujjhanti, akusalā ca dhammā nirujjhissanti.
 
 Yassa vā pana yattha akusalā dhammā nirujjhissanti tassa tattha kusalā dhammā nirujjhantīti, sabbesaṃ cittassa uppādakkhaṇe, kusalavippayuttacittassa bhaṅgakkhaṇe, tesaṃ tattha akusalā dhammā nirujjhissanti no ca tesaṃ tattha kusalā dhammā nirujjhanti. Kusalānaṃ bhaṅgakkhaṇe tesaṃ tattha akusalā ca dhammā nirujjhissanti, kusalā ca dhammā nirujjhanti.
 
@@ -2530,7 +2528,7 @@ Yassa vā pana abyākatā dhammā nirujjhissanti tassa tattha kusalā dhammā ni
 
 81. Yassa yattha akusalā dhammā nirujjhanti tassa tattha abyākatā dhammā nirujjhissantīti: āmantā.
 
-Yassa vā pana yattha abyākatā dhammā nirujjhissanti tassa tattha akusalā dhammā nirujjhantīti, sabbesaṃ cittassa uppādakkhaṇe, kusalavippayuttacittassa bhaṅgakkhaṇe, asaññasattānaṃ tesaṃ tattha abyākatā dhammā nirujjhissanti no ca tesaṃ tattha akusalā dhammā nirujjhanti. Akusalānaṃ bhaṅgakkhaṇe tesaṃ tattha abyākatā ca dhammā nirujjhissanti, akusalā ca dhammā nirujjhanti. (anulomapuggalokāsa)
+Yassa vā pana yattha abyākatā dhammā nirujjhissanti tassa tattha akusalā dhammā nirujjhantīti, sabbesaṃ cittassa uppādakkhaṇe, akusalavippayuttacittassa bhaṅgakkhaṇe, asaññasattānaṃ tesaṃ tattha abyākatā dhammā nirujjhissanti no ca tesaṃ tattha akusalā dhammā nirujjhanti. Akusalānaṃ bhaṅgakkhaṇe tesaṃ tattha abyākatā ca dhammā nirujjhissanti, akusalā ca dhammā nirujjhanti. (anulomapuggalokāsa)
 
 
 <!-- BJT Page 750 -->
@@ -2588,9 +2586,9 @@ Yassa vā pana abyākatā dhammā nirujjhissanti tassa kusalā dhammā nirujjhit
 
 93. Yassa akusalā dhammā nirujjhittha tassa abyākatā dhammā nirujjhissantīti: pacchimacittassa bhaṅgakkhaṇe tesaṃ akusalā dhammā nirujjhittha, no ca tesaṃ abyākatā dhammā nirujjhissanti, itaresaṃ tesaṃ akusalā ca dhammā nirujjhittha, abyākatā ca dhammā nirujjhissanti.
 
-Yassa vā pana abyākatā dhammā nirujjhissanti tassa akusalā dhammā nirujjdhitthāti: āmantā. (anulomapuggala)
+Yassa vā pana abyākatā dhammā nirujjhissanti tassa akusalā dhammā nirujjhitthāti: āmantā. (anulomapuggala)
 
-94-96. Yattha kusalā dhammā nirujjhittha tattha akusalā dhammā nirujjhissantīti: -pe-(anulomaokāsa)
+94-96. Yattha kusalā dhammā nirujjhittha tattha akusalā dhammā nirujjhissantīti: -pe- (anulomaokāsa)
 
 97. Yassa yattha kusalā dhammā nirujjhittha tassa tattha akusalā dhammā nirujjhissantīti: aggamaggasamaṅgīnaṃ, arahantānaṃ, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ tattha kusalā dhammā nirujjhittha, no ca tesaṃ tattha akusalā dhammā nirujjhissanti. Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha kusalā ca dhammā nirujjhittha, akusalā ca dhammā nirujjhissanti.
 
@@ -2638,7 +2636,7 @@ Yassa vā pana abyākatā dhammā na nirujjhissanti tassa akusalā dhammā na ni
 
 106. Yassa yattha kusalā dhammā na nirujjhittha tassa tattha akusalā dhammā na nirujjhissantīti: suddhāvāsānaṃ dutiye citte vattamāne tesaṃ tattha kusalā dhammā na nirujjhittha, no ca tesaṃ tattha akusalā dhammā na nirujjhissanti. Asaññasattānaṃ tesaṃ tattha kusalā ca dhammā na nirujjhittha, akusalā dhammā na nirujjhissanti.
 
-Yassa vā pana yattha akusalā dhammā na nirujjhissanti tassa tattha tusalā dhammā na nirujjhitthāti: aggamaggasamaṅgīnaṃ, arahantānaṃ, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ tattha akusalā dhammā na nirujjhissanti, no ca tesaṃ tattha kusalā dhammā na nirujjhittha. Asaññasattānaṃ tesaṃ tattha akusalā ca dhammā na nirujjhissanti, kusalā ca dhammā na nirujjhittha.
+Yassa vā pana yattha akusalā dhammā na nirujjhissanti tassa tattha kusalā dhammā na nirujjhitthāti: aggamaggasamaṅgīnaṃ, arahantānaṃ, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ tattha akusalā dhammā na nirujjhissanti, no ca tesaṃ tattha kusalā dhammā na nirujjhittha. Asaññasattānaṃ tesaṃ tattha akusalā ca dhammā na nirujjhissanti, kusalā ca dhammā na nirujjhittha.
 
 107. Yassa yattha kusalā dhammā na nirujjhittha tassa tattha abyākatā dhammā na nirujjhissantīti: nirujjhissanti.
 
@@ -2676,7 +2674,7 @@ Yassa vā pana abyākatā dhammā nirujjhanti tassa akusalā dhammā uppajjantī
 
 4. Yattha kusalā dhammā uppajjanti tattha akusalā dhammā nirujjhantīti: āmantā.
 
-Yattha vā pana akusalā dhammā nirujjhanti tattha kusalā dhammā nirujjhantīti: āmantā.
+Yattha vā pana akusalā dhammā nirujjhanti tattha kusalā dhammā uppajjantīti: āmantā.
 
 5. Yattha kusalā dhammā uppajjanti tattha abyākatā dhammā nirujjhantīti: āmantā.
 
@@ -2684,9 +2682,9 @@ Yattha vā pana abyākatā dhammā nirujjhanti tattha kusalā dhammā uppajjant�
 
 6. Yattha akusalā dhammā uppajjanti tattha abyākatā dhammā nirujjhantīti: āmantā.
 
-Yattha vā pana abyākatā dhammā nirujjhanti tattha akusalā dhammā nirujjhantīti: asaññasatte tattha abyākatā dhammā nirujjhanti, no ca tattha akusalā dhammā uppajjanti. Catuvokāre pañcavokāre tattha abyākatā ca dhammā nirujjhanti, akusalā ca dhammā uppajjanti. (anulomaokāsa)
+Yattha vā pana abyākatā dhammā nirujjhanti tattha akusalā dhammā uppajjantīti: asaññasatte tattha abyākatā dhammā nirujjhanti, no ca tattha akusalā dhammā uppajjanti. Catuvokāre pañcavokāre tattha abyākatā ca dhammā nirujjhanti, akusalā ca dhammā uppajjanti. (anulomaokāsa)
 
-7. Yassa yattha kusalā dhammā uppajjanti tattha tattha akusalā dhammā nirujjhantīti: no.
+7. Yassa yattha kusalā dhammā uppajjanti tassa tattha akusalā dhammā nirujjhantīti: no.
 
 Yassa vā pana yattha akusalā dhammā nirujjhanti tassa tattha kusalā dhammā uppajjantīti: no.
 
@@ -2742,7 +2740,7 @@ Yattha vā pana abyākatā dhammā na nirujjhanti tattha akusalā dhammā na upp
 
 16. Yassa yattha kusalā dhammā na uppajjanti tassa tattha akusalā dhammā na nirujjhantīti: akusalānaṃ bhaṅgakkhaṇe tesaṃ tattha kusalā dhammā na uppajjanti. No ca tesaṃ tattha akusalā dhammā na nirujjhanti. Kusalavippayuttacittassa uppādakkhaṇe, akusalavippayuttacittassa bhaṅgakkhaṇe, asaññasattānaṃ tesaṃ tattha kusalā ca dhammā na uppajjanti, akusalā ca dhammā na nirujjhanti.
 
-Yassa vā na yattha akusalā dhammā na nirujjhanti tassa tattha kusalā dhammā na uppajjantīti: kusalānaṃ uppādakkhaṇe tesaṃ tattha akusalā dhammā na nirujjhanti, no ca tesaṃ tattha kusalā dhammā na uppajjanti. Akusalavippayuttacittassa bhaṅgakkhaṇe, kusalavippayuttacittassa uppādakkhaṇe, asaññasattānaṃ tesaṃ tattha akusalā ca dhammā na nirujjhanti, kusalā ca dhammā na uppajjanti.
+Yassa vā pana yattha akusalā dhammā na nirujjhanti tassa tattha kusalā dhammā na uppajjantīti: kusalānaṃ uppādakkhaṇe tesaṃ tattha akusalā dhammā na nirujjhanti, no ca tesaṃ tattha kusalā dhammā na uppajjanti. Akusalavippayuttacittassa bhaṅgakkhaṇe, kusalavippayuttacittassa uppādakkhaṇe, asaññasattānaṃ tesaṃ tattha akusalā ca dhammā na nirujjhanti, kusalā ca dhammā na uppajjanti.
 
 17. Yassa yattha kusalā dhammā na uppajjanti tassa tattha abyākatā dhammā na nirujjhantīti: sabbesaṃ cavantānaṃ, pavatte cittassa bhaṅgakkhaṇe tesaṃ tattha kusalā dhammā na uppajjanti, no ca tesaṃ tattha abyākatā dhammā na nirujjhanti. Sabbesaṃ upapajjantānaṃ, pavatte kusalavippayuttacittassa uppādakkhaṇe, arūpe kusalākusalānaṃ bhaṅgakkhaṇe tesaṃ tattha kusalā ca dhammā na uppajjanti, abyākatā ca dhammā na nirujjhanti.
 
@@ -2756,7 +2754,7 @@ Yassa vā pana yattha abyākatā dhammā na nirujjhanti tassa tattha kusalā dha
 
 18. Yassa yattha akusalā dhammā na uppajjanti tassa tattha abyākatā dhammā na nirujjhantīti: sabbesaṃ cavantānaṃ, pavatte cittassa bhaṅgakkhaṇe tesaṃ tattha akusalā dhammā na uppajjanti, no ca tesaṃ tattha abyākatā dhammā na nirujjhanti. Sabbesaṃ upapajjantānaṃ, pavatte akusalavippayuttacittassa uppādakkhaṇe, arūpe kusalākusalānaṃ bhaṅgakkhaṇe tesaṃ tattha akusalā ca dhammā na uppajjanti, abyākatā ca dhammā na nirujjhanti.
 
-Yassa vā pana yattha abyākatā dhammā na nirujjhanti tassa tattha akusalā dhammā na uppajjantīti: akusalānaṃ uppādakkhaṇe tesaṃ tattha abyākatā dhammā na nirujjhanti, no ca tesaṃ tattha akusalā dhammā na uppajjanti. Sabbesaṃ upapajjantānaṃ, pavatte kusalavippayuttacittassa uppādakkhaṇe, arūpe kusalākusalānaṃ bhaṅgakkhaṇe tesaṃ tattha abyākatā ca dhammā na nirujjhanti, akusalā ca dhammā na uppajjanti. (paccanīkapuggalokāsa)
+Yassa vā pana yattha abyākatā dhammā na nirujjhanti tassa tattha akusalā dhammā na uppajjantīti: akusalānaṃ uppādakkhaṇe tesaṃ tattha abyākatā dhammā na nirujjhanti, no ca tesaṃ tattha akusalā dhammā na uppajjanti. Sabbesaṃ upapajjantānaṃ, pavatte akusalavippayuttacittassa uppādakkhaṇe, arūpe kusalākusalānaṃ bhaṅgakkhaṇe tesaṃ tattha abyākatā ca dhammā na nirujjhanti, akusalā ca dhammā na uppajjanti. (paccanīkapuggalokāsa)
 
 ##### Paccuppannavāro.
 
@@ -2828,7 +2826,7 @@ Yattha vā pana akusalā dhammā na nirujjhittha tattha kusalā dhammā na uppaj
 
 Yattha vā pana abyākatā dhammā na nirujjhittha tattha kusalā dhammā na uppajjitthāti: natthi.
 
-33. Yattha akusalā dhammā na uppajjittha tattha abyākatā dhammā na nirujjhitthāti: āmantā.
+33. Yattha akusalā dhammā na uppajjittha tattha abyākatā dhammā na nirujjhitthāti: nirujjhittha.
 
 Yattha vā pana abyākatā dhammā na nirujjhittha tattha akusalā dhammā na uppajjitthāti: natthi. (paccanīkaokāsa)
 
@@ -2998,7 +2996,7 @@ Yassa vā pana abyākatā dhammā na nirujjhittha tassa kusalā dhammā na uppaj
 
 Yassa vā pana abyākatā dhammā na nirujjhittha tassa akusalā dhammā na uppajjantīti: natthi. (paccanīkapuggala)
 
-67-69. Yattha kusalā dhammā na uppajjanti tattha akusalā dhammā na nirujjhitthāti: -pe-(paccanīkaokāsa)
+67-69. Yattha kusalā dhammā na uppajjanti tattha akusalā dhammā na nirujjhitthāti: -pe- (paccanīkaokāsa)
 
 70. Yassa yattha kusalā dhammā na uppajjanti tassa tattha akusalā dhammā na nirujjhitthāti: sabbesaṃ cittassa bhaṅgakkhaṇe, kusalavippayuttacittassa uppādakkhaṇe tesaṃ tattha kusalā dhammaṃ na uppajjanti, no ca tesaṃ tattha akusalā dhammā na nirujjhittha. Suddhāvāsānaṃ dutiye citte vattamāne, asaññasattānaṃ tesaṃ tattha kusalā ca dhammā na uppajjanti, akusalā ca dhammā na nirujjhittha.
 
@@ -3040,9 +3038,9 @@ Yassa vā pana abyākatā dhammā nirujjhissanti tassa akusalā dhammā uppajjan
 
 76-78. Yattha kusalā dhammā uppajjanti tattha akusalā dhammā nirujjhissantīti: -pe- (anulomaokāsa)
 
-79. Yassa yattha kusalā dhammā uppajjanti tassa tattha akusalā dhammā nirujjhissantīti: aggamaggassa uppādakkhaṇe, yassa cittassa anantarā aggamagga paṭilabhissanti tassa cittassa uppādakkhaṇe tesaṃ tattha kusalā dhammā uppajjanti, no ca tesaṃ tattha akusalā dhammā nirujhissanti. Itaresaṃ kusalānaṃ uppādakkhaṇe tesaṃ tattha kusalā ca dhammā uppajjanti, akusalā ca dhammā nirujjhissanti.
+79. Yassa yattha kusalā dhammā uppajjanti tassa tattha akusalā dhammā nirujjhissantīti: aggamaggassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe tesaṃ tattha kusalā dhammā uppajjanti, no ca tesaṃ tattha akusalā dhammā nirujjhissanti. Itaresaṃ kusalānaṃ uppādakkhaṇe tesaṃ tattha kusalā ca dhammā uppajjanti, akusalā ca dhammā nirujjhissanti.
 
-Yassa vā pana yattha akusalā dhammā nirujjhissanti tassa kusalā dhammā uppajjantīti: sabbesaṃ cittassa bhaṅgakkhaṇe, kusalavippayuttacittassa uppādakkhaṇe, tesaṃ tattha akusalā dhammā nirujjhissanti, no ca tesaṃ tattha kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe tesaṃ tattha akusalā ca dhammā nirujjhissanti. Kusalā ca dhammā uppajjanti.
+Yassa vā pana yattha akusalā dhammā nirujjhissanti tassa tattha kusalā dhammā uppajjantīti: sabbesaṃ cittassa bhaṅgakkhaṇe, kusalavippayuttacittassa uppādakkhaṇe, tesaṃ tattha akusalā dhammā nirujjhissanti, no ca tesaṃ tattha kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe tesaṃ tattha akusalā ca dhammā nirujjhissanti. Kusalā ca dhammā uppajjanti.
 
 80. Yassa yattha kusalā dhammā uppajjanti tassa tattha abyākatā dhammā nirujjhissantīti: āmantā.
 
@@ -3050,7 +3048,7 @@ Yassa vā pana yattha abyākatā dhammā nirujjhissanti tassa tattha kusalā dha
 
 81. Yassa yattha akusalā dhammā uppajjanti tassa tattha abyākatā dhammā nirujjhissantīti: āmantā.
 
-Yassa vā pana yattha abyākatā dhammā nirujjhissanti tassa tattha akusalā dhammā uppajjantīti: sabbesaṃ cittassa bhaṅgakkhaṇe, kusalavippayuttacittassa uppādakkhaṇe, asaññasattānaṃ tesaṃ tattha abyākatā dhammā nirujjhissanti, no ca tesaṃ tattha akusalā dhammā uppajjanti, akusalānaṃ uppādakkhaṇe tesaṃ tattha abyākatā ca dhammā nirujjhissanti, akusalā ca dhammā uppajjanti. (anulomapuggalokāsa)
+Yassa vā pana yattha abyākatā dhammā nirujjhissanti tassa tattha akusalā dhammā uppajjantīti: sabbesaṃ cittassa bhaṅgakkhaṇe, akusalavippayuttacittassa uppādakkhaṇe, asaññasattānaṃ tesaṃ tattha abyākatā dhammā nirujjhissanti, no ca tesaṃ tattha akusalā dhammā uppajjanti, akusalānaṃ uppādakkhaṇe tesaṃ tattha abyākatā ca dhammā nirujjhissanti, akusalā ca dhammā uppajjanti. (anulomapuggalokāsa)
 
 
 <!-- BJT Page 788 -->
@@ -3058,11 +3056,11 @@ Yassa vā pana yattha abyākatā dhammā nirujjhissanti tassa tattha akusalā dh
 
 ##### *[BJT Page 788]*
 
-82. Yassa kusalā dhammā na uppajjanti tassa akusalā dhammā na nirujjhissantīti: sabbesaṃ cittassa bhaṅgakkhaṇe, kusalavippayuttacittassa uppādakkhaṇe, nirodhasamāpannānaṃ, asaññasattānaṃ teṃsa kusalā dhammā na uppajjanti, no ca tesaṃ akusalā dhammā na nirujjhissanti, aggamaggassa bhaṅgakkhaṇe arahantānaṃ yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe tesaṃ kusalā ca dhammā na uppajjanti. Akusalā ca dhammā na nirujjhissanti.
+82. Yassa kusalā dhammā na uppajjanti tassa akusalā dhammā na nirujjhissantīti: sabbesaṃ cittassa bhaṅgakkhaṇe, kusalavippayuttacittassa uppādakkhaṇe, nirodhasamāpannānaṃ, asaññasattānaṃ tesaṃ kusalā dhammā na uppajjanti, no ca tesaṃ akusalā dhammā na nirujjhissanti, aggamaggassa bhaṅgakkhaṇe arahantānaṃ yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe tesaṃ kusalā ca dhammā na uppajjanti. Akusalā ca dhammā na nirujjhissanti.
 
 Yassa vā pana akusalā dhammā na nirujjhissanti tassa kusalā dhammā na uppajjantīti: aggamaggassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe tesaṃ akusalā dhammā na nirujjhissanti, no ca tesaṃ kusalā dhammā na uppajjanti. Aggamaggassa bhaṅgakkhaṇe, arahantānaṃ, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe tesaṃ akusalā ca dhammā na nirujjhissanti, kusalā ca dhammā na uppajjanti.
 
-83. Yassa kusalā dhammā na uppajjanti tassa abyākatā dhammā na nirujjhissantīti: sabbesaṃ cittassa bhaṅgakkhaṇe kusalāvippayuttacittasasa uppādakkhaṇe, nirodhasamāpannānaṃ, asaññasattānaṃ tesaṃ kusalā dhammā na uppajjanti, no ca tesaṃ abyākatā dhammā na nirujjhissanti. Pacchimacittassa bhaṅgakkhaṇe tesaṃ kusalā ca dhammā na uppajjanti. Abyākatā ca dhammā na nirujjhissanti.
+83. Yassa kusalā dhammā na uppajjanti tassa abyākatā dhammā na nirujjhissantīti: sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe, nirodhasamāpannānaṃ, asaññasattānaṃ tesaṃ kusalā dhammā na uppajjanti, no ca tesaṃ abyākatā dhammā na nirujjhissanti. Pacchimacittassa bhaṅgakkhaṇe tesaṃ kusalā ca dhammā na uppajjanti. Abyākatā ca dhammā na nirujjhissanti.
 
 Yassa vā pana abyākatā dhammā na nirujjhissanti tassa kusalā dhammā na uppajjantīti: āmantā.
 
@@ -3080,7 +3078,7 @@ Yassa vā pana abyākatā dhammā na nirujjhissanti tassa akusalā dhammā na up
 
 88. Yassa yattha kusalā dhammā na uppajjanti tassa tattha akusalā dhammā na nirujjhissantīti: sabbesaṃ cittassa bhaṅgakkhaṇe, kusalavippayuttacittassa uppādakkhaṇe tesaṃ tattha kusalā dhammā na uppajjanti, no ca tesaṃ tattha akusalā dhammā na nirujjhissanti, aggamaggassa bhaṅgakkhaṇe, arahantānaṃ, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe, asaññasattānaṃ tesaṃ tattha kusalā ca dhammā na uppajjanti, akusalā ca dhammā na nirujjhissanti.
 
-Yassa vā pana yattha akusalā dhammā na nirujjhissanti tassa tattha kusalā dhammā na uppajjantīti: aggamaggassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe tesaṃ tattha akusalā dhammā na nirujjhissanti, no ca tesaṃ tattha kusalā dhammā na uppajjanti. Aggamaggassa bhaṅgakkhaṇe, arahantānaṃ, yassa cittassa anantarā aggamaggaṃ paṭilabhisnanti tassa cittassa bhaṅgakkhaṇe, asaññasattānaṃ tesaṃ tattha akusalā ca dhammā na nirujjhissanti, kusalā ca dhammā na uppajjanti.
+Yassa vā pana yattha akusalā dhammā na nirujjhissanti tassa tattha kusalā dhammā na uppajjantīti: aggamaggassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe tesaṃ tattha akusalā dhammā na nirujjhissanti, no ca tesaṃ tattha kusalā dhammā na uppajjanti. Aggamaggassa bhaṅgakkhaṇe, arahantānaṃ, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe, asaññasattānaṃ tesaṃ tattha akusalā ca dhammā na nirujjhissanti, kusalā ca dhammā na uppajjanti.
 
 89. Yassa yattha kusalā dhammā na uppajjanti tassa tattha abyākatā dhammā na nirujjhissantīti: sabbesaṃ cittassa bhaṅgakkhaṇe, kusalavippayuttacittassa uppādakkhaṇe asaññasattānaṃ tesaṃ tattha kusalā dhammā na uppajjanti, no ca tesaṃ tattha abyākatā dhammā na nirujjhissanti, pacchimacittassa bhaṅgakkhaṇe, tesaṃ tattha kusalā ca dhammā na uppajjanti, abyākatā ca dhammā na nirujjhissanti.
 
@@ -3136,7 +3134,7 @@ Yassa vā pana akusalā dhammā na nirujjhissanti tassa kusalā dhammā na uppaj
 
 101. Yassa kusalā dhammā na uppajjittha tassa abyākatā dhammā na nirujjhissantīti: natthi.
 
-Yassa vā pana abyākatā dhammā na nirujjhissantī tassa kusalā dhammā na uppajjitthāti: uppajjittha.
+Yassa vā pana abyākatā dhammā na nirujjhissanti tassa kusalā dhammā na uppajjitthāti: uppajjittha.
 
 
 <!-- BJT Page 796 -->
@@ -3152,7 +3150,7 @@ Yassa vā pana abyākatā dhammā na nirujjhissanti tassa akusalā dhammā na up
 
 106. Yassa yattha kusalā dhammā na uppajjittha tassa tattha akusalā dhammā na nirujjhissantīti: suddhāvāsānaṃ dutiye citte vattamāne tesaṃ tattha kusalā dhammā na uppajjittha, no ca tesaṃ tattha akusalā dhammā na nirujjhissanti. Asaññasattānaṃ tesaṃ tattha kusalā ca dhammā na uppajjittha, akusalā ca dhammā na nirujjhissanti.
 
-Yassa vā pana yattha akusalā dhammā na nirujjhissanti tassa tattha kusalā dhammā na uppajjitthāti: aggamaggasamaṅgīnaṃ, arahantānaṃ, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ tattha akusalā dhammā na nirujjdhissanti, no ca tesaṃ tattha kusalā dhammā na uppajjittha. Asaññasattānaṃ tesaṃ tattha akusalā ca dhammā na nirujjhissanti. Kusalā ca dhammā na uppajjittha.
+Yassa vā pana yattha akusalā dhammā na nirujjhissanti tassa tattha kusalā dhammā na uppajjitthāti: aggamaggasamaṅgīnaṃ, arahantānaṃ, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ tattha akusalā dhammā na nirujjhissanti, no ca tesaṃ tattha kusalā dhammā na uppajjittha. Asaññasattānaṃ tesaṃ tattha akusalā ca dhammā na nirujjhissanti. Kusalā ca dhammā na uppajjittha.
 
 107. Yassa yattha kusalā dhammā na uppajjittha tassa tattha abyākatā dhammā na nirujjhissantīti: nirujjhissanti.
 

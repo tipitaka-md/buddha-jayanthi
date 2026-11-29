@@ -1,6 +1,4 @@
-# Mahāvaggo
-
-**Suttapiṭaka / Saṃyuttanikāyo**
+# sn-5
 
 > **Source:** Buddha Jayanthi Tripitaka (`sn-5.json`)
 > **BJT Book:** Vol. 20
@@ -204,7 +202,7 @@ Kathañca bhikkhave, bhikkhu sammāpaṇihitāya diṭṭhiyā sammāpaṇihitā
 
 Atha kho **nandiyo paribbājako** yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavatā saddhiṃ sammodi. Sammodanīyaṃ kathaṃ sārāṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nissinno kho nandiyo paribbājako bhagavantaṃ etadavoca: kati nu kho bho gotama, dhammā bhāvitā bahulīkatā nibbānagamā[^p18-4] honti nibbānaparāyaṇā nibbānapariyosānāti? Aṭṭha[^p18-5] kho nandiya, dhammā bhāvitā bahulīkatā nibbānagamā hoti nibbānaparāyaṇā nibbānapariyosānā. Katame aṭṭha, sammādiṭṭhi -pe- sammāsamādhi. Ime kho nandiya, aṭṭha dhammā bhāvitā bahulīkatā nibbānagamā honti nibbānaparāyaṇā nibbānapariyosānāti.
 
-Evaṃ vutte nandiyo paribbājako bhagavantaṃ etadavoca: abhikkantaṃ bho gotama, abhikkantaṃ bho gotama, seyyathāpi bho gotama, nikkujjitaṃ vā ukkujjeyya, paṭicchannaṃ vā vivareyya, mūḷhassa vā maggaṃ ācikkheyya, andhakāre vā telapajjotaṃ vā dhāreyya, cakkhumanto rūpāni dakkhintīti. Evamevaṃ bhotā gotamena anekapariyāyena dhammaṃ pakāsito. Esāhaṃ bhante, bhagavantaṃ gotamaṃ saraṇaṃ gacchāmi, dhammañca bhikkhusaṅghañca. Upāsakaṃ maṃ bhavaṃ gotamo dhāretu ajjatagge pāṇupetaṃ saraṇaṃ gatanti.
+Evaṃ vutte nandiyo paribbājako bhagavantaṃ etadavoca: abhikkantaṃ bho gotama, abhikkantaṃ bho gotama, seyyathāpi bho gotama, nikkujjitaṃ vā ukkujjeyya, paṭicchannaṃ vā vivareyya, mūḷhassa vā maggaṃ ācikkheyya, andhakāre vā telapajjotaṃ vā dhāreyya, cakkhumanto rūpāni dakkhintīti. Evamevaṃ bhotā gotamena anekapariyāyena dhammo pakāsito. Esāhaṃ bhante, bhagavantaṃ gotamaṃ saraṇaṃ gacchāmi, dhammañca bhikkhusaṅghañca. Upāsakaṃ maṃ bhavaṃ gotamo dhāretu ajjatagge pāṇupetaṃ saraṇaṃ gatanti.
 
 <p align="center">Avijjāvaggo paṭhamo.</p>
 
@@ -227,7 +225,7 @@ Kimatthiyo ca dve bhikkhū vibhaṅgo sūkanandiyāti.
 
 11. **sāvatthiyaṃ:**
 
-Icchāmahaṃ bhikkhave, aḍḍhamāsaṃ[^p20-1] patisalliyituṃ[^p20-2]. Namhi kenaci upasaṅkamitabbo, aññatra ekena piṇḍapātanīhārakenāti. Evaṃ bhanteti kho te bhikkhū bhagavato paṭissutvā nāssudha koci bhagavantaṃ upasaṅkamati, aññatra ekena piṇḍapātanīhārakena. Atha kho bhagavā tassa aḍḍhamāsassa accayena paṭisallānā vuṭṭhito bhikkhū āmantesi. Yena svāhaṃ bhikkhave, vihārena paṭhamābhisambuddho viharāmi, tassa padesena vihāsiṃ. So evaṃ pajānāmi. Micchādiṭṭhipaccayāpi vedayitaṃ, sammādiṭṭhipaccayāpi vedayitaṃ, micchāsaṅakappapaccayāpi vedayitaṃ, sammāsaṅakappapaccayāpi vedayitaṃ, micchāvācāpaccayāpi vedayitaṃ, sammāvācāpaccayāpi vedayitaṃ, micchākammantapaccayāpi vedayitaṃ, sammākammantapaccayāpi vedayitaṃ, micchāājīvapaccayāpi vedayitaṃ, sammāājīvapaccayāpi vedayitaṃ, micchāvāyāmapaccayāpi vedayitaṃ, sammāvāyāmapaccayāpi vedayitaṃ, micchāsatipaccayāpi vedayitaṃ, sammāsatipaccayāpi vedayitaṃ, micchāsamādhipaccayāpi vedayitaṃ, sammāsamādhipaccayāpi vedayitaṃ. Chandapaccayāpi vedayitaṃ, vitakkapaccayāpi vedayitaṃ, saññāpaccayāpi vedayitaṃ.
+Icchāmahaṃ bhikkhave, aḍḍhamāsaṃ[^p20-1] patisallīyituṃ[^p20-2]. Namhi kenaci upasaṅkamitabbo, aññatra ekena piṇḍapātanīhārakenāti. Evaṃ bhanteti kho te bhikkhū bhagavato paṭissutvā nāssudha koci bhagavantaṃ upasaṅkamati, aññatra ekena piṇḍapātanīhārakena. Atha kho bhagavā tassa aḍḍhamāsassa accayena paṭisallānā vuṭṭhito bhikkhū āmantesi. Yena svāhaṃ bhikkhave, vihārena paṭhamābhisambuddho viharāmi, tassa padesena vihāsiṃ. So evaṃ pajānāmi. Micchādiṭṭhipaccayāpi vedayitaṃ, sammādiṭṭhipaccayāpi vedayitaṃ, micchāsaṅkappapaccayāpi vedayitaṃ, sammāsaṅkappapaccayāpi vedayitaṃ, micchāvācāpaccayāpi vedayitaṃ, sammāvācāpaccayāpi vedayitaṃ, micchākammantapaccayāpi vedayitaṃ, sammākammantapaccayāpi vedayitaṃ, micchāājīvapaccayāpi vedayitaṃ, sammāājīvapaccayāpi vedayitaṃ, micchāvāyāmapaccayāpi vedayitaṃ, sammāvāyāmapaccayāpi vedayitaṃ, micchāsatipaccayāpi vedayitaṃ, sammāsatipaccayāpi vedayitaṃ, micchāsamādhipaccayāpi vedayitaṃ, sammāsamādhipaccayāpi vedayitaṃ. Chandapaccayāpi vedayitaṃ, vitakkapaccayāpi vedayitaṃ, saññāpaccayāpi vedayitaṃ.
 
 Chando ca avupasanto hoti, vitakkā ca[^p20-3] avupasantā honti, saññā ca avupasantā honti[^p20-4], tappaccayāpi vedayitaṃ, (chando ca vūpasanto hoti, vitakkā ca avupasantā honti, saññā ca avupasantā honti, tappaccayāpi vedayitaṃ, chando ca vūpasanto hoti, vitakkā ca vūpasantā honti, saññā ca avupasantā honti, tappaccayāpi vedayitaṃ[^p20-5].) chando ca vūpasanto hoti, vitakkā ca vūpasantā honti, saññā ca vūpasantā honti, tappaccayāpi vedayitaṃ, appattassa pattiyā atthi vāyāmo,[^p20-6] tasmimpi ṭhāne anuppatte tappaccayāpi vedayitanti.
 
@@ -243,7 +241,7 @@ Chando ca avupasanto hoti, vitakkā ca[^p20-3] avupasantā honti, saññā ca av
 
 12. **sāvatthiyaṃ:**
 
-Icchāmahaṃ bhikkhave, temāsaṃ patisalliyituṃ. Namhi kenaci upasaṅkamitabbo aññatra ekena piṇḍapātanīhārakenā’ti. “evaṃ bhante”ti kho te bhikkhū bhagavato paṭissutvā nāssudha koci bhagavantaṃ upasaṅkamati aññatra ekena piṇḍapātanīhārakena. Atha kho bhagavā tassa temāsassa accayena paṭisallānā vuṭṭhito bhikkhū āmantesi: yena svāhaṃ bhikkhave, vihārena paṭhamābhisambuddho viharāmi, tassa padesena[^p22-1] vihāsiṃ. So evaṃ pajānāmi, micchādiṭṭhipaccayāpi vedayitaṃ, micchādiṭṭhivūpasamapaccayāpi vedayitaṃ, sammādiṭṭhipaccayāpi vedayitaṃ, sammādiṭṭhivūpasamapaccayāpi vedayitaṃ, (sabbaṃ vitthāretabbaṃ) -pe- micchāsamādhipaccayāpi vedayitaṃ, micchāsamādhivūpasamapaccayāpi vedayitaṃ, sammāsamādhipaccayāpi vedayitaṃ, sammāsamādhivūpasamapaccayāpi vedayitaṃ, chandapaccayāpi vedayitaṃ, chandavūpasamapaccayāpi vedayitaṃ, vitakkapaccayāpi vedayitaṃ, vitakkavūpasamapaccayāpi vedayitaṃ, saññāpaccayāpi vedayitaṃ, saññāvūpasamapaccayāpi vedayitaṃ.
+Icchāmahaṃ bhikkhave, temāsaṃ patisallīyituṃ. Namhi kenaci upasaṅkamitabbo aññatra ekena piṇḍapātanīhārakenā’ti. “evaṃ bhante”ti kho te bhikkhū bhagavato paṭissutvā nāssudha koci bhagavantaṃ upasaṅkamati aññatra ekena piṇḍapātanīhārakena. Atha kho bhagavā tassa temāsassa accayena paṭisallānā vuṭṭhito bhikkhū āmantesi: yena svāhaṃ bhikkhave, vihārena paṭhamābhisambuddho viharāmi, tassa padesena[^p22-1] vihāsiṃ. So evaṃ pajānāmi, micchādiṭṭhipaccayāpi vedayitaṃ, micchādiṭṭhivūpasamapaccayāpi vedayitaṃ, sammādiṭṭhipaccayāpi vedayitaṃ, sammādiṭṭhivūpasamapaccayāpi vedayitaṃ, (sabbaṃ vitthāretabbaṃ) -pe- micchāsamādhipaccayāpi vedayitaṃ, micchāsamādhivūpasamapaccayāpi vedayitaṃ, sammāsamādhipaccayāpi vedayitaṃ, sammāsamādhivūpasamapaccayāpi vedayitaṃ, chandapaccayāpi vedayitaṃ, chandavūpasamapaccayāpi vedayitaṃ, vitakkapaccayāpi vedayitaṃ, vitakkavūpasamapaccayāpi vedayitaṃ, saññāpaccayāpi vedayitaṃ, saññāvūpasamapaccayāpi vedayitaṃ.
 
 Chando ca avupasanto hoti, vitakkā ca avupasantā honti, saññā ca avupasantā honti, tappaccayāpi vedayitaṃ, chando ca vūpasanto hoti, vitakkā ca avupasantā honti, saññā ca avupasantā honti, chando ca vūpasanto hoti, vitakkā ca vūpasantā honti, tappaccayāpi vedayitaṃ. Saññā ca avupasantā honti, tappaccayāpi vedayitaṃ. Chando ca vūpasanto hoti, vitakkā ca vūpasantā honti, saññā ca vūpasantā honti, tappaccayāpi vedayitaṃ. Appattassa pattiyā atthi vāyāmaṃ, tasmimpi ṭhāne anuppatte tappaccayāpi vedayitanti.
 
@@ -335,7 +333,7 @@ Ayameva kho āvuso ariyo aṭṭhaṅgiko maggo brahmacariyaṃ. Seyyathidaṃ: 
 
 Sādhu sādhu āvuso bhadda, bhaddako kho te āvuso bhadda ummaggo, bhaddakaṃ paṭibhānaṃ, kalyāṇī paripucchā. Evaṃ hi tvaṃ āvuso bhadda, pucchasi. “brahmacariyaṃ brahmacariyanti āvuso ānanda vuccati. Katamaṃ nu kho, āvuso brahmacariyaṃ, katamo brahmacārī, katamaṃ brahmacariyapariyosāna”nti? Evamāvusoti.
 
-Ayameva kho āvuso ariyo aṭṭhaṅgiko maggo brahmacariyaṃ seyyathidaṃ: sammādiṭṭhi -pe- sammāsamādhi. Yo kho āvuso iminā ariyena aṭṭhaṅgikena maggena samannāgato, ayaṃ vuccati brahmacārī. Yo kho āvuso rāgakkhayo dosakkhayo mohakkhayo, idaṃ brahmacariyapariyosānati.
+Ayameva kho āvuso ariyo aṭṭhaṅgiko maggo brahmacariyaṃ seyyathidaṃ: sammādiṭṭhi -pe- sammāsamādhi. Yo kho āvuso iminā ariyena aṭṭhaṅgikena maggena samannāgato, ayaṃ vuccati brahmacārī. Yo kho āvuso rāgakkhayo dosakkhayo mohakkhayo, idaṃ brahmacariyapariyosānanti.
 
 <p align="center">Vihāravaggo dutiyo.</p>
 
@@ -596,7 +594,7 @@ Brahmacariyena dve vuttā vaggo tena pavuccatīti.
 
 41. **sāvatthiyaṃ:**
 
-Atha kho sambahulā bhikkhu yena bhagavā tenupasaṅkamiṃsu. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinno kho te bhikkhu bhagavā etadavoca: sace vo bhikkhave, aññatitthiyā paribbājakā evaṃ puccheyyuṃ, “kimatthiyaṃ āvuso, samaṇe gotame brahmacariyaṃ vussatī”ti? Evaṃ puṭṭhā tumhe bhikkhave, tesaṃ “aññatitthiyānaṃ paribbājakānaṃ evaṃ vyākareyyātha. Rāgavirāgatthaṃ kho āvuso bhagavati brahmacariyaṃ vussatī”ti.
+Atha kho sambahulā bhikkhū yena bhagavā tenupasaṅkamiṃsu. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinno kho te bhikkhū bhagavā etadavoca: sace vo bhikkhave, aññatitthiyā paribbājakā evaṃ puccheyyuṃ, “kimatthiyaṃ āvuso, samaṇe gotame brahmacariyaṃ vussatī”ti? Evaṃ puṭṭhā tumhe bhikkhave, tesaṃ “aññatitthiyānaṃ paribbājakānaṃ evaṃ vyākareyyātha. Rāgavirāgatthaṃ kho āvuso bhagavati brahmacariyaṃ vussatī”ti.
 
 Sace pana vo bhikkhave, aññatitthiyā paribbājakā evaṃ puccheyyuṃ: “atthi panāvuso maggo atthi paṭipadā rāgavirāgāyā”ti? Evaṃ puṭṭhā tumhe bhikkhave, tesaṃ aññatitthiyānaṃ paribbājakānaṃ evaṃ vyākareyyātha: “atthi kho āvuso maggo atthi paṭipadā rāgavirāgāyā”ti. Katamo ca bhikkhave, maggo katamā ca paṭipadā rāgavirāgāya: ayameva ariyo aṭṭhaṅgiko maggo. Seyyathidaṃ: sammādiṭṭhi -pe- sammāsamādhi. Ayaṃ bhikkhave, maggo ayaṃ paṭipadā rāgavirāgāyāti. Evaṃ puṭṭhā tumhe bhikkhave, tesaṃ aññatitthiyānaṃ paribbājakānaṃ evaṃ vyākareyyāthāti.
 
@@ -681,7 +679,7 @@ Vijjāvimuttiñāṇañca anupādāti aṭṭhimeti.
 
 **sabbaṃ sāvatthinidānaṃ.**
 
-49. Suriyassa bhikkhave, udayato etaṃ pubbaṅgamaṃ etaṃ pubbanimittaṃ yadidaṃ aruṇaggaṃ[^p50-1]. Evameva kho bhikkhave, bhikkhuno ariyassa aṭṭhaṅgikassa maggassa uppādāya etaṃ pubbaṅgamaṃ etaṃ pubbanimittaṃ, yadidaṃ kalyāṇamittatā. Kalyāṇamittassetaṃ bhikkhave, bhikkhuno pāṭikaṅkhaṃ: ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvessati, ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkarissati. Kathañca bhikkhave, bhikkhu kalyāṇamitto ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāveti, ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkaroti: idha bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. Sammāsaṅkappaṃ bhāveti -pe- sammāvācaṃ bhāveti -pe- sammākammantaṃ bhāveti -pe- sammāājīvaṃ bhāveti -pe- sammāvāyāmaṃ bhāveti -pe- sammāsatiṃ bhāveti -pe- sammāsamādhiṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. Evaṃ kho bhikkhave, bhikkhu kalyāṇamitto ariyaṃ aṭṭhaṅgikaṃ bahulīkarotīti.
+49. Suriyassa bhikkhave, udayato etaṃ pubbaṅgamaṃ etaṃ pubbanimittaṃ yadidaṃ aruṇaggaṃ[^p50-1]. Evameva kho bhikkhave, bhikkhuno ariyassa aṭṭhaṅgikassa maggassa uppādāya etaṃ pubbaṅgamaṃ etaṃ pubbanimittaṃ, yadidaṃ kalyāṇamittatā. Kalyāṇamittassetaṃ bhikkhave, bhikkhuno pāṭikaṅkhaṃ: ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvessati, ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkarissati. Kathañca bhikkhave, bhikkhu kalyāṇamitto ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāveti, ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkaroti: idha bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. Sammāsaṅkappaṃ bhāveti -pe- sammāvācaṃ bhāveti -pe- sammākammantaṃ bhāveti -pe- sammāājīvaṃ bhāveti -pe- sammāvāyāmaṃ bhāveti -pe- sammāsatiṃ bhāveti -pe- sammāsamādhiṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. Evaṃ kho bhikkhave, bhikkhu kalyāṇamitto ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkarotīti.
 
 <p align="center">1. 6. 2.</p>
 
@@ -735,7 +733,7 @@ Vijjāvimuttiñāṇañca anupādāti aṭṭhimeti.
 
 ##### Dutiyakalyāṇamittasuttaṃ
 
-56. Suriyassa bhikkhave, udayato etaṃ pubbaṅgamaṃ etaṃ pubbanimittaṃ, yadidaṃ aruṇaggaṃ; evameva kho bhikkhave, bhikkhuno ariyassa aṭṭhaṅgikassa maggassa uppādāya etaṃ pubbaṅgamaṃ etaṃ pubbanimittaṃ yadidaṃ kalyāṇamittatā. Kalyāṇamittassetaṃ bhikkhave, bhikkhuno pāṭikaṅkhaṃ ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvessati ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkarissatīti. Kathañca bhikkhave, bhikkhu kalyāṇamitto ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāveti ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkaroti: idha bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti rāgavinayapariyosānaṃ dosavinayapariyosānaṃ mohavinayapariyosānaṃ -pe- sammāsamādhiṃ bhāveti: rāgavinayapariyosānaṃ dosavinayapariyosānaṃ mohavinayapariyosānaṃ. Evaṃ kho bhikkhave, bhikkhu kalyāṇamittato ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāveti. Ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkarotīti.
+56. Suriyassa bhikkhave, udayato etaṃ pubbaṅgamaṃ etaṃ pubbanimittaṃ, yadidaṃ aruṇaggaṃ; evameva kho bhikkhave, bhikkhuno ariyassa aṭṭhaṅgikassa maggassa uppādāya etaṃ pubbaṅgamaṃ etaṃ pubbanimittaṃ yadidaṃ kalyāṇamittatā. Kalyāṇamittassetaṃ bhikkhave, bhikkhuno pāṭikaṅkhaṃ ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvessati ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkarissatīti. Kathañca bhikkhave, bhikkhu kalyāṇamitto ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāveti ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkaroti: idha bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti rāgavinayapariyosānaṃ dosavinayapariyosānaṃ mohavinayapariyosānaṃ -pe- sammāsamādhiṃ bhāveti: rāgavinayapariyosānaṃ dosavinayapariyosānaṃ mohavinayapariyosānaṃ. Evaṃ kho bhikkhave, bhikkhu kalyāṇamitto ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāveti. Ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkarotīti.
 
 <p align="center">1. 6. 9.</p>
 
@@ -1191,7 +1189,7 @@ Ete dve dvādasa honti vaggo tena pavuccatīti.
 
 <p align="center">1. 10. 9.</p>
 
-##### Tatiya samuddanininnasuttaṃ
+##### Tatiya samuddaninnasuttaṃ
 
 111. Seyyathāpi bhikkhave, **aciravatī** nadī samuddaninnā samuddapoṇā samuddapabbhārā. Evameva kho bhikkhave, bhikkhu -pe- nibbānapabbhāroti.
 
@@ -1217,7 +1215,7 @@ Ete dve dvādasa honti vaggo tena pavuccatīti.
 
 ##### Chaṭṭha samuddaninnasuttaṃ
 
-114. Seyyathāpi bhikkhave, yā kāci mahānadiyā seyyathīdaṃ: gaṅgā yamunā aciravatī sarabhū mahī, sabbā tā samuddaninnā samuddapoṇā samuddapabbhārā. Evameva kho bhikkhave, bhikkhu ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvento ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāro. Kathañca bhikkhave, bhikkhu ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvento ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāro. Idha bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti. Rāgavinayapariyosānaṃ dosavinayapariyosānaṃ mohavinayapariyosānaṃ -pe- sammāsamādhiṃ bhāveti rāgavinayapariyosānaṃ dosavinayapariyosānaṃ mohavinayapariyosānaṃ. Evaṃ kho bhikkhave, bhikkhu ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvento ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāroti.
+114. Seyyathāpi bhikkhave, yā kāci mahānadiyo seyyathidaṃ: gaṅgā yamunā aciravatī sarabhū mahī, sabbā tā samuddaninnā samuddapoṇā samuddapabbhārā. Evameva kho bhikkhave, bhikkhu ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvento ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāro. Kathañca bhikkhave, bhikkhu ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvento ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāro. Idha bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti. Rāgavinayapariyosānaṃ dosavinayapariyosānaṃ mohavinayapariyosānaṃ -pe- sammāsamādhiṃ bhāveti rāgavinayapariyosānaṃ dosavinayapariyosānaṃ mohavinayapariyosānaṃ. Evaṃ kho bhikkhave, bhikkhu ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvento ariyaṃ aṭṭhaṅgikaṃ maggaṃ bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāroti.
 
 <p align="center">Dutiyagaṅgāpeyyālī.</p>
 
@@ -1526,7 +1524,7 @@ Kathañca bhikkhave, bhikkhu appamatto ariyaṃ aṭṭhaṅgikaṃ maggaṃ bh�
 
 ##### Suriyasuttāni
 
-171-174. Seyyathāpi bhikkhave, saradasamaye viddhe vigatavalāhake deve ādicco nabhaṃ abbhusasusakkamāno sabbaṃ ākāsagataṃ tamagataṃ abhivihacca bhāsate ca tapate ca virocati ca. Evameva kho bhikkhave, -pe- bahulīkarotīti.
+171-174. Seyyathāpi bhikkhave, saradasamaye viddhe vigatavalāhake deve ādicco nabhaṃ abbhussukkamāno sabbaṃ ākāsagataṃ tamagataṃ abhivihacca bhāsate ca tapate ca virocati ca. Evameva kho bhikkhave, -pe- bahulīkarotīti.
 
 <p align="center">1. 13. 37-40.</p>
 
@@ -1783,7 +1781,7 @@ Balaṃ bījaṃ ca nāgo ca rukkhaṃ kumbhena sūkināākāsena duve meghā n�
 
 ##### Āsavasuttāni
 
-259-274. Tayo me bhikkhave, āsavā. Katame tayo: kāmāsavo bhavāsavo avijjāsavo. Ime kho bhikkhave, tayo āsavā. Imesaṃ kho bhikkhave, tiṇṇannaṃ āsavānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ariyo aṭṭhaṅgiko maggo? Idha bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti -pe- sammāsamādhiṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. Imāsaṃ kho bhikkhave, tiṇṇannaṃ āsavānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ayaṃ ariyo aṭṭhaṅgiko maggo bhāvetabboti.
+259-274. Tayo me bhikkhave, āsavā. Katame tayo: kāmāsavo bhavāsavo avijjāsavo. Ime kho bhikkhave, tayo āsavā. Imesaṃ kho bhikkhave, tiṇṇannaṃ āsavānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ariyo aṭṭhaṅgiko maggo? Bhāvetabbo. Katamo ariyo aṭṭhaṅgiko maggo? Idha bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti -pe- sammāsamādhiṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. Imāsaṃ kho bhikkhave, tiṇṇannaṃ āsavānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ayaṃ ariyo aṭṭhaṅgiko maggo bhāvetabboti.
 
 <p align="center">1. 15. 49-64.</p>
 
@@ -1825,7 +1823,7 @@ Balaṃ bījaṃ ca nāgo ca rukkhaṃ kumbhena sūkināākāsena duve meghā n�
 
 ##### Nīghasuttāni
 
-339-354. Tayome bhikkhave, nīghā[^p130-1]. Katame tayo: rāgo nīgho. Doso nīgho. Moho nīgho. Ime kho bhikkhave, tayo nīgho. Imesaṃ kho bhikkhave tiṇṇannaṃ nīghānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ariyo aṭṭhaṅgiko maggo bhāvetabbo. Katamo ariyo aṭṭhaṅgiko maggo: idha bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti -pe- sammāsamādhiṃ bhāveti. Vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. Imesaṃ kho bhikkhave, tiṇṇannaṃ nīghānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ayaṃ ariyo aṭṭhaṅgiko maggo bhāvetabboti.
+339-354. Tayome bhikkhave, nīghā[^p130-1]. Katame tayo: rāgo nīgho. Doso nīgho. Moho nīgho. Ime kho bhikkhave, tayo nīghā. Imesaṃ kho bhikkhave tiṇṇannaṃ nīghānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ariyo aṭṭhaṅgiko maggo bhāvetabbo. Katamo ariyo aṭṭhaṅgiko maggo: idha bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti -pe- sammāsamādhiṃ bhāveti. Vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. Imesaṃ kho bhikkhave, tiṇṇannaṃ nīghānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ayaṃ ariyo aṭṭhaṅgiko maggo bhāvetabboti.
 
 <p align="center">1. 15. 129-144.</p>
 
@@ -1862,7 +1860,7 @@ Khilā malāni nīghā ca vedanāhi taṇhāhi cāti.
 
 387-402. Cattārome bhikkhave, oghā. Katame cattāro: kāmogho bhavogho diṭṭhogho avijjogho. Ime kho bhikkhave, cattāro oghā. Imesaṃ kho bhikkhave, catunnaṃ oghānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ariyo aṭṭhaṅgiko maggo bhāvetabbo. Katamo ariyo aṭṭhaṅgiko maggo: idha bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti -pe- sammāsamādhiṃ bhāveti. Vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. Imesaṃ kho bhikkhave, catunnaṃ oghānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ayaṃ ariyo aṭṭhaṅgiko maggo bhāvetabboti.
 
-(yathā esanā soḷasasuttannāni tathāvitthāretabbāni)
+(yathā esanā soḷasasuttantāni tathāvitthāretabbāni))
 
 <p align="center">1. 16. 17-32.</p>
 
@@ -1874,7 +1872,7 @@ Khilā malāni nīghā ca vedanāhi taṇhāhi cāti.
 
 ##### Upādānasuttāni
 
-419-434. Cattārimāni bhikkhave, upādānāni. Katame cattāri: kāmūpādānaṃ diṭṭhūpādānaṃ sīlabbatūpādānaṃ attavādūpādānaṃ. Imāni kho bhikkhave, cattāri upādānāni. Imesaṃ kho bhikkhave, catunnaṃ upādānānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ariyo aṭṭhaṅgiko maggo bhāvetabbo. Katamo ariyo aṭṭhaṅgiko maggo: idha bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti -pe- sammāsamādhiṃ bhāveti. Vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. Imesaṃ kho bhikkhave, catunnaṃ upādānānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ayaṃ ariyo aṭṭhaṅgiko maggo bhāvetabboti.
+419-434. Cattārimāni bhikkhave, upādānāni. Katamāni cattāri: kāmūpādānaṃ diṭṭhūpādānaṃ sīlabbatūpādānaṃ attavādūpādānaṃ. Imāni kho bhikkhave, cattāri upādānāni. Imesaṃ kho bhikkhave, catunnaṃ upādānānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ariyo aṭṭhaṅgiko maggo bhāvetabbo. Katamo ariyo aṭṭhaṅgiko maggo: idha bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti -pe- sammāsamādhiṃ bhāveti. Vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. Imesaṃ kho bhikkhave, catunnaṃ upādānānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ayaṃ ariyo aṭṭhaṅgiko maggo bhāvetabboti.
 
 
 <!-- BJT Page 134 -->
@@ -1886,7 +1884,7 @@ Khilā malāni nīghā ca vedanāhi taṇhāhi cāti.
 
 ##### Ganthasuttāni
 
-435-450. Cattārome bhikkhave, ganthā. Katame cattāro: abhijjhā kāyagantho vyāpādā kāyagantho sīlabbataparāmāso kāyagantho idaṃsaccābhiniveso kāyagantho. Ime kho bhikkhave, cattāro ganthā. Imesaṃ kho bhikkhave, catunnaṃ ganthānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ariyo aṭṭhaṅgiko maggo bhāvetabbo. Katamo ariyo aṭṭhaṅgiko maggo: idha bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti -pe- sammāsamādhiṃ bhāveti. Vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. Imesaṃ kho bhikkhave, catunnaṃ ganthānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ayaṃ ariyo aṭṭhaṅgiko maggo bhāvetabboti.
+435-450. Cattārome bhikkhave, ganthā. Katame cattāro: abhijjhā kāyagantho vyāpādo kāyagantho sīlabbataparāmāso kāyagantho idaṃsaccābhiniveso kāyagantho. Ime kho bhikkhave, cattāro ganthā. Imesaṃ kho bhikkhave, catunnaṃ ganthānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ariyo aṭṭhaṅgiko maggo bhāvetabbo. Katamo ariyo aṭṭhaṅgiko maggo: idha bhikkhave, bhikkhu sammādiṭṭhiṃ bhāveti -pe- sammāsamādhiṃ bhāveti. Vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ. Imesaṃ kho bhikkhave, catunnaṃ ganthānaṃ abhiññāya -pe- pariññāya -pe- parikkhayāya -pe- pahānāya ayaṃ ariyo aṭṭhaṅgiko maggo bhāvetabboti.
 
 <p align="center">1. 16. 65-80.</p>
 
@@ -1950,7 +1948,7 @@ Kāmaguṇa nīvaraṇā khandhā oruddhambhāgiyāti.
 **tatra vagguddānaṃ:**
 
 Avijjāvaggo paṭhamo dutiyo vihāro vuccati.  
-Micchattavaggo tatiyo catuttho paṭipapatti ca.  
+Micchattavaggo tatiyo catuttho paṭipatti ca.  
 Aññatitthiyo pañcamo chaṭṭho suriyapeyyālo,  
 Ekadhammā duve gaṅgā peyyālāpi cattāro.  
 Appamādo teḷasamo balavaggo ca cuddaso,  

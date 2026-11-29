@@ -1,6 +1,4 @@
-# 4. Aṭṭhakavaggo
-
-**Suttapiṭaka / Khuddakanikāyo / Suttanipāto**
+# kn-snp-4
 
 > **Source:** Buddha Jayanthi Tripitaka (`kn-snp-4.json`)
 > **BJT Book:** Vol. 29
@@ -130,7 +128,7 @@ Yassussadā natthi kuhiñci loke
 
 788. Pakappitā saṅkhatā yassa dhammā  
 Purakkhatā santi avīvadātā,  
-Yadattanī passati ānisaṃsaṃ  
+Yadattani passati ānisaṃsaṃ  
 Taṃ nissito kuppapaṭiccasantiṃ.
 
 789. Diṭṭhinivesā na hi svātivattā  
@@ -152,7 +150,7 @@ Adhosi so diṭṭhimidheva sabbanti.
 
 <p align="center">4. 4.</p>
 
-##### Suddhaṭaṭhakasuttaṃ
+##### Suddhaṭṭhakasuttaṃ
 
 792. Passāmi suddhaṃ paramaṃ arogaṃ  
 Diṭṭhena saṃsuddhi narassa hoti,  
@@ -240,7 +238,7 @@ Hīno na maññetha visesi vāpi.
 
 804. Attaṃ pahāya anupādiyāno  
 Ñāṇepi so nissayaṃ no karoti,  
-Sa ce viyattesu na vaggasārī  
+Sa ve viyattesu na vaggasārī  
 Diṭṭhimpi so na pacceti kiñci.
 
 805. Yassūbhayante paṇidhīdha natthi  
@@ -388,7 +386,7 @@ Kāmesu anapekkhino
 Oghatiṇṇassa pihayanti  
 Kāmesu gathitā[^p260-1] pajāti.
 
-<p align="center">Tissameteyyasuttaṃ niṭṭhitaṃ</p>
+<p align="center">Tissametteyyasuttaṃ niṭṭhitaṃ</p>
 
 <p align="center">4. 8.</p>
 
@@ -448,7 +446,7 @@ Pubbeva natthi yadidaṃ yudhāya.
 
 836. Ye diṭṭhimuggayha vivādayanti[^p264-1]  
 Idameva saccanti ca vādayanti,[^p264-2]  
-Te tvaṃ vadassu na bhi tedha atthi  
+Te tvaṃ vadassu na hi tedha atthi  
 Vādamhi jāte paṭisenikattā.
 
 837. Visenikatvā pana ye caranti  
@@ -501,7 +499,7 @@ Ete ca nissajja anuggahāya
 Santo anissāya bhavaṃ na jappe.
 
 844. No ce kira diṭṭhiyā na sutiyā na ñāṇena (iti māgandiyo)  
-Sīlabbatenāpi visudadhimāha  
+Sīlabbatenāpi visuddhimāha  
 Adiṭṭhiyā assutiyā añāṇā,  
 Asīlatā abbatā nopi tena  
 Maññāmahaṃ momuhameva dhammaṃ  
@@ -510,9 +508,9 @@ Diṭṭhiyā eke paccenti suddhiṃ.
 845. Diṭṭhiñca nissāya anupucchamāno (māgandiyāti bhagavā)  
 Samuggahītesu pamohamāga  
 Ito ca nāddakkhi aṇumpi saññaṃ,  
-Tasmā tuvaṃ mohuhato dahāsi.
+Tasmā tuvaṃ momūhato dahāsi.
 
-846. Samo vihesi uda cā nihīno  
+846. Samo vihesi uda vā nihīno  
 Yo maññati so vivadetha tena,  
 Tīsu vidhāsu avikampamāno  
 Samo visesīti na tassa hoti.
@@ -535,7 +533,7 @@ Kathaṃ na viggayha janena kayirā.
 
 849. Yehi vivitto vicareyya loke  
 Na tāni uggayha vadeyya nāgo,  
-Phalamabujaṃ[^p268-1] kaṇṭakaṃ vārijaṃ yathā  
+Elambujaṃ[^p268-1] kaṇṭakaṃ vārijaṃ yathā  
 Jalena paṅkena ca nūpalittaṃ,  
 Evaṃ munī santivādo agiddho  
 Kāme ca loke ca anūpalitto.
@@ -546,7 +544,7 @@ Na kammunā nopi sutena neyyo
 Anūpanīto sa[^p268-2] nivesanesu.
 
 851. Saññā virattassa na santi gatthā  
-Paññā vimuttassa na satti mohā,  
+Paññā vimuttassa na santi mohā,  
 Saññañca diṭṭhiñca ye aggahesuṃ,  
 Te ghaṭṭayantā[^p268-3] vicaranti loketi.
 
@@ -768,7 +766,7 @@ Sabbeva bālā sunihīnapaññā
 Sabbevime diṭṭhiparibbasānā.
 
 885. Sandiṭṭhiyā ceva na vevadātā[^p278-3]  
-Sa suddhapaññā kusalā mutīmā.  
+Saṃsuddhapaññā kusalā mutīmā.  
 Na tesaṃ koci parihīnapañño  
 Diṭṭhi hi tesampi tathā samattā.
 
@@ -818,13 +816,13 @@ Mānena matto paripuṇṇamānī,
 Sayameva sāmaṃ manasābhisitto  
 Diṭṭhīhi sā tassa tathā samattā.
 
-894. Parassa ce bhi vacasā nihīno  
+894. Parassa ce hi vacasā nihīno  
 Tumo sahā hoti nihīnapañño,  
 Atha ce sayaṃ vedagū hoti dhīro  
 Na koci bālo samaṇesu atthi.
 
 895. Aññaṃ ito yābhivadanti dhammaṃ  
-Aparaddhā sudadhimakevali te[^p280-5]  
+Aparaddhā suddhimakevali te[^p280-5]  
 Evampi tithyā puthuso vadanti  
 Sandiṭṭhirāgena hi tebhirattā.[^p280-6]
 
@@ -839,7 +837,7 @@ Nāññesu dhammesu visuddhimāhu,
 Evampi titthyā puthuso niviṭṭhā  
 Sakāyane tattha daḷhaṃ vadānā.
 
-897. Sakāyane cāpi daḷhaṃ vadāno  
+897. Sakāyane vāpi daḷhaṃ vadāno  
 Kamettha bāloti paraṃ daheyya,  
 Sayameva so medhagaṃ āvaheyya  
 Paraṃ vadaṃ bālamasuddhidhammaṃ.
@@ -884,7 +882,7 @@ Bhavūpanītā kusalā vadānā.
 903. Sace cuto sīlavatato[^p284-1] hoti  
 Sa vedhati[^p284-2] kammaṃ virādhayitvā,  
 Sa jappati[^p284-3] patthayatīdha suddhiṃ  
-Satthā ca hīno pavasaṃ gharamhā.
+Satthā va hīno pavasaṃ gharamhā.
 
 904. Sīlabbataṃ vāpi pahāya sabbaṃ  
 Kammañca sāvajjanavajjametaṃ,  
@@ -930,7 +928,7 @@ Sudhī hi tesaṃ paccattameva.
 911. Na brāhmaṇassa paraneyyamatthi  
 Dhammesu niccheyya samuggahītaṃ,  
 Tasmā vivādāni upātivatto  
-Na bhi seṭṭhato passati dhammamaññaṃ.
+Na hi seṭṭhato passati dhammamaññaṃ.
 
 912. Jānāmi passāmi tatheva etaṃ  
 Diṭṭhiyā eke paccenti suddhiṃ  
@@ -969,7 +967,7 @@ Sa vippamutto diṭṭhigatehi dhīro
 Na lippati[^p288-2] loke anattagarahī.
 
 918. Sa sabbadhammesu visenibhūto  
-Yaṃ kiñci diṭṭhiṃ va sutaṃ mutaṃ vā,  
+Yaṃ kiñci diṭṭhaṃ va sutaṃ mutaṃ vā,  
 Sa pannabhāro muni vippayutto  
 Na kappiyo nūparato na patthiyoti.
 
@@ -1008,7 +1006,7 @@ Nātumānaṃ vikappayaṃ tiṭṭhe.
 923. Ajjhattameva upasame  
 Na aññato bhikkhu santimeseyya,  
 Ajjhattaṃ upasantassa  
-Natthī attā[^p290-1] kuto nirattā[^p290-2] vā.
+Natthi attā[^p290-1] kuto nirattā[^p290-2] vā.
 
 924. Majjhe yathā samuddassa  
 Ūmi no jāyati ṭhito hoti,  
@@ -1101,7 +1099,7 @@ Appamatto sadā namassamanusikkheti.
 
 <p align="center">4. 15.</p>
 
-##### Atatadaṇḍa suttaṃ
+##### Attadaṇḍa suttaṃ
 
 939. Attadaṇḍā bhayaṃ jātaṃ janaṃ passatha medhagaṃ[^p294-2]  
 Saṃvegaṃ kittayissāmi yathā saṃvijitaṃ mayā.
@@ -1132,11 +1130,11 @@ Sikkhe nibbāna mattano.
 945. Sacco siyā appagabbho amāyo rittapesuno,  
 Akkodhano lobhapāpaṃ vevicchaṃ vitare muni.
 
-946. Niddaṃ tandiṃ sahe thinaṃ pamādena na saṃvase,  
+946. Niddaṃ tandiṃ sahe thīnaṃ pamādena na saṃvase,  
 Atimāne na tiṭṭheyya nibbānamanaso naro.
 
 947. Mosavajje na niyyetha rūpe snehaṃ na kubbaye,  
-Mānañca parijāneyya sahasā virato care.
+Mānañca parijāneyya sāhasā virato care.
 
 948. Purāṇaṃ nābhinandeyya nave khantiṃ na kubbaye,  
 Hīyamāne na soceyya ākāsaṃ na sito siyā.
@@ -1229,7 +1227,7 @@ Sambodhikāmassa yathānudhammaṃ
 Taṃ te pavakkhāmi yathā pajānaṃ.
 
 968. Pañcannaṃ dhīro bhayānaṃ na bhāye  
-Bhikkhu sato sappariyannacāriṃ,[^p302-1]  
+Bhikkhu sato sappariyantacāriṃ,[^p302-1]  
 Ḍaṃsādhipātānaṃ siriṃsapānaṃ[^p302-2]  
 Manussaphassānaṃ catuppadānaṃ.
 
@@ -1290,7 +1288,7 @@ Rūpesu saddesu atho rasesu
 Gandhesu phassesu sahetha rāgaṃ.
 
 979. Etesu dhammesu vineyya chandaṃ  
-Bhikkhu satīmā suvimuttacitto,  
+Bhikkhu satimā suvimuttacitto,  
 Kālena so sammā dhammaṃ parivīmaṃsamāno  
 Ekodibhūto vihane tamaṃ soti.
 

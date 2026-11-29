@@ -1,6 +1,4 @@
-# Aṭṭhānapāḷi
-
-**Sutta aṭṭhakathā / Aṅguttaranikāyo aṭṭhakathā / Ekakanipāta-aṭṭhakathā**
+# atta-an-1-15
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-an-1-15.json`)
 > **BJT Book:** Vol. 14

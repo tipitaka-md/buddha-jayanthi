@@ -1,6 +1,4 @@
-# 3. Mahāvaggo
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Suttanipāta-aṭṭhakathā**
+# atta-kn-snp-3
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-snp-3.json`)
 > **BJT Book:** Vol. 21

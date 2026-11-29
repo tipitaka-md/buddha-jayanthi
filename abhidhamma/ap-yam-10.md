@@ -1,6 +1,4 @@
-# 10. Indriya yamakaṃ
-
-**Abhidhammapiṭaka / Yamakappakaraṇaṃ**
+# ap-yam-10
 
 > **Source:** Buddha Jayanthi Tripitaka (`ap-yam-10.json`)
 > **BJT Book:** Vol. 54
@@ -33,7 +31,7 @@
 
 ##### *[BJT Page 4]*
 
-2. Na cakkhu cakkhundriyaṃ, na cakkhundriyaṃ na cakkhu: na sotaṃ na sotindriyaṃ, na sotindriyaṃ na sotaṃ: na ghānaṃ na ghānindriyaṃ, na ghānindriyaṃ na ghānaṃ: na jivhā na jivhindriyaṃ, na jivhindriyaṃ na jivhā: na kāyo na kāyindriyaṃ, na kāyindriyaṃ na kāyo: na mano na manindriyaṃ, na manindriyaṃ na mano: na itthi na itthindriyaṃ, na itthindriyaṃ na itthi: na puriso na purisindriyaṃ, na purisindriyaṃ na puriso: na jīvitaṃ na jīvitindriyaṃ, na jīvitindriyaṃ na jīvitaṃ, na sukhaṃ na sukhindriyaṃ, na sukhindriyaṃ na sukhaṃ: na dukkhaṃ na dukkhindriyaṃ, na dukkhindriyaṃ na dukkhaṃ: na somanassaṃ na somanassindriyaṃ, na somanassindriyaṃ na somanassaṃ: na domanassaṃ na domanassindriyaṃ, na domanassindriyaṃ na domanassaṃ: na upekkhā na upekkhindriyaṃ, na upekkhindriyaṃ na upekkhā: na saddhā na saddhindriyaṃ, na saddhindriyaṃ na saddhā: na viriyaṃ na viriyindriyaṃ, na viriyindriyaṃ na viriyaṃ: na sati na satindriyaṃ, na satindriyaṃ na sati: na samādhi na samādhindriyaṃ, na samādhindriyaṃ na samādhi: na paññā na paññindriyaṃ, na paññindriyaṃ na paññā: na anaññātaññassāmīti na anaññātaññassāmītindriyaṃ, na anaññātaññassāmītindriyaṃ na anaññātaññassāmīti: na aññaṃ na aññindriyaṃ, na aññindriyaṃ na aññaṃ: na aññātāvī na aññātāvindriyaṃ, na aññātāvindriyaṃ na aññātāvī:
+2. Na cakkhu na cakkhundriyaṃ, na cakkhundriyaṃ na cakkhu: na sotaṃ na sotindriyaṃ, na sotindriyaṃ na sotaṃ: na ghānaṃ na ghānindriyaṃ, na ghānindriyaṃ na ghānaṃ: na jivhā na jivhindriyaṃ, na jivhindriyaṃ na jivhā: na kāyo na kāyindriyaṃ, na kāyindriyaṃ na kāyo: na mano na manindriyaṃ, na manindriyaṃ na mano: na itthi na itthindriyaṃ, na itthindriyaṃ na itthi: na puriso na purisindriyaṃ, na purisindriyaṃ na puriso: na jīvitaṃ na jīvitindriyaṃ, na jīvitindriyaṃ na jīvitaṃ, na sukhaṃ na sukhindriyaṃ, na sukhindriyaṃ na sukhaṃ: na dukkhaṃ na dukkhindriyaṃ, na dukkhindriyaṃ na dukkhaṃ: na somanassaṃ na somanassindriyaṃ, na somanassindriyaṃ na somanassaṃ: na domanassaṃ na domanassindriyaṃ, na domanassindriyaṃ na domanassaṃ: na upekkhā na upekkhindriyaṃ, na upekkhindriyaṃ na upekkhā: na saddhā na saddhindriyaṃ, na saddhindriyaṃ na saddhā: na viriyaṃ na viriyindriyaṃ, na viriyindriyaṃ na viriyaṃ: na sati na satindriyaṃ, na satindriyaṃ na sati: na samādhi na samādhindriyaṃ, na samādhindriyaṃ na samādhi: na paññā na paññindriyaṃ, na paññindriyaṃ na paññā: na anaññātaññassāmīti na anaññātaññassāmītindriyaṃ, na anaññātaññassāmītindriyaṃ na anaññātaññassāmīti: na aññaṃ na aññindriyaṃ, na aññindriyaṃ na aññaṃ: na aññātāvī na aññātāvindriyaṃ, na aññātāvindriyaṃ na aññātāvī:
 
 ##### Padasodhanavāro.
 
@@ -89,7 +87,7 @@ Cakkhu cakkhundriyaṃ, indriyā upekkhindriyaṃ: cakkhu cakkhundriyaṃ, indri
 
 21. Paññā paññindriyaṃ, indriyā cakkhundriyaṃ -pe- paññā paññindriyaṃ, indriyā aññātāvindriyaṃ:
 
-22. Anaññātaññāssāmīti anaññātaññassāmītindriyaṃ, indriyā cakkhundriyaṃ -pe- anaññātaññassāmīti anaññātaññassāmītindriyaṃ, indriyā aññātāvindriyaṃ:
+22. Anaññātaññassāmīti anaññātaññassāmītindriyaṃ, indriyā cakkhundriyaṃ -pe- anaññātaññassāmīti anaññātaññassāmītindriyaṃ, indriyā aññātāvindriyaṃ:
 
 23. Aññaṃ aññindriyaṃ, indriyā cakkhundriyaṃ -pe- aññaṃ aññindriyaṃ, indriyā aññātāvindriyaṃ:
 
@@ -153,7 +151,7 @@ Na indriyā na somanassindriyaṃ: na cakkhu na cakkhundriyaṃ, na indriyā na 
 
 43. Na paññā na paññindriyaṃ, na indriyā na cakkhundriyaṃ -pe- na paññā na paññindriyaṃ, na indriyā na aññātāvindriyaṃ:
 
-44. Na anaññātaññāssāmīti na anaññātaññassāmītindriyaṃ, na indriyā na cakkhundriyaṃ -pe- na anaññātaññassāmīti na anaññātaññassāmītindriyaṃ, na indriyā na aññātāvindriyaṃ:
+44. Na anaññātaññassāmīti na anaññātaññassāmītindriyaṃ, na indriyā na cakkhundriyaṃ -pe- na anaññātaññassāmīti na anaññātaññassāmītindriyaṃ, na indriyā na aññātāvindriyaṃ:
 
 45. Na aññaṃ na aññindriyaṃ, na indriyā na cakkhundriyaṃ -pe- na aññaṃ na aññindriyaṃ, na indriyā na aññātāvindriyaṃ:
 
@@ -247,11 +245,11 @@ Na cakkhu na indriyaṃ, na indriyā na kāyo: na cakkhu na indriyaṃ, na indri
 
 73. Na ghānaṃ na indriyaṃ, na indriyā na cakkhu: -pe- na ghānaṃ na indriyaṃ, na indriyā na aññātāvī:
 
-74. Na jivhā na indriyaṃ, na indriyā na cakkhu: -pe- na jivhā na indriyaṃ, na indriyaṃ, na indriyā na aññātāvī:
+74. Na jivhā na indriyaṃ, na indriyā na cakkhu: -pe- na jivhā na indriyaṃ, na indriyā na aññātāvī:
 
-75. Na kāyo na indriyaṃ, na indriyā na cakkhu: -pe- na kāyo na indriyaṃ, na indriyaṃ, na indriyā na aññātāvī:
+75. Na kāyo na indriyaṃ, na indriyā na cakkhu: -pe- na kāyo na indriyaṃ, na indriyā na aññātāvī:
 
-76. Na mano na indriyaṃ, na indriyā na cakkhu: -pe- na mano na indriyaṃ, na indriyaṃ, na indriyā na aññātāvī:
+76. Na mano na indriyaṃ, na indriyā na cakkhu: -pe- na mano na indriyaṃ, na indriyā na aññātāvī:
 
 
 <!-- BJT Page 24 -->
@@ -259,15 +257,15 @@ Na cakkhu na indriyaṃ, na indriyā na kāyo: na cakkhu na indriyaṃ, na indri
 
 ##### *[BJT Page 24]*
 
-77. Na itthi na indriyaṃ, na indriyā na cakkhu: -pe- na itthi na indriyaṃ, na indriyaṃ, na indriyā na aññātāvī:
+77. Na itthi na indriyaṃ, na indriyā na cakkhu: -pe- na itthi na indriyaṃ, na indriyā na aññātāvī:
 
-78. Na puriso na indriyaṃ, na indriyā na cakkhu: -pe- na puriso na indriyaṃ, na indriyaṃ, na indriyā na aññātāvī:
+78. Na puriso na indriyaṃ, na indriyā na cakkhu: -pe- na puriso na indriyaṃ, na indriyā na aññātāvī:
 
-79. Na jīvitaṃ na indriyaṃ, na indriyā na cakkhu: -pe- na jīvitaṃ na indriyaṃ, na indriyaṃ, na indriyā na aññātāvī:
+79. Na jīvitaṃ na indriyaṃ, na indriyā na cakkhu: -pe- na jīvitaṃ na indriyaṃ, na indriyā na aññātāvī:
 
 80. Na sukhaṃ na indriyaṃ, na indriyā na cakkhu: -pe- na sukhaṃ na indriyaṃ, na indriyā na aññātāvī:
 
-81. Na dukkhaṃ na indriyaṃ, na indriyā na cakkhu: -pe- na dukkhaṃ na indriyaṃ, na indriyaṃ, na indriyā na aññātāvī:
+81. Na dukkhaṃ na indriyaṃ, na indriyā na cakkhu: -pe- na dukkhaṃ na indriyaṃ, na indriyā na aññātāvī:
 
 82. Na somanassaṃ na indriyaṃ, na indriyā na cakkhu: -pe- na somanassaṃ na indriyaṃ, na indriyā na aññātāvī:
 
@@ -321,7 +319,7 @@ Kāyo kāyindriyanti: kāyindriyaṃ ṭhapetvā avaseso kāyo kāyo[^p28-1] na 
 
 Mano manindriyanti: āmantā. Manindriyaṃ mano’ti: āmantā.
 
-Itthi itthindriyanti: no. Itthindriyaṃ itthi’ti: no.
+Itthi itthindriyanti: no. Itthindriyaṃ itthī’ti: no.
 
 Puriso purisindriyanti: no. Purisindriyaṃ puriso’ti: no.
 
@@ -411,7 +409,7 @@ Na samādhi na samādhindriyanti: āmantā. Na samādhindriyaṃ na samādhī’
 
 Na paññā na paññindriyanti: āmantā. Na paññindriyaṃ na paññā’ti: āmantā.
 
-Na anaññātaññassāmīti na anaññātaññassāmītindriyanti: āmantā. Na anaññātaññassāmītindriyaṃ na anaññātaññassāmīti’ti: āmantā.
+Na anaññātaññassāmīti na anaññātaññassāmītindriyanti: āmantā. Na anaññātaññassāmītindriyaṃ na anaññātaññassāmītī’ti: āmantā.
 
 Na aññaṃ na aññindriyanti: āmantā. Na aññindriyaṃ na aññanti: āmantā.
 
@@ -449,7 +447,7 @@ Cakkhu cakkhundriyanti: dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. C
 
 Cakkhu cakkhundriyanti: dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca. Indriyā domanassindriyanti: domanassindriyaṃ indriyañceva domanassindriyañca. Avasesā indriyā indriyā, na domanassindriyaṃ.
 
-Cakkhu cakkhundriyanti: dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca. Indriyā upekkhindriyanti: upekkhīndriyaṃ indriyañceva upekkhīndriyañca. Avasesā indriyā indriyā, na upekkhindriyaṃ.
+Cakkhu cakkhundriyanti: dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca. Indriyā upekkhindriyanti: upekkhīndriyaṃ indriyañceva upekkhindriyañca. Avasesā indriyā indriyā, na upekkhindriyaṃ.
 
 
 <!-- BJT Page 38 -->
@@ -749,7 +747,7 @@ Na samādhi na indriyanti: samādhiṃ ṭhapetvā avasesā indriyā na samādhi
 
 Na paññā na indriyanti: paññaṃ ṭhapetvā avasesā indriyā na paññā, indriyā. Paññañca indriye ca ṭhapetvā avasesā na ceva paññā, na ca indriyā. Na indriyā na paññindriyanti: āmantā.
 
-Na anaññātaññassāmīti na indriyanti: anaññātaññassāmīti, ṭhapetvā avasesā indriyā na anaññātaññassāmīti, indriyā. Anaññātaññassāmītiñca indriye ca ṭhapetvā avasesā na ceva anaññātaññassāmīti, na ca indriyā. Na indriyā na anaññātaññassāmītindriyanti: āmantā.
+Na anaññātaññassāmīti na indriyanti: anaññātaññassāmītiṃ, ṭhapetvā avasesā indriyā na anaññātaññassāmīti, indriyā. Anaññātaññassāmītiñca indriye ca ṭhapetvā avasesā na ceva anaññātaññassāmīti, na ca indriyā. Na indriyā na anaññātaññassāmītindriyanti: āmantā.
 
 Na aññaṃ na indriyanti: aññaṃ ṭhapetvā avasesā indriyā na aññaṃ, indriyā. Aññañca indriye ca ṭhapetvā avasesā na ceva aññaṃ, na ca indriyā. Na indriyā na aññindriyanti: āmantā.
 
@@ -805,7 +803,7 @@ Cakkhu indriyanti: āmantā. Indriyā samādhindriyanti: samādhindriyaṃ indri
 
 Cakkhu indriyanti: āmantā. Indriyā paññindriyanti: paññindriyaṃ indriyañceva paññindriyañca. Avasesā indriyā indriyā. Na paññindriyaṃ.
 
-Cakkhu indriyanti: āmantā. Indriyā anaññātaññassāmīndriyanti: anaññātaññassāmītindriyaṃ indriyañceva anaññātaññassāmītindriyañca. Avasesā indriyā indriyā, na anaññātaññassāmītindriyaṃ.
+Cakkhu indriyanti: āmantā. Indriyā anaññātaññassāmītindriyanti: anaññātaññassāmītindriyaṃ indriyañceva anaññātaññassāmītindriyañca. Avasesā indriyā indriyā, na anaññātaññassāmītindriyaṃ.
 
 Cakkhu indriyanti: āmantā. Indriyā aññindriyanti. Aññindriyaṃ indriyañceva aññindriyañca, avasesā indriyā indriyā na aññindriyaṃ.
 
@@ -827,7 +825,7 @@ Cakkhu indriyanti: āmantā indriyā aññātāvindriyanti: aññātāvindriya�
 
 54. Mano indriyanti: āmantā. Indriyā cakkhundriyanti: cakkhundriyaṃ indriyañceva cakkhundriyañca. Avasesā indriyā indriyā, na cakkhundriyaṃ -pe- mano indriyanti: āmantā. Indriyā aññātāvindriyanti: aññātāvindriyaṃ indriyañceva aññātāvindriyañca. Avasesā indriyā indriyā, na aññātāvindriyaṃ.
 
-55. Itthi indriyanti: no. Indriyā cakkhundriyanti: cakkhundriyaṃ indriyañceva cakkhundriyañca. Avasesā indriyā indriyā, na cakkhundriyaṃ -pe- itthi indriyanti: āmantā. Indriyā aññātāvindriyanti: aññātāvindriyaṃ indriyañceva aññātāvindriyañca. Avasesā indriyā indriyā, na aññātāvindriyaṃ.
+55. Itthi indriyanti: no. Indriyā cakkhundriyanti: cakkhundriyaṃ indriyañceva cakkhundriyañca. Avasesā indriyā indriyā, na cakkhundriyaṃ -pe- itthi indriyanti: no. Indriyā aññātāvindriyanti: aññātāvindriyaṃ indriyañceva aññātāvindriyañca. Avasesā indriyā indriyā, na aññātāvindriyaṃ.
 
 56. Puriso indriyanti: no. Indriyā cakkhundriyanti: cakkhundriyaṃ indriyañceva cakkhundriyañca. Avasesā indriyā indriyā, na cakkhundriyaṃ -pe- puriso indriyanti: no. Indriyā aññātāvindriyanti: aññātāvindriyaṃ indriyañceva aññātāvindriyañca. Avasesā indriyā indriyā, na aññātāvindriyaṃ.
 
@@ -867,7 +865,7 @@ Cakkhu indriyanti: āmantā indriyā aññātāvindriyanti: aññātāvindriya�
 
 71. Na cakkhu na indriyanti: cakkhuṃ ṭhapetvā avasesā indriyā na cakkhu, indriyā. Cakkhuṃ ca indriye ca ṭhapetvā avasesā na ceva cakkhu, na ca indriyā. Na indriyā na sotindriyanti: āmantā -pe- na cakkhu na indriyanti: cakkhuṃ ṭhapetvā avasesā indriyā na cakkhu, indriyā. Cakkhuṃ ca indriye ca ṭhapetvā avasesā na ceva cakkhu, na ca indriyā. Na indriyā na aññātāvindriyanti: āmantā.
 
-72. Na sotaṃ na indriyanti: sotaṃ ṭhapetvā avasesā indriyā na sotaṃ, indriyā. Sotañca ca indriye ca ṭhapetvā avasesā na ceva sotaṃ, na ca indriyā. Na indriyā na cakkhundriyanti: āmantā -pe- na sotaṃ na indriyanti: sotaṃ ṭhapetvā avasesā indriyā na sotaṃ, indriyā. Sotañca indriye ca ṭhapetvā avasesā na ceva sotaṃ na ca indriyā. Na indriyā na aññātāvindriyanti: āmantā.
+72. Na sotaṃ na indriyanti: sotaṃ ṭhapetvā avasesā indriyā na sotaṃ, indriyā. Sotañca indriye ca ṭhapetvā avasesā na ceva sotaṃ, na ca indriyā. Na indriyā na cakkhundriyanti: āmantā -pe- na sotaṃ na indriyanti: sotaṃ ṭhapetvā avasesā indriyā na sotaṃ, indriyā. Sotañca indriye ca ṭhapetvā avasesā na ceva sotaṃ na ca indriyā. Na indriyā na aññātāvindriyanti: āmantā.
 
 73. Na ghānaṃ na indriyanti: ghānaṃ ṭhapetvā avasesā indriyā na ghānaṃ, indriyā. Ghānaṃ ca indriye ca ṭhapetvā avasesā na ceva ghānaṃ na ca indriyā. Na indriyā na cakkhundriyanti: āmantā -pe- na ghānaṃ na indriyanti: ghānaṃ ṭhapetvā avasesā indriyā na ghānaṃ, indriyā. Ghānaṃ ca indriye ca ṭhapetvā avasesā na ceva ghānaṃ, na ca indriyā. Na indriyā na aññātāvindriyanti: āmantā.
 
@@ -927,7 +925,7 @@ Cakkhu indriyanti: āmantā indriyā aññātāvindriyanti: aññātāvindriya�
 
 89. Na paññā na indriyanti: paññaṃ ṭhapetvā avasesā indriyā na paññā, indriyā. Paññañca indriye ca ṭhapetvā avasesā na ceva paññā, na ca indriyā. Na indriyā na cakkhundriyanti: āmantā. -pe- na paññā na indriyanti: paññaṃ ṭhapetvā avasesā indriyā na paññā, indriyā. Paññañca indriye ca ṭhapetvā avasesā na ceva paññā, na ca indriyā. Na indriyā na aññātāvindriyanti: āmantā.
 
-90. Na anaññātaññassāmīti na indriyanti: anaññātaññassāmītiṃ ṭhapetvā avasesā indriyā na anaññātaññāssāmīti, indriyā. Anaññātaññassāmītiñca indriye ca ṭhapetvā avasesā na ceva anaññātaññassāmīti, na ca indriyā. Na indriyā na cakkhundriyanti: āmantā. -pe- na anaññātaññassāmīti na indriyanti: anaññātaññassāmītiṃ ṭhapetvā avasesā indriyā na anaññātaññassāmīti, indriyā. Anaññātaññassāmītiñca indriye ca ṭhapetvā avasesā na ceva anaññātaññassāmīti na ca indriyā. Na indriyā na aññātāvindriyanti: āmantā.
+90. Na anaññātaññassāmīti na indriyanti: anaññātaññassāmītiṃ ṭhapetvā avasesā indriyā na anaññātaññassāmīti, indriyā. Anaññātaññassāmītiñca indriye ca ṭhapetvā avasesā na ceva anaññātaññassāmīti, na ca indriyā. Na indriyā na cakkhundriyanti: āmantā. -pe- na anaññātaññassāmīti na indriyanti: anaññātaññassāmītiṃ ṭhapetvā avasesā indriyā na anaññātaññassāmīti, indriyā. Anaññātaññassāmītiñca indriye ca ṭhapetvā avasesā na ceva anaññātaññassāmīti na ca indriyā. Na indriyā na aññātāvindriyanti: āmantā.
 
 91. Na aññaṃ na indriyanti: aññaṃ ṭhapetvā avasesā indriyā na aññaṃ, indriyā. Aññañca indriye ca ṭhapetvā avasesā na ceva aññaṃ na ca indriyā. Na indriyā na cakkhundriyanti: āmantā. -pe- na aññaṃ na indriyanti: aññaṃ ṭhapetvā avasesā indriyā na aññaṃ, indriyā. Aññañca indriye ca ṭhapetvā avasesā na ceva aññaṃ, na ca indriyā. Na indriyā na aññātāvindriyanti: āmantā.
 

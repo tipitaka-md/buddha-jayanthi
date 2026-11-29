@@ -1,6 +1,4 @@
-# 4. Catukkanipāto
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Jātaka-aṭṭhakathā**
+# atta-kn-jat-4
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-jat-4.json`)
 > **BJT Book:** Vol. 29

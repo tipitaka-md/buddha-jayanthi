@@ -1,6 +1,4 @@
-# Sattakanipāta-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Aṅguttaranikāyo aṭṭhakathā**
+# atta-an-7
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-an-7.json`)
 > **BJT Book:** Vol. 15

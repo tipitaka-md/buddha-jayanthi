@@ -1,6 +1,4 @@
-# Sīhanādavaggo
-
-**Sutta aṭṭhakathā / Majjhimanikāya aṭṭhakathā / Mūlapaṇṇāsa-aṭṭhakathā**
+# atta-mn-1-2
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-mn-1-2.json`)
 > **BJT Book:** Vol. 8

@@ -1,6 +1,4 @@
-# Suttanipāta-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā**
+# atta-kn-snp
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-snp.json`)
 > **BJT Book:** Vol. 21

@@ -1,6 +1,4 @@
-# Pācittiya-aṭṭhakathā
-
-**Vinaya aṭṭhakathā**
+# atta-vp-pct
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-vp-pct.json`)
 > **BJT Book:** Vol. 2

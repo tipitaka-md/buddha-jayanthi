@@ -1,6 +1,4 @@
-# 41. Metteyyavaggo
-
-**Suttapiṭaka / Khuddakanikāyo / Apadānapāḷi / Theraapadāna pāḷi**
+# kn-ap-1-41
 
 > **Source:** Buddha Jayanthi Tripitaka (`kn-ap-1-41.json`)
 > **BJT Book:** Vol. 40
@@ -50,7 +48,7 @@ Na tattha kaṭṭhaṃ pajjhāyi pāṭihīraṃ[^p2-3] mahesino.
 Niratthakaṃ vataṃ tuyhaṃ aggiṃ paricarassu me.”
 
 3898. “kīdiso so[^p2-4] mahāvīra aggi tava pavuccati,  
-Mahampi kathayasse’taṃ ubho paricarāmase.”
+Mayhampi kathayasse’taṃ ubho paricarāmase.”
 
 
 <!-- BJT Page 4 -->
@@ -62,9 +60,9 @@ Mahampi kathayasse’taṃ ubho paricarāmase.”
 Issā macchariyaṃ hitvā tayo ete mamā’hutī.”
 
 3900. “kīdiso tvaṃ mahāvīra kathaṃ gotto’si mārisa,  
-Ācārapaṭipattī te bāḷhaṃ kho mama ruccatī.”
+Ācārapaṭipattī te bāḷhaṃ kho mama ruccati.”
 
-3901. “khattiyambhi kule jāto abhiññā pāramiṃ gato,  
+3901. “khattiyamhi kule jāto abhiññā pāramiṃ gato,  
 Sabbāsavaparikkhīṇo natthidāni punabbhavo.”
 
 3902. “yadi buddhosi sabbaññū pabhaṅkara tamonuda,  
@@ -126,7 +124,7 @@ Chaḷabhiññā sacchikatā kataṃ buddhassa sāsanaṃ.
 
 Itthaṃ sudaṃ āyasmā **tissametteyyo** thero imā gāthāyo abhāsitthāti.
 
-<p align="center">Tissametteyyattherassa apadānaṃ paṭhama.</p>
+<p align="center">Tissametteyyattherassa apadānaṃ paṭhamaṃ.</p>
 
 ##### 402. Puṇṇakattherāpadānaṃ
 
@@ -151,7 +149,7 @@ Citakaṃ sukataṃ katvā sarīraṃ jhāpayiṃ ahaṃ.
 3925. Sarīraṃ jhāpayitvāna gandhatoyaṃ samokiriṃ,  
 Antalikkhe ṭhito yakkho nāmamaggahi tāvade.
 
-3926. Yaṃ pūritaṃ[^p6-5] tayā kiccaṃ sayambhūssa mahesino,  
+3926. Yaṃ pūritaṃ[^p6-5] tayā kiccaṃ sayambhussa mahesino,  
 **puṇṇako** nāma nāmena sadā hohi[^p6-6] tuvaṃ mune.[^p6-7]
 
 
@@ -254,7 +252,7 @@ Cittamaññāya nibbattaṃ sabbe santappayāmahaṃ.
 Thokaṃ hi sappiṃ datvāna appameyyaṃ labhāmahaṃ.
 
 3954. Mahāsamudde udakaṃ yāvatā nerupassato,  
-Mama sappiṃ upādāya kalabhāgaṃ na phassati[^p10-6].
+Mama sappiṃ upādāya kalabhāgaṃ na essati[^p10-6].
 
 
 <!-- BJT Page 12 -->
@@ -305,7 +303,7 @@ Nisīdi tattha bhagavā asambhīto’va kesarī.
 Tehi sissehi samito gaṅgātīraṃ upāgamiṃ.
 
 3967. Tatthaddasāsiṃ samaṇe nikkuhe dhotapāpake,  
-Bhāgīrathiṃ tarante’haṃ[^p12-5] evaṃ cittesi tāvade.
+Bhāgīrathiṃ tarante’haṃ[^p12-5] evaṃ cintesi tāvade.
 
 
 <!-- BJT Page 14 -->
@@ -389,7 +387,7 @@ Itthaṃ sudaṃ āyasmā **dhotako** thero imā gāthāyo abhāsitthāti.
 
 <p align="center">Dhotakattherassa apadānaṃ catutthaṃ.</p>
 
-##### 405. Upasivattherāpadānaṃ
+##### 405. Upasīvattherāpadānaṃ
 
 3990. Himavantassa avidūre **anomo** nāma pabbato,  
 Assamo sukato mayhaṃ paṇṇasālā sumāpitā.
@@ -435,7 +433,7 @@ Labujā panasā tattha kadalī badarīphalā.[^p18-6]
 Bījapūrasapāriyo[^p18-7] phalitā mama assame.
 
 4002. Āḷakā isimuggā ca tato modaphalā bahū,  
-Avaṭā pakkabharitā pilakakhudumbarāni ca.
+Avaṭā pakkabharitā pilakkhudumbarāni ca.
 
 4003. Pipphalī maricā tattha nigrodhā ca kapitthanā,  
 Udumbarakā bahavo kaṇḍapakkā ca pāriyo[^p18-8]
@@ -447,7 +445,7 @@ Puppharukkhāpi bahavo pupphitā mama assame.
 Ālakā tālakā ceva vijjanti assame mama.
 
 4006. Assamassā’vidūre me mahājātassaro ahu,  
-Acchodako sītajalo putatittho manoramo.
+Acchodako sītajalo supatittho manoramo.
 
 4007. Padumuppalā bahū tattha puṇḍarīkasamāyutā,  
 Mandālakehi sañchannā nānāgandhasameritā.
@@ -458,7 +456,7 @@ Mandālakehi sañchannā nānāgandhasameritā.
 
 ##### *[BJT Page 20]*
 
-4008. Gabbhaṃ gaṇyahanti padumā aññe pupphanti kesarī,  
+4008. Gabbhaṃ gaṇhanti padumā aññe pupphanti kesarī,  
 Opupphapattā tiṭṭhanti padumakaṇṇikā[^p20-1] bahū.
 
 4009. Madhu bhisamhā savati khīraṃ sappi mulāḷibhi,  
@@ -467,13 +465,13 @@ Samantā tena gandhena nānā gandhasameritā.
 4010. Kumudā ambagandhī ca nayitā dissare bahū,  
 Jātassarassānukūlaṃ ketakā pupphitā bahū.
 
-4011. Suphullā bandhujīvā ca setacārī sugandhikā,  
+4011. Suphullā bandhujīvā ca setavārī sugandhikā,  
 Kumbhīlā suṃsumārā ca gahakā tattha jāyare.
 
 4012. Uggāhakā ajagarā tattha jātassare bahū,  
 Pāṭhīnā pāvusā macchā valajā[^p20-2] muñjarohitā.
 
-4013. Macchakacchapa sañchannā atho sampaṭakehi ca,  
+4013. Macchakacchapa sañchannā atho pampaṭakehi ca,  
 Pārevatā ravihaṃsā kukutthā[^p20-3] ca nadīcarā.
 
 4014. Dindibhā cakkavākā ca campakā jīvajīvakā,  
@@ -494,7 +492,7 @@ Aggikā jotikā ceva vasanti mama assame.
 4019. Haṃsā koñcā mayūrā ca sāḷikā pi ca kokilā,  
 Mañjarikā bahū tattha kosikā poṭṭhasīsakā.
 
-4020. Pisācā dānavā ceva kumbhaṇḍā rakkhayā bahū,  
+4020. Pisācā dānavā ceva kumbhaṇḍā rakkhasā bahū,  
 Garuḷā pannagā ceva vasanti mama assame.
 
 
@@ -561,7 +559,7 @@ Pasannacitto sumano buddhaseṭṭhaṃ avandahaṃ.[^p24-1]
 Isimajjhe nisīditvā imā gāthā abhāsatha:
 
 4037. “yo me phalañca agaruṃ āsanañca adāsi me,  
-Tamahaṃ cittayissāmi suṇātha mama bhāsato.
+Tamahaṃ kittayissāmi suṇātha mama bhāsato.
 
 4038. Gāme vā yadi vā’raññe pabbhāresu guhāsu vā,  
 Imassa cittamaññāya nibbattissati bhojanaṃ.
@@ -591,7 +589,7 @@ Tisso vijjā anuppattā kataṃ buddhassa sāsanaṃ.
 Mama saṅkappamaññāya bhojanaṃ hoti me sadā.
 
 4047. Kilesā jhāpitā mayhaṃ bhavā sabbe samūhatā,  
-Nāgo’ca bandhanaṃ chetvā viharāmi anāsavo.
+Nāgo’va bandhanaṃ chetvā viharāmi anāsavo.
 
 4048. Svāgataṃ vata me āsi buddhaseṭṭhassa santike,  
 Tisso vijjā anuppattā kataṃ buddhassa sāsanaṃ.
@@ -620,7 +618,7 @@ Vivekakāmo so dhīro vanamajjhogahī tadā.
 4052. Catudaṇḍe gahetvāna catuṭṭhāne ṭhapesahaṃ,  
 Maṇḍapaṃ sukataṃ katvā padumapupphehi chādayiṃ.
 
-4053. Maṇḍapaṃ chādayitvāna sayambhūṃ abhivādayiṃ,  
+4053. Maṇḍapaṃ chādayitvāna sayambhuṃ abhivādayiṃ,  
 Dhanuṃ tattheva nikkhippa pabbajiṃ anagāriyaṃ.
 
 4054. Pabbajitassa aciraṃ[^p26-2] vyādhi me upapajjatha,  
@@ -629,11 +627,11 @@ Pubbakammaṃ saritvāna tattha kālakato ahaṃ.
 4055. Pubbakammena saṃyutto tusitaṃ agamāsahaṃ,  
 Tattha soṇṇamayaṃ vyamhaṃ nibbattati yadicchakaṃ.
 
-4056. Sahassayuttahavāhiṃ dibbayānamadhiṭṭhito,  
+4056. Sahassayuttahayavāhiṃ dibbayānamadhiṭṭhito,  
 Āruhitvāna taṃ yānaṃ gacchāmahaṃ yadicchakaṃ.
 
 4057. Tato me nīyamānassa devabhūtassa me sato,  
-Samantā yojanasataṃ maṇḍapo me dharīyatī.
+Samantā yojanasataṃ maṇḍapo me dharīyati.
 
 4058. Sayane’haṃ tuvaṭṭāmi accantaṃ[^p26-3] pupphasanthate,  
 Antaḷikkhā ca padumā vassanti[^p26-4] niccakālikaṃ.
@@ -653,7 +651,7 @@ Aho me sukataṃ kammaṃ buddhapūjāyidaṃ phalaṃ.
 4063. Pubbenivāsaṃ jānāmi dibbacakkhu visodhitaṃ,  
 Āsavā me parikkhīṇā buddhapūjāyidaṃ phalaṃ.
 
-4064. Jahitā purimā jātī buddhassa oraso ahaṃ,  
+4064. Jahitā purimā jāti buddhassa oraso ahaṃ,  
 Dāyādo’mhi ca saddhamme buddhapūjāyidaṃ phalaṃ.
 
 
@@ -732,10 +730,10 @@ Sampattepi na jānāmi ayaṃ buddho mahāmuni.
 Sañjānāpesi attānaṃ ahaṃ buddho sadevake.
 
 4084. Sañjānitvāna sambuddhaṃ piyadassiṃ mahāmuniṃ  
-Sakaṃ cittaṃ pasādetvaṃ idaṃ vacanamabraviṃ:
+Sakaṃ cittaṃ pasādetvā idaṃ vacanamabraviṃ:
 
 4085. “aññe[^p30-2] pīṭhe ca pallaṅke āsandīsu nisīdare,  
-Tuvampi sabbadassāvī nisīdi ratanāsane”
+Tuvampi sabbadassāvī nisīda ratanāsane”
 
 4086. Sabbaratanamayaṃ pīṭhaṃ nimminitvāna tāvade,  
 Piyadassissa munino adāsiṃ iddhinimmitaṃ.
@@ -744,7 +742,7 @@ Piyadassissa munino adāsiṃ iddhinimmitaṃ.
 Kumbhamattaṃ jambuphalaṃ adāsiṃ tāvade ahaṃ.
 
 4088. Mama hāsaṃ janetvāna paribhuñji mahāmuni,  
-Tadā cittaṃ pasādetvā satthāramhivādayiṃ.
+Tadā cittaṃ pasādetvā satthāramabhivādayiṃ.
 
 4089. Piyadassī tu bhagavā lokajeṭṭho narāsabho,  
 Ratanāsanamāsīno imā gāthā abhāsatha:
@@ -822,7 +820,7 @@ Sabbāsavaparikkhīṇo natthi dāni punabbhavo.
 ##### *[BJT Page 34]*
 
 4110. Kilesā jhāpitā mayhaṃ bhavā sabbe samūhatā,  
-Nāgo’ca bandhanaṃ chetvā viharāmi anāsavo.
+Nāgo’va bandhanaṃ chetvā viharāmi anāsavo.
 
 4111. Svāgataṃ vata me āsi buddhaseṭṭhassa santike,  
 Tisso vijjā anuppattā kataṃ buddhassa sāsanaṃ.
@@ -948,7 +946,7 @@ Buddho buddhoti cintento assamaṃ paṭisāmayiṃ.
 4144. Aggidāruñca chaḍḍetvā saṃsāmetvāna santhataṃ,  
 Assamaṃ abhivanditvā nikkhamiṃ vipinā ahaṃ.
 
-4145. Tato vandanamādāya gāmā gāmaṃ purā pura,  
+4145. Tato candanamādāya gāmā gāmaṃ purā pura,  
 Devadevaṃ gavesanto upagacchiṃ vināyakaṃ.
 
 4146. Bhagavā tamhi samaye sumedho lokanāyako,  
@@ -972,13 +970,13 @@ Sālesu pupphamānesu anuvātaṃ pavāyati.
 4150. Tava gandhaṃ suṇitvāna himavantā idhāgamiṃ,  
 Pūjemi taṃ mahāvīra lokajeṭṭha mahāyasa.
 
-4151. Varacandanno’nulimpiṃ sumedhaṃ lokanāyakaṃ,  
+4151. Varacandanenā’nulimpiṃ sumedhaṃ lokanāyakaṃ,  
 Sakaṃ cittaṃ pasādetvā tuṇhī aṭṭhāsi tāvade
 
 4152. Sumedho nāma bhagavā lokajeṭṭho narāsabho,  
 Bhikkhusaṅghe nisīditvā imā gāthā abhāsatha:
 
-4153. “yo meguṇe pakittesi vandanañca apūjayī,  
+4153. “yo meguṇe pakittesi candanañca apūjayī,  
 Tamahaṃ kittayissāmi suṇātha mama bhāsato.
 
 4154. Ādeyyavākyavacano brahmā uju patāpavā,  
@@ -1012,7 +1010,7 @@ Nāgova bandhanaṃ chetvā viharāmi anāsavo.
 Tisso vijjā anuppattā kataṃ buddhassa sāsanaṃ.
 
 4164. Paṭisambhidā catasso vimokkhāpi ca aṭṭhime,  
-Chaḷabhiññā sacchikatā kataṃ buddhassasa sāsanaṃ.
+Chaḷabhiññā sacchikatā kataṃ buddhassa sāsanaṃ.
 
 Itthaṃ sudaṃ āyasmā **todeyyo** thero imā gāthāyo abhāsitthāti.
 
@@ -1027,15 +1025,15 @@ Itthaṃ sudaṃ āyasmā **todeyyo** thero imā gāthāyo abhāsitthāti.
 ##### 409 jatukaṇṇittherāpadānaṃ.
 
 4165. Nagare **haṃsavatiyā** seṭṭhiputto ahosahaṃ,  
-Samappito kāmaguṇe parivāremahaṃ tadā.
+Samappito kāmaguṇe paricāremahaṃ tadā.
 
 4166. Tayo[^p42-1] pāsādamāruyha ubbiddhā gehalañchakā[^p42-2]  
-Tattha naccehi gītehi parivāremahaṃ tadā.
+Tattha naccehi gītehi paricāremahaṃ tadā.
 
 4167. Turiyā āhatā mayhaṃ sammatālasamāhitā,  
 Naccantā[^p42-3] itthiyo sabbā haranti yeva me mano.
 
-4168. Velāpikā lāmaṇikā kuñjavāsī timajjhikā[^p42-4]  
+4168. Celāpikā lāmaṇikā kuñjavāsī timajjhikā[^p42-4]  
 Laṅghikā sokajjhāyī[^p42-5]ca parivārenti maṃ sadā.
 
 4169. Vetālino kumbhathūnī naṭā ca naccakā bahū,  
@@ -1047,7 +1045,7 @@ Jallā mallāti sabbeva[^p42-7] parivārenti maṃ sadā.
 4171. Etesu kīḷamānesu sikkhite katupāsane,  
 Rattindivaṃ na jānāmi indova tidasaṅgaṇe.
 
-4172. Addhikā pathikā sabbe yācakā carakā bahū,  
+4172. Addhikā pathikā sabbe yācakā varakā bahū,  
 Upagacchanti te niccaṃ bhikkhayantā mamaṃ gharaṃ.
 
 4173. Samaṇā brāhmaṇā ceva puññakkhettā anuttarā,  
@@ -1095,8 +1093,8 @@ Kammārā kumbhakārā ca āgacchanti mamaṃ gharaṃ.
 4185. Maṇikārā lohakārā soṇṇakārā ca dussikā,  
 Tipukārā ca te sabbe āgacchanti mamaṃ gharaṃ.
 
-4186. Usukārā bhamakārā pesakārā ca gandhīkā,  
-Raja kā tunnavāyā ca āgacchanti mamaṃ gharaṃ.
+4186. Usukārā bhamakārā pesakārā ca gandhikā,  
+Rajakā tunnavāyā ca āgacchanti mamaṃ gharaṃ.
 
 4187. Telikā kaṭṭhahārā ca udahārā ca pessikā,  
 Sūpikā suparakkhā ca āgacchanti mamaṃ gharaṃ.
@@ -1159,7 +1157,7 @@ Catudīpe ekarajjaṃ kārayissata’ yaṃ naro.
 Samādāya pavattento parisaṃ sikkhapessati[^p46-3].
 
 4205. Turiyasatasahassāni nāriyo[^p46-4] samalaṅkatā,  
-Vajjayissanti’maṃ niccaṃ upaṭṭhānassasidaṃ phalaṃ.
+Vajjayissanti’maṃ niccaṃ upaṭṭhānassidaṃ phalaṃ.
 
 4206. Tiṃsakappasahassāni devaloke ramissati,  
 Catusaṭṭhikkhattuṃ devindo devarajjaṃ karissati.
@@ -1221,7 +1219,7 @@ Itthaṃ sudaṃ āyasmā **jatukaṇṇithero** imā gāthāyo abhāsitthāti.
 4219. Himavantassa avidūre **padumo** nāma pabbato,  
 Assamo sukato mayhaṃ paṇṇasālā sumāpitā.
 
-4220. Nadiyo sandare supatitthā manoramā,  
+4220. Nadiyo sandare tattha supatitthā manoramā,  
 Acchodakā sītajalā sundarā[^p50-1] nadiyo sadā.
 
 4221. Pāṭhīnā pāvusā macchā valajā muñjarohitā,  
@@ -1410,7 +1408,7 @@ Tīṇi gāthāsatānettha asīti tīṇi cuttariṃ.
 Vivekakāmo lokaggo himavantamupāgami.
 
 4269. Ajjhogahetvā himavaṃ sumedho lokanāyako,  
-Pallaṅkamābhūjitvāna nisīdi purisuttamo.
+Pallaṅkamābhujitvāna nisīdi purisuttamo.
 
 4270. Samādhiṃ so samāpanno sumedho lokanāyako,  
 Sattarattindivaṃ buddho nisīdi purisuttamo.
@@ -1453,7 +1451,7 @@ Tehi nāgehi parivuto ramissati ayaṃ naro.
 ##### *[BJT Page 60]*
 
 4281. Saṭṭhiassasahassāni sabbālaṅkārabhūsitā,  
-Ājānīyā va jāniyā sindhavā sīghavāhino.
+Ājānīyā va jātiyā sindhavā sīghavāhino.
 
 4282. Ārūḷhā gāmaṇīyehi illiyācāpadhārihi,  
 Parivāressantimaṃ niccaṃ buddhapūjāyidaṃ phalaṃ.
@@ -1507,7 +1505,7 @@ Nāgova bandhanaṃ chetvā viharāmi anāsavo.
 4296. Kilesā jhāpitā mayhaṃ bhavā sabbe samūhatā,  
 Nāgova bandhanaṃ chetvā viharāmi anāsavo.
 
-4297. Svāgataṃ vana me āsi buddhaseṭṭhassa santike,  
+4297. Svāgataṃ vata me āsi buddhaseṭṭhassa santike,  
 Tisso vijjā anuppattā kataṃ buddhassa sāsanaṃ.
 
 4298. Paṭisambhidā catasso vimokkhāpi ca aṭṭhime,  
@@ -1531,7 +1529,7 @@ Kūjanti sabbadā ete sobhayantā mama’ssamaṃ.
 4302. Kokilā mañjubhāṇī ca haṃsā ca madhurassarā,  
 Abhikūjanti te tattha sobhayantā mamassamaṃ.
 
-4303. Sīhā vyagghā varāhā ca cakā[^p62-1] kokataracchakā,  
+4303. Sīhā vyagghā varāhā ca vakā[^p62-1] kokataracchakā,  
 Giriduggamhi nādenti sobhayantā mamassamaṃ.
 
 4304. Eṇīmigā ca sarabhā bheraṇḍā sūkarā bahū,  
@@ -1553,7 +1551,7 @@ Kaṇṇikā kaṇikārā ca pupphanti mama assame.
 Dibbagandhaṃ sampavantā sobhayanti mamassamaṃ.
 
 4308. Ajjunā asanā cettha mahānāmā ca pupphitā,  
-Sālā ca kaṅgupupphā ca sobhanti mamassamaṃ.
+Sālā ca kaṅgupupphā ca sobhayanti mamassamaṃ.
 
 4309. Ambā jambū ca tilakā nimbā ca sālakalyāṇī,  
 Dibbagandhaṃ sampavantā sobhayanti mamassamaṃ.
@@ -1619,7 +1617,7 @@ Catusaccaṃ pakāsento deseti amataṃ padaṃ.
 Assamā abhinikkhamma imaṃ vacanamabraviṃ:
 
 4328. “buddho loke samuppanno battiṃsavaralakkhaṇo,  
-Hatha sabbe gamissāma sammāsambuddhasantikaṃ.”
+Etha sabbe gamissāma sammāsambuddhasantikaṃ.”
 
 4329. Ovādapaṭikarā te saddhamme pāramiṅgatā,  
 Sādhū’ti sampaṭicchiṃsu uttamatthaṃ gavesakā.
@@ -1696,7 +1694,7 @@ Tatthaddasāsiṃ paṭhaviṃ gaṅgātīre samunnataṃ.
 
 ##### *[BJT Page 70]*
 
-4348. Asasmaṃ tattha māpetvā vasāmi assame ahaṃ,  
+4348. Assamaṃ tattha māpetvā vasāmi assame ahaṃ,  
 Sukato caṅkamo mayhaṃ nānādijagaṇāyuto.
 
 4349. Mamupenti ca vissatthā kūjanti ca manoharaṃ,  
@@ -1852,7 +1850,7 @@ Duggatiṃ nābhijānāmi buddhapūjāyidaṃ phalaṃ.
 Nāgo’va bandhanaṃ chetvā viharāmi anāsavo.
 
 4389. Svāgataṃ vata me āsi buddhaseṭṭhassa santike,  
-Tisse vijjā anuppattā kataṃ buddhassa sāsanaṃ.
+Tisso vijjā anuppattā kataṃ buddhassa sāsanaṃ.
 
 4390. Paṭisambhidā catasso vimokkhāpi ca aṭṭhime,  
 Chaḷabhiññā sacchikatā kataṃ buddhassa sāsanaṃ.
@@ -1881,13 +1879,13 @@ Dīpasatasahassāni vyamhe pajjalare mama.
 4396. Udayantova suriyo deho me jotate sadā,  
 Sabbabhāhi sarīrassa āloko hoti me sadā.
 
-4397. Tirokuḍḍaṃ tiroselaṃ sasamatiggayhaṃ pabbataṃ,  
+4397. Tirokuḍḍaṃ tiroselaṃ samatiggayha pabbataṃ,  
 Samantā yojanasataṃ passāmi cakkhunā ahaṃ.
 
 4398. Sattasattatikkhattuñca devaloke ramiṃ ahaṃ,  
 Ekatiṃsatikkhattuñca devarajjamakārayiṃ.
 
-4399. Aṭṭhivīsatikkhattuñca cakkavattī ahosahaṃ,  
+4399. Aṭṭhavīsatikkhattuñca cakkavattī ahosahaṃ,  
 Padesarajjaṃ vipulaṃ gaṇanāto asaṃkhiyaṃ.
 
 4400. Devalokā cavitvāna nibbattiṃ mātukucchiyaṃ,  
@@ -1908,7 +1906,7 @@ Sabbe kilesā sañchinnā ekadīpassidaṃ phalaṃ.
 4403. Tirokuḍḍaṃ tiroselaṃ pabbatañcāpi kevalaṃ,  
 Samatikkamma passāmi ekadīpassidaṃ phalaṃ.
 
-4404. Visamā me samā honti andhakāro na vippati,  
+4404. Visamā me samā honti andhakāro na vijjati,  
 Nāhaṃ passāmi timiraṃ ekadīpassidaṃ phalaṃ.
 
 4405. Catunavute ito kappe yaṃ dīpamadadiṃ tadā,  
@@ -1968,14 +1966,14 @@ Sampuṇṇanadikaṃ disvā saṅghārāma mupāgamiṃ.
 4417. Āraññakā dhutadharā jhāyino lūkhacīvarā,  
 Vivekābhiratā dhīrā saṅgharāme vasanti te.
 
-4418. Gatī tesaṃ upacchinnā suvimuttāna tādinaṃ,  
+4418. Gati tesaṃ upacchinnā suvimuttāna tādinaṃ,  
 Piṇḍāya te na gacchanti oruddhanaditāya hi.
 
 4419. Pasannacitto sumano vedajāto katañjalī,  
 Taṇḍulaṃ me gahetvāna yāgudānamadāsahaṃ.
 
 4420. Pañcannaṃ yāguṃ datvāna pasanno sehi pāṇihi,  
-Sakakammābhiraddho’haṃ tāvatisaṃsamagacchahaṃ.
+Sakakammābhiraddho’haṃ tāvatiṃsamagacchahaṃ.
 
 4421. Maṇimayañca me vyamhaṃ nibbatti tidase gaṇe,  
 Nārīgaṇehi sahito modāmi vyamhamuttame.
@@ -2017,7 +2015,7 @@ Imāni pañcaṭhānāni patigaṇheyya paṇḍito.[^p82-star]
 Duggatiṃ nābhijānāmi yāgudānassidaṃ phalaṃ.
 
 4432. Kilesā jhāpitā mayhaṃ bhavā sabbe samūhatā,  
-Nāgo ca bandhanaṃ chetvā viharāmi anāsavo.
+Nāgo va bandhanaṃ chetvā viharāmi anāsavo.
 
 4433. Svāgataṃ vata me āsi buddhaseṭṭhassa santike,  
 Tisso vijjā anuppattā kataṃ buddhassa sāsanaṃ.
@@ -2032,9 +2030,9 @@ Itthaṃ sudaṃ āyasmā **yāgudāyako** thero imā gāthāyo abhāsitthāti.
 ##### 419. Patthodanadāyakatthepāpadānaṃ
 
 4435. Vanacārī pure āsiṃ satataṃ vanakammiko,  
-Patthodanaṃ gahetvāna kammantaṃ āgamāsahaṃ.
+Patthodanaṃ gahetvāna kammantaṃ agamāsahaṃ.
 
-4436. Tatthaddasāsiṃ sambuddhaṃ sayambhūṃ aparājitaṃ,  
+4436. Tatthaddasāsiṃ sambuddhaṃ sayambhuṃ aparājitaṃ,  
 Vanā piṇḍāya nikkhantaṃ disvā cittaṃ pasādayiṃ.
 
 4437. Parakammāyane yutto puññañca me na vijjati,  
@@ -2079,7 +2077,7 @@ Tisso vijjā anuppattā kataṃ buddhassa sāsanaṃ.
 4448. Paṭisambhidā catasso vimokkhāpi ca aṭṭhime,  
 Chaḷabhiññā sacchikatā kataṃ buddhassa sāsanaṃ.
 
-Itthaṃ sudaṃ āyasmā **patthodanadāyako** thero imā gāthāyo abhāsitthātī.
+Itthaṃ sudaṃ āyasmā **patthodanadāyako** thero imā gāthāyo abhāsitthāti.
 
 <p align="center">Patthodanadāyakattherassa apadānaṃ navamaṃ.</p>
 
@@ -2187,7 +2185,7 @@ Mohanīye na muyhāmi phalaṃ sammajjane idaṃ.
 Duggatiṃ nābhijānāmi phalaṃ sammajjane idaṃ.
 
 4473. Kilesā jhāpitā mayhaṃ bhavā sabbe samūhatā,  
-Nāgo’ca bandhanaṃ chetvā viharāmi anāsavo.
+Nāgo’va bandhanaṃ chetvā viharāmi anāsavo.
 
 4474. Svāgataṃ vata me āsi buddhaseṭṭhassa santike,  
 Tisso vijjā anuppattā kataṃ buddhassa sāsanaṃ.
@@ -2199,7 +2197,7 @@ Itthaṃ sudaṃ āyasmā **sakiṃsammajjako** thero imā gāthāyo abhāsitth�
 
 <p align="center">Sakiṃsammajjakattherassa apadānaṃ paṭhamaṃ.</p>
 
-##### 422. Ekadūssadāyakattherāpadānaṃ
+##### 422. Ekadussadāyakattherāpadānaṃ
 
 4476. Nagare **haṃsavatiyā** ahosiṃ tiṇahārako,  
 Tiṇahārena jīvāmi tena posemi dārake.
@@ -2213,7 +2211,7 @@ Tamandhakāraṃ nāsetvā uppajji lokanāyako.
 
 ##### *[BJT Page 90]*
 
-4478. Sake ghare nisīditvā evaṃ cittesi tāvade,  
+4478. Sake ghare nisīditvā evaṃ cintesi tāvade,  
 Buddho loke samuppanno deyyadhammo na vijjati.
 
 4479. Idaṃ me sāṭakaṃ ekaṃ natthi me koci dāyako,  
@@ -2310,12 +2308,12 @@ Dhuvatthasiddhiṃ papponti etesaṃ jajjaro bhavo.
 ##### *[BJT Page 94]*
 
 4504. Na me deyyaṃ tava atthi[^p94-1] pavattaphalabhoji’haṃ,  
-Idaṃ me āsanaṃ atthi nisīdi kaṭṭhamañcake.
+Idaṃ me āsanaṃ atthi nisīda kaṭṭhamañcake.
 
 4505. Nisīdi tattha bhagavā asambhīto’va[^p94-2] kesarī,  
 Muhuttaṃ vītināmetvā idaṃ vacanamabravī:
 
-4506. “vissattho[^p94-3] hohi mā bhāyī laddho jotiraso tayā,  
+4506. “vissattho[^p94-3] hohi mā bhāyi laddho jotiraso tayā,  
 Yaṃ tuyhaṃ patthitaṃ sabbaṃ paripūrissatanāgate.[^p94-4]
 
 4507. Na moghaṃ taṃ kataṃ tuyhaṃ puññakkhette anuttare,  
@@ -2495,7 +2493,7 @@ Dhunanto vākacīrāni gacchāmi ambare tadā.
 Pakkhīva selamāsajja gamanaṃ na labhāmahaṃ.
 
 4551. Udake’vokkamitvāna evaṃ gacchāmi ambare,  
-Na me idaṃ bhūtapubbaṃ iriyāpathavikopānaṃ.
+Na me idaṃ bhūtapubbaṃ iriyāpathavikopanaṃ.
 
 4552. Handametaṃ gavesissaṃ appeva’tthaṃ labheyyahaṃ,  
 Orohanto antalikkhā saddamassosi satthuno.
@@ -2512,7 +2510,7 @@ Aniccataṃ kathentassa taññeva uggahiṃ tadā.
 4554. Aniccasaññaṃ uggayha agamāsiṃ mamassamaṃ,  
 Yāvatāyuṃ vasitvāna tattha kālakato ahaṃ.
 
-4555. Carime vattamānamhi saddhammamasavaṇaṃ sariṃ,  
+4555. Carime vattamānamhi saddhammasavaṇaṃ sariṃ,  
 Tena kammena sukatena cetanāpaṇidhīhi ca,  
 Jahitvā mānusaṃ dehaṃ tāvatiṃsamagacchahaṃ.
 
@@ -2578,7 +2576,7 @@ Tato pabhāvito saṅgho puññakkhetto anuttaro.
 Evāhaṃ cintayitvāna haṭṭho pīṇitamānaso.
 
 4572. Khettato dhaññamāhatvā[^p104-2] sambuddhamupasaṅkamiṃ,  
-Upasaṅkamma samubuddhaṃ lokajeṭṭhaṃ narāsabhaṃ,  
+Upasaṅkamma sambuddhaṃ lokajeṭṭhaṃ narāsabhaṃ,  
 Vanditvā satthuno pāde imaṃ vacanamabraviṃ.
 
 4573. Navasassaṃ ca sampannaṃ āyāgo pi[^p104-3] ca tvaṃ mune,  
@@ -2702,7 +2700,7 @@ Buddhaseṭṭhaṃ saritvāna puline thūpamuttamaṃ-
 4603. Karitvā haṭṭhacittohaṃ sahatthena samokiriṃ,  
 Soṇṇakiṅkaṇipupphāni udaggamanaso ahaṃ.
 
-4604. Sammukhā viya sambuddhaṃ phūpaṃ paricariṃ ahaṃ,  
+4604. Sammukhā viya sambuddhaṃ thūpaṃ paricariṃ ahaṃ,  
 Tena cetopasādena atthadassissa tādino.
 
 4605. Devalokaṃ gato santo labhāmi vipulaṃ sukhaṃ,  
@@ -2718,7 +2716,7 @@ Saṅkhā ca deṇḍimā[^p110-1] tattha vagguṃ nadanti[^p110-2] dundubhi.
 Tidhāpabhinnamātaṅgā kuñjarā saṭṭhihāyanā -
 
 4609. Hemajālāhi sañchannā upaṭṭhānaṃ karonti me,  
-Balakāye gaje ceva ūnatā me ne vijjati.
+Balakāye gaje ceva ūnatā me na vijjati.
 
 4610. Soṇṇakiṅkaṇipupphānaṃ vipākaṃ anubhomahaṃ,  
 Aṭṭhapaññāsakkhattuñca devarajjamakārayiṃ.
@@ -2809,7 +2807,7 @@ Kadambakoraṇḍakadā[^p114-1] ghataṃ savaṇiko[^p114-2] pi ca.
 Sucintito kiṅkaṇiko soṇṇakontariko pi ca,  
 Ekaṃ gāthāsatañceva[^p114-3] ekasattatimeva ca.
 
-<p align="center">Sakiṃsammajjakavaggo tevattāḷisamo.</p>
+<p align="center">Sakiṃsammajjakavaggo tecattāḷisamo.</p>
 
 #### 44. Ekavihārivaggo
 
@@ -2839,7 +2837,7 @@ Tassa dhammaṃ suṇitvāna pabbajiṃ anagāriyaṃ.
 4637. Pabbajitvā tadā cāhaṃ[^p114-10] cintento jinasāsanaṃ,  
 Ekakova vane ramme vasiṃ saṃsaggapīḷito.
 
-4638. Sakāyavupakasso[^p114-11] me hetubhuto mahābhavi[^p114-12],  
+4638. Sakāyavupakasso[^p114-11] me hetubhūto mahābhavi[^p114-12],  
 Manaso vūpakassassa[^p114-13] saṃsaggabhayadassino.
 
 4639. Kilesā jhāpitā mayhaṃ bhavā sabbe samūhatā,  
@@ -2926,19 +2924,19 @@ Sayaṃ vīṇā pavajjanti buddhassa visato[^p118-2] puraṃ.
 4658. Buddhaseṭṭhaṃ na passāmi[^p118-3] padumuttaraṃ mahāmuniṃ,  
 Pāṭihīraṃ ca passitvā tattha cittaṃ pasādayiṃ.
 
-4659. Aho buddho aho dhammo aho no satthūsampadā.  
+4659. Aho buddho aho dhammo aho no satthusampadā.  
 Acetanāpi turiyā sayameva pavajjare.
 
 4660. Satasahasse ito kappe yaṃ saññamalabhiṃ tadā,  
 Duggatiṃ nābhijānāmi buddhasaññāyidaṃ phalaṃ.
 
 4661. Kilesā jhāpitā mayhaṃ bhavā sabbe samūhatā,  
-Nāgova bandhanaṃ chetvā vihārāmi anāsavo.
+Nāgova bandhanaṃ chetvā viharāmi anāsavo.
 
 4662. Svāgataṃ vata me āsi buddhaseṭṭhassa santike,  
 Tisso vijjā anuppattā kataṃ buddhassa sāsanaṃ.
 
-4663. Paṭisambhidā catasso ca vimokkhopi ca aṭṭhime,  
+4663. Paṭisambhidā catasso ca vimokkhāpi ca aṭṭhime,  
 Chaḷabhiññā sacchikatā kataṃ buddhassa sāsanaṃ.
 
 Itthaṃ sudaṃ āyasmā **pāṭihīrasaññako thero** imā gāthāyo abhāsitthāti.
@@ -2993,7 +2991,7 @@ Addasaṃ virajaṃ buddhaṃ sabbadhammāna pāraguṃ.
 Pasannacitto sumano **vipassissa** mahesino.
 
 4675. Ekanavute ito kappe yaṃ ucchumadadiṃ tadā,  
-Duggatiṃ nābhājānāmi ucchukhaṇḍassidaṃ phalaṃ.
+Duggatiṃ nābhijānāmi ucchukhaṇḍassidaṃ phalaṃ.
 
 
 <!-- BJT Page 122 -->
@@ -3161,10 +3159,10 @@ Dakkhiṇeyyassa vīrassa adāsiṃ satthuno ahaṃ.
 Pattomhi acalaṃ ṭhānaṃ hitvā jayaparājayaṃ.
 
 4713. Satasahasse ito kappe yaṃ dānamadadiṃ tadā,  
-Duggatiṃ nābhijānāmi aggadādanassīdaṃ phalaṃ.
+Duggatiṃ nābhijānāmi aggadānassidaṃ phalaṃ.
 
 4714. Kilesā jhāpitā mayhaṃ bhavā sabbe samūhatā,  
-Nāgo ca bandhanaṃ chetvā viharāmi anāsavo.
+Nāgo va bandhanaṃ chetvā viharāmi anāsavo.
 
 4715. Svāgataṃ vata me āsi buddhaseṭṭhassa santike,  
 Tisso vijjā anuppattā kataṃ buddhassa sāsanaṃ.
@@ -3183,7 +3181,7 @@ Thaviko ucchukhaṇḍi ca kalambambāṭakappadā[^p128-4],
 Harītakambapiṇḍī ca jambudo[^p128-5] dasamo sati.  
 Chaḷāsīti ca gāthāyo gaṇitāyo vibhāvīhi.
 
-<p align="center">Ekavihārivaggo catuttāḷisamo.</p>
+<p align="center">Ekavihārivaggo catuttāḷīsamo.</p>
 
 
 ---

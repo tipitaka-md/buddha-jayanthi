@@ -1,6 +1,4 @@
-# 3. Tikanipāto
-
-**Suttapiṭaka / Aṅguttaranikāyo**
+# an-3
 
 > **Source:** Buddha Jayanthi Tripitaka (`an-3.json`)
 > **BJT Book:** Vol. 22

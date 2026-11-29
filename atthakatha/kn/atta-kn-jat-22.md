@@ -1,6 +1,4 @@
-# Mahānipāto
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Jātaka-aṭṭhakathā**
+# atta-kn-jat-22
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-jat-22.json`)
 > **BJT Book:** Vol. 33

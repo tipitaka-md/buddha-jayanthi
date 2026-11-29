@@ -1,6 +1,4 @@
-# 6. Āsīsavaggo
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Jātaka-aṭṭhakathā / 1. Ekakanipāto**
+# atta-kn-jat-1-6
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-jat-1-6.json`)
 > **BJT Book:** Vol. 27

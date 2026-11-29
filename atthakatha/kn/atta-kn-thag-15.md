@@ -1,6 +1,4 @@
-# 16. Soḷasanipāto
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Theragāthā-aṭṭhakathā**
+# atta-kn-thag-15
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-thag-15.json`)
 > **BJT Book:** Vol. 25

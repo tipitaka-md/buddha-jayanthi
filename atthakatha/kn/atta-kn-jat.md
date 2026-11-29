@@ -1,6 +1,4 @@
-# Jātaka-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā**
+# atta-kn-jat
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-jat.json`)
 > **BJT Book:** Vol. 27

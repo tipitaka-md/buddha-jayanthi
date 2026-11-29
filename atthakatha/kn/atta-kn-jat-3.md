@@ -1,6 +1,4 @@
-# 3. Tikanipāto
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Jātaka-aṭṭhakathā**
+# atta-kn-jat-3
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-jat-3.json`)
 > **BJT Book:** Vol. 28

@@ -1,6 +1,4 @@
-# Therīgāthā-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā**
+# atta-kn-thig
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-thig.json`)
 > **BJT Book:** Vol. 26

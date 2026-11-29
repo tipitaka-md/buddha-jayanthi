@@ -1,6 +1,4 @@
-# Pārājikakaṇḍa-aṭṭhakathā
-
-**Vinaya aṭṭhakathā**
+# atta-vp-prj
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-vp-prj.json`)
 > **BJT Book:** Vol. 1

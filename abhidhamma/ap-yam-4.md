@@ -1,6 +1,4 @@
-# 4. Dhātuyamakaṃ
-
-**Abhidhammapiṭaka / Yamakappakaraṇaṃ**
+# ap-yam-4
 
 > **Source:** Buddha Jayanthi Tripitaka (`ap-yam-4.json`)
 > **BJT Book:** Vol. 52
@@ -27,7 +25,7 @@
 
 <p align="center">Padasodhanavāro.</p>
 
-4. Cakkhu cakkhudhātu, dhātū sotadhātu: -pe- cakkhu cakkhudhātū dhātu dhammadhātu: (anulomaṃ)
+4. Cakkhu cakkhudhātu, dhātū sotadhātu: -pe- cakkhu cakkhudhātu dhātu dhammadhātu: (anulomaṃ)
 
 (yathā āyatanayamake cakkaṃ baddhaṃ, evamidha cakkaṃ bandhitabbaṃ)
 
@@ -53,7 +51,7 @@ Na dhammo na dhammadhātu, na dhātū na manoviññāṇadhātu: (paccanīkaṃ)
 
 6. Cakkhu dhātu, dhātū cakkhu:
 
-Sotaṃ dhātu, dhātu sotaṃ: ghānaṃ dhātu -pe- jivhā dhātu - kāyo dhātu - rūpaṃ dhātu - saddo dhātu - gandho dhātu - raso dhātu - phoṭṭhabbo dhātu, dhātu phoṭṭhabbo:
+Sotaṃ dhātu, dhātū sotaṃ: ghānaṃ dhātu -pe- jivhā dhātu - kāyo dhātu - rūpaṃ dhātu - saddo dhātu - gandho dhātu - raso dhātu - phoṭṭhabbo dhātu, dhātu phoṭṭhabbo:
 
 Cakkhuviññāṇaṃ dhātu, dhātū cakkhuviññāṇaṃ:
 
@@ -65,7 +63,7 @@ Mano dhātu, dhātū mano:
 
 Manoviññāṇaṃ dhātu, dhātū manoviññāṇaṃ:
 
-Dhammo dhātu, dhātu dhammo: (anulomaṃ)
+Dhammo dhātu, dhātū dhammo: (anulomaṃ)
 
 7. Na cakkhu na dhātu, na dhātū na cakkhu:
 
@@ -143,7 +141,7 @@ Raso rasadhātūti: attharaso dhammaraso vimuttiraso raso. Na rasadhātu. Rasadh
 
 Cakkhuviññāṇaṃ cakkhuviññāṇadhātūti: āmantā. Cakkhuviññāṇadhātu cakkhuviññāṇanti: āmantā. Sotaviññāṇaṃ -pe- ghānaviññāṇaṃ -pe- jivhāviññāṇaṃ -pe- kāyaviññāṇaṃ -pe-
 
-Mano manodhātūti: manodhātu ṭhapetvā avaseso mano mano[^p420-3], na manodhātu. Manodhātu mano ceva manodhātu ca. Manodhāku manoti: āmantā.
+Mano manodhātūti: manodhātu ṭhapetvā avaseso mano mano[^p420-3], na manodhātu. Manodhātu mano ceva manodhātu ca. Manodhātu manoti: āmantā.
 
 
 <!-- BJT Page 422 -->
@@ -163,7 +161,7 @@ Na ghānaṃ na ghānadhātūti: āmantā. Na ghānadhātu na ghānanti: āmant�
 
 (saṅkhittaṃ. Ubhato āmantā.)
 
-Na kāyo na kāyadhātūti: āmantā. Na kāyadhātu na kāyoti: kāyadhātu ṭhapetvā avaseso kāyo na kāyadhātu, kāyo. Kāyañca kāyadhātuñca ṭhapetvā avaseso na ceva kāyo na ca kāyadhātu.
+Na kāyo na kāyadhātūti: āmantā. Na kāyadhātu na kāyoti: kāyadhātuṃ ṭhapetvā avaseso kāyo na kāyadhātu, kāyo. Kāyañca kāyadhātuñca ṭhapetvā avaseso na ceva kāyo na ca kāyadhātu.
 
 Na rūpaṃ na rūpadhātūti: āmantā. Na rūpadhātu na rūpanti: rūpadhātuṃ ṭhapetvā avasesaṃ rūpaṃ na rūpadhātu, rūpaṃ. Rūpañca rūpadhātuñca ṭhapetvā avasesaṃ na ceva rūpaṃ na ca rūpadhātu.
 
@@ -177,7 +175,7 @@ Na raso na rasadhātūti: āmantā. Na rasadhātu na rasoti: attharaso dhammaras
 
 ##### *[BJT Page 424]*
 
-Na phoṭṭhabebā -pe- na cakkhuviññāṇaṃ na cakkhuviññāṇadhātūti: āmantā. Na cakkhuviññāṇadhātu na cakkhuviññāṇanti: āmantā. Na sotaviññāṇaṃ -pe- na ghānaviññāṇaṃ - na jivhāviññāṇaṃ - na kāyaviññāṇaṃ -pe-
+Na phoṭṭhabbo -pe- na cakkhuviññāṇaṃ na cakkhuviññāṇadhātūti: āmantā. Na cakkhuviññāṇadhātu na cakkhuviññāṇanti: āmantā. Na sotaviññāṇaṃ -pe- na ghānaviññāṇaṃ - na jivhāviññāṇaṃ - na kāyaviññāṇaṃ -pe-
 
 Na mano na manodhātūti: āmantā. Na manodhātu na manoti: manodhātu ṭhapetvā avaseso mano na manodhātu, mano. Manañca manodhātuñca ṭhapetvā avaseso na ceva mano na ca manodhātu.
 
@@ -201,7 +199,7 @@ Cakkhu cakkhudhātū ti: dibbacakkhu paññācakkhu cakkhu, na cakkhu dhātu. Ca
 
 4. Na cakkhu na cakkhudhātūti: āmantā. Na dhātū na sotadhātūti: āmantā.
 
-Na cakkhu na cakkhudhātūti: āmantā. Na dhātu na ghānadhātūti -pe- na dhātū na dhammadhātūti: āmantā. (paccanīkaṃ)
+Na cakkhu na cakkhudhātūti: āmantā. Na dhātū na ghānadhātūti -pe- na dhātū na dhammadhātūti: āmantā. (paccanīkaṃ)
 
 (cakkaṃ bandhitabbaṃ. Sabbe āmantā ubhatopi sesepi.)
 
@@ -211,7 +209,7 @@ Na cakkhu na cakkhudhātūti: āmantā. Na dhātu na ghānadhātūti -pe- na dh�
 
 Sotaṃ dhātūti: āmantā. Ghānaṃ -pe- jivhā - kāyo - rūpaṃ - saddo - gandho - raso - phoṭṭhabbo -
 
-Cakkhuviññāṇaṃ dhātūti: āmantā. Dhātu cakkhuviññāṇadhātūti: cakkhuviññāṇadhātu dhātu ceva cakkhuviññāṇadhātu ca. Avasesā dhātū dhātu, na cakkhuviññāṇadhātu. Sotaviññāṇaṃ -pe- ghānaviññāṇaṃ - jivhāviññāṇaṃ - kāyaviññāṇaṃ -
+Cakkhuviññāṇaṃ dhātūti: āmantā. Dhātū cakkhuviññāṇadhātūti: cakkhuviññāṇadhātu dhātu ceva cakkhuviññāṇadhātu ca. Avasesā dhātū dhātu, na cakkhuviññāṇadhātu. Sotaviññāṇaṃ -pe- ghānaviññāṇaṃ - jivhāviññāṇaṃ - kāyaviññāṇaṃ -
 
 Mano dhātūti: āmantā. Dhātū manodhātūti: manodhātu dhātu ceva manodhātu ca. Avasesā dhātu dhātu, na manodhātu.
 
@@ -219,7 +217,7 @@ Manoviññāṇaṃ dhātūti: āmantā. Dhātū manoviññāṇadhātūti: mano
 
 Dhammo dhātūti: āmantā. Dhātū dhammadhātūti: dhammadhātu dhātu ceva dhammadhātu ca. Avasesā dhātū dhātu, na dhammadhātu. (anulomaṃ)
 
-6. Na cakkhu na dhātūti: cakkhuṃ ṭhapetvā avasesā dhātu, na cakkhudhātu. Cakkhuñca dhātuñca ṭhapetvā avasesā na ceva cakkhu na ca dhātū. Na dhātū na cakkhūti: āmantā.
+6. Na cakkhu na dhātūti: cakkhuṃ ṭhapetvā avasesā dhātu, na cakkhudhātu. Cakkhuñca dhātuñca ṭhapetvā avasesā na ceva cakkhu na ca dhātu. Na dhātū na cakkhūti: āmantā.
 
 Na sotaṃ na dhātūti: sotaṃ ṭhapetvā -pe- ghānaṃ ṭhapetvā -pe- jivhaṃ ṭhapetvā -pe-
 
@@ -233,7 +231,7 @@ Na kāyo na dhātūti: āmantā. Na dhātū na kāyadhātūti: āmantā.
 
 Na rūpaṃ na dhātūti: rūpaṃ ṭhapetvā -pe- saddaṃ-gandhaṃ-rasaṃ-phoṭṭhabbaṃ-cakkhuviññāṇaṃ -pe- manoviññāṇaṃ ṭhapetvā -pe-
 
-Na dhammo na dhātūti: āmantā. Na dhātu na dhammadhātūti: āmantā. (paccanīkaṃ)
+Na dhammo na dhātūti: āmantā. Na dhātū na dhammadhātūti: āmantā. (paccanīkaṃ)
 
 <p align="center">Suddhadhātuvāro.</p>
 
@@ -245,11 +243,11 @@ Cakkhu dhātūti: āmantā. Dhātu ghānadhātu -pe- dhātu dhammadhātūti: dha
 
 8. Na cakkhu na dhātūti: cakkhuṃ ṭhapetvā avasesā dhātu na cakkhudhātu. Cakkhuñca dhātuñca ṭhapetvā avasesā na ceva cakkhu na ca dhātu. Na dhātū na sotadhātūti: āmantā.
 
-Na cakkhu na dhātūti: cakkhu ṭhapetvā avasesā dhātu, na cakkhudhātu. Cakkhuñca dhātuñca ṭhapetvā avasesā na ceva cakkhu na ca dhātu. Na dhātū na ghānadhātu -pe- na dhātū na dhammadhātūti: āmantā.
+Na cakkhu na dhātūti: cakkhuṃ ṭhapetvā avasesā dhātu, na cakkhudhātu. Cakkhuñca dhātuñca ṭhapetvā avasesā na ceva cakkhu na ca dhātu. Na dhātū na ghānadhātu -pe- na dhātū na dhammadhātūti: āmantā.
 
 Na dhammo na dhātūti: āmantā. Na dhātū na cakkhudhātūti: āmantā.
 
-Na dhammo na dhātūti: āmantā. Na dhātu na sotadhātu -pe- na dhātū na manoviññāṇadhātūti: āmantā. (paccanīkaṃ)
+Na dhammo na dhātūti: āmantā. Na dhātū na sotadhātu -pe- na dhātū na manoviññāṇadhātūti: āmantā. (paccanīkaṃ)
 
 (cakkaṃ bandhitabbaṃ.)
 
@@ -273,7 +271,7 @@ Yassa cakkhudhātu uppajjati tassa ghānadhātu uppajjatīti: sacakkhukānaṃ a
 
 Yassa cakkhudhātu uppajjati tassa rūpadhātu uppajjatīti: āmantā. Yassa vā pana rūpadhātu uppajjati tassa cakkhudhātu uppajjatīti: sarūpakānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ rūpadhātu uppajjati, no ca tesaṃ cakkhudhātu uppajjati. Sarūpakānaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ rūpadhātu ca uppajjati, cakkhudhātu ca uppajjati.
 
-Yassa cakkhudhātu uppajjati tassa manoviññāṇadhātu uppajjatīti: āmantā. Yassa vā pana manoviññāṇadhāti uppajjati tassa cakkhudhātu uppajjatīti: sacittakānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ manoviññāṇadhātu uppajjati, no ca tesaṃ cakkhudhātu uppajjati. Sacittakānaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ manoviññāṇadhātu ca uppajjati, cakkhudhātu ca uppajjati.
+Yassa cakkhudhātu uppajjati tassa manoviññāṇadhātu uppajjatīti: āmantā. Yassa vā pana manoviññāṇadhātu uppajjati tassa cakkhudhātu uppajjatīti: sacittakānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ manoviññāṇadhātu uppajjati, no ca tesaṃ cakkhudhātu uppajjati. Sacittakānaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ manoviññāṇadhātu ca uppajjati, cakkhudhātu ca uppajjati.
 
 
 <!-- BJT Page 432 -->
@@ -331,7 +329,7 @@ Cattāri saccāni: - dukkhasaccaṃ, samudayasaccaṃ, nirodhasaccaṃ, maggasac
 
 ##### *[BJT Page 436]*
 
-Na nirodho na nirodhasaccaṃ, na saccā na dukkhasaccaṃ: na nirodho na nirodhasaccaṃ, na saccā na samudayasaccaṃ: na nirodho na nirodhasaccaṃ, na saccā na maggasaccaṃ: na maggo na maggasaccaṃ, na saccā na dukkhasaccaṃ: na maggo na maggasaccaṃ, na saccā na samudayasavaccaṃ, na maggo na maggasaccaṃ, na saccā na nirodhasaccaṃ: (paccanīka)
+Na nirodho na nirodhasaccaṃ, na saccā na dukkhasaccaṃ: na nirodho na nirodhasaccaṃ, na saccā na samudayasaccaṃ: na nirodho na nirodhasaccaṃ, na saccā na maggasaccaṃ: na maggo na maggasaccaṃ, na saccā na dukkhasaccaṃ: na maggo na maggasaccaṃ, na saccā na samudayasaccaṃ, na maggo na maggasaccaṃ, na saccā na nirodhasaccaṃ: (paccanīka)
 
 <p align="center">Padasodhanamūlacakkavāro.</p>
 
@@ -477,7 +475,7 @@ Yattha dukkhasaccaṃ uppajjati tattha maggasaccaṃ uppajjatīti: apāye asañ�
 
 Yassa dukkhasaccaṃ nūppajjati tassa maggasaccaṃ nūppajjatīti: arūpe maggassa uppādakkhaṇe tesaṃ dukkhasaccaṃ nūppajjati, no ca tesaṃ maggasaccaṃ nūppajjati. Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe phalassa uppādakkhaṇe tesaṃ dukkhasaccañca nūppajjati maggasaccañca nūppajjati. Yassa vā pana maggasaccaṃ nūppajjati tassa dukkhasaccaṃ nūppajjatīti: sabbesaṃ upapajjantānaṃ pavatte maggavippayuttacittassa uppādakkhaṇe tesaṃ maggasaccaṃ nūppajjati, no ca tesaṃ dukkhasaccaṃ nūppajjati. Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe phalassa uppādakkhaṇe tesaṃ maggasaccañca nūppajjati, dukkhasaccañca nūppajjati.
 
-7. Yassa samudayasaccaṃ nūppajjati tassa maggasaccaṃ nūppajjatīti: maggassa uppādakkhaṇe tesaṃ samudayasaccaṃ nūppajjati, no ca tesaṃ maggasaccaṃ nūppajjati. Sabbesaṃ cittassa bhaṅgakkhaṇe taṇhāvippayutta maggavippayuttacittassa uppādakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ samudayasaccañca nūppajjati. Maggasaccañca nūppajjati. Yassa vā pana maggasaccaṃ nūppajjati tassa samudayasaccaṃ nūppajjatīti: taṇhāya uppādakkhaṇe tesaṃ maggasaccaṃ nūppajjati, no ca tesaṃ samudayasaccaṃ nūppajjati. Sabbesaṃ cittassa bhaṅgakkhaṇe maggavippayuttataṇhāvippayuttacittassa[^p448-1] upapādakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ maggasaccañca nūppajjati. Samudayasaccañca nūppajjati. (paccanīkapuggala)
+7. Yassa samudayasaccaṃ nūppajjati tassa maggasaccaṃ nūppajjatīti: maggassa uppādakkhaṇe tesaṃ samudayasaccaṃ nūppajjati, no ca tesaṃ maggasaccaṃ nūppajjati. Sabbesaṃ cittassa bhaṅgakkhaṇe taṇhāvippayutta maggavippayuttacittassa uppādakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ samudayasaccañca nūppajjati. Maggasaccañca nūppajjati. Yassa vā pana maggasaccaṃ nūppajjati tassa samudayasaccaṃ nūppajjatīti: taṇhāya uppādakkhaṇe tesaṃ maggasaccaṃ nūppajjati, no ca tesaṃ samudayasaccaṃ nūppajjati. Sabbesaṃ cittassa bhaṅgakkhaṇe maggavippayuttataṇhāvippayuttacittassa[^p448-1] uppādakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ maggasaccañca nūppajjati. Samudayasaccañca nūppajjati. (paccanīkapuggala)
 
 8. Yattha dukkhasaccaṃ nūppajjati tattha samudayasaccaṃ nūppajjatīti: natthi. Yattha vā pana samudayasaccaṃ nūppajjati tattha dukkhasaccaṃ nūppajjatīti: uppajjati.
 
@@ -517,7 +515,7 @@ Yassa dukkhasaccaṃ uppajjittha tassa maggasaccaṃ uppajjitthāti: anabhisamet
 
 Yassa yattha dukkhasaccaṃ uppajjittha tassa tattha maggasaccaṃ uppajjitthāti: suddhāvāsānaṃ dutiye citte vattamāne anabhisametāvīnaṃ, asaññasattānaṃ tesaṃ tattha dukkhasaccaṃ uppajjittha, no ca tesaṃ tattha maggasaccaṃ uppajjittha. Abhisametāvīnaṃ tesaṃ tattha dukkhasaccañca uppajjittha, maggasaccañca uppajjittha. Yassa vā pana yattha maggasaccaṃ -pe- uppajjitthāti: āmantā.
 
-16. Yassa yattha samudayasaccaṃ uppajjittha tassa tattha maggasaccaṃ uppajjitthāti: suddhāvāsānāṃ dutiye akusale citte vattamāne anabhisametāvīnaṃ tesaṃ tattha samudayasaccaṃ uppajjittha, no ca tesaṃ tattha maggasaccaṃ uppajjittha. Abhisametāvīnaṃ tesaṃ tattha samudayasaccañca uppajjittha, maggasaccañca uppajjittha, yassa vā pana yattha maggasaccaṃ -pe- uppajjitthāti: āmantā. (**anulomapuggalokāsa**)
+16. Yassa yattha samudayasaccaṃ uppajjittha tassa tattha maggasaccaṃ uppajjitthāti: suddhāvāsānaṃ dutiye akusale citte vattamāne anabhisametāvīnaṃ tesaṃ tattha samudayasaccaṃ uppajjittha, no ca tesaṃ tattha maggasaccaṃ uppajjittha. Abhisametāvīnaṃ tesaṃ tattha samudayasaccañca uppajjittha, maggasaccañca uppajjittha, yassa vā pana yattha maggasaccaṃ -pe- uppajjitthāti: āmantā. (**anulomapuggalokāsa**)
 
 
 <!-- BJT Page 454 -->
@@ -623,7 +621,7 @@ Yassa yattha dukkhasaccaṃ uppajjati tassa tattha maggasaccaṃ uppajjitthāti:
 
 ##### *[BJT Page 466]*
 
-37. Yassa dukkhasaccaṃ nūppajjati tassa samudayasaccaṃ nūppajjitthāti: uppajjittha. Yassa vā pana samudayasaccaṃ nūppajjittha tassa dukkhasaccaṃ nūppajjitīti: natthi.
+37. Yassa dukkhasaccaṃ nūppajjati tassa samudayasaccaṃ nūppajjitthāti: uppajjittha. Yassa vā pana samudayasaccaṃ nūppajjittha tassa dukkhasaccaṃ nūppajjatīti: natthi.
 
 Yassa dukkhasaccaṃ nūppajjati tassa maggasaccaṃ nūppajjitthāti: abhisametāvīnaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe, arūpe maggassa ca phalassa ca uppādakkhaṇe tesaṃ dukkhasaccaṃ nūppajjati, no ca tesaṃ maggasaccaṃ nūppajjittha. Anabhisametāvīnaṃ cavantānaṃ, pavatte cittassa bhaṅgakkhaṇe tesaṃ dukkhasaccañca nūppajjati, maggasaccañca nūppajjittha. Yassa vā pana maggasaccaṃ nūppajjittha, tassa dukkhasaccaṃ nūppajjatīti: anabhisametāvīnaṃ upapajjantānaṃ, pavatte cittassa uppādakkhaṇe tesaṃ maggasaccaṃ nūppajjittha. No ca tesaṃ dukkhasaccaṃ nūppajjati. Anabhisametāvīnaṃ cavantānaṃ, pavatte cittassa bhaṅgakkhaṇe tesaṃ maggasaccañca nūppajjittha, dukkhasaccañca nūppajjati.
 
@@ -701,7 +699,7 @@ Yassa dukkhasaccaṃ nūppajjati tassa maggasaccaṃ nūppajjissatīti: yassa ci
 
 49. Yattha dukkhasaccaṃ nūppajjati -pe- (paccanīkaokāsa)
 
-50. Yassa yattha dukkhasaccaṃ nūppajjati tassa tattha samudayasaccaṃ nūppajjissatīti: catuvokārā pañcavokārā cavantānaṃ, pavatte cittassa bhaṅgakkhaṇe, arūpe maggassa ca phalassa ca uppādakkhaṇe tesaṃ tattha dukkhasaccaṃ nūppajjati, no ca tesaṃ tattha samudayasaccaṃ nūppajjissati. Aggamaggassa bhaṅgakkhaṇe, arahantānaṃ cittassa bhaṅgakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti, tassa cittassa bhaṅgakkhaṇe, arūpe aggamaggassa ca phalassa ca uppādakkhaṇe, asaññasattā cavantānaṃ tesaṃ tattha dukkhasaccañca nūppajjati, samudayasaccañca nūppajjissati. Yassa vā pana yattha samudayasaccaṃ nūppajjissati tassa tattha dukkhasaccaṃ nūppajjatīti: aggamaggassa uppādakkhaṇe, arahantānaṃ cittassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe asaññasattaṃ upapajjantānaṃ tesaṃ tattha samudayasaccaṃ nūppajjissati, no ca tesaṃ tattha dukkhasaccaṃ nūppajjati. Aggamaggassa bhaṅgakkhaṇe arahantānāṃ cittassa bhaṅgakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe, arūpe aggamaggassa ca phalassa ca uppādakkhaṇe, asaññasattā cavantānaṃ tesaṃ tattha samudayasaccañca nūppajjissati, dukkhasaccañca nūppajjati.
+50. Yassa yattha dukkhasaccaṃ nūppajjati tassa tattha samudayasaccaṃ nūppajjissatīti: catuvokārā pañcavokārā cavantānaṃ, pavatte cittassa bhaṅgakkhaṇe, arūpe maggassa ca phalassa ca uppādakkhaṇe tesaṃ tattha dukkhasaccaṃ nūppajjati, no ca tesaṃ tattha samudayasaccaṃ nūppajjissati. Aggamaggassa bhaṅgakkhaṇe, arahantānaṃ cittassa bhaṅgakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti, tassa cittassa bhaṅgakkhaṇe, arūpe aggamaggassa ca phalassa ca uppādakkhaṇe, asaññasattā cavantānaṃ tesaṃ tattha dukkhasaccañca nūppajjati, samudayasaccañca nūppajjissati. Yassa vā pana yattha samudayasaccaṃ nūppajjissati tassa tattha dukkhasaccaṃ nūppajjatīti: aggamaggassa uppādakkhaṇe, arahantānaṃ cittassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe asaññasattaṃ upapajjantānaṃ tesaṃ tattha samudayasaccaṃ nūppajjissati, no ca tesaṃ tattha dukkhasaccaṃ nūppajjati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe, arūpe aggamaggassa ca phalassa ca uppādakkhaṇe, asaññasattā cavantānaṃ tesaṃ tattha samudayasaccañca nūppajjissati, dukkhasaccañca nūppajjati.
 
 
 <!-- BJT Page 480 -->
@@ -711,7 +709,7 @@ Yassa dukkhasaccaṃ nūppajjati tassa maggasaccaṃ nūppajjissatīti: yassa ci
 
 Yassa yattha dukkhasaccaṃ nūppajjati tassa tattha maggasaccaṃ nūppajjissatīti: yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe, ye caññe maggaṃ paṭilabhissanti tesaṃ cavantānaṃ, pavatte cittassa bhaṅgakkhaṇe, arūpe maggassa ca phalassa ca uppādakkhaṇe tesaṃ tattha dukkhasaccaṃ nūppajjati, no ca tesaṃ tattha maggasaccaṃ nūppajjissati. Aggamaggassa bhaṅgakkhaṇe, arahantānaṃ cittassa bhaṅgakkhaṇe, āpāyikānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ cavantānaṃ, pavatte cittassa bhaṅgakkhaṇe, arūpe aggamaggassa ca phalassa ca uppādakkhaṇe, asaññasattā cavantānaṃ tesaṃ tattha dukkhasaccañca nūppajjati, maggasaccañca nūppajjissati. Yassa vā pana yattha maggasaccaṃ nūppajjissati tassa tattha dukkhasaccaṃ nūppajjissatīti: aggamaggassa uppādakkhaṇe, arahantānaṃ cittassa uppādakkhaṇe, āpāyikānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ upapajjantānaṃ, pavatte cittassa uppādakkhaṇe, asaññasattaṃ upapajjantānaṃ, tesaṃ tattha maggasaccaṃ nūppajjissati, no ca tesaṃ tattha dukkhasaccaṃ nūppajjati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe, āpāyikānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ cavantānaṃ, pavatte cittassa bhaṅgakkhaṇe arūpe aggamaggassa ca phalassa ca uppādakkhaṇe asaññasattaṃ cavantānaṃ tesaṃ tattha maggasaccañca nūppajjissati, dukkhasaccañca nūppajjati.
 
-51. Yassa yattha samudayasaccaṃ nūppajjati tassa tattha maggasaccaṃ nūppajjissatīti: yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe, ye caññe maggaṃ paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe taṇhāvippayuttacitte vattamāne tesaṃ tattha samudayasaccaṃ nūppajjati, no ca tesaṃ tattha maggasaccaṃ nūppajjissati. Aggamaggasamaṅgīnaṃ, arahantānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe, taṇhāvippayuttacitte vattamāne, asaññasattānaṃ tesaṃ tattha samudayasaccañca nūppajjati, maggasaccañca nūppajjissati. Yassa vā pana yattha maggasaccaṃ nūppajjissati tassa tattha samudayasaccaṃ nūppajjatīti: āpāyikānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ tattha maggasaccaṃ nūppajjissati, no ca tesaṃ tattha samudayasaccaṃ nūppajjati. Aggamaggasamaṅgīnaṃ, arahantānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissasti tesaṃ taṇhāya bhaṅgakkhaṇe, taṇhāvippayuttacitte vattamāne, asaññasattānaṃ tesaṃ tattha maggasaccañca nūppajjissati, samudayasaccañca nūppajjati. (paccanīka puggalokāsa)
+51. Yassa yattha samudayasaccaṃ nūppajjati tassa tattha maggasaccaṃ nūppajjissatīti: yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe, ye caññe maggaṃ paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe taṇhāvippayuttacitte vattamāne tesaṃ tattha samudayasaccaṃ nūppajjati, no ca tesaṃ tattha maggasaccaṃ nūppajjissati. Aggamaggasamaṅgīnaṃ, arahantānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe, taṇhāvippayuttacitte vattamāne, asaññasattānaṃ tesaṃ tattha samudayasaccañca nūppajjati, maggasaccañca nūppajjissati. Yassa vā pana yattha maggasaccaṃ nūppajjissati tassa tattha samudayasaccaṃ nūppajjatīti: āpāyikānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ tattha maggasaccaṃ nūppajjissati, no ca tesaṃ tattha samudayasaccaṃ nūppajjati. Aggamaggasamaṅgīnaṃ, arahantānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe, taṇhāvippayuttacitte vattamāne, asaññasattānaṃ tesaṃ tattha maggasaccañca nūppajjissati, samudayasaccañca nūppajjati. (paccanīka puggalokāsa)
 
 <p align="center">Paccuppannānāgatavāro.</p>
 
@@ -777,7 +775,7 @@ Yassa yattha dukkhasaccaṃ nūppajjittha tassa tattha maggasaccaṃ nūppajjiss
 
 Yassa dukkhasaccaṃ nirujjhati tassa maggasaccaṃ nirujjhatīti: sabbesaṃ cavantānaṃ pavatte maggavippayuttacittassa bhaṅgakkhaṇe tesaṃ dukkhasaccaṃ nirujjhati, no ca tesaṃ maggasaccaṃ nirujjhati. Pañcavokāre maggassa bhaṅgakkhaṇe tesaṃ dukkhasaccañca nirujjhati, maggasaccañca nirujjhati. Yassa vā pana maggasaccaṃ nirujjhati tassa dukkhasaccaṃ nirujjhatīti: arūpe maggassa bhaṅgakkhaṇe tesaṃ maggasaccaṃ nirujjhati, no ca tesaṃ dukkhasaccaṃ nirujjhati. Pañcavokāre maggassa bhaṅgakkhaṇe tesaṃ maggasaccañca nirujjhati, dukkhasaccañca nirujjhati.
 
-2. Yassa samudayasaccaṃ nirujjhati tassa maggasaccaṃ nirujjhatīti: asaññasatte tattha dukkhasaccaṃ nirujjhati -pe- (anulomapuggala)
+2. Yassa samudayasaccaṃ nirujjhati tassa maggasaccaṃ nirujjhatīti: no. Yassa vā pana maggasaccaṃ nirujjhati tassa samudayasaccaṃ nirujjhatīti: no. (anulomapuggala)
 
 3. Yattha dukkhasaccaṃ nirujjhati tattha samudayasaccaṃ nirujjhatīti: asaññasatte tattha dukkhasaccaṃ nirujjhati -pe- (anulomaokāsa)
 
@@ -981,7 +979,7 @@ No ca tesaṃ maggasaccaṃ na nirujjhissati. Arahantānaṃ cittassa uppādakkh
 
 36. Yattha dukkhasaccaṃ na nirujjhati -pe- (paccanīkaokāsa)
 
-37. Yassa yattha dukkhasaccaṃ na nirujjhati tassa tattha samudayasaccaṃ na nirujjhissatīti: catuvokāraṃ pañcavokāraṃ upapajjantānaṃ, pavatte cittassa uppādakkhaṇe, arūpe maggassa ca phalassa ca bhaṅgakkhaṇe tesaṃ tattha dukkhasaccaṃ na nirujjhati, no ca tesaṃ tattha samudayasaccaṃ na nirujjhissati. Aggamaggassa uppādakkhaṇe, arahantānaṃ cittassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe, arūpe maggassa ca phalassa ca bhaṅgakkhaṇe, asaññasattaṃ upapajjantānaṃ tesaṃ tattha dukkhasaccañca na nirujjhati, samudayasaccañca na nirujjhissati. Yassa vā pana yattha samudayasaccaṃ na nirujjhissati tassa tattha dukkhasaccaṃ na nirujjhatīti: aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe, asaññasattā cavantānaṃ tesaṃ tattha samudayasaccaṃ na nirujjhissati, no ca tesaṃ tattha dukkhasaccaṃ na nirujjhati. Aggamaggassa uppādakkhaṇe, arahantānaṃ cittassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe, arūpe maggassa ca phalassa bhaṅgakkhaṇe, asaññasattaṃ upapajjantānaṃ tesaṃ tattha samudayasaccañca na nirujjhissati, dukkhasaccañca na nirujjhati.
+37. Yassa yattha dukkhasaccaṃ na nirujjhati tassa tattha samudayasaccaṃ na nirujjhissatīti: catuvokāraṃ pañcavokāraṃ upapajjantānaṃ, pavatte cittassa uppādakkhaṇe, arūpe maggassa ca phalassa ca bhaṅgakkhaṇe tesaṃ tattha dukkhasaccaṃ na nirujjhati, no ca tesaṃ tattha samudayasaccaṃ na nirujjhissati. Aggamaggassa uppādakkhaṇe, arahantānaṃ cittassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe, arūpe maggassa ca phalassa ca bhaṅgakkhaṇe, asaññasattaṃ upapajjantānaṃ tesaṃ tattha dukkhasaccañca na nirujjhati, samudayasaccañca na nirujjhissati. Yassa vā pana yattha samudayasaccaṃ na nirujjhissati tassa tattha dukkhasaccaṃ na nirujjhatīti: aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe, asaññasattā cavantānaṃ tesaṃ tattha samudayasaccaṃ na nirujjhissati, no ca tesaṃ tattha dukkhasaccaṃ na nirujjhati. Aggamaggassa uppādakkhaṇe, arahantānaṃ cittassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe, arūpe maggassa ca phalassa ca bhaṅgakkhaṇe, asaññasattaṃ upapajjantānaṃ tesaṃ tattha samudayasaccañca na nirujjhissati, dukkhasaccañca na nirujjhati.
 
 Yassa yattha dukkhasaccaṃ na nirujjhati tassa tattha maggasaccaṃ na nirujjhissatīti: pañcavokāre aggamaggassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe, ye caññe maggaṃ paṭilabhissanti tesaṃ upapajjantānaṃ, pavatte cittassa uppādakkhaṇe, arūpe maggassa ca phalassa ca bhaṅgakkhaṇe tesaṃ tattha dukkhasaccaṃ na nirujjhati, no ca tesaṃ tattha maggasaccaṃ na nirujjhissati. Arahantānaṃ cittassa uppādakkhaṇe, āpāyikānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ upapajjantānaṃ, pavatte cittassa uppādakkhaṇe, arūpe maggassa ca phalassa ca bhaṅgakkhaṇe, asaññasattaṃ upapajjantānaṃ tesaṃ tattha dukkhasaccañca na nirujjhati, maggasaccañca na nirujjhissati.
 
@@ -993,7 +991,7 @@ Yassa yattha dukkhasaccaṃ na nirujjhati tassa tattha maggasaccaṃ na nirujjhi
 
 Yassa vā pana yattha maggasaccaṃ na nirujjhissati tassa tattha dukkhasaccaṃ na nirujjhatīti: aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti, tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha maggasaccaṃ na nirujjhissati, no ca tesaṃ tattha dukkhasaccaṃ na nirujjhati. Arahantānaṃ cittassa uppādakkhaṇe, āpāyikānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ upapajjantānaṃ, pavatte cittassa uppādakkhaṇe, arūpe maggassa ca phalassa ca bhaṅgakkhaṇe, asaññasattaṃ upapajjantānaṃ tesaṃ tattha maggasaccañca na nirujjhissati, dukkhasaccañca na nirujjhati.
 
-38. Yassa yattha samudayasaccaṃ na nirujjhati tassa tattha maggasaccaṃ na nirujjhissatīti: aggamaggassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe, ye caññe maggaṃ paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe, taṇhāvippayuttacitte vattamāne tesaṃ tattha samudayasaccaṃ na nirujjhati, no ca tesaṃ tattha maggasaccaṃ na nirujjhissati. Aggamaggassa bhaṅgakkhaṇe, arahantānaṃ āpāyikānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe, taṇhāvippayuttacitte vattamāne, asaññasattānaṃ tesaṃ tattha samudayasaccañca na nirujjhati, maggasaccañca na nirujjhissati. Yassa vā pana yattha maggasaccaṃ na nirujjhissati tassa tattha samudayasaccaṃ na nirujjhatīti: āpāyikānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe, tesaṃ tattha maggasaccaṃ na nirujjhissati. No ca tesaṃ tattha samudayasaccaṃ na nirujjhati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ, āpāyikānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe, taṇhāvippayuttacitte vattamāne asaññasattānā tesaṃ tattha maggasaccañca na nirujjhissati, samudayasaccañca na nirujjhati. (paccanīkapuggalokāsa)
+38. Yassa yattha samudayasaccaṃ na nirujjhati tassa tattha maggasaccaṃ na nirujjhissatīti: aggamaggassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe, ye caññe maggaṃ paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe, taṇhāvippayuttacitte vattamāne tesaṃ tattha samudayasaccaṃ na nirujjhati, no ca tesaṃ tattha maggasaccaṃ na nirujjhissati. Aggamaggassa bhaṅgakkhaṇe, arahantānaṃ āpāyikānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe, taṇhāvippayuttacitte vattamāne, asaññasattānaṃ tesaṃ tattha samudayasaccañca na nirujjhati, maggasaccañca na nirujjhissati. Yassa vā pana yattha maggasaccaṃ na nirujjhissati tassa tattha samudayasaccaṃ na nirujjhatīti: āpāyikānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe, tesaṃ tattha maggasaccaṃ na nirujjhissati. No ca tesaṃ tattha samudayasaccaṃ na nirujjhati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ, āpāyikānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe, taṇhāvippayuttacitte vattamāne asaññasattānaṃ tesaṃ tattha maggasaccañca na nirujjhissati, samudayasaccañca na nirujjhati. (paccanīkapuggalokāsa)
 
 <p align="center">Paccuppannānāgatavāro.</p>
 
@@ -1005,7 +1003,7 @@ Yassa vā pana yattha maggasaccaṃ na nirujjhissati tassa tattha dukkhasaccaṃ
 
 39. Yassa dukkhasaccaṃ nirujjhittha tassa samudayasaccaṃ nirujjhissatīti: aggamaggasamaṅgīnaṃ arahantānaṃ, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ dukkhasaccaṃ nirujjhittha, no ca tesaṃ samudayasaccaṃ nirujjhissati. Itaresaṃ tesaṃ dukkhasaccañca nirujjhittha, samudayasaccañca nirujjhissati. Yassa vā pana samudayasaccaṃ -pe- āmantā.
 
-Yassa dukkhasaccaṃ nirujjhittha tassa maggasaccaṃ nirujjhissatīti: aggamaggassa bhaṅgakkhaṇe, arahantānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ dukkhasaccaṃ nirujjhittha, no ca tesaṃ maggasaccaṃ nirujjhissati. Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti, ye caññe maggaṃ paṭilabhissanti tesaṃ dukkhasaccañca kirujjhittha, maggasaccañca nirujjhissati. Yassa vā pana maggasaccaṃ -pe- āmantā.
+Yassa dukkhasaccaṃ nirujjhittha tassa maggasaccaṃ nirujjhissatīti: aggamaggassa bhaṅgakkhaṇe, arahantānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ dukkhasaccaṃ nirujjhittha, no ca tesaṃ maggasaccaṃ nirujjhissati. Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti, ye caññe maggaṃ paṭilabhissanti tesaṃ dukkhasaccañca nirujjhittha, maggasaccañca nirujjhissati. Yassa vā pana maggasaccaṃ -pe- āmantā.
 
 40. Yassa samudayasaccaṃ nirujjhittha tassa maggasaccaṃ nirujjhissatīti: aggamaggassa bhaṅgakkhaṇe, arahantānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ samudayasaccaṃ nirujjhittha, no ca tesaṃ maggasaccaṃ nirujjhissati. Aggamaggassa uppādakkhaṇe, yassa cittassa anantarā aggamaggaṃ paṭilabhissanti, ye caññe maggaṃ paṭilabhissanti tesaṃ samudayasaccañca nirujjhittha, maggasaccañca nirujjhissati. Yassa vā pana maggasaccaṃ -pe- āmantā. (anuloma puggala)
 
@@ -1041,7 +1039,7 @@ Yassa dukkhasaccaṃ na nirujjhittha tassa maggasaccaṃ na nirujjhissatīti: na
 
 Yassa yattha dukkhasaccaṃ na nirujjhittha tassa tattha maggasaccaṃ na nirujjhissatīti: nirujjhissati. Yassa vā pana yattha maggasaccaṃ na nirujjhissati tassa tattha dukkhasaccaṃ na nirujjhitthāti: nirujjhittha.
 
-48. Yassa yattha samudayasaccaṃ na nirujjhittha tassa tattha maggasaccaṃ na nirujjhissatīti: suddhāvāsānaṃ dutiye citte vattamāne tesaṃ tattha samudayasaccaṃ na nirujjhittha, no ca tesaṃ tattha maggasaccaṃ na nirujjhissati. Asaññasattānaṃ tesaṃ tattha samudayasaccañca na nirujjhittha, maggasaccañca na nirujjhissati. Yassa vā pana yattha maggasacaṃ na nirujjhissati tassa tattha samudayasaccaṃ na nirujjhitthāti: aggamaggassa bhaṅgakkhaṇe, arahantānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti, āpāyikānaṃ tesaṃ tattha maggasaccaṃ na nirujjhissati, no ca tesaṃ tattha samudayasaccaṃ na nirujjhittha, asaññasattānaṃ tesaṃ tattha maggasaccañca na nirujjhissati, samudayasaccañca na nirujjhittha. (paccanīkapuggalokāsa)
+48. Yassa yattha samudayasaccaṃ na nirujjhittha tassa tattha maggasaccaṃ na nirujjhissatīti: suddhāvāsānaṃ dutiye citte vattamāne tesaṃ tattha samudayasaccaṃ na nirujjhittha, no ca tesaṃ tattha maggasaccaṃ na nirujjhissati. Asaññasattānaṃ tesaṃ tattha samudayasaccañca na nirujjhittha, maggasaccañca na nirujjhissati. Yassa vā pana yattha maggasaccaṃ na nirujjhissati tassa tattha samudayasaccaṃ na nirujjhitthāti: aggamaggassa bhaṅgakkhaṇe, arahantānaṃ, ye ca puthujjanā maggaṃ na paṭilabhissanti, āpāyikānaṃ tesaṃ tattha maggasaccaṃ na nirujjhissati, no ca tesaṃ tattha samudayasaccaṃ na nirujjhittha, asaññasattānaṃ tesaṃ tattha maggasaccañca na nirujjhissati, samudayasaccañca na nirujjhittha. (paccanīkapuggalokāsa)
 
 <p align="center">Atītānāgatavāro.</p>
 
@@ -1063,7 +1061,7 @@ Yassa dukkhasaccaṃ uppajjati tassa maggasaccaṃ nirujjhatīti: no. Yassa vā 
 
 3. Yattha dukkhasaccaṃ uppajjati tattha samudayasaccaṃ nirujjhatīti: asaññasatte tattha dukkhasaccaṃ uppajjati, no ca tattha samudayasaccaṃ nirujjhati -pe- (anulomaokāsa)
 
-(yatthakaṃ uppādavārepi nirodhavāropi uppādanirodhavārepi sadisaṃ, natthi nānākaraṇaṃ.)
+(yatthakaṃ uppādavārepi nirodhavārepi uppādanirodhavārepi sadisaṃ, natthi nānākaraṇaṃ.)
 
 4. Yassa yattha dukkhasaccaṃ uppajjati tassa tattha samudayasaccaṃ nirujjhatīti: no. (anulomapuggalokāsa)
 
@@ -1213,7 +1211,7 @@ Yassa vā pana yattha maggasaccaṃ na nirujjhissati tassa tattha samudayasacca�
 
 <p align="center">Paccuppannānāgatavāro.</p>
 
-29. Yassa dukkhasaccaṃ upapajjittha tassa samudayasaccaṃ nirujjhissatīti:
+29. Yassa dukkhasaccaṃ uppajjittha tassa samudayasaccaṃ nirujjhissatīti:
 
 (yathā nirodhavāre atītā anāgatā pucchā anulomampi paccanīkampi vibhattā, evaṃ uppādanirodhavārepi asammohantena vibhajitabbaṃ.)
 

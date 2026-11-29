@@ -1,6 +1,4 @@
-# Pāthīkavaggo-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Dīghanikāya aṭṭhakathā**
+# atta-dn-3
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-dn-3.json`)
 > **BJT Book:** Vol. 6

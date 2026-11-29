@@ -1,6 +1,4 @@
-# 7. Sattakanipāto
-
-**Suttapiṭaka / Aṅguttaranikāyo**
+# an-7
 
 > **Source:** Buddha Jayanthi Tripitaka (`an-7.json`)
 > **BJT Book:** Vol. 25

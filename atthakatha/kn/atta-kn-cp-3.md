@@ -1,6 +1,4 @@
-# 3. Nekkhammapāramitā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Cariyāpiṭaka-aṭṭhakathā**
+# atta-kn-cp-3
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-cp-3.json`)
 > **BJT Book:** Vol. 39

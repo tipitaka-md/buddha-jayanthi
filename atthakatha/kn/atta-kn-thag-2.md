@@ -1,6 +1,4 @@
-# 2. Dukanipāto
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Theragāthā-aṭṭhakathā**
+# atta-kn-thag-2
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-thag-2.json`)
 > **BJT Book:** Vol. 24

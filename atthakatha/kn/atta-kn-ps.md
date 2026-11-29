@@ -1,6 +1,4 @@
-# Paṭisambhidāmagga-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā**
+# atta-kn-ps
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-ps.json`)
 > **BJT Book:** Vol. 36

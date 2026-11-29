@@ -1,6 +1,4 @@
-# Ākaṅkheyyasuttavaṇṇanā
-
-**Sutta aṭṭhakathā / Majjhimanikāya aṭṭhakathā / Mūlapaṇṇāsa-aṭṭhakathā / Mūlapariyāyavaggo**
+# atta-mn-1-1-6
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-mn-1-1-6.json`)
 > **BJT Book:** Vol. 7

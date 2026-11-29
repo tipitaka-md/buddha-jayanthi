@@ -1,6 +1,4 @@
-# Paṭṭhānappakaraṇa-aṭṭhakathā
-
-**Abhidhamma aṭṭhakathā**
+# atta-ap-pat
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-ap-pat.json`)
 > **BJT Book:** Vol. 44

@@ -1,6 +1,4 @@
-# Navakanipāta-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Aṅguttaranikāyo aṭṭhakathā**
+# atta-an-9
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-an-9.json`)
 > **BJT Book:** Vol. 15

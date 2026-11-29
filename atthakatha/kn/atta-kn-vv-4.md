@@ -1,6 +1,4 @@
-# 4. Mañjeṭṭhakavaggo
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Vimānavatthu-aṭṭhakathā**
+# atta-kn-vv-4
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-vv-4.json`)
 > **BJT Book:** Vol. 22

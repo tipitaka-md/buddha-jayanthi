@@ -1,6 +1,4 @@
-# 19. Dhammaṭṭhavaggo
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Dhammapada-aṭṭhakathā**
+# atta-kn-dhp-19
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-dhp-19.json`)
 > **BJT Book:** Vol. 17

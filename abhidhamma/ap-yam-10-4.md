@@ -1,6 +1,4 @@
-# 4. Pariññāvāro
-
-**Abhidhammapiṭaka / Yamakappakaraṇaṃ / 10. Indriya yamakaṃ**
+# ap-yam-10-4
 
 > **Source:** Buddha Jayanthi Tripitaka (`ap-yam-10-4.json`)
 > **BJT Book:** Vol. 54
@@ -87,7 +85,7 @@ Yo cakkhundriyaṃ na parijānāti so aññātāvindriyaṃ na sacchikarotī’t
 
 Yo vā pana aññātāvindriyaṃ na sacchikaroti so cakkhundriyaṃ na parijānātī’ti: aggamaggasamaṅgī aññātāvindriyaṃ na sacchikaroti no ca cakkhundriyaṃ na parijānāti. Aggamaggasamaṅgiñca arahantañca ṭhapetvā avasesā puggalā aññātāvindriyañca na sacchikaronti. Cakkhundriyañca na parijānanti.
 
-6. Yo domanassindriyaṃ na pajahati so anaññātaññassāmītindriyaṃ na bhāvetī’ti: aṭṭhamako domanassindriyaṃ na pajahati no ca anaññātaññassāmītindriyaṃ na bhāveti. Dve maggasamaṅgino ṭhapetvā avasesā puggalā domanassindriyañca na pajahanti, anaññātaññāssāmītindriyañca na bhāventi.
+6. Yo domanassindriyaṃ na pajahati so anaññātaññassāmītindriyaṃ na bhāvetī’ti: aṭṭhamako domanassindriyaṃ na pajahati no ca anaññātaññassāmītindriyaṃ na bhāveti. Dve maggasamaṅgino ṭhapetvā avasesā puggalā domanassindriyañca na pajahanti, anaññātaññassāmītindriyañca na bhāventi.
 
 Yo vā pana anaññātaññassāmītindriyaṃ na bhāveti so domanassindriyaṃ na pajahatī’ti: anāgāmimaggasamaṅgī anaññātaññassāmītindriyaṃ na bhāveti, no ca domanassindriyaṃ na pajahati. Dve maggasamaṅgino ṭhapetvā avasesā puggalā anaññātaññassāmītindriyañca na bhāventi. Domanassindriyañca na pajahanti.
 
@@ -107,11 +105,11 @@ Yo vā pana aññātāvindriyaṃ na sacchikaroti so domanassindriyaṃ na pajah
 
 7. Yo anaññātaññassāmītindriyaṃ na bhāveti so aññindriyaṃ na bhāvetī’ti: tayo maggasamaṅgino[^p494-1] anaññātaññassāmītindriyaṃ na bhāventi, no ca aññindriyaṃ na bhāventi. Cattāro maggasamaṅgino ṭhapetvā[^p494-2] avasesā puggalā anaññātaññassāmītindriyañca na bhāventi, aññindriyañca na bhāventi.
 
-Yo vā pana aññindriyaṃ na bhāveti so anaññātaññassāmītindriyaṃ na bhāvetī’ti: aṭṭhamako aññindriyaṃ na bhāveti, no ca anaññātaññassāmītindriyaṃ na bhāveti. Cattāro maggasamaṅgino ṭhapetvā[^p494-2] avasesā puggalā aññindriyañca na bhāventi. Anaññātaññāssāmītindriyañca na bhāventi.
+Yo vā pana aññindriyaṃ na bhāveti so anaññātaññassāmītindriyaṃ na bhāvetī’ti: aṭṭhamako aññindriyaṃ na bhāveti, no ca anaññātaññassāmītindriyaṃ na bhāveti. Cattāro maggasamaṅgino ṭhapetvā[^p494-2] avasesā puggalā aññindriyañca na bhāventi. Anaññātaññassāmītindriyañca na bhāventi.
 
 Yo anaññātaññassāmītindriyaṃ na bhāveti so aññātāvindriyaṃ na sacchikarotī’ti. Yo aggaphalaṃ sacchikaroti so anaññātaññassāmītindriyaṃ na bhāveti, no ca aññātāvindriyaṃ na sacchikaroti. Aṭṭhamakañca arahantañca ṭhapetvā avasesā puggalā anaññātaññassāmītindriyañca na bhāventi, aññātāvindriyañca na sacchikaroti.
 
-Yo vā pana aññātāvindriyaṃ na sacchikaroti so anaññātaññassāmītindriyaṃ na bhāvetī’ti: aṭṭhamako aññātāvindriyaṃ na sacchikaroti, no ca anaññātaññassāmītindriyaṃ aṭṭhamakañca arahantañca ṭhapetvā avasesā puggalā aññātāvindriyañca na sacchikaronti, anaññātaññassāmītindriyañca na bhāventi.
+Yo vā pana aññātāvindriyaṃ na sacchikaroti so anaññātaññassāmītindriyaṃ na bhāvetī’ti: aṭṭhamako aññātāvindriyaṃ na sacchikaroti, no ca anaññātaññassāmītindriyaṃ na bhāveti. Aṭṭhamakañca arahantañca ṭhapetvā avasesā puggalā aññātāvindriyañca na sacchikaronti, anaññātaññassāmītindriyañca na bhāventi.
 
 8. Yo aññindriyaṃ na bhāveti so aññātāvindriyaṃ na sacchikarotī’ti: yo aggaphalaṃ sacchikaroti so aññindriyaṃ na bhāveti, no ca aññātāvindriyaṃ na sacchikaroti. Tayo maggasamaṅgino ca arahantañca ṭhapetvā avasesā puggalā aññindriyañca na bhāventi, aññātāvindriyañca na sacchikaronti.
 
@@ -217,7 +215,7 @@ Yo vā pana aññindriyaṃ na bhāvittha so anaññātaññassāmītindriyaṃ 
 
 Yo anaññātaññassāmītindriyaṃ na bhāvittha so aññātāvindriyaṃ na sacchikaritthā’ti: āmantā.
 
-Yo vā pana aññātāvindriyaṃ na sacchikarittha so anaññātaññassāmītindriyaṃ na bhāvitthā’ti: satta puggalā aññātāvindriyaṃ na sacchikarittha, no ca anaññātaññassāmītindriyaṃ na bhāvittha. Dve puggalā aññātāvindriyañca na sacchikarittha, anaññātaññāssāmītindriyañca na bhāvittha.
+Yo vā pana aññātāvindriyaṃ na sacchikarittha so anaññātaññassāmītindriyaṃ na bhāvitthā’ti: satta puggalā aññātāvindriyaṃ na sacchikarittha, no ca anaññātaññassāmītindriyaṃ na bhāvittha. Dve puggalā aññātāvindriyañca na sacchikarittha, anaññātaññassāmītindriyañca na bhāvittha.
 
 16. Yo aññindriyaṃ na bhāvittha so aññātāvindriyaṃ na sacchikaritthā’ti: āmantā.
 
@@ -289,7 +287,7 @@ Yo vā pana domanassindriyaṃ na pajahissati so cakkhundriyaṃ na parijānissa
 
 Yo cakkhundriyaṃ na parijānissati so anaññātaññassāmītindriyaṃ na bhāvessatī’ti: āmantā.
 
-Yo vā pana anaññātaññassāmītindriyaṃ na bhāvessati so cakkhundriyaṃ na parijānissatī’ti: cha puggalā anaññātaññassāmitīndriyaṃ na bhāvessanti, no ca cakkhundriyaṃ na parijānissanti. Tayo puggalā anaññātaññassāmītindriyañca na bhāvessanti, cakkhundriyañca na parijānissanti.
+Yo vā pana anaññātaññassāmītindriyaṃ na bhāvessati so cakkhundriyaṃ na parijānissatī’ti: cha puggalā anaññātaññassāmītindriyaṃ na bhāvessanti, no ca cakkhundriyaṃ na parijānissanti. Tayo puggalā anaññātaññassāmītindriyañca na bhāvessanti, cakkhundriyañca na parijānissanti.
 
 Yo cakkhundriyaṃ na parijānissati so aññindriyaṃ na bhāvessatī’ti: āmantā.
 
@@ -301,7 +299,7 @@ Yo vā pana aññātāvindriyaṃ na sacchikarissati so cakkhundriyaṃ na parij
 
 22. Yo domanassindriyaṃ na pajahissati so anaññātaññassāmītindriyaṃ na bhāvessatī’ti: āmantā.
 
-Yo vā pana anaññātaññassāmītindriyaṃ na bhāvessati so domanassindriyaṃ na pajahissatī’ti: cattāro puggalā anaññātaññassāmitīndriyaṃ na bhāvessanti, no ca domanassindriyaṃ na pajahissanti. Pañcapuggalā anaññātaññassāmītindriyañca na bhāvessanti, domanassindriyañca na pajahissanti.
+Yo vā pana anaññātaññassāmītindriyaṃ na bhāvessati so domanassindriyaṃ na pajahissatī’ti: cattāro puggalā anaññātaññassāmītindriyaṃ na bhāvessanti, no ca domanassindriyaṃ na pajahissanti. Pañcapuggalā anaññātaññassāmītindriyañca na bhāvessanti, domanassindriyañca na pajahissanti.
 
 
 <!-- BJT Page 510 -->
@@ -325,7 +323,7 @@ Yo anaññātaññassāmītindriyaṃ na bhāvessati so aññātāvindriyaṃ na
 
 Yo vā pana aññātāvindriyaṃ na sacchikarissati so anaññātaññassāmītindriyaṃ na bhāvessatī’ti: āmantā.
 
-24. Yo aññindriyaṃ na bhāvessati so aññātāvindriyaṃ na sacchikarissatī’ti: aggamaggasamaṅgī[^p510-3] aññindriyaṃ na bhāvessatī,[^p510-4] no ca aññātāvindriyaṃ na sacchikarissati. Dve puggalā aññindriyañca na bhāvessanti, aññātāvindriyañca na sacchikarissanti.
+24. Yo aññindriyaṃ na bhāvessati so aññātāvindriyaṃ na sacchikarissatī’ti: aggamaggasamaṅgī[^p510-3] aññindriyaṃ na bhāvessati,[^p510-4] no ca aññātāvindriyaṃ na sacchikarissati. Dve puggalā aññindriyañca na bhāvessanti, aññātāvindriyañca na sacchikarissanti.
 
 Yo vā pana aññātāvindriyaṃ na sacchikarissati so aññindriyaṃ na bhāvessatī’ti: āmantā. (paccanīkaṃ).
 
@@ -475,7 +473,7 @@ Yo domanassindriyaṃ pajahati so aññātāvindriyaṃ sacchikarissatī’ti: �
 
 ##### *[BJT Page 522]*
 
-Yo vā pana aññātāvindriyaṃ sacchikarissati yo domanassindriyaṃ pajahatī’ti: satta puggalā aññātāvindriyaṃ sacchikarissanti, no ca domanassindriyaṃ pajahanti. Anāgāmimaggasamaṅgī aññātāvindriyañca sacchikarissati, domanassindriyañca pajahati.
+Yo vā pana aññātāvindriyaṃ sacchikarissati so domanassindriyaṃ pajahatī’ti: satta puggalā aññātāvindriyaṃ sacchikarissanti, no ca domanassindriyaṃ pajahanti. Anāgāmimaggasamaṅgī aññātāvindriyañca sacchikarissati, domanassindriyañca pajahati.
 
 35. Yo anaññātaññassāmītindriyaṃ bhāveti so aññindriyaṃ bhāvessatī’ti: āmantā.
 
@@ -529,7 +527,7 @@ Yo domanassindriyaṃ nappajahati so aññātāvindriyaṃ na sacchikarissatī�
 
 Yo vā pana aññātāvindriyaṃ na sacchikarissati so domanassindriyaṃ nappajahatī’ti: āmantā.
 
-39. Yo anaññātaññassāmītindriyaṃ na bhāveti so aññindriyaṃ na bhāvessatī’ti: cha[^p526-3] puggalā anaññātaññassāmītindriyaṃ na bhāventi, no ca aññindriyaṃ na bhāvessanti. Tayo puggalā anaññātaññassāmītindriyañca na bhāventi, aññindrindriyañca na bhāvessanti.
+39. Yo anaññātaññassāmītindriyaṃ na bhāveti so aññindriyaṃ na bhāvessatī’ti: cha[^p526-3] puggalā anaññātaññassāmītindriyaṃ na bhāventi, no ca aññindriyaṃ na bhāvessanti. Tayo puggalā anaññātaññassāmītindriyañca na bhāventi, aññindriyañca na bhāvessanti.
 
 Yo vā pana aññindriyaṃ na bhāvessati so anaññātaññassāmītindriyaṃ na bhāvetī’ti: āmantā.
 
@@ -595,7 +593,7 @@ Yo vā pana aññātāvindriyaṃ sacchikarissati so anaññātaññassāmītind
 
 Yo vā pana aññātāvindriyaṃ sacchikarissati so aññindriyaṃ bhāvitthā’ti: no. (anulomaṃ).
 
-45. Yo cakkhundriyaṃ na parijānittha so domanassindriyaṃ nappajahissatī’ti: pañca puggalā cakkhundriyaṃ na parijānittha, no ca domanassindriyaṃ nappajahissanti. Tayo puggalā cakkhundriyaṃ na parijānittha, domanassindriyañca nappajahissanti.
+45. Yo cakkhundriyaṃ na parijānittha so domanassindriyaṃ nappajahissatī’ti: pañca puggalā cakkhundriyaṃ na parijānittha, no ca domanassindriyaṃ nappajahissanti. Tayo puggalā cakkhundriyañca na parijānittha, domanassindriyañca nappajahissanti.
 
 Yo vā pana domanassindriyaṃ nappajahissati so cakkhundriyaṃ na parijānitthā’ti: arahā domanassindriyaṃ nappajahissati, no ca cakkhundriyaṃ na parijānittha. Tayo puggalā domanassindriyañca nappajahissanti, cakkhundriyañca na parijānittha.
 
@@ -629,7 +627,7 @@ Yo vā pana anaññātaññassāmītindriyaṃ na bhāvessati so domanassindriya
 
 Yo domanassindriyaṃ nappajahittha so aññindriyaṃ na bhāvessatī’ti: cha[^p534-2] puggalā domanassindriyaṃ nappajahittha no ca aññindriyaṃ na bhāvessanti. Ye puthujjanā maggaṃ paṭilabhissanti te domanassindriyañca nappajahittha, aññindriyañca na bhāvessanti.
 
-Yo vā pana aññindriyaṃ na bhāvessati so domanassindriyaṃ nappajahitthātī’ti: dve puggalā aññindriyaṃ na bhāvessanti, te domanassindriyaṃ nappajahittha. Ye puthujjanā maggaṃ paṭilabhissanti[^p534-3] te aññindriyañca na bhāvessanti. Domanassindriyañca nappajahittha.
+Yo vā pana aññindriyaṃ na bhāvessati so domanassindriyaṃ nappajahitthātī’ti: dve puggalā aññindriyaṃ na bhāvessanti, no ca domanassindriyaṃ nappajahittha. Ye puthujjanā maggaṃ paṭilabhissanti[^p534-3] te aññindriyañca na bhāvessanti. Domanassindriyañca nappajahittha.
 
 Yo domanassindriyaṃ nappajahittha so aññātāvindriyaṃ na sacchikarissatī’ti: cha puggalā[^p534-4] domanassindriyaṃ nappajahittha, no ca aññātāvindriyaṃ na sacchikarissanti. Ye puthujjanā maggaṃ paṭilabhissanti[^p534-5] te domanassindriyañca nappajahittha, aññātāvindriyañca na sacchikarissanti.
 

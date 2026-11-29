@@ -1,6 +1,4 @@
-# Puggalapaññatti-aṭṭhakathā
-
-**Abhidhamma aṭṭhakathā**
+# atta-ap-pug
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-ap-pug.json`)
 > **BJT Book:** Vol. 43

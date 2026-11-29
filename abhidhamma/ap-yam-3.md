@@ -1,6 +1,4 @@
-# 3. Āyatanayamakaṃ
-
-**Abhidhammapiṭaka / Yamakappakaraṇaṃ**
+# ap-yam-3
 
 > **Source:** Buddha Jayanthi Tripitaka (`ap-yam-3.json`)
 > **BJT Book:** Vol. 52
@@ -64,7 +62,7 @@ Na dhammo na dhammāyatanaṃ, nāyatanā na cakkhāyatanaṃ, na dhammo na dham
 
 Rūpaṃ āyatanaṃ, āyatanā rūpaṃ, saddo āyatanaṃ, āyatanā saddo, gandho āyatanaṃ, āyatanā gandho, raso āyatanaṃ, āyatanā raso, phoṭṭhabbo āyatanaṃ, āyatanā phoṭṭhabbo, mano āyatanaṃ, āyatanā mano, dhammo āyatanaṃ. Āyatanā dhammo (anuloma)
 
-6. Na cakkhu nāyatanaṃ, nāyatanā na cakkhu, na sotaṃ nāyatanaṃ, nāyatanā na sotaṃ, na ghānaṃ nāyatanaṃ, nāyatanā na ghānaṃ, na jivhā nāyatanaṃ, nāyatanā na jivhā, na kāyo nāyatanaṃ, nāyatanaṃ na kāyo.
+6. Na cakkhu nāyatanaṃ, nāyatanā na cakkhu, na sotaṃ nāyatanaṃ, nāyatanā na sotaṃ, na ghānaṃ nāyatanaṃ, nāyatanā na ghānaṃ, na jivhā nāyatanaṃ, nāyatanā na jivhā, na kāyo nāyatanaṃ, nāyatanā na kāyo.
 
 Na rūpaṃ nāyatanaṃ, nāyatanā na rūpaṃ, na saddo nāyatanaṃ, nāyatanā na saddo, na gandho nāyatanaṃ, nāyatanā na gandho, na raso nāyatanaṃ, nāyatanā na raso, na phoṭṭhabbo nāyatanā na phoṭṭhabbo, na mano nāyatanaṃ, nāyatanā na mano, na dhammo nāyatanaṃ, nāyatanā na dhammo. (paccanīka)
 
@@ -162,7 +160,7 @@ Na phoṭṭhabbo na phoṭṭhabbāyatananti: āmantā. Na phoṭṭhabbāyatan
 
 Na mano na manāyatananti: āmantā. Na manāyatanaṃ na manoti : āmantā.
 
-Na dhammo na dhammāyatananti: āmantā. Na dhammāyatanaṃ na dhammoti: dhammāyatanaṃ ṭhapetvā avasoso dhammo na dhammāyatanaṃ, dhammo. Dhammañca dhammāyatanañca ṭhapetvā avasesaṃ na ceva dhammo na ca dhammāyatanaṃ. (paccanīka)
+Na dhammo na dhammāyatananti: āmantā. Na dhammāyatanaṃ na dhammoti: dhammāyatanaṃ ṭhapetvā avaseso dhammo na dhammāyatanaṃ, dhammo. Dhammañca dhammāyatanañca ṭhapetvā avasesaṃ na ceva dhammo na ca dhammāyatanaṃ. (paccanīka)
 
 <p align="center">Padasodhanavāro.</p>
 
@@ -204,7 +202,7 @@ Sotaṃ āyatananti: āmantā. -pe- ghānaṃ - jivhā - kāyo - rūpaṃ - sadd
 
 Dhammo āyatananti: āmantā. Āyatanā dhammāyatananti: dhammāyatanaṃ āyatanañceva dhammāyatanañca. Avasesā āyatanā āyatanā, na dhammāyatanaṃ. (anuloma)
 
-6. Na cakkhu āyatananti: cakkhuṃ ṭhapetvā avasesā āyatanā na cakkhu, āyatanā. Cakkhuñca āyatanañca ṭhapetvā avasesā na ceva cakkhu na ca āyatanā. Nāyatanā na cakkhāyatananti: āmantā.
+6. Na cakkhu nāyatananti: cakkhuṃ ṭhapetvā avasesā āyatanā na cakkhu, āyatanā. Cakkhuñca āyatanañca ṭhapetvā avasesā na ceva cakkhu na ca āyatanā. Nāyatanā na cakkhāyatananti: āmantā.
 
 
 <!-- BJT Page 156 -->
@@ -216,7 +214,7 @@ Na sotaṃ nāyatananti: sotaṃ ṭhapetvā -pe- ghānaṃ ṭhapetvā -pe- jiv
 
 Na kāyo nāyatananti: āmantā. Nāyatanā na kāyāyatananti: āmantā.
 
-Na rūpaṃ nāyatananti: rūpaṃ ṭhapetvā -pe- saddā ṭhapetvā -pe- gandhaṃ ṭhapetvā -pe- rasaṃ ṭhapetvā -pe- phoṭṭhabbaṃ ṭhapetvā -pe- na ca āyatanā. Nāyatanā na phoṭṭhabbāyatananti: āmantā.
+Na rūpaṃ nāyatananti: rūpaṃ ṭhapetvā -pe- saddaṃ ṭhapetvā -pe- gandhaṃ ṭhapetvā -pe- rasaṃ ṭhapetvā -pe- phoṭṭhabbaṃ ṭhapetvā -pe- na ca āyatanā. Nāyatanā na phoṭṭhabbāyatananti: āmantā.
 
 Na mano nāyatananti: manaṃ ṭhapetvā avasesā āyatanā na mano, āyatanā. Manañca āyatanañca ṭhapetvā avasesā na ceva mano na ca āyatanā. Nāyatanā na manāyatananti: āmantā.
 
@@ -226,7 +224,7 @@ Na dhammo nāyatananti: āmantā. Nāyatanā na dhammāyatananti: āmantā. (pac
 
 7. Cakkhu āyatananti: āmantā. Āyatanā sotāyatananti: sotāyatanaṃ āyatanañceva sotāyatanañca, avasesā āyatanā āyatanā, na sotāyatanaṃ.
 
-Cakkhu āyatananti: āmantā. Āyatanā ghānāyatanaṃ -pe- āyatanā dhammāyatananti: dhammāyatanaṃ āyatanañceva dhammāyatananañca, avasesā āyatanā āyatanā, na dhammāyatanaṃ.
+Cakkhu āyatananti: āmantā. Āyatanā ghānāyatanaṃ -pe- āyatanā dhammāyatananti: dhammāyatanaṃ āyatanañceva dhammāyatanañca, avasesā āyatanā āyatanā, na dhammāyatanaṃ.
 
 Sotaṃ āyatananti: āmantā. Āyatanā cakkhāyatananti: -pe- na cakkhāyatanaṃ -pe- āyatanā dhammāyatananti -pe- na dhammāyatanaṃ.
 
@@ -268,7 +266,7 @@ Na dhammo nāyatananti: āmantā. Nāyatanā na sotāyatananti : āmantā. -pe- 
 
 Yassa vā pana sotāyatanaṃ uppajjati, tassa cakkhāyatanaṃ uppajjatīti: sasotakānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ sotāyatanaṃ uppajjati, no ca tesaṃ cakkhāyatanaṃ uppajjati. Sasotakānaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ sotāyatanañca uppajjati, cakkhāyatanañca uppajjati.
 
-2. Yassa cakkhāyatanaṃ uppajjati, tassa ghānāyatanaṃ uppajjatīti: sacakkhukānaṃ asotakānaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ uppajjati, no ca tesaṃ ghānāyatanaṃ uppajjati. Sacakkhukānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ cakkhāyatanañca uppajjatī, ghānāyatanañca uppajjati.
+2. Yassa cakkhāyatanaṃ uppajjati, tassa ghānāyatanaṃ uppajjatīti: sacakkhukānaṃ asotakānaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ uppajjati, no ca tesaṃ ghānāyatanaṃ uppajjati. Sacakkhukānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ cakkhāyatanañca uppajjati, ghānāyatanañca uppajjati.
 
 Yassa vā pana ghānāyatanaṃ uppajjati, tassa cakkhāyatanaṃ uppajjatīti: saghānakānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ uppajjati, no ca tesaṃ cakkhāyatanaṃ uppajjati. Saghānakānaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ ghānāyatanañca uppajjati, cakkhāyatanañca uppajjati.
 
@@ -278,7 +276,7 @@ Yassa vā pana rūpāyatanaṃ uppajjati, tassa cakkhāyatanaṃ uppajjatīti: s
 
 4. Yassa cakkhāyatanaṃ uppajjati, tassa manāyatanaṃ uppajjatīti: āmantā.
 
-Yassa vā pana manāyatanaṃ uppajjati, tassa cakkhāyatanaṃ uppajjatīti : sacittakānaṃ acakkhukānaṃ upajjantānaṃ tesaṃ manāyatanaṃ uppajjati, no ca tesaṃ cakkhāyatanaṃ uppajjati, sacakkhukānaṃ upapajjantānaṃ tesaṃ manāyatanañca uppajjati, cakkhāyatanañca uppajjati.
+Yassa vā pana manāyatanaṃ uppajjati, tassa cakkhāyatanaṃ uppajjatīti : sacittakānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ manāyatanaṃ uppajjati, no ca tesaṃ cakkhāyatanaṃ uppajjati, sacakkhukānaṃ upapajjantānaṃ tesaṃ manāyatanañca uppajjati, cakkhāyatanañca uppajjati.
 
 
 <!-- BJT Page 162 -->
@@ -314,7 +312,7 @@ Yassa vā pana manāyatanaṃ uppajjati, tassa rūpāyatanaṃ uppajjatīti : ar
 
 10. Yassa rūpāyatanaṃ uppajjati, tassa dhammāyatanaṃ uppajjatīti: āmantā.
 
-Yassa vā pana dhammāyatanaṃ uppajjati, tassa rūpāyatanaṃ uppajjatīti: arūpakānaṃ upapajjantānaṃ tesaṃ dhammāyatanaṃ uppajjati. No ca tesaṃ rūpāyatanaṃ uppajjati. Sarūpakānaṃ uppajjantānaṃ tesaṃ dhammāyatanañca uppajjati, rūpāyatanañca uppajjati. (rūpāyatanamūlakaṃ)
+Yassa vā pana dhammāyatanaṃ uppajjati, tassa rūpāyatanaṃ uppajjatīti: arūpakānaṃ upapajjantānaṃ tesaṃ dhammāyatanaṃ uppajjati. No ca tesaṃ rūpāyatanaṃ uppajjati. Sarūpakānaṃ upapajjantānaṃ tesaṃ dhammāyatanañca uppajjati, rūpāyatanañca uppajjati. (rūpāyatanamūlakaṃ)
 
 11. Yassa manāyatanaṃ uppajjati, tassa dhammāyatanaṃ uppajjatīti: āmantā.
 
@@ -350,7 +348,7 @@ Yattha vā pana dhammāyatanaṃ uppajjati, tattha cakkhāyatanaṃ uppajjatīti
 
 Yattha vā pana rūpāyatanaṃ uppajjati, tattha ghānāyatanaṃ uppajjatīti: rūpāvacare tattha rūpāyatanaṃ uppajjati, no ca tattha ghānāyatanaṃ uppajjati, kāmāvacare tattha rūpāyatanañca uppajjati, ghānāyatanañca uppajjati.
 
-(yattha vā pana rūpāyatanaṃ uppajjati, tattha manāyatanaṃ dhammāyatanaṃ ca ekasadisaṃ, nānā natthi. Upari pana vārasaṅkhe[^p166-1]po hotīti jānitabbaṃ.)
+(yattha ghānāyatanaṃ uppajjati, tattha manāyatanaṃ dhammāyatanaṃ ca ekasadisaṃ, nānā natthi. Upari pana vārasaṅkhe[^p166-1]po hotīti jānitabbaṃ.)
 
 18. Yattha ghānāyatanaṃ uppajjati, tattha dhammāyatanaṃ uppajjatīti : āmantā.
 
@@ -422,7 +420,7 @@ Yassa vā pana rūpāyatanaṃ nūppajjati tassa ghānāyatanaṃ nūppajjatīti
 
 Yassa vā pana manāyatanaṃ nūppajjati tassa ghānāyatanaṃ nūppajjatīti : āmantā.
 
-32. Yassa ghānāyatanaṃ nūppajjati tassa dhammāyatanaṃ nūppajjatīti: aghānakānaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ nūppajjati. No ca tesaṃ dhammāyatanaṃ nūpapajjati, sabbesaṃ cavantānaṃ tesaṃ ghānāyatanañca nūppajjati, dhammāyatanañca nūppajjati.
+32. Yassa ghānāyatanaṃ nūppajjati tassa dhammāyatanaṃ nūppajjatīti: aghānakānaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ nūppajjati. No ca tesaṃ dhammāyatanaṃ nūppajjati, sabbesaṃ cavantānaṃ tesaṃ ghānāyatanañca nūppajjati, dhammāyatanañca nūppajjati.
 
 Yassa vā pana dhammāyatanaṃ nūppajjati tassa ghānāyatanaṃ nūppajjatīti : āmantā (ghānāyatanamūlakaṃ)
 
@@ -436,11 +434,11 @@ Yassa vā pana manāyatanaṃ nūppajjati tassa rūpāyatanaṃ nūppajjatīti :
 
 ##### *[BJT Page 174]*
 
-34. Yassa rūpāyatanaṃ nūppajjati tassa dhammāyatanaṃ nūppajjatīti: arūpakānaṃ upapajjantānaṃ tesaṃ rūpāyatanaṃ nūppajjati. No ca tesaṃ dhammāyatanaṃ nūppajjati. Sabbesaṃ cavantānaṃ, tesaṃ rūpāyatanañca nūpapajjati, dhammāyatanañca nūppajjati.
+34. Yassa rūpāyatanaṃ nūppajjati tassa dhammāyatanaṃ nūppajjatīti: arūpakānaṃ upapajjantānaṃ tesaṃ rūpāyatanaṃ nūppajjati. No ca tesaṃ dhammāyatanaṃ nūppajjati. Sabbesaṃ cavantānaṃ, tesaṃ rūpāyatanañca nūppajjati, dhammāyatanañca nūppajjati.
 
 Yassa vā pana dhammāyatanaṃ nūppajjati tassa rūpāyatanaṃ nūppajjatīti : āmantā. (rūpāyatanamūlakaṃ)
 
-35. Yassa manāyatanaṃ nūppajjati tassa dhammāyatanaṃ nūppajjatīti: acittakānaṃ upapajjantānaṃ tesaṃ manāyatanaṃ nūppajjati, no ca tesaṃ dhammāyatanaṃ nūppajjati. Sabbesaṃ cavantānaṃ tesaṃ manāyatanañca nūppajjati, dhammāyatanañca nūpapajjati.
+35. Yassa manāyatanaṃ nūppajjati tassa dhammāyatanaṃ nūppajjatīti: acittakānaṃ upapajjantānaṃ tesaṃ manāyatanaṃ nūppajjati, no ca tesaṃ dhammāyatanaṃ nūppajjati. Sabbesaṃ cavantānaṃ tesaṃ manāyatanañca nūppajjati, dhammāyatanañca nūppajjati.
 
 Yassa vā pana dhammāyatanaṃ nūppajjati tassa manāyatanaṃ nūppajjatīti : āmantā. (manāyatanamūlakaṃ - paccanīka puggala.)
 
@@ -472,7 +470,7 @@ Yattha vā pana dhammāyatanaṃ nūppajjati tattha cakkhāyatanaṃ nūppajjat�
 
 41. Yattha ghānāyatanaṃ nūppajjati tattha rūpāyatanaṃ nūppajjatīti: rūpāvacare tattha ghānāyatanaṃ nūppajjati, no ca tattha rūpāyatanaṃ nūppajjati. Arūpe tattha ghānāyatanañca nūppajjati, rūpāyatanañca nūppajjati.
 
-Yattha vā pana rūpāyatanaṃ nūpapajjati tattha ghānāyatanaṃ nūppajjatīti : āmantā.
+Yattha vā pana rūpāyatanaṃ nūppajjati tattha ghānāyatanaṃ nūppajjatīti : āmantā.
 
 42. Yattha ghānāyatanaṃ nūppajjati tattha manāyatanaṃ nūppajjatīti: rūpāvacare arūpāvacare tattha ghānāyatanaṃ nūppajjati. No ca tattha manāyatanaṃ nūppajjati. Asaññasatte tattha ghānāyatanañca nūppajjati, manāyatanañca nūppajjati.
 
@@ -530,7 +528,7 @@ Yassa vā pana dhammāyatanaṃ uppajjittha tassa manāyatanaṃ uppajjitthāti:
 
 52. Yattha cakkhāyatanaṃ uppajjittha -pe-
 
-[yatthakaṃ paccuppannepi atītepi anāgatepi paccuppannātītepi paccuppannāgatepi atītānāgatepi sabbattha sadisaṃ uppajjati. Uppajjitthāti nāmaṃ atirekaṃ kātabbaṃ (anuloma okāsa.)
+[yatthakaṃ paccuppannepi atītepi anāgatepi paccuppannātītepi paccuppannānāgatepi atītānāgatepi sabbattha sadisaṃ uppajjati. Uppajjitthāti nāmaṃ atirekaṃ kātabbaṃ (anuloma okāsa.)
 
 53. Yassa yattha cakkhāyatanaṃ uppajjittha tassa tattha sotāyatanaṃ uppajjitthāti: āmantā.
 
@@ -688,7 +686,7 @@ Yassa vā pana dhammāyatanaṃ uppajjissati tassa cakkhāyatanaṃ uppajjissat�
 
 83. Yassa ghānāyatanaṃ uppajjissati tassa rūpāyatanaṃ uppajjissatīti: āmantā.
 
-Yassa vā pana rūpāyatanaṃ uppajjissati tassa ghānāyatanaṃ uppajjissatīti: ye rūpāvacaraṃ uppajjitvā parinibbāyissanti tesaṃ rūpāyatanaṃ uppajjissati, no ca tesaṃ ghānāyatanaṃ uppajjissati. Itaresaṃ tesaṃ rūpāyatanañca uppajjissati ghānāyatanañca uppajjissati.
+Yassa vā pana rūpāyatanaṃ uppajjissati tassa ghānāyatanaṃ uppajjissatīti: ye rūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ rūpāyatanaṃ uppajjissati, no ca tesaṃ ghānāyatanaṃ uppajjissati. Itaresaṃ tesaṃ rūpāyatanañca uppajjissati ghānāyatanañca uppajjissati.
 
 84. Yassa ghānāyatanaṃ uppajjissati tassa manāyatanaṃ -pe- dhammāyatanaṃ uppajjissatīti: āmantā.
 
@@ -698,7 +696,7 @@ Yassa vā pana dhammāyatanaṃ uppajjissati, tassa ghānāyatanaṃ uppajjissat
 
 Yassa vā pana dhammāyatanaṃ uppajjissati tassa rūpāyatanaṃ uppajjissatīti: ye arūpaṃ upapajjitvā parinibbāyissanti tesaṃ dhammāyatanaṃ uppajjissati, no ca tesaṃ rūpāyatanaṃ uppajjissati. Itaresaṃ tesaṃ dhammāyatanañca uppajjissati, rūpāyatanañca uppajjissati. (rūpāyatanamūlakaṃ.)
 
-86. Yassa manāyatanaṃ uppajjissati tassa dhammāyatanaṃ uppajjissati : āmantā.
+86. Yassa manāyatanaṃ uppajjissati tassa dhammāyatanaṃ uppajjissatīti : āmantā.
 
 Yassa vā pana dhammāyatanaṃ uppajjissati tassa manāyatanaṃ uppajjissatīti: āmantā. (manāyatanamūlakaṃ-anuloma puggala.)
 
@@ -722,7 +720,7 @@ Yassa vā pana yattha ghānāyatanaṃ uppajjissati tassa tattha cakkhāyatana�
 
 Yassa vā pana yattha rūpāyatanaṃ uppajjissati tassa tattha cakkhāyatanaṃ uppajjissatīti: asaññasattānaṃ tesaṃ tattha rūpāyatanaṃ uppajjissati. No ca tesaṃ tattha cakkhāyatanaṃ uppajjissati. Pañcavokārānaṃ tesaṃ tattha rūpāyatanañca uppajjissati, cakkhāyatanañca uppajjissati.
 
-91. Yassa yattha cakkhāyatanaṃ uppajjissati, tassa tattha manāyatanaṃ uppajjissatīti: āmanavtā.
+91. Yassa yattha cakkhāyatanaṃ uppajjissati, tassa tattha manāyatanaṃ uppajjissatīti: āmantā.
 
 Yassa vā pana yattha manāyatanaṃ uppajjissati tassa tattha cakkhāyatanaṃ uppajjissatīti: arūpānaṃ tesaṃ tattha manāyatanaṃ uppajjissati. No ca tesaṃ tattha cakkhāyatanaṃ uppajjissati pañcavokārānaṃ tesaṃ tattha manāyatanañca uppajjissati, cakkhāyatanañca uppajjissati.
 
@@ -754,7 +752,7 @@ Yassa vā pana yattha dhammāyatanaṃ uppajjissati tassa tattha rūpāyatanaṃ
 
 97. Yassa yattha manāyatanaṃ uppajjissati tassa tattha dhammāyatanaṃ uppajjissatīti: āmantā.
 
-Yassa yā pana yattha dhammāyatanaṃ uppajjissati tassa tattha manāyatanaṃ uppajjissatīti: asaññasattānaṃ tesaṃ tattha dhammāyatanaṃ uppajjissati, no ca tesaṃ tattha manāyatanaṃ uppajjissati. Catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha dhammāyatanañca uppajjissati, manāyatanañca uppajjissati. (manāyatanamūlakaṃ-anuloma puggalokāsa.)
+Yassa vā pana yattha dhammāyatanaṃ uppajjissati tassa tattha manāyatanaṃ uppajjissatīti: asaññasattānaṃ tesaṃ tattha dhammāyatanaṃ uppajjissati, no ca tesaṃ tattha manāyatanaṃ uppajjissati. Catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha dhammāyatanañca uppajjissati, manāyatanañca uppajjissati. (manāyatanamūlakaṃ-anuloma puggalokāsa.)
 
 
 <!-- BJT Page 198 -->
@@ -768,7 +766,7 @@ Yassa vā pana sotāyatanaṃ nūppajjissati tassa cakkhāyatanaṃ nūppajjissa
 
 99. Yassa cakkhāyatanaṃ nūppajjissati tassa ghānāyatanaṃ nūppajjissatīti: āmantā.
 
-Yassa vā pana ghānāyatanaṃ nūppajjissati, tassa cakkhāyatanaṃ nūppajjissatīti: ye rūpāvacaraṃ uppajjitvā parinibbāyissati tesaṃ ghānāyatanaṃ nūppajjissati, no ca tesaṃ cakkhāyatanaṃ nūppajjissati. Pacchimabhavikānaṃ, ye ca arūpaṃ uppajjitvā parinibbāyissanti tesaṃ ghānāyatanañca nūppajjissati, cakkhāyatanañca nūppajjissati.
+Yassa vā pana ghānāyatanaṃ nūppajjissati, tassa cakkhāyatanaṃ nūppajjissatīti: ye rūpāvacaraṃ uppajjitvā parinibbāyissati tesaṃ ghānāyatanaṃ nūppajjissati, no ca tesaṃ cakkhāyatanaṃ nūppajjissati. Pacchimabhavikānaṃ, ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ ghānāyatanañca nūppajjissati, cakkhāyatanañca nūppajjissati.
 
 100. Yassa cakkhāyatanaṃ nūppajjissati, tassa rūpāyatanaṃ nūppajjissatīti: āmantā.
 
@@ -880,7 +878,7 @@ Yassa vā pana dhammāyatanaṃ uppajjittha tassa ghānāyatanaṃ uppajjatīti:
 
 121. Yassa rūpāyatanaṃ uppajjati tassa manāyatanaṃ -pe- dhammāyatanaṃ uppajjitthāti: āmantā.
 
-Yassa vā dhammāyatanaṃ uppajjittha, tassa rūpāyatanaṃ uppajjatīti : sabbesaṃ cavantānaṃ arūpakānaṃ upapajjantānaṃ tesaṃ dhammāyatanaṃ uppajjittha, no ca tesaṃ rūpāyatanaṃ uppajjati. Sarūpakānaṃ upapajjantānaṃ tesaṃ dhammāyatanañca uppajjittha, rūpāyatanañca uppajjati. (rūpāyatanamūlakaṃ.)
+Yassa vā pana dhammāyatanaṃ uppajjittha, tassa rūpāyatanaṃ uppajjatīti : sabbesaṃ cavantānaṃ arūpakānaṃ upapajjantānaṃ tesaṃ dhammāyatanaṃ uppajjittha, no ca tesaṃ rūpāyatanaṃ uppajjati. Sarūpakānaṃ upapajjantānaṃ tesaṃ dhammāyatanañca uppajjittha, rūpāyatanañca uppajjati. (rūpāyatanamūlakaṃ.)
 
 122. Yassa manāyatanaṃ uppajjati tassa dhammāyatanaṃ uppajjitthāti : āmantā.
 
@@ -1042,7 +1040,7 @@ Yassa vā pana yattha dhammāyatanaṃ nūppajjittha, tassa tattha manāyatana�
 
 149. Yassa cakkhāyatanaṃ uppajjati tassa sotāyatanaṃ uppajjissatīti: pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ uppajjati. No ca tesaṃ sotāyatanaṃ uppajjissati. Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanañca uppajjati, sotāyatanañca uppajjissati.
 
-Yassa vā pana sotāyatanaṃ uppajjissati tassa cakkhāyatanaṃ uppajjissatīti: sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ sotāyatanaṃ uppajjissati. No ca tesaṃ cakkhāyatanaṃ uppajjati, sacakkhukānaṃ upapajjantānaṃ tesaṃ sotāyatanañca uppajjissati, cakkhāyatanañca uppajjati.
+Yassa vā pana sotāyatanaṃ uppajjissati tassa cakkhāyatanaṃ uppajjatīti: sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ sotāyatanaṃ uppajjissati. No ca tesaṃ cakkhāyatanaṃ uppajjati, sacakkhukānaṃ upapajjantānaṃ tesaṃ sotāyatanañca uppajjissati, cakkhāyatanañca uppajjati.
 
 150. Yassa cakkhāyatanaṃ uppajjati tassa ghānāyatanaṃ uppajjissatīti: pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ, ye ca rūpāvacaraṃ[^p222-1] upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ uppajjati. No ca tesaṃ ghānāyatanaṃ uppajjissati. Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanañca uppajjati, ghānāyatanañca uppajjissati.
 
@@ -1156,7 +1154,7 @@ Yassa vā pana yattha dhammāyatanaṃ uppajjissati tassa tattha ghānāyatana�
 
 169. Yassa yattha rūpāyatanaṃ uppajjati tassa tattha manāyatanaṃ uppajjissatīti: pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ asaññasattaṃ upapajjantānaṃ tesaṃ tattha rūpāyatanaṃ uppajjati. No ca tesaṃ tattha manāyatanaṃ uppajjissati. Itaresaṃ pañcavokāraṃ upapajjantānaṃ tesaṃ tattha rūpāyatanañca uppajjati, manāyatanañca uppajjissati.
 
-Yassa vā pana yattha manāyatanaṃ uppajjissati tassa tattha rūpāyatanaṃ uppajjatīti: pañcavokārā cavantānaṃ, arūpānaṃ[^p234-1] uppajjantānaṃ[^p234-2] tesaṃ tattha manāyatanaṃ uppajjissati, no ca tesaṃ tattha rūpāyatanaṃ uppajjati. Pañcavokāraṃ upapajjantānaṃ tesaṃ tattha manāyatanañca uppajjissati, rūpāyatanañca upapajjati.
+Yassa vā pana yattha manāyatanaṃ uppajjissati tassa tattha rūpāyatanaṃ uppajjatīti: pañcavokārā cavantānaṃ, arūpānaṃ[^p234-1] uppajjantānaṃ[^p234-2] tesaṃ tattha manāyatanaṃ uppajjissati, no ca tesaṃ tattha rūpāyatanaṃ uppajjati. Pañcavokāraṃ upapajjantānaṃ tesaṃ tattha manāyatanañca uppajjissati, rūpāyatanañca uppajjati.
 
 170. Yassa yattha rūpāyatanaṃ uppajjati tassa tattha dhammāyatanaṃ uppajjissatīti: pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ tesaṃ tattha rūpāyatanaṃ uppajjati. No ca tesaṃ tattha dhammāyatanaṃ uppajjissati. Itaresaṃ sarūpakānaṃ upapajjantānaṃ tesaṃ tattha rūpāyatanañca uppajjati, dhammāyatanañca uppajjissati.
 
@@ -1164,7 +1162,7 @@ Yassa vā pana yattha dhammāyatanaṃ uppajjissati tassa tattha rūpāyatanaṃ
 
 171. Yassa yattha manāyatanaṃ uppajjati tassa tattha dhammāyatanaṃ uppajjissatīti: pacchimabhavikānaṃ upapajjantānaṃ tesaṃ tattha manāyatanaṃ uppajjati. No ca tesaṃ tattha dhammāyatanaṃ uppajjissati. Itaresaṃ sacittakānaṃ upapajjantānaṃ tesaṃ tattha manāyatanañca uppajjati, dhammāyatanañca uppajjissati.
 
-Yassa vā pana yattha dhammāyatanaṃ upapajjissati tassa tattha manāyatanaṃ uppajjatīti: sabbesaṃ cavantānaṃ, acittakānaṃ, upapajjantānaṃ tesaṃ tattha dhammāyatanaṃ uppajjissati. No ca tesaṃ tattha manāyatanaṃ uppajjati, sacittakānaṃ upapajjantānaṃ tesaṃ tattha dhammāyatanañca uppajjissati, manāyatanañca uppajjati. (manāyatanamūlakaṃ. Anuloma puggalokāsa)
+Yassa vā pana yattha dhammāyatanaṃ uppajjissati tassa tattha manāyatanaṃ uppajjatīti: sabbesaṃ cavantānaṃ, acittakānaṃ, upapajjantānaṃ tesaṃ tattha dhammāyatanaṃ uppajjissati. No ca tesaṃ tattha manāyatanaṃ uppajjati, sacittakānaṃ upapajjantānaṃ tesaṃ tattha dhammāyatanañca uppajjissati, manāyatanañca uppajjati. (manāyatanamūlakaṃ. Anuloma puggalokāsa)
 
 
 <!-- BJT Page 236 -->
@@ -1180,7 +1178,7 @@ Yassa vā pana sotāyatanaṃ nūppajjissati tassa cakkhāyatanaṃ nūppajjatī
 
 Yassa vā pana ghānāyatanaṃ nūppajjissati tassa cakkhāyatanaṃ nūppajjatīti: pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ nūppajjissati. No ca tesaṃ cakkhāyatanaṃ nūppajjati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanañca nūppajjissati, cakkhāyatanañca nūppajjati.
 
-174. Yassa cakkhāyatanaṃ nūppajjati tassa rūpāyatanaṃ nūppajjissatīti: sabbesaṃ cavantānaṃ, acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ nūppajjati, no ca tesaṃ rūpāyatanaṃ nūppajjissati. Pañcavokāre parinibbantānaṃ arūpe pañchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nūppajjati. Rūpāyatanañca nūppajjissati.
+174. Yassa cakkhāyatanaṃ nūppajjati tassa rūpāyatanaṃ nūppajjissatīti: sabbesaṃ cavantānaṃ, acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ nūppajjati, no ca tesaṃ rūpāyatanaṃ nūppajjissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nūppajjati. Rūpāyatanañca nūppajjissati.
 
 
 <!-- BJT Page 238 -->
@@ -1250,7 +1248,7 @@ Yassa vā pana yattha rūpāyatanaṃ nūppajjissati tassa tattha cakkhāyatana�
 
 Yassa vā pana yattha manāyatanaṃ nūppajjissati tassa tattha cakkhāyatanaṃ nūppajjatīti: pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ tesaṃ tattha manāyatanaṃ nūppajjissati, no ca tesaṃ tattha cakkhāyatanaṃ nūppajjati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ asaññasattānaṃ tesaṃ tattha manāyatanañca nūppajjissati, cakkhāyatanañca nūppajjati.
 
-186. Yassa yattha cakkhāyatanaṃ nūppajjati tassa tattha dhammāyatanaṃ nūppajjissati: sabbesaṃ cavantānaṃ, acakkhukānaṃ upapajjantānaṃ tesaṃ tattha cakkhāyatanaṃ nūppajjati. No ca tesaṃ tattha dhammāyatanaṃ nūppajjissati, pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ tesaṃ tattha cakkhāyatanañca nūppajjati, dhammāyatanañca nūppajjissati.
+186. Yassa yattha cakkhāyatanaṃ nūppajjati tassa tattha dhammāyatanaṃ nūppajjissatīti: sabbesaṃ cavantānaṃ, acakkhukānaṃ upapajjantānaṃ tesaṃ tattha cakkhāyatanaṃ nūppajjati. No ca tesaṃ tattha dhammāyatanaṃ nūppajjissati, pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ tesaṃ tattha cakkhāyatanañca nūppajjati, dhammāyatanañca nūppajjissati.
 
 Yassa vā pana yattha dhammāyatanaṃ nūppajjissati tassa tattha cakkhāyatanaṃ nūppajjatīti: pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ tesaṃ tattha dhammāyatanaṃ nūppajjissati, no ca tesaṃ tattha cakkhāyatanaṃ nūppajjati, pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ tesaṃ tattha dhammāyatanañca nūppajjissati, cakkhāyatanañca nūppajjati. (cakkhāyatanamūlakaṃ)
 
@@ -1434,7 +1432,7 @@ Yassa vā pana yattha ghānāyatanaṃ nūppajjissati tassa tattha cakkhāyatana
 
 Yassa vā pana yattha rūpāyatanaṃ nūppajjissati tassa tattha cakkhāyatanaṃ nūppajjitthāti: pañcavokāre pacchimabhavikānaṃ tesaṃ tattha rūpāyatanaṃ nūppajjissati, no ca tesaṃ tattha cakkhāyatanaṃ nūppajjittha. Suddhāvāsānaṃ arūpānaṃ tesaṃ tattha rūpāyatanañca nūppajjissati, cakkhāyatanañca nūppajjittha,
 
-219. Yassa yattha cakkhāyatanaṃ nūppajjittha tassa tattha manāyatanaṃ nūppajjissatīti: arūpānaṃ tesaṃ tattha cakkhāyatanaṃ nūppajjittha, no ca tesaṃ manāyatanaṃ nūppajjissati. Suddhāvāsānaṃ, arūpe pacchimabhavikānaṃ, asaññasattānaṃ tesaṃ tattha cakkhāyatanañca nūppajjittha, manāyatanañca nūppajjissati.
+219. Yassa yattha cakkhāyatanaṃ nūppajjittha tassa tattha manāyatanaṃ nūppajjissatīti: arūpānaṃ tesaṃ tattha cakkhāyatanaṃ nūppajjittha, no ca tesaṃ tattha manāyatanaṃ nūppajjissati. Suddhāvāsānaṃ, arūpe pacchimabhavikānaṃ, asaññasattānaṃ tesaṃ tattha cakkhāyatanañca nūppajjittha, manāyatanañca nūppajjissati.
 
 Yassa vā pana yattha manāyatanaṃ nūppajjissati tassa tattha cakkhāyatanaṃ nūppajjitthāti: pañcavokāre pacchimabhavikānaṃ tesaṃ tattha manāyatanaṃ nūppajjissati, no ca tesaṃ tattha cakkhāyatanaṃ nūppajjittha. Suddhāvāsānaṃ arūpe pacchimabhavikānaṃ, asaññasattānaṃ tesaṃ tattha manāyatanañca nūppajjissati, cakkhāyatanañca nūppajjittha.
 
@@ -1518,7 +1516,7 @@ Yassa vā pana dhammāyatanaṃ nirujjhati tassa cakkhāyatanaṃ nirujjhatīti:
 
 232. Yassa ghānāyatanaṃ nirujjhati tassa rūpāyatanaṃ nirujjhatīti: āmantā.
 
-Yassa vā pana rūpāyanaṃ nirujjhati tassa ghānāyatanaṃ nirujjhatīti: sarūpakānaṃ aghānakānaṃ cavantānaṃ tesaṃ rūpāyatanaṃ nirujjhati, no ca tesaṃ ghānāyatanaṃ nirujjhati. Saghānakānaṃ cavantānaṃ tesaṃ rūpāyatanañca nirujjhati, ghānāyatanañca nirujjhati.
+Yassa vā pana rūpāyatanaṃ nirujjhati tassa ghānāyatanaṃ nirujjhatīti: sarūpakānaṃ aghānakānaṃ cavantānaṃ tesaṃ rūpāyatanaṃ nirujjhati, no ca tesaṃ ghānāyatanaṃ nirujjhati. Saghānakānaṃ cavantānaṃ tesaṃ rūpāyatanañca nirujjhati, ghānāyatanañca nirujjhati.
 
 233. Yassa ghānāyatanaṃ nirujjhati tassa manāyatanaṃ nirujjhatīti: āmantā.
 
@@ -1650,7 +1648,7 @@ Yassa vā pana rūpāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ nirujjhissat
 
 Yassa vā pana dhammāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ nirujjhissatīti: pacchimabhavikānaṃ arūpaṃ upapajjantānaṃ, ye ca arūpaṃ upapajjitvā parinibbāyissanti, tesaṃ cavantānaṃ tesaṃ dhammāyatanaṃ nirujjhissati, no ca tesaṃ cakkhāyatanaṃ nirujjhissati. Itaresaṃ tesaṃ dhammāyatanañca nirujjhissati, cakkhāyatanañca nirujjhissati. (cakkhāyatanamūlakaṃ)
 
-257. Yassa ghānāyatanaṃ nirujjhissāti tassa rūpāyatanaṃ nirujjhissatīti: āmantā.
+257. Yassa ghānāyatanaṃ nirujjhissati tassa rūpāyatanaṃ nirujjhissatīti: āmantā.
 
 Yassa vā pana rūpāyatanaṃ nirujjhissati tassa ghānāyatanaṃ nirujjhissatīti: pacchimabhavikānaṃ rūpāvacaraṃ upapajjantānaṃ, ye ca rūpāvacaraṃ upapajjitvā parinibbāyissanti, tesaṃ cavantānaṃ tesaṃ rūpāyatanaṃ nirujjhissati. No ca tesaṃ ghānāyatanaṃ nirujjhissati. Itaresaṃ tesaṃ rūpāyatanañca nirujjhissati, ghānāyatanañca nirujjhissati.
 
@@ -1786,7 +1784,7 @@ Yassa vā pana yattha sotāyatanaṃ na nirujjhissati tassa tattha cakkhāyatana
 
 Yassa vā pana yattha ghānāyatanaṃ na nirujjhissati tassa tattha cakkhāyatanaṃ na nirujjhissatīti: rūpāvacarānaṃ tesaṃ tattha ghānāyatanaṃ na nirujjhissati, no ca tesaṃ tattha cakkhāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ asaññasattānaṃ, arūpānaṃ tesaṃ tattha ghānāyatanañca na nirujjhissati, cakkhāyatanañca na nirujjhissati.
 
-284. Yassa yattha cakkhāyatakaṃ na nirujjhissati tassa tattha rūpāyatanaṃ na nirujjhissatīti: asaññasattānaṃ tesaṃ tattha cakkhāyatanaṃ na nirujjhissati, no ca tesaṃ tattha rūpāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ, arūpānaṃ tesaṃ tattha cakkhāyatanañca na nirujjhissati, rūpāyatanañca na nirujjhissati.
+284. Yassa yattha cakkhāyatanaṃ na nirujjhissati tassa tattha rūpāyatanaṃ na nirujjhissatīti: asaññasattānaṃ tesaṃ tattha cakkhāyatanaṃ na nirujjhissati, no ca tesaṃ tattha rūpāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ, arūpānaṃ tesaṃ tattha cakkhāyatanañca na nirujjhissati, rūpāyatanañca na nirujjhissati.
 
 Yassa vā pana yattha rūpāyatanaṃ na nirujjhissati tassa tattha cakkhāyatanaṃ na nirujjhissatīti: āmantā.
 
@@ -1928,7 +1926,7 @@ Yassa vā pana yattha manāyatanaṃ nirujjhittha tassa tattha rūpāyatanaṃ n
 
 Yassa vā pana yattha dhammāyatanaṃ nirujjhittha tassa tattha rūpāyatanaṃ nirujjhatīti: sabbesaṃ upapajjantānaṃ, arūpakānaṃ cavantānaṃ tesaṃ tattha dhammāyatanaṃ nirujjhittha, no ca tesaṃ tattha rūpāyatanaṃ nirujjhati. Sarūpakānaṃ cavantānaṃ tesaṃ tattha dhammāyatanañca nirujjhittha, rūpāyatanañca nirujjhati. (rūpāyatanamūlakaṃ)
 
-309. Yassa yattha manāyatanaṃ nirujjhati tassa tattha dhammātanaṃ nirujjhitthāti: suddhāvāse parinibbantānaṃ tesaṃ tattha manāyatanaṃ nirujjhati, no ca tesaṃ tattha dhammāyatanaṃ nirujjhittha. Itaresaṃ sacittakānaṃ cavantānaṃ tesaṃ tattha manāyatanañca nirujjhati, dhammāyatanañca nirujjhittha.
+309. Yassa yattha manāyatanaṃ nirujjhati tassa tattha dhammāyatanaṃ nirujjhitthāti: suddhāvāse parinibbantānaṃ tesaṃ tattha manāyatanaṃ nirujjhati, no ca tesaṃ tattha dhammāyatanaṃ nirujjhittha. Itaresaṃ sacittakānaṃ cavantānaṃ tesaṃ tattha manāyatanañca nirujjhati, dhammāyatanañca nirujjhittha.
 
 Yassa vā pana yattha dhammāyatanaṃ nirujjhittha tassa tattha manāyatanaṃ nirujjhatīti: sabbesaṃ upapajjantānaṃ, acittakānaṃ cavantānaṃ tesaṃ tattha dhammāyatanaṃ nirujjhittha, no ca tesaṃ tattha manāyatanaṃ nirujjhati. Sacittakānaṃ cavantānaṃ tesaṃ tattha dhammāyatanañca nirujjhittha, manāyatanañca nirujjhati. (manāyatanamūlakaṃ-anuloma puggalokāsa)
 
@@ -2034,7 +2032,7 @@ Yassa vā pana rūpāyatanaṃ -pe-
 
 Yassa vā pana dhammāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ nirujjhatīti: sabbesaṃ upapajjantānaṃ acakkhukānaṃ cavantānaṃ tesaṃ -pe- sacakkhukānaṃ cavantānaṃ tesaṃ -pe-
 
-328. Yassa ghānāyatanaṃ nirujjhati tassa rūpāyatanaṃ nirujjhissatīti: kāmāvacare parinibbantānaṃ, ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ, tesaṃ ghānāyatanaṃ nirujjhati, no ca tesaṃ rūpāyatanaṃ nirujjhissati. Itaresaṃ saghānatānaṃ cavantānaṃ tesaṃ ghānāyatanañca nirujjhati, rūpāyatanañca nirujjhissati.
+328. Yassa ghānāyatanaṃ nirujjhati tassa rūpāyatanaṃ nirujjhissatīti: kāmāvacare parinibbantānaṃ, ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ, tesaṃ ghānāyatanaṃ nirujjhati, no ca tesaṃ rūpāyatanaṃ nirujjhissati. Itaresaṃ saghānakānaṃ cavantānaṃ tesaṃ ghānāyatanañca nirujjhati, rūpāyatanañca nirujjhissati.
 
 Yassa vā pana rūpāyatanaṃ nirujjhissati tassa ghānāyatanaṃ nirujjhatīti: sabbesaṃ upapajjantānaṃ aghānakānaṃ cavantānaṃ tesaṃ rūpāyatanaṃ nirujjhissati, no ca tesaṃ ghānāyatanaṃ nirujjhati. Saghānakānaṃ cavantānaṃ tesaṃ rūpāyatanañca nirujjhissati, ghānāyatanañca nirujjhati.
 
@@ -2134,7 +2132,7 @@ Yassa vā pana ghānāyatanaṃ na nirujjhissati tassa cakkhāyatanaṃ na niruj
 
 345. Yassa cakkhāyatanaṃ na nirujjhati tassa rūpāyatanaṃ na nirujjhissatīti: sabbesaṃ upapajjantānaṃ acakkhukānaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ na nirujjhati, no ca tesaṃ rūpāyatanaṃ na nirujjhissati. Arūpe pacchimabhavikānaṃ tesaṃ cakkhāyatanañca na nirujjhati, rūpāyatanañca na nirujjhissati.
 
-Yassa vā pana rūpāyatanaṃ na nirujjhissati tassa cakkhāyatanaṃ na nirujjhitīti: pañcavokāre parinibbantānaṃ, ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ rūpāyatanaṃ na nirujjhissati, no ca tesaṃ cakkhāyatanaṃ na nirujjhati. Arūpe pacchimabhavikānaṃ tesaṃ rūpāyatanañca na nirujjhissati, cakkhāyatanañca na nirujjhati.
+Yassa vā pana rūpāyatanaṃ na nirujjhissati tassa cakkhāyatanaṃ na nirujjhatīti: pañcavokāre parinibbantānaṃ, ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ rūpāyatanaṃ na nirujjhissati, no ca tesaṃ cakkhāyatanaṃ na nirujjhati. Arūpe pacchimabhavikānaṃ tesaṃ rūpāyatanañca na nirujjhissati, cakkhāyatanañca na nirujjhati.
 
 346. Yassa cakkhāyatanaṃ na nirujjhati tassa manāyatanaṃ -pe- dhammāyatanaṃ na nirujjhissatīti: sabbesaṃ upapajjantānaṃ acakkhukānaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ na nirujjhati, no ca tesaṃ dhammāyatanaṃ na nirujjhissati. Arūpe parinibbantānaṃ tesaṃ cakkhāyatanañca na nirujjhati, dhammāyatanañca na nirujjhissati.
 
@@ -2230,7 +2228,7 @@ Yassa vā pana yattha dhammāyatanaṃ na nirujjhissati tassa tattha rūpāyatan
 
 362. Yassa yattha manāyatanaṃ na nirujjhati tassa tattha dhammāyatanaṃ na nirujjhissatīti: nirujjhissati.
 
-Yassa vā pana yattha dhammāyatanaṃ na nirujjhissati tassa tattha manāyatanaṃ na nirujjhatīti: nirujjhati. (paccunīkapuggalokāsa)
+Yassa vā pana yattha dhammāyatanaṃ na nirujjhissati tassa tattha manāyatanaṃ na nirujjhatīti: nirujjhati. (paccanīkapuggalokāsa)
 
 <p align="center">Paccuppannānāgatavāro.</p>
 
@@ -2368,7 +2366,7 @@ Yassa vā pana yattha ghānāyatanaṃ na nirujjhissati tassa tattha cakkhāyata
 
 ##### *[BJT Page 350]*
 
-387. Yassa yattha cakkhāyatanaṃ ka nirujjhittha tassa tattha rūpāyatanaṃ na nirujjhissatīti: suddhāvāsaṃ upapajjantānaṃ, asaññasattānaṃ tesaṃ tattha cakkhāyatanaṃ na nirujjhittha, no ca tesaṃ tattha rūpāyatanaṃ na nirujjhissati. Suddhāvāse parinibbantānaṃ, arūpānaṃ tesaṃ tattha cakkhāyatanañca na nirujjhittha, rūpāyatanañca na nirujjhissati.
+387. Yassa yattha cakkhāyatanaṃ na nirujjhittha tassa tattha rūpāyatanaṃ na nirujjhissatīti: suddhāvāsaṃ upapajjantānaṃ, asaññasattānaṃ tesaṃ tattha cakkhāyatanaṃ na nirujjhittha, no ca tesaṃ tattha rūpāyatanaṃ na nirujjhissati. Suddhāvāse parinibbantānaṃ, arūpānaṃ tesaṃ tattha cakkhāyatanañca na nirujjhittha, rūpāyatanañca na nirujjhissati.
 
 Yassa vā pana yattha rūpāyatanaṃ na nirujjhissati tassa tattha cakkhāyatanaṃ na nirujjhitthāti: pañcavokāre parinibbantānaṃ tesaṃ tattha rūpāyatanaṃ na nirujjhissati, no ca tesaṃ tattha cakkhāyatanaṃ na nirujjhittha. Suddhāvāse parinibbantānaṃ, arūpānaṃ tesaṃ tattha rūpāyatanañca na nirujjhissati, cakkhāyatanañca na nirujjhittha.
 
@@ -2400,7 +2398,7 @@ Yassa vā pana yattha manāyatanaṃ na nirujjhissati tassa tattha ghānāyatana
 
 ##### *[BJT Page 354]*
 
-392. Yassa yattha ghānāyatanaṃ na nirujjhittha tassa tattha dhammāyatanaṃ na nirujjhissatīti: rūpāvacarānaṃ, arūpāvacarānaṃ tesaṃ tattha ghānāyatanaṃ nirujjhittha, no ca tesaṃ tattha dhammāyatanaṃ na nirujjhissati. Rūpāvacare arūpāvacare parinibbantānaṃ tesaṃ tattha ghānāyatanañca na nirujjhittha, dhammāyatanañca na nirujjhissati.
+392. Yassa yattha ghānāyatanaṃ na nirujjhittha tassa tattha dhammāyatanaṃ na nirujjhissatīti: rūpāvacarānaṃ, arūpāvacarānaṃ tesaṃ tattha ghānāyatanaṃ na nirujjhittha, no ca tesaṃ tattha dhammāyatanaṃ na nirujjhissati. Rūpāvacare arūpāvacare parinibbantānaṃ tesaṃ tattha ghānāyatanañca na nirujjhittha, dhammāyatanañca na nirujjhissati.
 
 Yassa vā pana yattha dhammāyatanaṃ na nirujjhissati, tassa tattha ghānāyatanaṃ na nirujjhitthāti: kāmāvacare parinibbantānaṃ tesaṃ tattha dhammāyatanaṃ na nirujjhissati, no ca tesaṃ tattha ghānāyatanaṃ na nirujjhittha. Rūpāvacare arūpāvacare parinibbantānaṃ tesaṃ tattha dhammāyatanañca na nirujjhissati, ghānāyatanañca na nirujjhittha. (ghānāyatanamūlakaṃ)
 
@@ -2408,7 +2406,7 @@ Yassa vā pana yattha dhammāyatanaṃ na nirujjhissati, tassa tattha ghānāyat
 
 Yassa vā pana yattha manāyatanaṃ na nirujjhissati tassa tattha rūpāyatanaṃ na nirujjhitthāti: pañcavokāre parinibbantānaṃ, asaññasattānaṃ tesaṃ tattha manāyatanaṃ na nirujjhissati, no ca tesaṃ tattha rūpāyatanaṃ na nirujjhittha. Suddhāvāse parinibbantānaṃ, arūpe parinibbantānaṃ tesaṃ tattha manāyatanañca na nirujjhissati, rūpāyatanañca na nirujjhittha.
 
-394. Yassa yattha rūpāyatanaṃ na nirujhittha tassa tattha dhammāyatanaṃ na nirujjhissatīti: suddhāvāsaṃ upapajjantānaṃ, arūpānaṃ tesaṃ tattha rūpāyatanaṃ na nirujjhittha, no ca tesaṃ tattha dhammāyatanaṃ na nirujjhissati. Suddhāvāse parinibbantānaṃ, arūpe parinibbantānaṃ tesaṃ tattha rūpāyatanañca na nirujjhittha, dhammāyatanañca na nirujjhissati.
+394. Yassa yattha rūpāyatanaṃ na nirujjhittha tassa tattha dhammāyatanaṃ na nirujjhissatīti: suddhāvāsaṃ upapajjantānaṃ, arūpānaṃ tesaṃ tattha rūpāyatanaṃ na nirujjhittha, no ca tesaṃ tattha dhammāyatanaṃ na nirujjhissati. Suddhāvāse parinibbantānaṃ, arūpe parinibbantānaṃ tesaṃ tattha rūpāyatanañca na nirujjhittha, dhammāyatanañca na nirujjhissati.
 
 
 <!-- BJT Page 356 -->
@@ -2446,7 +2444,7 @@ Yassa vā pana dhammāyatanaṃ nirujjhati tassa cakkhāyatanaṃ uppajjatīti: 
 
 Yassa vā pana dhammāyatanaṃ nirujjhati tassa manāyatanaṃ uppajjatīti: no. (anulomapuggala)
 
-399. Yattha cakkhāyatanaṃ uppajjati -pe- **(yatthakaṃ** noti na tātabbaṃ **yatthakaṃ** itaresaṃ yatthakānaṃ sadisaṃ kātabbaṃ. **yatthakaṃ** tīsupi vāresu sadisaṃ) (anuloma okāsa)
+399. Yattha cakkhāyatanaṃ uppajjati -pe- **(yatthakaṃ** noti na kātabbaṃ **yatthakaṃ** itaresaṃ yatthakānaṃ sadisaṃ kātabbaṃ. **yatthakaṃ** tīsupi vāresu sadisaṃ) (anuloma okāsa)
 
 400. Yassa yattha manāyatanaṃ uppajjati tassa tattha sotāyatanaṃ nirujjhatīti: no.
 
@@ -2456,7 +2454,7 @@ Yassa vā pana yattha sotāyatanaṃ nirujjhati tassa tattha cakkhāyatanaṃ up
 
 Yassa vā pana yattha dhammāyatanaṃ nirujjhati tassa tattha manāyatanaṃ uppajjatīti: no. (anuloma puggalokāsa)
 
-402. Yassa cakkhāyatanaṃ nūppajjati tassa sotāyatanaṃ na nirujjhatīti: sasotakānaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nūppajjati no ca tesaṃ manāyatanaṃ na nirujjhati. Acakkhukānaṃ upapajjantānaṃ asotakānaṃ cavantānaṃ tesaṃ cakkhāyatanañca nūppajjati sotāyatanañca na nirujjhati.
+402. Yassa cakkhāyatanaṃ nūppajjati tassa sotāyatanaṃ na nirujjhatīti: sasotakānaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nūppajjati no ca tesaṃ sotāyatanaṃ na nirujjhati. Acakkhukānaṃ upapajjantānaṃ asotakānaṃ cavantānaṃ tesaṃ cakkhāyatanañca nūppajjati sotāyatanañca na nirujjhati.
 
 
 <!-- BJT Page 360 -->
@@ -2464,7 +2462,7 @@ Yassa vā pana yattha dhammāyatanaṃ nirujjhati tassa tattha manāyatanaṃ up
 
 ##### *[BJT Page 360]*
 
-Yassa vā pana sotāyatanaṃ na nirujjhati tassa cakkhāyatanaṃ nūppajjatīti: sacakkhukānaṃ upapajjantānaṃ tesaṃ sotāyatanaṃ na nirujjhati, no ca tesaṃ cakkhāyatanaṃ nūppajjati. Asotakānaṃ cavantānaṃ acakkhukānaṃ upajjantānaṃ tesaṃ sotāyatanañca na nirujjhati, cakkhāyatanañca nūppajjati.
+Yassa vā pana sotāyatanaṃ na nirujjhati tassa cakkhāyatanaṃ nūppajjatīti: sacakkhukānaṃ upapajjantānaṃ tesaṃ sotāyatanaṃ na nirujjhati, no ca tesaṃ cakkhāyatanaṃ nūppajjati. Asotakānaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ sotāyatanañca na nirujjhati, cakkhāyatanañca nūppajjati.
 
 403. Yassa cakkhāyatanaṃ nūppajjati tassa ghānāyatanaṃ na nirujjhatīti: saghānakānaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nūppajjati. No ca tesaṃ ghānāyatanaṃ na nirujjhati. Acakkhukānaṃ upapajjantānaṃ aghānakānaṃ cavantānaṃ tesaṃ cakkhāyatanañca nūppajjati, ghānāyatanañca na nirujjhati.
 
@@ -2540,7 +2538,7 @@ Yassa vā pana sotāyatanaṃ nirujjhittha tassa cakkhāyatanaṃ uppajjitthāti
 
 416. Yassa cakkhāyatanaṃ uppajjissati tassa sotāyatanaṃ nirujjhissatīti: āmantā.
 
-Yassa vā pana sotāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ uppajjissatīti: pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca arūpaṃ upapajjitvā parinibbantānaṃ tesaṃ upapajjantānaṃ tesaṃ sotāyatanaṃ nirujjhissati, no ca tesaṃ cakkhāyatanaṃ upapajjissati, itaresaṃ tesaṃ sotāyatanañca nirujjhissati, cakkhāyatanañca uppajjissati.
+Yassa vā pana sotāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ uppajjissatīti: pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca arūpaṃ upapajjitvā parinibbantānaṃ tesaṃ upapajjantānaṃ tesaṃ sotāyatanaṃ nirujjhissati, no ca tesaṃ cakkhāyatanaṃ uppajjissati, itaresaṃ tesaṃ sotāyatanañca nirujjhissati, cakkhāyatanañca uppajjissati.
 
 417. Yassa cakkhāyatanaṃ uppajjissati tassa ghānāyatanaṃ nirujjhissatīti: ye ca rūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ, tesaṃ cakkhāyatanaṃ uppajjissati, no ca tesaṃ, ghānāyatanaṃ nirujjhissati. Itaresaṃ tesaṃ cakkhāyatanañca uppajjissati, ghānāyatanañca nirujjhissati.
 
@@ -2574,7 +2572,7 @@ Yassa vā pana rūpāyatanaṃ nirujjhissati tassa ghānāyatanaṃ uppajjissat�
 
 Yassa vā pana dhammāyatanaṃ nirujjhissati tassa ghānāyatanaṃ uppajjissatīti: pacchimabhavikānaṃ upapajjantānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti, tesaṃ dhammāyatanaṃ nirujjhissati, no ca tesaṃ ghānāyatanaṃ uppajjissati. Itaresaṃ tesaṃ dhammāyatanañca nirujjhissati, ghānāyatanañca uppajjissati. (ghānāyatanamūlakaṃ)
 
-422. Yassa rūpāyatanaṃ uppajjissati tassa manāyatanaṃ -pe- dhammāyatanaṃ nirujjhissatīti:
+422. Yassa rūpāyatanaṃ uppajjissati tassa manāyatanaṃ -pe- dhammāyatanaṃ nirujjhissatīti: āmantā.
 
 Yassa vā pana dhammāyatanaṃ nirujjhissati tassa rūpāyatanaṃ uppajjissatīti: pacchimabhavikānaṃ upapajjantānaṃ, ye ca arūpaṃ upapajjitvā parinibbāyissanti, tesaṃ dhammāyatanaṃ nirujjhissati, no ca tesaṃ rūpāyatanaṃ uppajjissati. Itaresaṃ tesaṃ dhammāyatanañca nirujjhissati, rūpāyatanañca uppajjissati.
 
@@ -2918,7 +2916,7 @@ Yassa vā pana dhammāyatanaṃ na nirujjhissati tassa manāyatanaṃ nūppajjat
 
 Yassa vā pana yattha sotāyatanaṃ na nirujjhissati tassa tattha cakkhāyatanaṃ nūppajjatīti: āmantā.
 
-486. Yassa yattha cakkhāyatanaṃ nūppajjati tassa tattha sotāyatanaṃ na nirujjhissatīti: kāmāvacarā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha cakkhāyatanaṃ nūppajjati, no ca tesaṃ tattha ghānāyatanaṃ na nirujjhissati. Kāmāvacare parinibbantānaṃ rūpāvacarā cavantānaṃ asaññasattānaṃ arūpānaṃ tesaṃ tattha cakkhāyatanañca nūppajjati, ghānāyatanañca na nirujjhissati.
+486. Yassa yattha cakkhāyatanaṃ nūppajjati tassa tattha ghānāyatanaṃ na nirujjhissatīti: kāmāvacarā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha cakkhāyatanaṃ nūppajjati, no ca tesaṃ tattha ghānāyatanaṃ na nirujjhissati. Kāmāvacare parinibbantānaṃ rūpāvacarā cavantānaṃ asaññasattānaṃ arūpānaṃ tesaṃ tattha cakkhāyatanañca nūppajjati, ghānāyatanañca na nirujjhissati.
 
 Yassa vā pana yattha ghānāyatanaṃ na nirujjhissati tassa tattha cakkhāyatanaṃ nūppajjatīti: rūpāvacaraṃ upapajjantānaṃ tesaṃ tattha ghānāyatanaṃ na nirujjhissati, no ca tesaṃ tattha cakkhāyatanaṃ nūppajjati. Kāmāvacare parinibbantānaṃ rūpāvacarā cavantānaṃ asaññasattānaṃ arūpānaṃ tesaṃ tattha ghānāyatanañca na nirujjhissati, cakkhāyatanañca nūppajjati.
 
@@ -2932,7 +2930,7 @@ Yassa vā pana yattha rūpāyatanaṃ na nirujjhissati tassa tattha cakkhāyatan
 
 ##### *[BJT Page 402]*
 
-488. Yassa yattha cakkhāyatanaṃ nūppajjati tassa tattha manāyatanaṃ na nirujjhissatīti: pañcavokārā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ upapapjantānaṃ arūpānaṃ tesaṃ tattha cakkhāyatanaṃ nūppajjati, no ca tesaṃ tattha manāyatanaṃ na nirujjhissati. Parinibbantānaṃ asaññasattānaṃ tesaṃ tattha cakkhāyatanañca nūppajjati, manāyatanañca na nirujjhissati.
+488. Yassa yattha cakkhāyatanaṃ nūppajjati tassa tattha manāyatanaṃ na nirujjhissatīti: pañcavokārā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ arūpānaṃ tesaṃ tattha cakkhāyatanaṃ nūppajjati, no ca tesaṃ tattha manāyatanaṃ na nirujjhissati. Parinibbantānaṃ asaññasattānaṃ tesaṃ tattha cakkhāyatanañca nūppajjati, manāyatanañca na nirujjhissati.
 
 Yassa vā pana yattha manāyatanaṃ na nirujjhissati, tassa tattha cakkhāyatanaṃ nūppajjatīti: āmantā.
 

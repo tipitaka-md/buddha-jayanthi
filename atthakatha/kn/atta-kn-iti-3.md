@@ -1,6 +1,4 @@
-# Tikanipāto
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Itivuttaka-aṭṭhakathā**
+# atta-kn-iti-3
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-iti-3.json`)
 > **BJT Book:** Vol. 20

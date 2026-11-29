@@ -1,6 +1,4 @@
-# 12. Iddhividhaniddeso
-
-**Anya / Visuddhimaggo**
+# anya-vm-12
 
 > **Source:** Buddha Jayanthi Tripitaka (`anya-vm-12.json`)
 > **BJT Book:** Vol. 46

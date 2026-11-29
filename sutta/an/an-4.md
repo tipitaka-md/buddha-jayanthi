@@ -1,6 +1,4 @@
-# 4. Catukkanipāto
-
-**Suttapiṭaka / Aṅguttaranikāyo**
+# an-4
 
 > **Source:** Buddha Jayanthi Tripitaka (`an-4.json`)
 > **BJT Book:** Vol. 23

@@ -1,6 +1,4 @@
-# Cūḷavagga-aṭṭhakathā
-
-**Vinaya aṭṭhakathā**
+# atta-vp-cv
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-vp-cv.json`)
 > **BJT Book:** Vol. 3

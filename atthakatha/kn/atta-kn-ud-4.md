@@ -1,6 +1,4 @@
-# Meghiyavaggo catuttho
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Udāna-aṭṭhakathā**
+# atta-kn-ud-4
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-ud-4.json`)
 > **BJT Book:** Vol. 19

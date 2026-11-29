@@ -1,6 +1,4 @@
-# Nidānavagga-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Saṃyuttanikāyo aṭṭhakathā**
+# atta-sn-2
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-sn-2.json`)
 > **BJT Book:** Vol. 12

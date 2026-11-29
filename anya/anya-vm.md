@@ -1,6 +1,4 @@
-# Visuddhimaggo
-
-**Anya**
+# anya-vm
 
 > **Source:** Buddha Jayanthi Tripitaka (`anya-vm.json`)
 > **BJT Book:** Vol. 45

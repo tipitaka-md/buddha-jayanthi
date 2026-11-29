@@ -1,6 +1,4 @@
-# 21. Asītinipāto
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Jātaka-aṭṭhakathā**
+# atta-kn-jat-21
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-jat-21.json`)
 > **BJT Book:** Vol. 32

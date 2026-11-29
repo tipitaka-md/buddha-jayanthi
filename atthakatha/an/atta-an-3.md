@@ -1,6 +1,4 @@
-# Tikanipāta-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Aṅguttaranikāyo aṭṭhakathā**
+# atta-an-3
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-an-3.json`)
 > **BJT Book:** Vol. 14

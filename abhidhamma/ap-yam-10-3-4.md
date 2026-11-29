@@ -1,6 +1,4 @@
-# Paccuppannātītavāro
-
-**Abhidhammapiṭaka / Yamakappakaraṇaṃ / 10. Indriya yamakaṃ / 3. Pavatti uppādavāro**
+# ap-yam-10-3-4
 
 > **Source:** Buddha Jayanthi Tripitaka (`ap-yam-10-3-4.json`)
 > **BJT Book:** Vol. 54
@@ -27,7 +25,7 @@ Yassa vā pana purisindriyaṃ uppajjittha tassa cakkhundriyaṃ uppajjatī’ti
 
 Yassa cakkhundriyaṃ uppajjati tassa jīvitindriyaṃ uppajjitthā’ti: āmantā.
 
-Yassa vā pana jīvitindriyaṃ uppajjittha tassa cakkhundriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ jīvitindriyaṃ uppajjittha, no ca tesaṃ cakkhundriyaṃ upajjati. Sacakkhukānaṃ upapajjantānaṃ tesaṃ jīvitindriyañca uppajjittha cakkhundriyañca uppajjati.
+Yassa vā pana jīvitindriyaṃ uppajjittha tassa cakkhundriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ jīvitindriyaṃ uppajjittha, no ca tesaṃ cakkhundriyaṃ uppajjati. Sacakkhukānaṃ upapajjantānaṃ tesaṃ jīvitindriyañca uppajjittha cakkhundriyañca uppajjati.
 
 Yassa cakkhundriyaṃ uppajjati tassa somanassindriyaṃ -pe- upekkhindriyaṃ uppajjitthā’ti: āmantā.
 
@@ -41,7 +39,7 @@ Yassa vā pana upekkhindriyaṃ uppajjittha tassa cakkhundriyaṃ uppajjatī’t
 
 Yassa cakkhundriyaṃ uppajjati tassa saddhindriyaṃ -pe- paññindriyaṃ -pe- manindriyaṃ uppajjitthā’ti: āmantā.
 
-Yassa vā pana manindriyaṃ uppajjittha tassa cakkhundriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ manindriyaṃ upapajjittha, no ca tesaṃ cakkhundriyaṃ uppajjati. Sacakkhukānaṃ upapajjantānaṃ tesaṃ manindriyañca uppajjittha. Cakkhundriyañca uppajjati.
+Yassa vā pana manindriyaṃ uppajjittha tassa cakkhundriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ manindriyaṃ uppajjittha, no ca tesaṃ cakkhundriyaṃ uppajjati. Sacakkhukānaṃ upapajjantānaṃ tesaṃ manindriyañca uppajjittha. Cakkhundriyañca uppajjati.
 
 164. Yassa ghānindriyaṃ uppajjati tassa itthindriyaṃ -pe- purisindriyaṃ uppajjitthā’ti: āmantā.
 
@@ -49,7 +47,7 @@ Yassa vā pana purisindriyaṃ uppajjittha tassa ghānindriyaṃ uppajjatī’ti
 
 Yassa ghānindriyaṃ uppajjati tassa jīvitindriyaṃ uppajjitthā’ti: āmantā.
 
-Yassa vā pana jīvitindriyaṃ uppajjittha tassa ghānindriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ jīvitindriyaṃ uppajjittha, no ca tesaṃ ghānindriyaṃ upapajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ jīvitindriyañca uppajjittha, ghānindriyañca uppajjati.
+Yassa vā pana jīvitindriyaṃ uppajjittha tassa ghānindriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ jīvitindriyaṃ uppajjittha, no ca tesaṃ ghānindriyaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ jīvitindriyañca uppajjittha, ghānindriyañca uppajjati.
 
 Yassa ghānindriyaṃ uppajjati tassa somanassindriyaṃ -pe- upekkhindriyaṃ uppajjitthā’ti: āmantā.
 
@@ -123,7 +121,7 @@ Yassa vā pana manindriyaṃ uppajjittha tassa upekkhindriyaṃ uppajjatī’ti:
 
 170. Yassa saddhindriyaṃ uppajjati tassa paññindriyaṃ uppajjitthā’ti: āmantā.
 
-Yassa vā pana paññindriyaṃ uppajjittha tassa saddhindriyaṃ uppajjatī’ti: sabbesaṃ cittassa bhaṅgakkhaṇe saddhāvippayutta cittassa uppādakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ paññindriyaṃ uppajjittha, no ca tesaṃ saddhindriyaṃ uppajjati. Sahetukānaṃ upapajjantānaṃ pavatte saddhāsampayuttacittassa uppādakkhaṇe tesaṃ paññindriyaṃ uppajjittha, saddhindriyañca uppajjati.
+Yassa vā pana paññindriyaṃ uppajjittha tassa saddhindriyaṃ uppajjatī’ti: sabbesaṃ cittassa bhaṅgakkhaṇe saddhāvippayutta cittassa uppādakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ paññindriyaṃ uppajjittha, no ca tesaṃ saddhindriyaṃ uppajjati. Sahetukānaṃ upapajjantānaṃ pavatte saddhāsampayuttacittassa uppādakkhaṇe tesaṃ paññindriyañca uppajjittha, saddhindriyañca uppajjati.
 
 Yassa saddhindriyaṃ uppajjati tassa manindriyaṃ uppajjitthā’ti: āmantā.
 
@@ -157,11 +155,11 @@ Yassa yattha cakkhundriyaṃ uppajjati tassa tattha itthindriyaṃ -pe- purisind
 
 ##### *[BJT Page 310]*
 
-Yassa vā pana yattha purisindriyaṃ uppajjittha tassa tattha cakkhundriyaṃ uppajjatī’ti: kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha purisindriyaṃ uppajjittha, no ca tesaṃ tattha cakkhundriyaṃ uppajjati. Sacakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha purisindriyañca upapajjittha, cakkhundriyañca uppajjati.
+Yassa vā pana yattha purisindriyaṃ uppajjittha tassa tattha cakkhundriyaṃ uppajjatī’ti: kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha purisindriyaṃ uppajjittha, no ca tesaṃ tattha cakkhundriyaṃ uppajjati. Sacakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha purisindriyañca uppajjittha, cakkhundriyañca uppajjati.
 
 Yassa yattha cakkhundriyaṃ uppajjati tassa tattha jīvitindriyaṃ uppajjitthā’ti: suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha cakkhundriyaṃ uppajjati, no ca tesaṃ tattha jīvitindriyaṃ uppajjittha. Itaresaṃ sacakkhukānaṃ[^p310-1] upapajjantānaṃ tesaṃ tattha cakkhundriyañca uppajjati, jīvitindriyañca uppajjittha.
 
-Yassa vā pana yattha jīvitindriyaṃ uppajjittha tassa tattha cakkhundriyaṃ uppajjitī’ti: sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ[^p310-2] tesaṃ tattha jīvitindriyaṃ uppajjittha, no ca tesaṃ tattha cakkhundriyaṃ uppajjati. Sacakkhukānaṃ upapajjantānaṃ tesaṃ tattha jīvitindriyañca uppajjittha, cakkhundriyañca uppajjati.
+Yassa vā pana yattha jīvitindriyaṃ uppajjittha tassa tattha cakkhundriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ[^p310-2] tesaṃ tattha jīvitindriyaṃ uppajjittha, no ca tesaṃ tattha cakkhundriyaṃ uppajjati. Sacakkhukānaṃ upapajjantānaṃ tesaṃ tattha jīvitindriyañca uppajjittha, cakkhundriyañca uppajjati.
 
 Yassa yattha cakkhundriyaṃ uppajjati tassa tattha somanassindriyaṃ uppajjitthā’ti: suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha cakkhundriyaṃ uppajjati, no ca tesaṃ tattha somanassindriyaṃ uppajjittha, itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ tattha cakkhundriyañca uppajjati, somanassindriyañca uppajjittha.
 
@@ -169,7 +167,7 @@ Yassa vā pana yattha somanassindriyaṃ uppajjittha tassa tattha cakkhundriya�
 
 Yassa yattha cakkhundriyaṃ uppajjati tassa tattha upekkhindriyaṃ uppajjitthā’ti: suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha cakkhundriyaṃ uppajjati, no ca tesaṃ tattha upekkhindriyaṃ uppajjittha. Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ tattha cakkhundriyañca uppajjati, upekkhindriyañca uppajjittha.
 
-Yassa vā pana yattha upekkhindriyaṃ uppajjittha tassa tattha cakkhundriyaṃ uppajjatī’ti: pañcavokārā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ arūpānaṃ tesaṃ tattha upekkhindriyaṃ uppajjittha, no ca tesaṃ tattha cakkhundriyaṃ uppajjati. Sacakkhukānaṃ upapajjantānaṃ tesaṃ tattha upekkhīndriyañca uppajjittha, cakkhundriyañca uppajjati.
+Yassa vā pana yattha upekkhindriyaṃ uppajjittha tassa tattha cakkhundriyaṃ uppajjatī’ti: pañcavokārā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ arūpānaṃ tesaṃ tattha upekkhindriyaṃ uppajjittha, no ca tesaṃ tattha cakkhundriyaṃ uppajjati. Sacakkhukānaṃ upapajjantānaṃ tesaṃ tattha upekkhindriyañca uppajjittha, cakkhundriyañca uppajjati.
 
 
 <!-- BJT Page 312 -->
@@ -191,7 +189,7 @@ Yassa vā pana yattha itthindriyaṃ uppajjittha tassa tattha ghānindriyaṃ up
 
 Yassa yattha ghānindriyaṃ uppajjati tassa tattha purisindriyaṃ uppajjitthā’ti: āmantā.
 
-Yassa vā pana yattha purisindriyaṃ uppajjittha tassa tattha cakkhundriyaṃ uppajjatī’ti: kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha purisindriyaṃ uppajjittha, no ca tesaṃ tattha ghānindriyaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ tattha purisindriyañca uppajjittha, ghānindriyañca uppajjati.
+Yassa vā pana yattha purisindriyaṃ uppajjittha tassa tattha ghānindriyaṃ uppajjatī’ti: kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha purisindriyaṃ uppajjittha, no ca tesaṃ tattha ghānindriyaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ tattha purisindriyañca uppajjittha, ghānindriyañca uppajjati.
 
 
 <!-- BJT Page 314 -->
@@ -275,7 +273,7 @@ Yassa vā pana yattha somanassindriyaṃ uppajjittha tassa tattha jīvitindriya�
 
 Yassa yattha jīvitindriyaṃ uppajjati tassa tattha upekkhindriyaṃ uppajjitthā’ti: suddhāvāsaṃ upapajjantānaṃ asaññasattaṃ upapajjantānaṃ tesaṃ tattha jīvitindriyaṃ uppajjati, no ca tesaṃ tattha upekkhindriyaṃ uppajjittha. Itaresaṃ catuvokāraṃ[^p320-2] pañcavokāraṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ tattha jīvitindriyañca uppajjati, upekkhindriyañca uppajjittha.
 
-Yassa vā pana yattha upekkhindriyaṃ uppajjittha tassa tattha jīvitindriyaṃ uppajjatī’ti: catuvokārā pañcavokārā cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ tattha upekkhindriyaṃ uppajjittha, no ca tesaṃ tattha jīvitindriyaṃ uppajjati. Catuvokāraṃ pañcavokāraṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ tattha upekkhīndriyañca uppajjittha, jīvitindriyañca uppajjati.
+Yassa vā pana yattha upekkhindriyaṃ uppajjittha tassa tattha jīvitindriyaṃ uppajjatī’ti: catuvokārā pañcavokārā cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ tattha upekkhindriyaṃ uppajjittha, no ca tesaṃ tattha jīvitindriyaṃ uppajjati. Catuvokāraṃ pañcavokāraṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ tattha upekkhindriyañca uppajjittha, jīvitindriyañca uppajjati.
 
 Yassa yattha jīvitindriyaṃ uppajjati tassa tattha saddhindriyaṃ -pe- paññindriyaṃ -pe- manindriyaṃ uppajjitthā’ti: suddhāvāsaṃ upapajjantānaṃ asaññasattaṃ upapajjantānaṃ tesaṃ tattha jīvitindriyaṃ uppajjati, no ca tesaṃ tattha manindriyaṃ uppajjittha. Itaresaṃ catuvokāraṃ pañcavokāraṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ tattha jīvitindriyañca uppajjati, manindriyañca uppajjittha.
 
@@ -293,9 +291,9 @@ Yassa vā pana yattha upekkhindriyaṃ uppajjittha tassa tattha somanassindriya�
 
 Yassa yattha somanassindriyaṃ uppajjati tassa tattha saddhindriyaṃ -pe- paññindriyaṃ -pe- manindriyaṃ uppajjitthā’ti: āmantā.
 
-Yassa vā pana yattha manindriyaṃ uppajjittha tassa tattha somanassindriyaṃ uppajjatī’ti: sabbesaṃ cittassa bhaṅgakkhaṇe somanassavippayuttacittassa uppādakkhaṇe tesaṃ tattha manindriyaṃ uppajjittha, no ca tesaṃ tattha somanassa sampayutta cittassa uppādakkhaṇe tesaṃ tattha somanassindriyaṃ uppajjati. Somanassena upapajjantānaṃ pavatte somanassa sampayutta cittassa uppādakkhaṇe tesaṃ tattha manindriyañca uppajjittha, somanassindriyañca uppajjati.
+Yassa vā pana yattha manindriyaṃ uppajjittha tassa tattha somanassindriyaṃ uppajjatī’ti: sabbesaṃ cittassa bhaṅgakkhaṇe somanassavippayuttacittassa uppādakkhaṇe tesaṃ tattha manindriyaṃ uppajjittha, no ca tesaṃ tattha somanassindriyaṃ uppajjati. Somanassena upapajjantānaṃ pavatte somanassa sampayutta cittassa uppādakkhaṇe tesaṃ tattha manindriyañca uppajjittha, somanassindriyañca uppajjati.
 
-187. Yassa yattha upekkhīndriyaṃ uppajjati tassa tattha saddhindriyaṃ uppajjitthā’ti: suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha upekkhindriyaṃ uppajjati, no ca tesaṃ tattha saddhindriyaṃ uppajjittha. Itaresaṃ upekkhāya upapajjantānaṃ pavatte upekkhāsampayutta cittassa uppādakkhaṇe tesaṃ tattha upekkhindriyañca uppajjati, saddhindriyañca uppajjittha.
+187. Yassa yattha upekkhindriyaṃ uppajjati tassa tattha saddhindriyaṃ uppajjitthā’ti: suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha upekkhindriyaṃ uppajjati, no ca tesaṃ tattha saddhindriyaṃ uppajjittha. Itaresaṃ upekkhāya upapajjantānaṃ pavatte upekkhāsampayutta cittassa uppādakkhaṇe tesaṃ tattha upekkhindriyañca uppajjati, saddhindriyañca uppajjittha.
 
 Yassa vā pana yattha saddhindriyaṃ uppajjittha tassa tattha upekkhindriyaṃ uppajjatī’ti: sabbesaṃ cittassa bhaṅgakkhaṇe upekkhāvippayuttacittassa uppādakkhaṇe tesaṃ tattha saddhindriyaṃ uppajjittha, no ca tesaṃ tattha upekkhindriyaṃ uppajjati. Upekkhāya upapajjantānaṃ pavatte upekkhāsampayutta cittassa uppādakkhaṇe tesaṃ tattha saddhindriyañca uppajjittha, upekkhindriyañca uppajjati.
 
@@ -313,7 +311,7 @@ Yassa yattha upekkhindriyaṃ uppajjati tassa tattha manindriyaṃ uppajjitthā�
 
 Yassa vā pana yattha manindriyaṃ uppajjittha tassa tattha upekkhindriyaṃ uppajjatī’ti: sabbesaṃ cittassa bhaṅgakkhaṇe upekkhāvippayuttacittassa uppādakkhaṇe tesaṃ tattha manindriyaṃ uppajjittha, no ca tesaṃ tattha upekkhindriyaṃ uppajjati. Upekkhāya upapajjantānaṃ pavatte upekkhāsampayuttacittassa uppādakkhaṇe tesaṃ tattha manindriyañca uppajjittha, upekkhindriyañca uppajjati.
 
-188. Yassa yattha saddhindriyaṃ uppajjati tassa tattha paññindriyaṃ uppajjitthā’ti: suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha saddhindriyaṃ uppajjati, no ca tesaṃ tattha paññindriyaṃ uppajjittha. Itaresaṃ sahetukānaṃ pavatte saddhāsampayuttacittassa uppādakkhaṇe tesaṃ tattha saddhindriyañca uppajjati, paññindriyañca uppajjittha.
+188. Yassa yattha saddhindriyaṃ uppajjati tassa tattha paññindriyaṃ uppajjitthā’ti: suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha saddhindriyaṃ uppajjati, no ca tesaṃ tattha paññindriyaṃ uppajjittha. Itaresaṃ sahetukānaṃ upapajjantānaṃ pavatte saddhāsampayuttacittassa uppādakkhaṇe tesaṃ tattha saddhindriyañca uppajjati, paññindriyañca uppajjittha.
 
 Yassa vā pana yattha paññindriyaṃ uppajjittha tassa tattha saddhindriyaṃ uppajjatī’ti: sabbesaṃ cittassa bhaṅgakkhaṇe saddhāvippayuttacittassa uppādakkhaṇe tesaṃ tattha paññindriyaṃ uppajjittha, no ca tesaṃ tattha saddhindriyaṃ uppajjati. Sahetukānaṃ upapajjantānaṃ pavatte saddhāsampayuttacittassa uppādakkhaṇe tesaṃ tattha paññindriyañca uppajjittha, saddhindriyañca uppajjati.
 
@@ -423,7 +421,7 @@ Yassa ghānindriyaṃ uppajjati tassa jīvitindriyaṃ uppajjissatī’ti: pacch
 
 Yassa vā pana jīvitindriyaṃ uppajjissati tassa ghānindriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ jīvitindriyaṃ uppajjissati, no ca tesaṃ ghānindriyaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ jīvitindriyañca uppajjissati, ghānindriyañca uppajjati.
 
-Yassa ghānindriyaṃ uppajjati tassa somanassindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ, ye ca saghānakā upekkhāya upapajjitvā parinibbāyissanti tesaṃ uppajjantānaṃ tesaṃ ghānindriyaṃ uppajjati, no ca tesaṃ somanassindriyaṃ uppajjissati. Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyañca uppajjati, somanassindriyañca uppajjissati.
+Yassa ghānindriyaṃ uppajjati tassa somanassindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ, ye ca saghānakā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ uppajjati, no ca tesaṃ somanassindriyaṃ uppajjissati. Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyañca uppajjati, somanassindriyañca uppajjissati.
 
 Yassa vā pana somanassindriyaṃ uppajjissati tassa ghānindriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ, aghānakānaṃ upapajjantānaṃ tesaṃ somanassindriyaṃ uppajjissati, no ca tesaṃ ghānindriyaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ somanassindriyañca uppajjissati, ghānindriyañca uppajjati.
 
@@ -435,15 +433,15 @@ Yassa vā pana somanassindriyaṃ uppajjissati tassa ghānindriyaṃ uppajjatī�
 
 Yassa ghānindriyaṃ uppajjati tassa upekkhindriyaṃ uppajjissatī’ti. Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ, ye ca saghānakā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ uppajjati, no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyañca uppajjati, upekkhindriyañca uppajjissati.
 
-Yassa vā pana upekkhindriyaṃ uppajjissati tassa ghānindriyaṃ uppajjissatī’ti: sabbesaṃ cavantānaṃ, aghānakānaṃ upapajjantānaṃ tesaṃ upekkhindriyaṃ uppajjissati, no ca tesaṃ ghānindriyaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ upekkhindriyañca uppajjissati, ghānindriyañca uppajjati.
+Yassa vā pana upekkhindriyaṃ uppajjissati tassa ghānindriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ, aghānakānaṃ upapajjantānaṃ tesaṃ upekkhindriyaṃ uppajjissati, no ca tesaṃ ghānindriyaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ upekkhindriyañca uppajjissati, ghānindriyañca uppajjati.
 
 Yassa ghānindriyaṃ uppajjati tassa saddhindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ ghānindriyaṃ uppajjati, no ca tesaṃ saddhindriyaṃ uppajjissati. Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyañca uppajjati, saddhindriyañca uppajjissati.
 
 Yassa vā pana saddhindriyaṃ uppajjissati tassa ghānindriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ, aghānakānaṃ upapajjantānaṃ tesaṃ saddhindriyaṃ uppajjissati, no ca tesaṃ ghānindriyaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ saddhindriyañca uppajjissati. Ghānindriyañca uppajjati.
 
-Yassa ghānindriyaṃ uppajjati tassa pañññindriyaṃ -pe- manindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ ghānindriyaṃ uppajjati, no ca tesaṃ manindriyaṃ uppajjissati, itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyañca uppajjati, manindriyañca uppajjissati.
+Yassa ghānindriyaṃ uppajjati tassa paññindriyaṃ -pe- manindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ ghānindriyaṃ uppajjati, no ca tesaṃ manindriyaṃ uppajjissati, itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyañca uppajjati, manindriyañca uppajjissati.
 
-Yassa vā pana manindriyaṃ uppajjissati tassa ghānindriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ, aghānakānaṃ upapajjantānaṃ tesaṃ manindriyaṃ uppajjissati, no ca tesaṃ ghānindriyaṃ uppajjati, saghānakānaṃ upapajjantānaṃ tesaṃ manindriyañca upapajjissati ghānindriyañca uppajjati.
+Yassa vā pana manindriyaṃ uppajjissati tassa ghānindriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ, aghānakānaṃ upapajjantānaṃ tesaṃ manindriyaṃ uppajjissati, no ca tesaṃ ghānindriyaṃ uppajjati, saghānakānaṃ upapajjantānaṃ tesaṃ manindriyañca uppajjissati ghānindriyañca uppajjati.
 
 219. Yassa itthindriyaṃ uppajjati tassa purisindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ yā ca itthiyo[^p336-1] rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti, yā ca itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tāsaṃ upapajjantīnaṃ tāsaṃ itthindriyaṃ uppajjati, no ca tāsaṃ purisindriyaṃ uppajjissati. Itaresaṃ itthīnaṃ upapajjantīnaṃ tāsaṃ itthindriyañca uppajjati, purisindriyañca uppajjissati.
 
@@ -461,7 +459,7 @@ Yassa vā pana jīvitindriyaṃ uppajjissati tassa itthindriyaṃ uppajjatī’t
 
 Yassa itthindriyaṃ uppajjati tassa somanassindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ, yā ca itthiyo upekkhāya upapajjitvā parinibbāyissanti tāsaṃ upapajjantīnaṃ tāsaṃ itthindriyaṃ uppajjati, no ca tāsaṃ somanassindriyaṃ uppajjissati. Itarāsaṃ itthīnaṃ upapajjantīnaṃ tāsaṃ itthindriyañca uppajjati, somanassindriyañca uppajjissati.
 
-Yassa vā pana somanasisindriyaṃ uppajjissati tassa itthindriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ na itthīnaṃ upapajjantānaṃ tesaṃ somanassindriyaṃ uppajjissati, no ca tesaṃ itthindriyaṃ uppajjati. Itthīnaṃ upapajjantīnaṃ tāsaṃ somanassindriyañca uppajjissati, itthindriyañca uppajjati.
+Yassa vā pana somanassindriyaṃ uppajjissati tassa itthindriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ na itthīnaṃ upapajjantānaṃ tesaṃ somanassindriyaṃ uppajjissati, no ca tesaṃ itthindriyaṃ uppajjati. Itthīnaṃ upapajjantīnaṃ tāsaṃ somanassindriyañca uppajjissati, itthindriyañca uppajjati.
 
 Yassa itthindriyaṃ uppajjati tassa upekkhindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ, yā ca itthiyo somanassena upapajjitvā parinibbāyissanti tāsaṃ upapajjantīnaṃ tāsaṃ itthindriyaṃ uppajjati, no ca tāsaṃ upekkhindriyaṃ uppajjissati. Itarāsaṃ itthīnaṃ upapajjantīnaṃ tāsaṃ itthindriyañca uppajjati, upekkhindriyañca uppajjissati.
 
@@ -493,7 +491,7 @@ Yassa purisindriyaṃ uppajjati tassa somanassindriyaṃ uppajjatī’ti: pacchi
 
 ##### *[BJT Page 342]*
 
-Yassa vā pana somanassindriyaṃ uppajjissati tassa purisindriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ na purisānaṃ upapajjantānaṃ tesaṃ somanassindriyaṃ purisindriyaṃ uppajjissati, no ca tesaṃ purisindriyaṃ uppajjati. Purisānaṃ upapajjantānaṃ tesaṃ somanassindriyañca uppajjissati, purisindriyañca uppajjati.
+Yassa vā pana somanassindriyaṃ uppajjissati tassa purisindriyaṃ uppajjatī’ti: sabbesaṃ cavantānaṃ na purisānaṃ upapajjantānaṃ tesaṃ somanassindriyaṃ uppajjissati, no ca tesaṃ purisindriyaṃ uppajjati. Purisānaṃ upapajjantānaṃ tesaṃ somanassindriyañca uppajjissati, purisindriyañca uppajjati.
 
 Yassa purisindriyaṃ uppajjati tassa upekkhindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ purisānaṃ upapajjantānaṃ, ye ca purisā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ purisindriyaṃ uppajjati, no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ purisānaṃ upapajjantānaṃ tesaṃ purisindriyañca uppajjati, upekkhindriyañca uppajjissati.
 
@@ -505,7 +503,7 @@ Yassa vā pana saddhindriyaṃ uppajjissati tassa purisindriyaṃ uppajjatī’t
 
 Yassa purisindriyaṃ uppajjati tassa paññindriyaṃ -pe- manindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ purisānaṃ upapajjantānaṃ tesaṃ purisindriyaṃ uppajjati, no ca tesaṃ manindriyaṃ uppajjissati. Itaresaṃ purisānaṃ upapajjantānaṃ tesaṃ purisindriyañca uppajjati, manindriyañca uppajjissati.
 
-Yassa vā pana manindriyaṃ uppajajjissati tassa purisindriyaṃ uppajjati: sabbesaṃ cavantānaṃ, na purisānaṃ upapajjantānaṃ tesaṃ manindriyaṃ uppajjissati, no ca tesaṃ purisindriyaṃ uppajjati, purisānaṃ upapajjantānaṃ tesaṃ manindriyañca uppajjissati, purisindriyañca uppajjati.
+Yassa vā pana manindriyaṃ uppajjissati tassa purisindriyaṃ uppajjati: sabbesaṃ cavantānaṃ, na purisānaṃ upapajjantānaṃ tesaṃ manindriyaṃ uppajjissati, no ca tesaṃ purisindriyaṃ uppajjati, purisānaṃ upapajjantānaṃ tesaṃ manindriyañca uppajjissati, purisindriyañca uppajjati.
 
 
 <!-- BJT Page 344 -->
@@ -533,13 +531,13 @@ Yassa vā pana manindriyaṃ uppajjissati tassa jīvitindriyaṃ uppajjatī’ti
 
 222. Yassa somanassindriyaṃ uppajjati tassa upekkhindriyaṃ uppajjissatī’ti: somanassa sampayutta pacchimacittassa uppādakkhaṇe, yassa cittassa anantarā somanassa sampayutta pacchimacittaṃ uppajjissati tassa cittassa uppādakkhaṇe tesaṃ somanassindriyaṃ uppajjati, no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ somanassena upapajjantānaṃ pavatte somanassasampayuttacittassa uppādakkhaṇe tesaṃ somanassindriyañca uppajjati. Upekkhindriyañca uppajjissati.
 
-Yassa vā pana upekkhindriyaṃ uppajjissati tassa somanassindriyaṃ uppajjatī’ti: sabbesaṃ cittassa[^p346-1] bhaṅgakkhaṇe, somanassacittasampayutta cittassa uppādakkhaṇe, nirodhasamāpannānaṃ asaññasattānaṃ[^p346-2] tesaṃ upekkhindriyaṃ uppajjissati, no ca tesaṃ somanassindriyaṃ uppajjati. Somanassena upapajjantānaṃ pavatte somanassa sampayuttacittassa uppādakkhaṇe tesaṃ upekkhindriyañca uppajjissati. Somanassindriyañca uppajjati.
+Yassa vā pana upekkhindriyaṃ uppajjissati tassa somanassindriyaṃ uppajjatī’ti: sabbesaṃ cittassa[^p346-1] bhaṅgakkhaṇe, somanassavippayutta cittassa uppādakkhaṇe, nirodhasamāpannānaṃ asaññasattānaṃ[^p346-2] tesaṃ upekkhindriyaṃ uppajjissati, no ca tesaṃ somanassindriyaṃ uppajjati. Somanassena upapajjantānaṃ pavatte somanassa sampayuttacittassa uppādakkhaṇe tesaṃ upekkhindriyañca uppajjissati. Somanassindriyañca uppajjati.
 
 Yassa somanassindriyaṃ uppajjati tassa saddhindriyaṃ -pe- paññindriyaṃ -pe- manindriyaṃ uppajjissatī’ti: somanassa sampayutta pacchimacittassa uppādakkhaṇe tesaṃ somanassindriyaṃ uppajjati, no ca tesaṃ manindriyaṃ uppajjissati. Itaresaṃ somanassena upapajjantānaṃ pavatte somanassasampayuttacittassa uppādakkhaṇe tesaṃ somanassindriyañca uppajjati, manindriyañca uppajjissati.
 
 Yassa vā pana manindriyaṃ uppajjissati tassa somanassindriyaṃ uppajjatī’ti: sabbesaṃ cittassa[^p346-3] bhaṅgakkhaṇe, somanassavippayuttacittassa uppādakkhaṇe, nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ manindriyaṃ uppajjissati, no ca tesaṃ somanassindriyaṃ uppajjati. Somanassena upapajjantānaṃ, pavatte somanassa sampayutta cittassa uppādakkhaṇe tesaṃ manindriyañca uppajjissati, somanassindriyañca uppajjati.
 
-223. Yassa upekkhīndriyaṃ uppajjati tassa saddhindriyaṃ uppajjissatī’ti: upekkhāsampayuttapacchimacittassa uppādakkhaṇe tesaṃ upekkhindriyaṃ uppajjati, no ca tesaṃ saddhindriyaṃ uppajjissati. Itaresaṃ upekkhāya upapajjantānaṃ pavatte upekkhāsampayuttacittassa uppādakkhaṇe tesaṃ upekkhīndriyañca uppajjati, saddhindriyañca uppajjissati.
+223. Yassa upekkhindriyaṃ uppajjati tassa saddhindriyaṃ uppajjissatī’ti: upekkhāsampayuttapacchimacittassa uppādakkhaṇe tesaṃ upekkhindriyaṃ uppajjati, no ca tesaṃ saddhindriyaṃ uppajjissati. Itaresaṃ upekkhāya upapajjantānaṃ pavatte upekkhāsampayuttacittassa uppādakkhaṇe tesaṃ upekkhindriyañca uppajjati, saddhindriyañca uppajjissati.
 
 
 <!-- BJT Page 348 -->
@@ -551,7 +549,7 @@ Yassa vā pana saddhindriyaṃ uppajjissati tassa upekkhindriyaṃ uppajjatī’
 
 Yassa upekkhindriyaṃ uppajjati tassa paññindriyaṃ -pe- manindriyaṃ uppajjissatī’ti: upekkhāsampayuttapacchimacittassa uppādakkhaṇe tesaṃ upekkhindriyaṃ uppajjati, no ca tesaṃ manindriyaṃ uppajjissati. Itaresaṃ upekkhāya upapajjantānaṃ pavatte upekkhāsampayuttacittassa uppādakkhaṇe tesaṃ upekkhindriyañca uppajjati, manindriyañca uppajjissati.
 
-Yassa vā pana manindriyaṃ uppajjissati tassa upekkhindriyaṃ uppajajatī’ti: sabbesaṃ cittassa bhaṅgakkhaṇe, upekkhāvippayutta cittassa uppādakkhaṇe. Nirodhasamāpannānaṃ, asaññasattānaṃ tesaṃ manindriyaṃ uppajjissati, no ca tesaṃ upekkhindriyaṃ uppajjati. Upekkhāya upapajjantānaṃ pavatte upekkhāsampayuttacittassa uppādakkhaṇe tesaṃ manindriyañca uppajjissati, upekkhindriyañca uppajjati.
+Yassa vā pana manindriyaṃ uppajjissati tassa upekkhindriyaṃ uppajjatī’ti: sabbesaṃ cittassa bhaṅgakkhaṇe, upekkhāvippayutta cittassa uppādakkhaṇe. Nirodhasamāpannānaṃ, asaññasattānaṃ tesaṃ manindriyaṃ uppajjissati, no ca tesaṃ upekkhindriyaṃ uppajjati. Upekkhāya upapajjantānaṃ pavatte upekkhāsampayuttacittassa uppādakkhaṇe tesaṃ manindriyañca uppajjissati, upekkhindriyañca uppajjati.
 
 224. Yassa saddhindriyaṃ uppajjati tassa paññindriyaṃ -pe- manindriyaṃ uppajjissatī’ti: pacchimacittassa uppādakkhaṇe tesaṃ saddhindriyaṃ uppajjati, no ca tesaṃ manindriyaṃ uppajjissati itaresaṃ sahetukānaṃ upapajjantānaṃ pavatte saddhāsampayutta cittassa[^p348-1] uppādakkhaṇe tesaṃ saddhindriyañca uppajjati, manindriyañca uppajjissati.
 
@@ -575,7 +573,7 @@ Yassa vā pana yattha sotindriyaṃ uppajjissati tassa tattha cakkhundriyaṃ up
 
 Yassa yattha cakkhundriyaṃ uppajjati tassa tattha ghānindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ, rūpāvacaraṃ upapajjantānaṃ tesaṃ tattha cakkhundriyaṃ uppajjati, no ca tesaṃ tattha ghānindriyaṃ uppajjissati. Itaresaṃ sacakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha cakkhundriyañca uppajjati, ghānindriyañca uppajjissati.
 
-Yassa vā pana yattha ghānindriyaṃ uppajjissati tassa tattha cakkhundriyaṃ uppajjatī’ti: kāmāvacarā cavantānaṃ, acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha ghānindriyaṃ uppajjissati, no ca tesaṃ tattha cakkhundriyaṃ uppajjati. Sacakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha ghānindriyañca uppajjisti, cakkhundriyañca uppajjati.
+Yassa vā pana yattha ghānindriyaṃ uppajjissati tassa tattha cakkhundriyaṃ uppajjatī’ti: kāmāvacarā cavantānaṃ, acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha ghānindriyaṃ uppajjissati, no ca tesaṃ tattha cakkhundriyaṃ uppajjati. Sacakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha ghānindriyañca uppajjissati, cakkhundriyañca uppajjati.
 
 Yassa yattha cakkhundriyaṃ uppajjati tassa tattha itthindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ, rūpāvacaraṃ upapajjantānaṃ, ye ca purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ tattha cakkhundriyaṃ uppajjati, no ca tesaṃ tattha itthindriyaṃ uppajjissati. Itaresaṃ sacakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha cakkhundriyañca uppajjati, itthindriyañca uppajjissati.
 
@@ -647,7 +645,7 @@ Yassa vā pana yattha somanassindriyaṃ uppajjissati tassa tattha ghānindriya�
 
 Yassa yattha ghānindriyaṃ uppajjati tassa tattha upekkhindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ, ye ca saghānakā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ tattha ghānindriyaṃ uppajjati, no ca tesaṃ tattha upekkhindriyaṃ uppajjissati. Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ tattha ghānindriyañca uppajjati, upekkhindriyañca uppajjissati.
 
-Yassa vā pana yattha upekkhindriyaṃ uppajjissati tassa tattha ghānindriyaṃ uppajjatī’ti: kāmāvacarā cavantānaṃ, aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ, rūpāvacarānaṃ, arūpāvacarānaṃ tesaṃ tattha upekkhindriyaṃ uppajjati. No ca tesaṃ tattha ghānindriyaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ tattha upekkhindriyañca uppajjissati, ghānindriyañca uppajjati.
+Yassa vā pana yattha upekkhindriyaṃ uppajjissati tassa tattha ghānindriyaṃ uppajjatī’ti: kāmāvacarā cavantānaṃ, aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ, rūpāvacarānaṃ, arūpāvacarānaṃ tesaṃ tattha upekkhindriyaṃ uppajjissati. No ca tesaṃ tattha ghānindriyaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ tattha upekkhindriyañca uppajjissati, ghānindriyañca uppajjati.
 
 Yassa yattha ghānindriyaṃ uppajjati tassa tattha saddhindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha ghānindriyaṃ uppajjati, no ca tesaṃ tattha saddhindriyaṃ uppajjissati. Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ tattha ghānindriyañca uppajjati, saddhindriyañca uppajjissati.
 
@@ -713,7 +711,7 @@ Yassa yattha purisindriyaṃ uppajjati tassa tattha somanassindriyaṃ uppajjiss
 
 Yassa vā pana yattha somanassindriyaṃ uppajjissati tassa tattha purisindriyaṃ uppajjatī’ti: kāmāvacarā cavantānaṃ, na purisānaṃ kāmāvacaraṃ upapajjantānaṃ, rūpāvacarānaṃ tesaṃ tattha somanassindriyaṃ uppajjissati, no ca tesaṃ tattha purisindriyaṃ uppajjati. Purisānaṃ upapajjantānaṃ tesaṃ tattha somanassindriyañca uppajjissati, purisindriyañca uppajjati.
 
-Yassa yattha purisindriyaṃ uppajjati tassa tattha upekkhindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ purisānaṃ upapajjantānaṃ, ye ca purisā somanassena uppajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ tattha purisindriyaṃ uppajjati, no ca tesaṃ tattha upekkhindriyaṃ uppajjissati. Itaresaṃ purisānaṃ upapajjantānaṃ tesaṃ tattha purisindriyañca uppajjati, upekkhindriyañca uppajjissati.
+Yassa yattha purisindriyaṃ uppajjati tassa tattha upekkhindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ purisānaṃ upapajjantānaṃ, ye ca purisā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ tattha purisindriyaṃ uppajjati, no ca tesaṃ tattha upekkhindriyaṃ uppajjissati. Itaresaṃ purisānaṃ upapajjantānaṃ tesaṃ tattha purisindriyañca uppajjati, upekkhindriyañca uppajjissati.
 
 Yassa vā pana yattha upekkhindriyaṃ uppajjissati tassa tattha purisindriyaṃ uppajjatī’ti: kāmāvacarā cavantānaṃ, na purisānaṃ kāmāvacaraṃ upapajjantānaṃ, rūpāvacarānaṃ, arūpāvacarānaṃ tesaṃ tattha upekkhindriyaṃ uppajjissati, no ca tesaṃ tattha purisindriyaṃ uppajjati. Purisānaṃ upapajjantānaṃ tesaṃ tattha upekkhindriyañca uppajjissati, purisindriyañca uppajjati.
 
@@ -721,7 +719,7 @@ Yassa yattha purisindriyaṃ uppajjati tassa tattha saddhindriyaṃ -pe- paññi
 
 Yassa vā pana yattha manindriyaṃ uppajjissati tassa tattha purisindriyaṃ uppajjatī’ti: kāmāvacarā cavantānaṃ, na purisānaṃ kāmāvacaraṃ upapajjantānaṃ, rūpāvacarānaṃ, arūpāvacarānaṃ tesaṃ tattha manindriyaṃ uppajjissati, no ca tesaṃ tattha purisindriyaṃ uppajjati. Purisānaṃ upapajjantānaṃ tesaṃ tattha manindriyañca uppajjissati, purisindriyañca uppajjati.
 
-239. Yassa yattha jīvitindriyaṃ uppajjati tassa tattha somanassindriyaṃ uppajjissatī’ti: pacchimacittassa[^p366-1] uppādakkhaṇe, yassacittassa anantarā upekkhāsampayutta pacchimacittaṃ uppajjissati tassa cittassa uppādakkhaṇe, asaññasattaṃ upapajjantānaṃ tesaṃ tattha jīvitindriyaṃ uppajjati, no ca tesaṃ tattha somanassindriyaṃ uppajjissati. Itaresaṃ catuvokāraṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ tattha jīvitindriyañca uppajjati, somanassindriyañca uppajjissati.
+239. Yassa yattha jīvitindriyaṃ uppajjati tassa tattha somanassindriyaṃ uppajjissatī’ti: pacchimacittassa[^p366-1] uppādakkhaṇe, yassacittassa anantarā upekkhāsampayutta pacchimacittaṃ uppajjissati tassa cittassa uppādakkhaṇe, asaññasattaṃ upapajjantānaṃ tesaṃ tattha jīvitindriyaṃ uppajjati, no ca tesaṃ tattha somanassindriyaṃ uppajjissati. Itaresaṃ catuvokāraṃ pañcavokāraṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ tattha jīvitindriyañca uppajjati, somanassindriyañca uppajjissati.
 
 
 <!-- BJT Page 368 -->
@@ -729,7 +727,7 @@ Yassa vā pana yattha manindriyaṃ uppajjissati tassa tattha purisindriyaṃ up
 
 ##### *[BJT Page 368]*
 
-Yassa vā pana yattha somanassindriyaṃ uppajjissati tassa tattha jīvitindriyaṃ uppajjatī’ti: catravokārā pañcavokārā cavantānaṃ, pavatte cittassa bhaṅgakkhaṇe tesaṃ tattha somanassindriyaṃ uppajjissati, no ca tesaṃ tattha jīvitindriyaṃ uppajjati. Catuvokāraṃ pañcavokāraṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ tattha somanassindriyañca uppajjissati, jīvitindriyañca uppajjati.
+Yassa vā pana yattha somanassindriyaṃ uppajjissati tassa tattha jīvitindriyaṃ uppajjatī’ti: catuvokārā pañcavokārā cavantānaṃ, pavatte cittassa bhaṅgakkhaṇe tesaṃ tattha somanassindriyaṃ uppajjissati, no ca tesaṃ tattha jīvitindriyaṃ uppajjati. Catuvokāraṃ pañcavokāraṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ tattha somanassindriyañca uppajjissati, jīvitindriyañca uppajjati.
 
 Yassa yattha jīvitindriyaṃ uppajjati tassa tattha upekkhindriyaṃ uppajjissatī’ti: pacchimacittassa[^p368-1] uppādakkhaṇe, yassa cittassa anantarā somanassa sampayutta pacchimacittaṃ uppajjissati tassa cittassa uppādakkhaṇe, asaññasattaṃ upapajjantānaṃ tesaṃ tattha jīvitindriyaṃ uppajjati, no ca tesaṃ tattha upekkhindriyaṃ uppajjissati. Itaresaṃ catuvokāraṃ pañcavokāraṃ upapajjantānaṃ, pavatte cittassa uppādakkhaṇe tesaṃ tattha jīvitindriyañca uppajjati, upekkhindriyañca uppajjissati.
 
@@ -783,11 +781,11 @@ Yassa vā pana yattha manindriyaṃ uppajjissati tassa tattha saddhindriyaṃ up
 
 243. Yassa yattha paññindriyaṃ uppajjati tassa tattha manindriyaṃ uppajjissatī’ti: pacchimacittassa uppādakkhaṇe tesaṃ tattha paññindriyaṃ uppajjati, no ca tesaṃ tattha manindriyaṃ uppajjissati. Itaresaṃ ñāṇasampayuttānaṃ upapajjantānaṃ, pavatte ñāṇasampayuttacittassa uppādakkhaṇe tesaṃ tattha paññindriyañca uppajjati manindriyañca uppajjissati.
 
-Yassa vā pana yattha manindriyaṃ uppajjissati tassa tattha paññindriyaṃ uppajjatī’ti: sabbesaṃ cittassa bhaṅgakkhaṇe, ñāṇavippayuttacittassa uppādakkhaṇe tesaṃ tattha manindriyaṃ uppajjissati no ca tesaṃ tattha paññindriyaṃ uppajjati. Ñāṇasampayuttānaṃ upapajjantānaṃ, pavatte ñāṇasampayuttacittassa uppādakkhaṇe tesaṃ tattha manindriyañca uppajjati, paññindriyañca uppajjati. (anuloma puggalokāsa).
+Yassa vā pana yattha manindriyaṃ uppajjissati tassa tattha paññindriyaṃ uppajjatī’ti: sabbesaṃ cittassa bhaṅgakkhaṇe, ñāṇavippayuttacittassa uppādakkhaṇe tesaṃ tattha manindriyaṃ uppajjissati no ca tesaṃ tattha paññindriyaṃ uppajjati. Ñāṇasampayuttānaṃ upapajjantānaṃ, pavatte ñāṇasampayuttacittassa uppādakkhaṇe tesaṃ tattha manindriyañca uppajjissati, paññindriyañca uppajjati. (anuloma puggalokāsa).
 
 244. Yassa cakkhundriyaṃ na uppajjati tassa sotindriyaṃ na uppajjissatī’ti: sabbesaṃ cavantānaṃ, acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ na uppajjati, no ca tesaṃ sotindriyaṃ na uppajjissati. Pañcavokāre[^p374-1] parinibbantānaṃ, arūpe pacchimabhavikānaṃ, ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhundriyañca na uppajjati, sotindriyañca na uppajjissati.
 
-Yassa vā pana sotindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjatī’ti: pacchimabhavikānaṃ pañcavokāraṃ[^p374-2] upapajjantānaṃ, ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ[^p374-3] upapajjantānaṃ tesaṃ sotindriyaṃ na uppajjissati, no ca tesaṃ cakkhundriyaṃ naṃ uppajjati. Pañcavokāre parinibbantānaṃ, arūpe pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ sotindriyañca na uppajjissati, cakkhundriyañca na uppajjati.
+Yassa vā pana sotindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjatī’ti: pacchimabhavikānaṃ pañcavokāraṃ[^p374-2] upapajjantānaṃ, ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ[^p374-3] upapajjantānaṃ tesaṃ sotindriyaṃ na uppajjissati, no ca tesaṃ cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ, arūpe pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ sotindriyañca na uppajjissati, cakkhundriyañca na uppajjati.
 
 
 <!-- BJT Page 376 -->
@@ -815,7 +813,7 @@ Yassa vā pana purisindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjat
 
 Yassa cakkhundriyaṃ na uppajjati tassa jīvitindriyaṃ na uppajjissatī’ti: sabbesaṃ cavantānaṃ, acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ na uppajjati, no ca tesaṃ jīvitindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ, arūpe pacchimabhavikānaṃ tesaṃ cakkhundriyañca na uppajjati, jīvitindriyañca na uppajjissati.
 
-Yassa vā pana jīvitindriyaṃ na upajjissati tassa cakkhundriyaṃ na uppajjatī’ti: pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ, tesaṃ jīvitindriyaṃ na uppajjissati, no ca tesaṃ cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ, arūpe pacchimabhavikānaṃ tesaṃ jīvitindriyañca na uppajjissati, cakkhundriyañca na uppajjati.
+Yassa vā pana jīvitindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjatī’ti: pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ, tesaṃ jīvitindriyaṃ na uppajjissati, no ca tesaṃ cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ, arūpe pacchimabhavikānaṃ tesaṃ jīvitindriyañca na uppajjissati, cakkhundriyañca na uppajjati.
 
 Yassa cakkhundriyaṃ na uppajjati tassa somanassindriyaṃ na uppajjissatī’ti: sabbesaṃ cavantānaṃ, acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ na uppajjati, no ca tesaṃ somanassindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ, arūpe pacchimabhavikānaṃ, ye ca upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhundriyañca na uppajjati, somanassindriyañca na uppajjissati.
 
@@ -875,7 +873,7 @@ Yassa vā pana somanassindriyaṃ na uppajjissati tassa ghānindriyaṃ na uppaj
 
 Yassa ghānindriyaṃ na uppajjati tassa upekkhindriyaṃ na uppajjissatī’ti: sabbesaṃ cavantānaṃ, aghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ na uppajjati. No ca tesaṃ upekkhindriyaṃ na uppajjissati. Kāmāvacare parinibbantānaṃ, rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānindriyañca na uppajjati, upekkhindriyañca na uppajjissati.
 
-Yassa vā pana upekkhindriyaṃ na uppajjissati tassa ghānindriyaṃ na uppajjatī’ti: pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ, ye ca saghānakā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ upekkhindriyaṃ na uppajjissati, no ca tesaṃ ghānindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ. Rūpāvacare arūpāvacare pacchimabhavikānaṃ, ye ca somanassesena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ upekkhindriyañca na uppajjissati, ghānindriyañca na uppajjati.
+Yassa vā pana upekkhindriyaṃ na uppajjissati tassa ghānindriyaṃ na uppajjatī’ti: pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ, ye ca saghānakā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ upekkhindriyaṃ na uppajjissati, no ca tesaṃ ghānindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ. Rūpāvacare arūpāvacare pacchimabhavikānaṃ, ye ca somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ upekkhindriyañca na uppajjissati, ghānindriyañca na uppajjati.
 
 Yassa ghānindriyaṃ na uppajjati tassa saddhindriyaṃ -pe- paññindriyaṃ -pe- manindriyaṃ na uppajjissatī’ti: sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ na uppajjati, no ca tesaṃ manindriyaṃ na uppajjissati. Kāmāvacare parinibbantānaṃ, rūpāvacare arūpāvacare pacchimabhavikānaṃ tesaṃ ghānindriyañca na uppajjati, manindriyañca na uppajjissati.
 
@@ -941,7 +939,7 @@ Yassa purisindriyaṃ na uppajjati tassa saddhindriyaṃ -pe- paññindriyaṃ -
 
 Yassa vā pana manindriyaṃ na uppajjissati tassa purisindriyaṃ na uppajjatī’ti: pacchimabhavikānaṃ purisānaṃ upapajjantānaṃ tesaṃ manindriyaṃ na uppajjissati, no ca tesaṃ purisindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ, rūpāvacare arūpāvacare pacchimabhavikānaṃ tesaṃ manindriyañca na uppajjissati, purisindriyañca na uppajjati.
 
-248. Yassa jīvitindriyaṃ na uppajjati tassa somanassindriyaṃ na uppajjissatī’ti: sabbesaṃ cavantāna, pavatte cittassa bhaṅgakkhaṇe tesaṃ jīvitindriyaṃ na uppajjati, no ca tesaṃ somanassindriyaṃ na uppajjissati, pacchimacittassa bhaṅgakkhaṇe yassa cittassa anantarā upekkhāsampayuttapacchimacittaṃ uppajjissati tassa cittassa bhaṅgakkhaṇe tesaṃ jīvitindriyañca na uppajjati, somanassindriyañca na uppajjissati.
+248. Yassa jīvitindriyaṃ na uppajjati tassa somanassindriyaṃ na uppajjissatī’ti: sabbesaṃ cavantānaṃ, pavatte cittassa bhaṅgakkhaṇe tesaṃ jīvitindriyaṃ na uppajjati, no ca tesaṃ somanassindriyaṃ na uppajjissati, pacchimacittassa bhaṅgakkhaṇe yassa cittassa anantarā upekkhāsampayuttapacchimacittaṃ uppajjissati tassa cittassa bhaṅgakkhaṇe tesaṃ jīvitindriyañca na uppajjati, somanassindriyañca na uppajjissati.
 
 Yassa vā pana somanassindriyaṃ na uppajjissati tassa jīvitindriyaṃ na uppajjatī’ti: pacchimacittassa uppādakkhaṇe, yassa cittassa anantarā upekkhāsampayuttapacchimacittaṃ uppajjissati tassa cittassa uppādakkhaṇe tesaṃ somanassindriyaṃ na uppajjissati, no ca tesaṃ jīvitindriyaṃ na uppajjati. Pacchimacittassa bhaṅgakkhaṇe, yassa cittassa anantarā upekkhāsampayuttapacchimacittaṃ uppajjissati tassa cittassa bhaṅgakkhaṇe tesaṃ somanassindriyañca na uppajjissati, jīvitindriyañca na uppajjati.
 
@@ -987,7 +985,7 @@ Yassa vā pana saddhindriyaṃ na uppajjissati tassa upekkhindriyaṃ na uppajja
 
 ##### *[BJT Page 400]*
 
-Yassa upekkhindriyaṃ na uppajjati tassa paññindriyaṃ -pe- manindriyaṃ na uppajjissatī’ti: sabbesaṃ cittassa bhaṅgakkhaṇe, upekkhā vippayuttayuttassa uppādakkhaṇe, nirodhasamāpannānaṃ, asaññasattānaṃ tesaṃ upekkhindriyaṃ na uppajjati, no ca tesaṃ manindriyaṃ na uppajjissati. Upekkhāsampayuttapacchimacittassa bhaṅgakkhaṇe, somanassasampayuttapacchimacittasamaṅgīnaṃ tesaṃ upekkhindriyañca na uppajjati. Manindriyañca na uppajjissati.
+Yassa upekkhindriyaṃ na uppajjati tassa paññindriyaṃ -pe- manindriyaṃ na uppajjissatī’ti: sabbesaṃ cittassa bhaṅgakkhaṇe, upekkhāvippayuttacittassa uppādakkhaṇe, nirodhasamāpannānaṃ, asaññasattānaṃ tesaṃ upekkhindriyaṃ na uppajjati, no ca tesaṃ manindriyaṃ na uppajjissati. Upekkhāsampayuttapacchimacittassa bhaṅgakkhaṇe, somanassasampayuttapacchimacittasamaṅgīnaṃ tesaṃ upekkhindriyañca na uppajjati. Manindriyañca na uppajjissati.
 
 Yassa vā pana manindriyaṃ na uppajjissati tassa upekkhindriyaṃ na uppajjatī’ti: upekkhāsampayuttapacchimacittassa uppādakkhaṇe tesaṃ manindriyaṃ na uppajjissati, no ca tesaṃ upekkhindriyaṃ na uppajjati. Upekkhāsampayuttapacchimacittassa bhaṅgakkhaṇe, somanassasampayuttapacchimacittasamaṅgīnaṃ tesaṃ manindriyañca na uppajjissati, upekkhindriyañca na uppajjati.
 
@@ -1011,7 +1009,7 @@ Yassa vā pana manindriyaṃ na uppajjissati tassa paññindriyaṃ na uppajjat�
 
 253-261. Yattha cakkhundriyaṃ -pe- (paccanīka okāsa).
 
-262. Yassa yattha cakkhundriyaṃ na uppajjati tassa tattha sotindriyaṃ na uppajjissatī’ti: pañcavokāre cavantānaṃ, acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha cakkhundriyaṃ na uppajjati, no ca tesaṃ tattha sotindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ, asaññasattānaṃ, arūpānaṃ tesaṃ tattha cakkhundriyañca na uppajjati, sotindriyañca na uppajjissatī.
+262. Yassa yattha cakkhundriyaṃ na uppajjati tassa tattha sotindriyaṃ na uppajjissatī’ti: pañcavokāre cavantānaṃ, acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha cakkhundriyaṃ na uppajjati, no ca tesaṃ tattha sotindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ, asaññasattānaṃ, arūpānaṃ tesaṃ tattha cakkhundriyañca na uppajjati, sotindriyañca na uppajjissati.
 
 Yassa vā pana yattha sotindriyaṃ na uppajjissati tassa tattha cakkhundriyaṃ na uppajjatī’ti: pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ tesaṃ tattha sotindriyaṃ na uppajjissati, no ca tesaṃ tattha cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ, asaññasattānaṃ, arūpānaṃ tesaṃ tattha sotindriyañca na uppajjissati, cakkhundriyañca na uppajjati.
 
@@ -1045,9 +1043,9 @@ Yassa vā pana yattha jīvitindriyaṃ na uppajjissati tassa tattha cakkhundriya
 
 Yassa yattha cakkhundriyaṃ na uppajjati tassa tattha somanassindriyaṃ na uppajjissatī’ti: pañcavokārā cavantānaṃ, acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha cakkhundriyaṃ na uppajjati, no ca tesaṃ tattha somanassindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ, asaññasattānaṃ, arūpānaṃ, ye ca sacakkhukā upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ tattha cakkhundriyañca na uppajjati, somanassindriyañca na uppajjissati.
 
-Yassa vā pana yattha somanassindriyaṃ na uppajjissati tassa tattha cakkhundriyaṃ na uppajjatī’ti: pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ, ye ca sacakkhukā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ tattha somanassindriyaṃ na uppajjissati, no ca tesaṃ tattha cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ, asaññasattānaṃ, arūpānaṃ, ye ca sacakkhukā upekkhāya upapajajitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ tattha somanassindriyañca na uppajjissati, cakkhundriyañca na uppajjati.
+Yassa vā pana yattha somanassindriyaṃ na uppajjissati tassa tattha cakkhundriyaṃ na uppajjatī’ti: pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ, ye ca sacakkhukā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ tattha somanassindriyaṃ na uppajjissati, no ca tesaṃ tattha cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ, asaññasattānaṃ, arūpānaṃ, ye ca sacakkhukā upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ tattha somanassindriyañca na uppajjissati, cakkhundriyañca na uppajjati.
 
-Yassa yattha cakkhundriyaṃ na uppajjati tassa tattha upekkhindriyaṃ na uppajjissatī’ti: pañcavokārā cavantānaṃ, acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ, arūpānaṃ tesaṃ tattha cakkhundriyaṃ na uppajjati, no ca tesaṃ tattha upekkhindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ, arūpe pacchimabhavikānaṃ, asaññasattānaṃ, ye ca sacakkhukā somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ tattha cakkhundriyañca na uppajjati, upekkhīndriyañca na uppajjissati.
+Yassa yattha cakkhundriyaṃ na uppajjati tassa tattha upekkhindriyaṃ na uppajjissatī’ti: pañcavokārā cavantānaṃ, acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ, arūpānaṃ tesaṃ tattha cakkhundriyaṃ na uppajjati, no ca tesaṃ tattha upekkhindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ, arūpe pacchimabhavikānaṃ, asaññasattānaṃ, ye ca sacakkhukā somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ tattha cakkhundriyañca na uppajjati, upekkhindriyañca na uppajjissati.
 
 
 <!-- BJT Page 408 -->
@@ -1057,7 +1055,7 @@ Yassa yattha cakkhundriyaṃ na uppajjati tassa tattha upekkhindriyaṃ na uppaj
 
 Yassa vā pana yattha upekkhindriyaṃ na uppajjissati tassa tattha cakkhundriyaṃ na uppajjatī’ti: pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ, ye ca sacakkhukā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ tattha upekkhindriyaṃ na uppajjissati, no ca tesaṃ tattha cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ, arūpe pacchimabhavikānaṃ asaññasattānaṃ, ye ca sacakkhukā somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ tattha upekkhindriyañca na uppajjissati, cakkhundriyañca na uppajjati.
 
-Yassa yattha cakkhundriyaṃ na uppajjati tassa tattha saddhindriyaṃ na uppajjissatī’ti: pañcavokārā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ, arūpānaṃ tesaṃ tattha cakkhundriyaṃ na uppajjati, no ca tesaṃ tattha saddhindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ, arūpe pacchimabhavikānaṃ asaññasattānaṃ, tesaṃ tattha cakvundriyañca na uppajjati, saddhindriyañca na uppajjissati.
+Yassa yattha cakkhundriyaṃ na uppajjati tassa tattha saddhindriyaṃ na uppajjissatī’ti: pañcavokārā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ, arūpānaṃ tesaṃ tattha cakkhundriyaṃ na uppajjati, no ca tesaṃ tattha saddhindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ, arūpe pacchimabhavikānaṃ asaññasattānaṃ, tesaṃ tattha cakkhundriyañca na uppajjati, saddhindriyañca na uppajjissati.
 
 Yassa vā pana yattha saddhindriyaṃ na uppajjissati tassa tattha cakkhundriyaṃ na uppajjatī’ti. Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ tesaṃ tattha saddhindriyaṃ na uppajjissati. No ca tesaṃ tattha cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ, arūpe pacchimabhavikānaṃ, asaññasattānaṃ tesaṃ tattha saddhindriyañca na uppajjissati, cakkhundriyañca na uppajjati.
 
@@ -1119,7 +1117,7 @@ Yassa vā pana yattha manindriyaṃ na uppajjissati tassa tattha ghānindriyaṃ
 
 ##### *[BJT Page 416]*
 
-Yassa vā pana yattha purisindriyaṃ na uppajjissati tassa tattha itthindriyaṃ na uppajjatī’ti: pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ, yā ca itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tāsaṃ upapajjantīnaṃ tāsaṃ tattha purisindriyaṃ na uppajjissati, kāmāvacare parinibbantānaṃ, rūpāvacarānaṃ, arūpāvacarānaṃ, yā ca itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tāsaṃ cavantīnaṃ tesaṃ tattha purisindriyañca na uppajjissati, itthindriyañca na uppajjati.
+Yassa vā pana yattha purisindriyaṃ na uppajjissati tassa tattha itthindriyaṃ na uppajjatī’ti: pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ, yā ca itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tāsaṃ upapajjantīnaṃ tāsaṃ tattha purisindriyaṃ na uppajjissati, no ca tāsaṃ tattha itthindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ, rūpāvacarānaṃ, arūpāvacarānaṃ, yā ca itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tāsaṃ cavantīnaṃ tesaṃ tattha purisindriyañca na uppajjissati, itthindriyañca na uppajjati.
 
 Yassa yattha itthindriyaṃ na uppajjati tassa tattha jīvitindriyaṃ na uppajjissatī’ti: kāmāvacarā cavantānaṃ, na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ, rūpāvacarānaṃ, arūpāvacarānaṃ tesaṃ tattha itthindriyaṃ na uppajjati, no ca tesaṃ tattha jīvitindriyaṃ na uppajjissati. Kāmāvacare parinibbantānaṃ, rūpāvacare arūpāvacare pacchimabhavikānaṃ tesaṃ tattha itthindriyañca na uppajjati, jīvitindriyañca na uppajjissati.
 
@@ -1135,9 +1133,9 @@ Yassa vā pana yattha somanassindriyaṃ na uppajjissati tassa tattha itthindriy
 
 ##### *[BJT Page 418]*
 
-Yassa yattha itthindriyaṃ na uppajjati tassa tattha upekkhindriyaṃ na uppajjissatī’ti: kāmāvacarā cavantānaṃ, na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ, rūpāvacarānaṃ tesaṃ tattha itthindriyaṃ na uppajjati, no ca tesaṃ tattha upekkhindriyaṃ na uppajjissati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ, asaññasattānaṃ, ye ca somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ tattha itthindriyañca na uppajjati, upekkhindriyañca na uppajjissati.
+Yassa yattha itthindriyaṃ na uppajjati tassa tattha upekkhindriyaṃ na uppajjissatī’ti: kāmāvacarā cavantānaṃ, na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ, rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha itthindriyaṃ na uppajjati, no ca tesaṃ tattha upekkhindriyaṃ na uppajjissati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ, asaññasattānaṃ, ye ca somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ tattha itthindriyañca na uppajjati, upekkhindriyañca na uppajjissati.
 
-Yassa vā pana yattha upekkhindriyaṃ na uppajjissati tassa tattha itthindriyaṃ na uppajjatī’ti: pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ, yā ca itthiyo somanassena upapajjitvā parinibbāyissanti tāsaṃ upapajjantīnaṃ tāsaṃ tattha upekkhindriyaṃ na uppajjissati, no ca tāsaṃ tattha itthindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ, rūpāvacare arūpāvacare pacchimabhavikānaṃ, asaññasattānaṃ, arūpānaṃ, ye ca somanassena upapajjitvā parinibbāyissanti, tesaṃ cavantānaṃ tesaṃ tattha upekkhindriyañca na uppajjissati, itthindriyañca na uppajjati.
+Yassa vā pana yattha upekkhindriyaṃ na uppajjissati tassa tattha itthindriyaṃ na uppajjatī’ti: pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ, yā ca itthiyo somanassena upapajjitvā parinibbāyissanti tāsaṃ upapajjantīnaṃ tāsaṃ tattha upekkhindriyaṃ na uppajjissati, no ca tāsaṃ tattha itthindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ, rūpāvacare arūpāvacare pacchimabhavikānaṃ, asaññasattānaṃ, ye ca somanassena upapajjitvā parinibbāyissanti, tesaṃ cavantānaṃ tesaṃ tattha upekkhindriyañca na uppajjissati, itthindriyañca na uppajjati.
 
 Yassa yattha itthindriyaṃ na uppajjati tassa tattha saddhindriyaṃ na uppajjissatī’ti: kāmāvacarā cavantānaṃ, na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ, rūpāvacarānaṃ, arūpāvacarānaṃ tesaṃ tattha itthindriyaṃ na uppajjati, no ca tesaṃ tattha saddhindriyaṃ na uppajjissati, kāmāvacare parinibbantānaṃ, rūpāvacare arūpāvacare pacchimabhavikānaṃ asaññasattānaṃ tesaṃ tattha itthindriyañca na uppajjati. Saddhindriyañca na uppajjissati.
 
@@ -1219,7 +1217,7 @@ Yassa vā pana yattha upekkhindriyaṃ na uppajjissati tassa tattha somanassindr
 
 Yassa yattha somanassindriyaṃ na uppajjati tassa tattha saddhindriyaṃ -pe- paññindriyaṃ -pe- manindriyaṃ na uppajjissatī’ti: sabbesaṃ cittassa bhaṅgakkhaṇe, somanassavippayuttacittassa uppādakkhaṇe tesaṃ tattha somanassindriyaṃ na uppajjati, no ca tesaṃ tattha manindriyaṃ na uppajjissati. Somanassasampayuttapacchimacittassa bhaṅgakkhaṇe, upekkhāsampayuttapacchimacittasamaṅgīnaṃ, asaññasattānaṃ tesaṃ tattha somanassindriyañca na uppajjati, manindriyañca na uppajjissati.
 
-Yassa vā pana yattha manindriyaṃ na uppajjissatī tassa tattha somanassindriyaṃ na uppajjatī’ti: somanassasampayuttapacchimacittassa uppādakkhaṇe tesaṃ tattha manindriyaṃ na uppajjissati, no ca tesaṃ tattha somanassindriyaṃ na uppajjati. Somanassasampayutta pacchimacittassa bhaṅgakkhaṇe, upekkhāsampayuttapacchimacitta samaṅgīnaṃ, asaññasattānaṃ tesaṃ tattha manindriyañca na uppajjissati, somanassindriyañca na uppajjati.
+Yassa vā pana yattha manindriyaṃ na uppajjissati tassa tattha somanassindriyaṃ na uppajjatī’ti: somanassasampayuttapacchimacittassa uppādakkhaṇe tesaṃ tattha manindriyaṃ na uppajjissati, no ca tesaṃ tattha somanassindriyaṃ na uppajjati. Somanassasampayutta pacchimacittassa bhaṅgakkhaṇe, upekkhāsampayuttapacchimacitta samaṅgīnaṃ, asaññasattānaṃ tesaṃ tattha manindriyañca na uppajjissati, somanassindriyañca na uppajjati.
 
 
 <!-- BJT Page 430 -->
@@ -1291,7 +1289,7 @@ Yassa cakkhundriyaṃ uppajjittha tassa somanassindriyaṃ uppajjissatī’ti: p
 
 Yassa vā pana somanassindriyaṃ uppajjissati tassa cakkhundriyaṃ uppajjitthā’ti: āmantā.
 
-Yassa cakkhundriyaṃ uppajjittha tassa upekkhindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ, ye ca somanassena uppajjitvā parinibbāyissanti tesaṃ cakkhundriyaṃ uppajjittha, no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ cakkhundriyañca uppajjittha. Upekkhindriyañca uppajjissati.
+Yassa cakkhundriyaṃ uppajjittha tassa upekkhindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ, ye ca somanassena upapajjitvā parinibbāyissanti tesaṃ cakkhundriyaṃ uppajjittha, no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ cakkhundriyañca uppajjittha. Upekkhindriyañca uppajjissati.
 
 Yassa vā pana upekkhindriyaṃ uppajjissati tassa cakkhundriyaṃ uppajjitthā’ti: āmantā.
 
@@ -1323,7 +1321,7 @@ Yassa vā pana somanassindriyaṃ uppajjissati tassa ghānindriyaṃ uppajjitth�
 
 Yassa ghānindriyaṃ uppajjittha tassa upekkhindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ, ye ca somanassena upapajjitvā parinibbāyissanti, tesaṃ ghānindriyaṃ uppajjittha, no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ ghānindriyañca uppajjittha, upekkhindriyañca uppajjissati.
 
-Yassa vā pana upekkhīndriyaṃ uppajjissati tassa ghānindriyaṃ uppajjitthā’ti: āmantā.
+Yassa vā pana upekkhindriyaṃ uppajjissati tassa ghānindriyaṃ uppajjitthā’ti: āmantā.
 
 Yassa ghānindriyaṃ uppajjittha tassa saddhindriyaṃ -pe- paññindriyaṃ, manindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ tesaṃ ghānindriyaṃ uppajjittha, no ca tesaṃ manindriyaṃ uppajjissati. Itaresaṃ ghānindriyañca uppajjittha, manindriyañca uppajjissati.
 
@@ -1333,7 +1331,7 @@ Yassa vā pana manindriyaṃ uppajjissati tassa ghānindriyaṃ uppajjitthā’t
 
 Yassa vā pana purisindriyaṃ uppajjissati tassa itthindriyaṃ uppajjitthā’ti: āmantā.
 
-Yassa itthindriyaṃ uppajjittha tassa jīvitindriyaṃ upajjissatī’ti: pacchimabhavikānaṃ, tesaṃ itthindriyaṃ uppajjittha, no ca tesaṃ jīvitindriyaṃ uppajjissati. Itaresaṃ itthindriyañca uppajjittha, jīvitindriyañca uppajjissati.
+Yassa itthindriyaṃ uppajjittha tassa jīvitindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ, tesaṃ itthindriyaṃ uppajjittha, no ca tesaṃ jīvitindriyaṃ uppajjissati. Itaresaṃ itthindriyañca uppajjittha, jīvitindriyañca uppajjissati.
 
 
 <!-- BJT Page 440 -->
@@ -1347,7 +1345,7 @@ Yassa itthindriyaṃ uppajjittha tassa somanassindriyaṃ uppajjissatī’ti: pa
 
 Yassa vā pana somanassindriyaṃ uppajjissati tassa itthindriyaṃ uppajjitthā’ti: āmantā.
 
-Yassa itthindriyaṃ uppajjittha tassa upekkhindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ, ye ca somanassena upapajjitvā parinibbāyissanti, tesaṃ itthindriyaṃ uppajjittha, no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ itthindriyañca uppajjittha, upekkhīndriyañca uppajjissati.
+Yassa itthindriyaṃ uppajjittha tassa upekkhindriyaṃ uppajjissatī’ti: pacchimabhavikānaṃ, ye ca somanassena upapajjitvā parinibbāyissanti, tesaṃ itthindriyaṃ uppajjittha, no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ itthindriyañca uppajjittha, upekkhindriyañca uppajjissati.
 
 Yassa vā pana upekkhindriyaṃ uppajjissati tassa itthindriyaṃ uppajjitthā’ti: āmantā.
 
@@ -1387,7 +1385,7 @@ Yassa vā pana somanassindriyaṃ uppajjissati tassa jīvitindriyaṃ uppajjitth
 
 Yassa jīvitindriyaṃ uppajjittha tassa upekkhindriyaṃ uppajjissatī’ti: pacchimacittasamaṅgīnaṃ, yassa cittassa anantarā somanassasampayutta pacchimacittaṃ uppajjissati[^p442-1] tesaṃ jīvitindriyaṃ uppajjittha, no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ jīvitindriyañca uppajjittha, upekkhindriyañca uppajjissati.
 
-Yassa vā pana upekkhindriyaṃ upajjissati tassa jīvitindriyaṃ uppajjitthā’ti: āmantā.
+Yassa vā pana upekkhindriyaṃ uppajjissati tassa jīvitindriyaṃ uppajjitthā’ti: āmantā.
 
 
 <!-- BJT Page 444 -->
@@ -1415,7 +1413,7 @@ Yassa vā pana manindriyaṃ uppajjissati tassa somanassindriyaṃ uppajjitthā�
 
 Yassa vā pana manindriyaṃ uppajjissati tassa upekkhindriyaṃ uppajjitthā’ti: āmantā.
 
-278. Yassa saddhindriyaṃ uppajittha tassa paññindriyaṃ -pe- manindriyaṃ uppajjissatī’ti: pacchimacittasamaṅgīnaṃ tesaṃ saddhindriyaṃ uppajjittha, no ca tesaṃ manindriyaṃ uppajjissati. Itaresaṃ saddhindriyañca uppajjittha, manindriyañca uppajjissati.
+278. Yassa saddhindriyaṃ uppajjittha tassa paññindriyaṃ -pe- manindriyaṃ uppajjissatī’ti: pacchimacittasamaṅgīnaṃ tesaṃ saddhindriyaṃ uppajjittha, no ca tesaṃ manindriyaṃ uppajjissati. Itaresaṃ saddhindriyañca uppajjittha, manindriyañca uppajjissati.
 
 
 <!-- BJT Page 446 -->
@@ -1455,7 +1453,7 @@ Yassa vā pana yattha purisindriyaṃ uppajjissati tassa tattha cakkhundriyaṃ 
 
 Yassa yattha cakkhundriyaṃ uppajjittha tassa tattha jīvitindriyaṃ uppajjissatī’ti: pañcavokāre pacchimabhavikānaṃ tesaṃ tattha cakkhundriyaṃ uppajjittha, no ca tesaṃ tattha jīvitindriyaṃ uppajjissati. Itaresaṃ pañcavokārānaṃ tesaṃ tattha cakkhundriyañca uppajjittha, jīvitindriyañca uppajjissati.
 
-Yassa vā pana yattha jīvitindriyaṃ upapajjissati tassa tattha cakkhundriyaṃ uppajjitthā’ti: asaññasattānaṃ, arūpānaṃ tesaṃ tattha jīvitindriyaṃ uppajjissati, no ca tesaṃ tattha cakkhundriyaṃ uppajjittha, pañcavokārānaṃ tesaṃ tattha jīvitindriyañca uppajjissati, cakkhundriyañca uppajjittha.
+Yassa vā pana yattha jīvitindriyaṃ uppajjissati tassa tattha cakkhundriyaṃ uppajjitthā’ti: asaññasattānaṃ, arūpānaṃ tesaṃ tattha jīvitindriyaṃ uppajjissati, no ca tesaṃ tattha cakkhundriyaṃ uppajjittha, pañcavokārānaṃ tesaṃ tattha jīvitindriyañca uppajjissati, cakkhundriyañca uppajjittha.
 
 Yassa yattha cakkhundriyaṃ uppajjittha tassa tattha somanassindriyaṃ uppajjissatī’ti: pañcavokāre pacchimabhavikānaṃ, ye ca sacakkhukā upekkhāya upapajjitvā parinibbāyissanti tesaṃ tattha cakkhundriyaṃ uppajjittha, no ca tesaṃ tattha somanassindriyaṃ uppajjissati. Itaresaṃ pañcavokārānaṃ tesaṃ tattha cakkhundriyañca uppajjittha, somanassindriyañca uppajjissati.
 
@@ -1517,9 +1515,9 @@ Yassa vā pana yattha saddhindriyaṃ uppajjissati tassa tattha ghānindriyaṃ 
 
 Yassa yattha ghānindriyaṃ uppajjittha tassa tattha paññindriyaṃ -pe- manindriyaṃ uppajjissatī’ti: kāmāvacare pacchimabhavikānaṃ tesaṃ tattha ghānindriyaṃ uppajjittha, no ca tesaṃ tattha manindriyaṃ uppajjissati. Itaresaṃ kāmāvacarānaṃ tesaṃ tattha ghānindriyañca uppajjittha, manindriyañca uppajjissati.
 
-Yassa vā pana yattha saddhindriyaṃ uppajjissati tassa tattha ghānindriyaṃ uppajjitthā’ti: rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha manindriyaṃ uppajjissati, no ca tesaṃ tattha ghānindriyaṃ uppajjittha, kāmāvacarānaṃ tesaṃ tattha manindriyañca uppajjissati, ghānindriyañca uppajjittha.
+Yassa vā pana yattha manindriyaṃ uppajjissati tassa tattha ghānindriyaṃ uppajjitthā’ti: rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha manindriyaṃ uppajjissati, no ca tesaṃ tattha ghānindriyaṃ uppajjittha, kāmāvacarānaṃ tesaṃ tattha manindriyañca uppajjissati, ghānindriyañca uppajjittha.
 
-291. Yassa yattha itthindriyaṃ uppajjittha tassa tattha purisindriyaṃ kāmāvacare pacchimabhavikānaṃ, yā ca itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ tattha itthindriyaṃ uppajjittha, no ca tesaṃ tattha purisindriyaṃ uppajjissati. Itaresaṃ kāmāvacarānaṃ tesaṃ tattha itthindriyañca uppajjittha, purisindriyañca uppajjissati.
+291. Yassa yattha itthindriyaṃ uppajjittha tassa tattha purisindriyaṃ uppajjissatī’ti: kāmāvacare pacchimabhavikānaṃ, yā ca itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ tattha itthindriyaṃ uppajjittha, no ca tesaṃ tattha purisindriyaṃ uppajjissati. Itaresaṃ kāmāvacarānaṃ tesaṃ tattha itthindriyañca uppajjittha, purisindriyañca uppajjissati.
 
 Yassa vā pana yattha purisindriyaṃ uppajjissati tassa tattha itthindriyaṃ uppajjitthā’ti: āmantā.
 
@@ -1533,7 +1531,7 @@ Yassa yattha itthindriyaṃ uppajjittha tassa tattha jīvitindriyaṃ uppajjissa
 
 Yassa vā pana yattha jīvitindriyaṃ uppajjissati tassa tattha itthindriyaṃ uppajjitthā’ti: rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha jīvitindriyaṃ uppajjissati, no ca tesaṃ tattha itthindriyaṃ uppajjittha, kāmāvacarānaṃ tesaṃ tattha jīvitindriyañca uppajjissati, itthindriyañca uppajjittha.
 
-Yassa yattha itthindriyaṃ uppajjittha tassa tattha somanassindriyaṃ uppajjissatī’ti: kāmāvacare pacchimabhavikānaṃ ye ca upekkhāya uppajjitvā parinibbāyissanti tesaṃ tattha itthindriyaṃ uppajjittha, no ca tesaṃ tattha somanassindriyaṃ uppajjissati. Itaresaṃ kāmāvacarānaṃ tesaṃ tattha itthindriyañca uppajjittha, somanassindriyañca uppajjissati.
+Yassa yattha itthindriyaṃ uppajjittha tassa tattha somanassindriyaṃ uppajjissatī’ti: kāmāvacare pacchimabhavikānaṃ ye ca upekkhāya upapajjitvā parinibbāyissanti tesaṃ tattha itthindriyaṃ uppajjittha, no ca tesaṃ tattha somanassindriyaṃ uppajjissati. Itaresaṃ kāmāvacarānaṃ tesaṃ tattha itthindriyañca uppajjittha, somanassindriyañca uppajjissati.
 
 Yassa vā pana yattha somanassindriyaṃ uppajjissati tassa tattha itthindriyaṃ uppajjitthā’ti: rūpāvacarānaṃ tesaṃ tattha somanassindriyaṃ uppajjissati, no ca tesaṃ tattha itthindriyaṃ uppajjittha, kāmāvacarānaṃ tesaṃ tattha somanassindriyañca uppajjissati, itthindriyañca uppajjittha.
 
@@ -1579,7 +1577,7 @@ Yassa vā pana yattha saddhindriyaṃ uppajjissati tassa tattha purisindriyaṃ 
 
 Yassa yattha purisindriyaṃ uppajjittha tassa tattha paññindriyaṃ -pe- manindriyaṃ uppajjissatī’ti: kāmāvacare pacchimabhavikānaṃ, tesaṃ tattha purisindriyaṃ uppajjittha, no ca tesaṃ tattha manindriyaṃ uppajjissati. Itaresaṃ kāmāvacarānaṃ tesaṃ tattha purisindriyañca uppajjittha, manindriyañca uppajjissati.
 
-Yassa vā pana yattha manindriyaṃ uppajjissati tassa tattha purisindriyaṃ uppajjitthā’ti: rūpāvacarānaṃ tesaṃ tattha manindriyaṃ uppajjissati, no ca tesaṃ tattha purisindriyaṃ uppajjittha. Kāmāvacarānaṃ tesaṃ tattha manindriyañca uppajjissati, purisindriyañca uppajjittha.
+Yassa vā pana yattha manindriyaṃ uppajjissati tassa tattha purisindriyaṃ uppajjitthā’ti: rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha manindriyaṃ uppajjissati, no ca tesaṃ tattha purisindriyaṃ uppajjittha. Kāmāvacarānaṃ tesaṃ tattha manindriyañca uppajjissati, purisindriyañca uppajjittha.
 
 293. Yassa yattha jīvitindriyaṃ uppajjittha tassa tattha somanassindriyaṃ uppajjissatī’ti: pacchimacittasamaṅgīnaṃ, yassa cittassa anantarā upekkhāsampayuttapacchimacittaṃ uppajjissati. Asaññasattānaṃ tesaṃ tattha jīvitindriyaṃ uppajjittha[^p460-1] no ca tesaṃ tattha somanassindriyaṃ uppajjissati. Itaresaṃ catuvokārānaṃ[^p460-2] pañcavokārānaṃ tesaṃ tattha jīvitindriyañca uppajjittha, somanassindriyañca uppajjissati.
 
@@ -1595,7 +1593,7 @@ Yassa yattha jīvitindriyaṃ uppajjittha tassa tattha upekkhindriyaṃ uppajjis
 
 Yassa vā pana yattha upekkhindriyaṃ uppajjissati tassa tattha jīvitindriyaṃ uppajjitthā’ti: suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha upekkhindriyaṃ uppajjissati, no ca tesaṃ tattha jīvitindriyaṃ uppajjittha. Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha upekkhindriyañca uppajjissati, jīvitindriyañca uppajjittha.
 
-Yassa yattha jīvitindriyaṃ uppajjittha tassa tattha saddhindriyaṃ uppajjissatī’ti: pacchimacittasamaṅgīnaṃ asaññasattānaṃ tesaṃ tattha jīvitindriyaṃ uppajjittha, no ca tesaṃ tattha saddhindriyaṃ uppabajjissati, itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha jīvitindriyañca uppajjittha. Saddhindriyañca uppajjissati.
+Yassa yattha jīvitindriyaṃ uppajjittha tassa tattha saddhindriyaṃ uppajjissatī’ti: pacchimacittasamaṅgīnaṃ asaññasattānaṃ tesaṃ tattha jīvitindriyaṃ uppajjittha, no ca tesaṃ tattha saddhindriyaṃ uppajjissati, itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha jīvitindriyañca uppajjittha. Saddhindriyañca uppajjissati.
 
 Yassa vā pana yattha saddhindriyaṃ uppajjissati tassa tattha jīvitindriyaṃ uppajjitthā’ti: suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha saddhindriyaṃ uppajjissati, no ca tesaṃ tattha jīvitindriyaṃ uppajjittha. Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha saddhindriyañca uppajjissati, jīvitindriyañca uppajjittha.
 
@@ -1631,9 +1629,9 @@ Yassa vā pana yattha manindriyaṃ uppajjissati tassa tattha somanassindriyaṃ
 
 Yassa vā pana yattha manindriyaṃ uppajjissati tassa tattha upekkhindriyaṃ uppajjitthā’ti: suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha manindriyaṃ uppajjissati, no ca tesaṃ tattha upekkhindriyaṃ uppajjittha. Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha manindriyañca uppajjissati, upekkhindriyañca uppajjittha.
 
-296. Yassa yattha saddhindriyaṃ uppajjittha tassa tattha paññindriyaṃ -pe- manindriyaṃ uppajjissatī’ti: pacchimacittasamaṅgīnaṃ tesaṃ tattha saddhindriyaṃ uppajittha, no ca tesaṃ tattha manindriyaṃ uppajjissati. Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha saddhindriyañca uppajjittha, manindriyañca uppajjissati.
+296. Yassa yattha saddhindriyaṃ uppajjittha tassa tattha paññindriyaṃ -pe- manindriyaṃ uppajjissatī’ti: pacchimacittasamaṅgīnaṃ tesaṃ tattha saddhindriyaṃ uppajjittha, no ca tesaṃ tattha manindriyaṃ uppajjissati. Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha saddhindriyañca uppajjittha, manindriyañca uppajjissati.
 
-Yassa vā pana yattha manindriyaṃ uppajjissati tassa tattha saddhindriyaṃ uppajjitthā’ti: suddhāvāsaṃ uppajjantānaṃ tesaṃ tattha manindriyaṃ uppajjissati, no ca tesaṃ tattha saddhindriyaṃ uppajjittha. Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha manindriyañca uppajjissati, saddhindriyañca uppajjittha.
+Yassa vā pana yattha manindriyaṃ uppajjissati tassa tattha saddhindriyaṃ uppajjitthā’ti: suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha manindriyaṃ uppajjissati, no ca tesaṃ tattha saddhindriyaṃ uppajjittha. Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha manindriyañca uppajjissati, saddhindriyañca uppajjittha.
 
 297. Yassa yattha paññindriyaṃ uppajjittha tassa tattha manindriyaṃ uppajjissatī’ti: pacchimacittasamaṅgīnaṃ tesaṃ tattha paññindriyaṃ uppajjittha, no ca tesaṃ tattha manindriyaṃ uppajjissati. Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha paññindriyañca uppajjittha, manindriyañca uppajjissati.
 
@@ -1667,7 +1665,7 @@ Yassa vā pana manindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjitth
 
 299-306. Yassa[^p468-1] ghānindriyaṃ -pe- itthindriyaṃ -pe- purisindriyaṃ -pe- jīvitindriyaṃ -pe- somanassindriyaṃ -pe- upekkhindriyaṃ -pe- saddhindriyaṃ -pe- paññindriyaṃ na uppajjittha tassa manindriyaṃ na uppajjissatī’ti: natthi.
 
-Yassa vā pana manindriyaṃ na uppajjissati tassa paññindriyaṃ na uppajjitthā’ti: uppajittha. (paccanīka puggala).
+Yassa vā pana manindriyaṃ na uppajjissati tassa paññindriyaṃ na uppajjitthā’ti: uppajjittha. (paccanīka puggala).
 
 307-315. Yattha cakkhundriyaṃ na uppajjittha -pe- (paccanīka okāsa).
 
@@ -1819,7 +1817,7 @@ Yassa vā pana yattha manindriyaṃ na uppajjissati tassa tattha purisindriyaṃ
 
 ##### *[BJT Page 484]*
 
-320. Yassa yattha jīvitindriyaṃ na uppajjittha tassa tattha somanassindriyaṃ na uppajjassatī’ti: uppajjissati.[^p484-1]
+320. Yassa yattha jīvitindriyaṃ na uppajjittha tassa tattha somanassindriyaṃ na uppajjissatī’ti: uppajjissati.[^p484-1]
 
 Yassa vā pana yattha somanassindriyaṃ na uppajjissati tassa tattha jīvitindriyaṃ na uppajjitthā’ti: uppajjittha.
 
@@ -1835,7 +1833,7 @@ Yassa yattha somanassindriyaṃ na uppajjittha tassa tattha saddhindriyaṃ -pe-
 
 Yassa vā pana yattha manindriyaṃ na uppajjissati tassa tattha somanassindriyaṃ na uppajjitthā’ti: pacchimacittasamaṅgīnaṃ tesaṃ tattha manindriyaṃ na uppajjissati. No ca tesaṃ tattha somanassindriyaṃ na uppajjittha. Asaññasattānaṃ tesaṃ tattha manindriyañca na uppajjissati, somanassindriyañca na uppajjittha.
 
-322. Yassa yattha upekkhindriyañca na uppajjittha tassa tattha saddhindriyaṃ na uppajjissatī’ti: suddhāvāsaṃ[^p484-2] upapajjantānaṃ tesaṃ tattha upekkhindriyaṃ na uppajjittha, no ca tesaṃ tattha saddhindriyaṃ na uppajjissati, asaññasattānaṃ tesaṃ tattha upekkhindriyañca na uppajjittha, saddhindriyañca na uppajjissati.
+322. Yassa yattha upekkhindriyaṃ na uppajjittha tassa tattha saddhindriyaṃ na uppajjissatī’ti: suddhāvāsaṃ[^p484-2] upapajjantānaṃ tesaṃ tattha upekkhindriyaṃ na uppajjittha, no ca tesaṃ tattha saddhindriyaṃ na uppajjissati, asaññasattānaṃ tesaṃ tattha upekkhindriyañca na uppajjittha, saddhindriyañca na uppajjissati.
 
 
 <!-- BJT Page 486 -->
@@ -1847,7 +1845,7 @@ Yassa vā pana yattha saddhindriyaṃ na uppajjissati tassa tattha upekkhindriya
 
 Yassa yattha upekkhindriyaṃ na uppajjittha tassa tattha paññindriyaṃ -pe- manindriyaṃ na uppajjissatī’ti: suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha upekkhindriyaṃ na uppajjittha, no ca tesaṃ tattha manindriyaṃ na uppajjissati. Asaññasattānaṃ tesaṃ tattha upekkhindriyañca na uppajjittha, manindriyañca na uppajjissati.
 
-Yassa vā pana yattha manindriyaṃ na uppajjissati tassa tattha upekkhindriyaṃ na uppajjitthā’ti: pacchimacittasamaṅgīnaṃ tesaṃ tattha manindriyaṃ na uppajjissati. No ca tesaṃ tattha upekkhīndriyaṃ na uppajjittha. Asaññasattānaṃ tesaṃ tattha manindriyañca na uppajjissati. Upekkhindriyañca na uppajjittha.
+Yassa vā pana yattha manindriyaṃ na uppajjissati tassa tattha upekkhindriyaṃ na uppajjitthā’ti: pacchimacittasamaṅgīnaṃ tesaṃ tattha manindriyaṃ na uppajjissati. No ca tesaṃ tattha upekkhindriyaṃ na uppajjittha. Asaññasattānaṃ tesaṃ tattha manindriyañca na uppajjissati. Upekkhindriyañca na uppajjittha.
 
 323. Yassa yattha saddhindriyaṃ na uppajjittha tassa tattha paññindriyaṃ -pe- manindriyaṃ na uppajjissatī’ti: suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha saddhindriyaṃ na uppajjittha, no ca tesaṃ tattha manindriyaṃ na uppajjissati. Asaññasattānaṃ tesaṃ tattha saddhindriyañca na uppajjittha, manindriyañca na uppajjissati.
 

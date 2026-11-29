@@ -1,6 +1,4 @@
-# Saḷāyatanavaggo
-
-**Suttapiṭaka / Saṃyuttanikāyo**
+# sn-4
 
 > **Source:** Buddha Jayanthi Tripitaka (`sn-4.json`)
 > **BJT Book:** Vol. 19
@@ -523,7 +521,7 @@ Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti. Im
 
 29. Ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane kalandaka nivāpe. Tatra kho bhagavā bhikkhū āmantesi.
 
-Sabbaṃ bhikkhave, andhabhūtaṃ. Kiñca bhikkhave, sabbaṃ addhabhūtaṃ? Cakkhuṃ bhikkhave, andhabhūtaṃ, rūpā andhabhūtā, cakkhuviññāṇaṃ andhabhūtaṃ, cakkhusamphasso andhabhūto. Yampidaṃ cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi andhabhūtaṃ. Kena andhabhūtaṃ: andhabhūtaṃ jātiyā jarāmaraṇena, sokehi paridevehi dukkhehi domanassehi upāyāsehi andhabhūtanti vadāmi. Sotaṃ -pe-
+Sabbaṃ bhikkhave, andhabhūtaṃ. Kiñca bhikkhave, sabbaṃ andhabhūtaṃ? Cakkhuṃ bhikkhave, andhabhūtaṃ, rūpā andhabhūtā, cakkhuviññāṇaṃ andhabhūtaṃ, cakkhusamphasso andhabhūto. Yampidaṃ cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi andhabhūtaṃ. Kena andhabhūtaṃ: andhabhūtaṃ jātiyā jarāmaraṇena, sokehi paridevehi dukkhehi domanassehi upāyāsehi andhabhūtanti vadāmi. Sotaṃ -pe-
 
 Jivhā andhabhūtā, rasā andhabhūtā, jivhāviññāṇaṃ andhabhūtaṃ, jivhāsamphasso andhabhūto. Yampidaṃ jivhāsamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi andhabhūtaṃ. Kena andhabhūtaṃ: andhabhūtaṃ jātiyā jarāmaraṇena, sokehi paridevehi dukkhehi domanassehi upāyāsehi andhabhūtanti vadāmi. Kāyo -pe-
 
@@ -681,9 +679,9 @@ Sotaṃ jātidhammaṃ. Saddā jātidhammā, sotaviññāṇaṃ jātidhammaṃ,
 
 Ghānaṃ jātidhammaṃ. Gandhā jātidhammā, ghānaviññāṇaṃ jātidhammaṃ, ghānasamphasso jātidhammo. Yampidaṃ ghānasamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi jātidhammaṃ.
 
-Jivhā jātidhammaṃ. Rasā jātidhammā, jivhāviññāṇaṃ jātidhammaṃ, jivhāsamphasso jātidhammo. Yampidaṃ jivhāsamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi jātidhammaṃ.
+Jivhā jātidhammā. Rasā jātidhammā, jivhāviññāṇaṃ jātidhammaṃ, jivhāsamphasso jātidhammo. Yampidaṃ jivhāsamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi jātidhammaṃ.
 
-Kāyo jāti dhammo, phoṭṭhabbā jātidhammā, kāyaviññāṇaṃ jātidhammaṃ, kāyasamphasso jātidhammo, yampidaṃ kāyasamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamukhaṃ vā tampi jāti dhammaṃ.
+Kāyo jāti dhammo, phoṭṭhabbā jātidhammā, kāyaviññāṇaṃ jātidhammaṃ, kāyasamphasso jātidhammo, yampidaṃ kāyasamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi jāti dhammaṃ.
 
 Mano jātidhammo, dhammā jātidhammā, manoviññāṇaṃ jātidhammaṃ, manosamphasso jātidhammo. Yampidaṃ manosamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi jātidhammaṃ.
 
@@ -1039,7 +1037,7 @@ Manañca paṭicca dhamme ca uppajjati manoviññāṇaṃ. Tiṇṇaṃ saṅga
 
 Sabbupādānapariyādānāya vo bhikkhave, dhammaṃ desissāmi. Taṃ suṇātha. Katamo ca bhikkhave, sabbupādānapariyādānāya dhammo?
 
-Taṃ kimmaññatha bhikkhave, cakkhu niccaṃ vā aniccaṃ vāti? Aniccaṃ bhante. Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? Dukkhaṃ bhante. Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ kallannu taṃ samanupassituṃ “etaṃ mama, eso hamasmi, eso me attā”ti? Nohetaṃ bhante.
+Taṃ kimmaññatha bhikkhave, cakkhuṃ niccaṃ vā aniccaṃ vāti? Aniccaṃ bhante. Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? Dukkhaṃ bhante. Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ kallannu taṃ samanupassituṃ “etaṃ mama, eso hamasmi, eso me attā”ti? Nohetaṃ bhante.
 
 Rūpā niccā vā aniccā vā ti? Aniccā bhante. -pe- cakkhuviññāṇaṃ -pe- cakkhusamphasso -pe- yampidaṃ cakkhusamphassapaccayā uppajjati vedayitaṃ -pe- tampi -pe- sotaṃ -pe- saddā -pe- sotaviññāṇaṃ -pe- sotasamphasso -pe- yampidaṃ sotasamphassapaccayā uppajjati vedayitaṃ -pe- tampi -pe- ghānaṃ -pe- gandhā -pe- ghānaviññāṇaṃ -pe- ghānasamphasso -pe- yampidaṃ ghānasamphassapaccayā uppajjati vedayitaṃ -pe- tampi -pe- kāyo -pe- kāyaviññāṇaṃ -pe- kāyasamphasso -pe- yampidaṃ kāyasamphassapaccayā uppajjati vedayitaṃ -pe- tampi -pe- mano -pe- dhammā -pe- manoviññāṇaṃ -pe- manosamphasso -pe- yampidaṃ manosamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi niccaṃ vā aniccaṃ vāti? Aniccaṃ bhante. Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā ti? Dukkhaṃ bhante. Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ kallannu taṃ samanupassituṃ: “etaṃ mama, eso’hamasmi, eso me attā”ti? Nohetaṃ bhante.
 
@@ -1453,7 +1451,7 @@ Taggha tumhe bhikkhave, evaṃ puṭṭhā evaṃ byākaramānā vuttavādino ce
 
 “cakkhuṃ kho āvuso dukkhaṃ tassa pariññāya bhagavati brahmacariyaṃ vussati. Rūpā -pe- cakkhusamphasso dukkho. Tassa pariññāya bhagavati brahmacariyaṃ vussati. Yampidaṃ cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampidukkhaṃ. Tassa pariññāya bhagavati brahmacariyaṃ vussati -pe-
 
-Jivhā dukkhā, tassa pariññāya bhagavati brahmacariyaṃ vussati. Rasā dukkhā, tesaṃ pariññāya -pe- jivhāviññāṇaṃ dukkhaṃ -pe- jivhā samphasso dukkho -pe- yampidaṃ jivhāsamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi dukkhaṃ, tassa pariññāya bhagavati brahmacariyaṃ vussati -pe-
+Jivhā dukkhā, tassā pariññāya bhagavati brahmacariyaṃ vussati. Rasā dukkhā, tesaṃ pariññāya -pe- jivhāviññāṇaṃ dukkhaṃ -pe- jivhā samphasso dukkho -pe- yampidaṃ jivhāsamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi dukkhaṃ, tassa pariññāya bhagavati brahmacariyaṃ vussati -pe-
 
 Mano dukkho tassa pariññāya bhagavati brahmacariyaṃ vussati. Dhammā dukkhā, tesaṃ pariññāya -pe- mano viññāṇaṃ dukkhaṃ -pe- manosamphasso dukkho -pe- yampidaṃ manosamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi dukkhaṃ. Tassa pariññāya bhagavati brahmacariyaṃ vussati. Evaṃ puṭṭhā tumhe bhikkhave, tesaṃ aññatitthiyānaṃ paribbājakānaṃ evaṃ vyākareyyāthāti.
 
@@ -1560,7 +1558,7 @@ Atha kho āyasmā ca sāriputto āyasmā ca mahācundo yenāyasmā channo tenupa
 
 Na me āvuso sāriputta khamanīyaṃ, na yāpanīyaṃ, bāḷhā me dukkhā vedanā abhikkamanti no paṭikkamanti, abhikkamosānaṃ paññāyati no paṭikkamo[^p126-1]. Seyyathāpi āvuso, balavā puriso tiṇhena sikharena muddhānaṃ[^p126-2] abhimantheyya[^p126-3], evameva kho āvuso adhimattā vātā muddhānaṃ[^p126-2] upahananti[^p126-4].
 
-Na me āvuso khamanīyaṃ, na yāpanīyaṃ -pe- no paṭikkamo[^p126-1]. Seyyathāpi āvuso balavā puriso daḷhena varattakhaṇḍena[^p126-5] sīse sīsaveṭhaṃ dadeyya, evameva kho āvuso, adhimattā sīse sīse vedanā[^p126-6].
+Na me āvuso khamanīyaṃ, na yāpanīyaṃ -pe- no paṭikkamo[^p126-1]. Seyyathāpi āvuso balavā puriso daḷhena varattakhaṇḍena[^p126-5] sīse sīsaveṭhaṃ dadeyya, evameva kho āvuso, adhimattā me sīse vedanā[^p126-6].
 
 Na me āvuso khamanīyaṃ, na yāpanīyaṃ -pe- no paṭikkamo[^p126-1]. Seyyathāpi āvuso dakkho goghātako vā goghātakantevāsī vā tiṇhena govikantanena kucchiṃ parikanteyya, evameva kho āvuso adhimattā vātā kucchiṃ parikantanti.
 
@@ -1893,7 +1891,7 @@ Gandhaṃ ghātvā sati muṭṭhā piyaṃ nimittaṃ manasi karoto
 Sārattacitto vedeti tañca ajjhosāya tiṭṭhati.  
 Tassa vaḍḍhanti vedanā anekā gandhasambhavā  
 Abhijjhā ca vihesā ca cittamassūpahaññati  
-Evaṃ ācinato dukkhaṃ ārā nibbāṃ vuccati
+Evaṃ ācinato dukkhaṃ ārā nibbāṇaṃ vuccati
 
 
 <!-- BJT Page 160 -->
@@ -2187,7 +2185,7 @@ Santi bhikkhave sotaviññeyyā saddā -pe- ghānaviññeyyā gandhā -pe- santi
 
 105. Kisminnu kho bhikkhave sati kiṃ upādāya uppajjati ajjhattaṃ sukha[^p180-1]dukkhanti.
 
-Bhagavammūlakā no bhante dhammā, bhagavannettikā bhagavampaṭisaraṇā, sādhu vata bhante, bhagavantaṃ yeva paṭibhātu etassa bhāsitassa attho, bhagavato sutvā bhikkhu dhāressantīti. Tena hi bhikkhave suṇātha, sādhukaṃ manasi karotha, bhāsissāmīti. Evambhanteti kho te bhikkhu bhagavato paccassosuṃ bhagavā etadavoca:
+Bhagavammūlakā no bhante dhammā, bhagavannettikā bhagavampaṭisaraṇā, sādhu vata bhante, bhagavantaṃ yeva paṭibhātu etassa bhāsitassa attho, bhagavato sutvā bhikkhū dhāressantīti. Tena hi bhikkhave suṇātha, sādhukaṃ manasi karotha, bhāsissāmīti. Evambhanteti kho te bhikkhū bhagavato paccassosuṃ bhagavā etadavoca:
 
 
 <!-- BJT Page 182 -->
@@ -2249,7 +2247,7 @@ Bhagavammūlakā no bhante dhammā, bhagavannettikā, bhagavampaṭisaraṇā; s
 
 Cakkhusmiṃ kho bhikkhave sati cakkhuṃ upādāya cakkhuṃ abhinivissa ‘seyyo’hamasmīti vā hoti, sadiso’hamasmīti vā hoti, hīno’hamasmīti vā hoti. Sotasmiṃ sati -pe- ghānasmiṃ sati -pe- jivhāya sati -pe- kāyasmiṃ sati -pe- manasmiṃ sati manaṃ upādāya manaṃ abhinivissa “seyyo’hamasmīti vā hoti. Sadiso’hamasmīti vā hoti, hīno’hamasmīti vā hoti.
 
-Taṃ kimmaññatha bhikkhave, “cakkhu niccaṃ vā aniccaṃ vā”ti. Aniccaṃ bhante. “yampanāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti. Dukkhaṃ bhante. “yampanāniccaṃ dukkhaṃ vipariṇāmadhammaṃ api nu taṃ anupādāya seyyo’hamasmīti vā assa, sadiso’hamasmīti vā assa hīno’hamasmīti vā assā”ti. No hetaṃ bhante.
+Taṃ kimmaññatha bhikkhave, “cakkhuṃ niccaṃ vā aniccaṃ vā”ti. Aniccaṃ bhante. “yampanāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā”ti. Dukkhaṃ bhante. “yampanāniccaṃ dukkhaṃ vipariṇāmadhammaṃ api nu taṃ anupādāya seyyo’hamasmīti vā assa, sadiso’hamasmīti vā assa hīno’hamasmīti vā assā”ti. No hetaṃ bhante.
 
 Sotaṃ niccaṃ vā aniccaṃ vāti. Aniccaṃ bhante -pe- ghānaṃ niccaṃ vā aniccaṃ vāti. Aniccaṃ bhante -pe- jivhā niccā vā aniccā vāti. Aniccā bhante -pe- kāyo nicco vā anicco vāti. Anicco bhante -pe- mano nicco vā anicco vāti. Anicco bhante. Yampanāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti. Dukkhaṃ bhante. Yampanāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, api nu taṃ anupādāya “seyyo‘hamasmīti vā assa, sadisohamasmīti vā assa, hīno’hamasmīti vā assāti. No hetaṃ bhante.
 

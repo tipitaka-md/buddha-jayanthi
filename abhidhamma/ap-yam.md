@@ -1,6 +1,4 @@
-# Yamakappakaraṇaṃ
-
-**Abhidhammapiṭaka**
+# ap-yam
 
 > **Source:** Buddha Jayanthi Tripitaka (`ap-yam.json`)
 > **BJT Book:** Vol. 52
@@ -47,7 +45,7 @@
 
 9. Ye keci kusalamūlena ekamūlakā dhammā sabbe te kusalamūlena aññamaññamūlakā, ye vā pana kusalamūlena aññamaññamūlakā sabbe te dhammā kusalā.
 
-10. Ye keci kusalā dhammā sabbe te kusalamūlakā, ye vā pana kusalamūlamūlakā sabbe te dhammā kusalā.
+10. Ye keci kusalā dhammā sabbe te kusalamūlamūlakā, ye vā pana kusalamūlamūlakā sabbe te dhammā kusalā.
 
 11. Ye keci kusalā dhammā sabbe te kusalamūlena ekamūlamūlakā, ye vā pana kusalamūlena ekamūlamūlakā sabbe te dhammā kusalā.
 
@@ -204,7 +202,7 @@ Samuṭṭhānāhārārammaṇā paccayo samudayena cāti.
 
 8. Ye keci kusalā dhammā sabbe te kusalamūlena ekamūlakāti: āmantā. Ye vā pana kusalamūlena ekamūlakā sabbe te dhammā kusalāti: kusalasamuṭṭhānaṃ rūpaṃ kusalamūlena ekamūlakaṃ, na kusalaṃ. Kusalaṃ kusalamūlena ekamūlakañceva kusalañca.
 
-9. Ye keci kusalamūlena ekamūlakā dhammā sabbe te kusalamūlena aññamaññamūlakāti: mūlāni yāni ekato uppajjanti kusalamūlāni ekamūlākāni ceva aññamaññamūlakāni ca, avasesā kusalamūlasahajātā dhammā kusalamūlena ekamūlakā, na ca aññamaññamūlakā. Ye vā pana kusalamūlena aññamaññamūlakā sabbe te dhammā kusalāti: āmantā.
+9. Ye keci kusalamūlena ekamūlakā dhammā sabbe te kusalamūlena aññamaññamūlakāti: mūlāni yāni ekato uppajjanti kusalamūlāni ekamūlakāni ceva aññamaññamūlakāni ca, avasesā kusalamūlasahajātā dhammā kusalamūlena ekamūlakā, na ca aññamaññamūlakā. Ye vā pana kusalamūlena aññamaññamūlakā sabbe te dhammā kusalāti: āmantā.
 
 10. Ye keci kusalā dhammā sabbe te kusalamūlamūlakāti: āmantā. Ye vā pana kusalamūlamūlakā sabbe te dhammā kusalāti: kusalasamuṭṭhānaṃ rūpaṃ kusalamūlamūlakaṃ, na kusalaṃ. Kusalaṃ kusalamūlamūlakañceva kusalañca.
 
@@ -242,11 +240,11 @@ Samuṭṭhānāhārārammaṇā paccayo samudayena cāti.
 
 20. Ye keci akusalā dhammā sabbe te akusalamūlena ekamūlakāti: ahetukaṃ akusalaṃ akusalamūlena na ekamūlakaṃ, sahetukaṃ akusalaṃ akusalamūlena ekamūlakaṃ. Ye vā pana akusalamūlena ekamūlakā sabbe te dhammā akusalāti: akusalasamuṭṭhānaṃ rūpaṃ akusalamūlena ekamūlakaṃ, na akusalaṃ. Akusalaṃ akusalamūlena ekamūlañceva akusalañca.
 
-21. Ye keci akusalamūlena ekamūlakā dhammā sabbe te akusalamūlena aññamaññamūlakāti: mūlāni yāni ekato uppajjanti akusalamūlāni ekamūlakāni ceva aññamaññamūlakāti ca. Avasesā akusalamūlasajātā dhammā akusalamūlena ekamūlakā, na ca aññamaññamūlakā. Ye vā pana akusalamūlena aññamaññamūlakā sabbe te dhammā akusalāti: āmantā.
+21. Ye keci akusalamūlena ekamūlakā dhammā sabbe te akusalamūlena aññamaññamūlakāti: mūlāni yāni ekato uppajjanti akusalamūlāni ekamūlakāni ceva aññamaññamūlakāti ca. Avasesā akusalamūlasahajātā dhammā akusalamūlena ekamūlakā, na ca aññamaññamūlakā. Ye vā pana akusalamūlena aññamaññamūlakā sabbe te dhammā akusalāti: āmantā.
 
 22. Ye keci akusalā dhammā sabbe te akusalamūlamūlakāti: ahetukaṃ akusalaṃ na akusalamūlamūlakaṃ, sahetukaṃ akusalaṃ akusalamūlamūlakaṃ. Ye vā pana akusalamūlamūlakā sabbe te dhammā akusalāti: akusalasamuṭṭhānaṃ rūpaṃ akusalamūlamūlakaṃ, na akusalaṃ. Akusalaṃ akusalamūlamūlakañceva akusalañca.
 
-23. Ye keci akusalā dhammā sabbe te atusalamūlena ekamūlamūlakāti: ahetukaṃ akusalaṃ akusalamūlena na ekamūlamūlakaṃ, sahetukaṃ akusalaṃ akusalamūlena ekamūlamūlakaṃ. Ye vā pana akusalamūlena ekamūlamūlakā sabbe te dhammā akusalāti: akusalasamuṭṭhānaṃ rūpaṃ akusalamūlena ekamūlamūlakaṃ, na akusalaṃ. Akusalaṃ akusalamūlena ekamūlamūlakañceva akusalañca.
+23. Ye keci akusalā dhammā sabbe te akusalamūlena ekamūlamūlakāti: ahetukaṃ akusalaṃ akusalamūlena na ekamūlamūlakaṃ, sahetukaṃ akusalaṃ akusalamūlena ekamūlamūlakaṃ. Ye vā pana akusalamūlena ekamūlamūlakā sabbe te dhammā akusalāti: akusalasamuṭṭhānaṃ rūpaṃ akusalamūlena ekamūlamūlakaṃ, na akusalaṃ. Akusalaṃ akusalamūlena ekamūlamūlakañceva akusalañca.
 
 
 <!-- BJT Page 24 -->
@@ -276,7 +274,7 @@ Samuṭṭhānāhārārammaṇā paccayo samudayena cāti.
 
 30. Ye keci abyākatamūlena ekamūlamūlā dhammā sabbe te abyākatamūlena aññamaññamūlamūlāti: mūlāni yāni ekato uppajjanti abyākatamūlāni ekamūlamūlāni ceva aññamaññamūlamūlāni ca, avasesā abyākatamūlasahajātā dhammā abyākatamūlena ekamūlamūlā, na ca aññamaññamūlamūlā. Ye vā pana abyākatamūlena aññamaññamūlamūlā sabbe te dhammā abyākatāti: āmantā.
 
-31. Ye keci abyākatā dhammā sabbe te abyākatamūlakāti: ahetukaṃ abyākataṃ na abyākakamūlakaṃ, sahetukaṃ abyākataṃ abyākatamūlakaṃ. Ye vā pana abyākatamūlakā sabbe te dhammā abyākatāti: āmantā.
+31. Ye keci abyākatā dhammā sabbe te abyākatamūlakāti: ahetukaṃ abyākataṃ na abyākatamūlakaṃ, sahetukaṃ abyākataṃ abyākatamūlakaṃ. Ye vā pana abyākatamūlakā sabbe te dhammā abyākatāti: āmantā.
 
 32. Ye keci abyākatā dhammā sabbe te abyākatamūlena ekamūlakāti: ahetukaṃ abyākataṃ abyākatamūlena na ekamūlakaṃ, sahetukaṃ abyākataṃ abyākatamūlena ekamūlakaṃ. Ye vā pana abyākatamūlena ekamūlakā sabbe te dhammā abyākatāti: āmantā.
 
@@ -308,7 +306,7 @@ Samuṭṭhānāhārārammaṇā paccayo samudayena cāti.
 
 ##### *[BJT Page 30]*
 
-40. Ye keci nāmā dhammā sabbe te nāmamūlamūlāti: naceva nāmamūlamūlāni. Avasesā nāmā dhammā na nāmamūlamūlā. Ye vā pana nāmamūlamūlā sabbe te dhammā nāmāti: āmantā.
+40. Ye keci nāmā dhammā sabbe te nāmamūlamūlāti: naveva nāmamūlamūlāni. Avasesā nāmā dhammā na nāmamūlamūlā. Ye vā pana nāmamūlamūlā sabbe te dhammā nāmāti: āmantā.
 
 41. Ye keci nāmā dhammā sabbe te nāmamūlena ekamūlamūlāti: ahetukaṃ nāmaṃ nāmamūlena na ekamūlamūlaṃ, sahetukaṃ nāmaṃ nāmamūlena ekamūlamūlaṃ. Ye vā pana nāmamūlena ekamūlamūlā sabbe te dhammā nāmāti: nāmasamuṭṭhānaṃ rūpaṃ nāmamūlena ekamūlamūlaṃ, na nāmaṃ, nāmaṃ. Nāmamūlena ekamūlamūlañceva nāmañca.
 
@@ -316,7 +314,7 @@ Samuṭṭhānāhārārammaṇā paccayo samudayena cāti.
 
 43. Ye keci nāmā dhammā sabbe te nāmamūlakāti: ahetukaṃ nāmaṃ na nāmamūlakaṃ, sahetukaṃ nāmaṃ nāmamūlakaṃ. Ye vā pana nāmamūlakā sabbe te dhammā nāmāti: nāmasamuṭṭhānaṃ rūpaṃ nāmamūlakaṃ, na nāmaṃ. Nāmaṃ nāmamūlakañceva nāmañca.
 
-44. Ye keci nāmā dhammā sabbe te nāmamūlena ekamūlakāti: ahetukaṃ nāmaṃ nāmamūlena na ekamūlakaṃ, sahetukaṃ nāmaṃ nāmamūlena ekamūlakaṃ. Ye vā pana nāmamūlena ekamūlakaṃ sabbe te dhammā nāmāti: nāmasamuṭṭhānaṃ rūpaṃ nāmamūlena ekamūlakaṃ, na nāmaṃ. Nāmaṃ nāmamūlena ekamūlakañceva nāmañca.
+44. Ye keci nāmā dhammā sabbe te nāmamūlena ekamūlakāti: ahetukaṃ nāmaṃ nāmamūlena na ekamūlakaṃ, sahetukaṃ nāmaṃ nāmamūlena ekamūlakaṃ. Ye vā pana nāmamūlena ekamūlakā sabbe te dhammā nāmāti: nāmasamuṭṭhānaṃ rūpaṃ nāmamūlena ekamūlakaṃ, na nāmaṃ. Nāmaṃ nāmamūlena ekamūlakañceva nāmañca.
 
 45. Ye keci nāmamūlena ekamūlakā dhammā sabbe te nāmamūlena aññamaññamūlakāti: mūlāni yāni ekato uppajjanti nāmamūlāni ekamūlakāni ceva aññamaññamūlakāni ca. Avasesā nāmamūlasahajātā dhammā nāmamūlena ekamūlakā, na ca aññamaññamūlakā. Ye vā pana nāmamūlena aññamaññamūlakā sabbe te dhammā nāmāti: āmantā.
 
@@ -326,7 +324,7 @@ Samuṭṭhānāhārārammaṇā paccayo samudayena cāti.
 
 ##### *[BJT Page 32]*
 
-46. Ye keci nāmā dhammā sabbe te nāmamūlamūlakāti: ahetukaṃ nāmaṃ na nāmamūlamūlakaṃ, sahetukaṃ nāmaṃ nāmamūlamūlakaṃ. Ye vā pana nāmamūlamūlakā sabbe te dhammā nāmāti: nāmasamuṭṭhānaṃ rūpaṃ nāmamūlamūlakaṃ, na nāmaṃ. Nāmaṃ nāmamūlamulakañceva nāmañca.
+46. Ye keci nāmā dhammā sabbe te nāmamūlamūlakāti: ahetukaṃ nāmaṃ na nāmamūlamūlakaṃ, sahetukaṃ nāmaṃ nāmamūlamūlakaṃ. Ye vā pana nāmamūlamūlakā sabbe te dhammā nāmāti: nāmasamuṭṭhānaṃ rūpaṃ nāmamūlamūlakaṃ, na nāmaṃ. Nāmaṃ nāmamūlamūlakañceva nāmañca.
 
 47. Ye keci nāmā dhammā sabbe te nāmamūlena ekamūlamūlakāti: ahetukaṃ nāmaṃ nāmamūlena na ekamūlamūlakaṃ, sahetukaṃ nāmaṃ nāmamūlena ekamūlamūlakaṃ. Ye vā pana nāmamūlena ekamūlamūlakā sabbe te dhammā nāmāti: nāmasamuṭṭhānaṃ rūpaṃ nāmamūlena ekamūlamūlakaṃ, na nāmaṃ. Nāmaṃ nāmamūlena ekamūlamūlakañceva nāmañca.
 
@@ -336,7 +334,7 @@ Samuṭṭhānāhārārammaṇā paccayo samudayena cāti.
 
 <p align="center">Mūlavāraniddeso.</p>
 
-49. Ye keci kusalā dhammā sabbe te kusalahetūti: tayo eva kusalahetu, avasesā kusalā dhammā na kusalahetu -pe- kusalanidānā - kusalasambhavā - kusalappabhavā - kusalasamuṭṭhānā - kusalāhārā - kusalārammaṇā - kusalapaccayā - kusalasamudayā: ye keci akusalā dhammā -pe- ye keci abyākatā dhammā -pe- ye keci nāmā dhammā sabbe te nāmahetūti -pe- nāmanidānā - nāmasambhayā - nāmappabhavā - nāmasamuṭṭhānā - nāmāhārā - nāmārammaṇā - nāmapaccayā - nāmasamudayā:
+49. Ye keci kusalā dhammā sabbe te kusalahetūti: tayo eva kusalahetu, avasesā kusalā dhammā na kusalahetu -pe- kusalanidānā - kusalasambhavā - kusalappabhavā - kusalasamuṭṭhānā - kusalāhārā - kusalārammaṇā - kusalapaccayā - kusalasamudayā: ye keci akusalā dhammā -pe- ye keci abyākatā dhammā -pe- ye keci nāmā dhammā sabbe te nāmahetūti -pe- nāmanidānā - nāmasambhavā - nāmappabhavā - nāmasamuṭṭhānā - nāmāhārā - nāmārammaṇā - nāmapaccayā - nāmasamudayā:
 
 Mūlaṃ hetunidānañca - sambhavo pabhavena ca  
 Samuṭṭhānāhārārammaṇā - paccayo samudayena cāti.
@@ -381,7 +379,7 @@ Samuṭṭhānāhārārammaṇā - paccayo samudayena cāti.
 
 8. Na rūpaṃ na rūpakkhandho, na khandhā na vedanākkhandho. Na rūpaṃ na rūpakkhandho. Na khandhā na saññākkhandho. Na rūpaṃ na rūpakkhandho, na khandhā na saṅkhārakkhandho. Na rūpaṃ na rūpakkhandho, na khandhā na viññāṇakkhandho.
 
-9. Na vedanā na vedanākkhandho, na khandhā na rūpakkhandho. Na vedanā na vedanākkhandho, na khandhā na saññākkhandho. Na vedanā na vedanākkhandho, na khandhā na sakhkhārakkhandho. Na vedanā na vedanākkhandho, na khandhā na viññāṇakkhandho.
+9. Na vedanā na vedanākkhandho, na khandhā na rūpakkhandho. Na vedanā na vedanākkhandho, na khandhā na saññākkhandho. Na vedanā na vedanākkhandho, na khandhā na saṅkhārakkhandho. Na vedanā na vedanākkhandho, na khandhā na viññāṇakkhandho.
 
 10. Na saññā na saññākkhandho, na khandhā na rūpakkhandho. Na saññā na saññākkhandho, na khandhā na vedanākkhandho. Na saññā na saññākkhandho, na khandhā na saṅkhārakkhandho. Na saññā na saññākkhandho, na khandhā na viññāṇakkhandho.
 
@@ -439,7 +437,7 @@ Samuṭṭhānāhārārammaṇā - paccayo samudayena cāti.
 
 ##### *[BJT Page 42]*
 
-##### 2. Paññatti niddesavāro
+##### 2. Paṇṇatti niddesavāro
 
 1. Rūpaṃ rūpakkhandhoti: piyarūpaṃ sātarūpaṃ rūpaṃ, na rūpakkhandho, rūpakkhandho rūpañceva rūpakkhandho ca. Rūpakkhandho rūpanti āmantā.
 
@@ -557,7 +555,7 @@ Na saṅkhārā na saṅkhārakkhandhoti: āmantā. Na khandhā na vedanākkhand
 
 Na saṅkhārā na saṅkhārakkhandhoti: āmantā. Na khandhā na saññākkhandhoti: āmantā.
 
-Sa saṅkhārā na saṅkhārakkhandhoti: āmantā. Na khandhā na viññāṇakkhandhoti: āmantā.
+Na saṅkhārā na saṅkhārakkhandhoti: āmantā. Na khandhā na viññāṇakkhandhoti: āmantā.
 
 12. Na viññāṇaṃ na viññāṇakkhandhoti: āmantā. Na khandhā na rūpakkhandhoti: āmantā.
 
@@ -741,7 +739,7 @@ Yattha vā pana vedanākkhandho nūppajjati tattha rūpakkhandho nūppajjatīti:
 
 6. Yassa yattha rūpakkhandho nūppajjati tassa tattha vedanākkhandho nūppajjatīti: arūpaṃ uppajjantānaṃ tesaṃ tattha rūpakkhandho nūppajjati, no ca tesaṃ tattha vedanākkhandho nūppajjati. Sabbesaṃ cavantānaṃ tesaṃ tattha rūpakkhandho ca nūppajjati, vedanākkhandho ca nūppajjati.
 
-Yassa vā pana yattha vedanākkhandho nūppajjati tassa tattha rūpakkhandho nūppajjatīti asaññasattaṃ uppajjantānaṃ tesaṃ tattha vedanākkhandho nūppajjati no ca tesaṃ tattha rūpakkhandho nuppajjati. Sabbesaṃ cavantānaṃ tesaṃ tattha vedanākkhandho ca nūppajjati, rūpakkhandho ca nūppajjati. (paccanīka puggalokāsa)
+Yassa vā pana yattha vedanākkhandho nūppajjati tassa tattha rūpakkhandho nūppajjatīti asaññasattaṃ upapajjantānaṃ tesaṃ tattha vedanākkhandho nūppajjati no ca tesaṃ tattha rūpakkhandho nuppajjati. Sabbesaṃ cavantānaṃ tesaṃ tattha vedanākkhandho ca nūppajjati, rūpakkhandho ca nūppajjati. (paccanīka puggalokāsa)
 
 <p align="center">Paccuppannavāro.</p>
 
@@ -841,7 +839,7 @@ Yassa vā pana yattha vedanākkhandho uppajjittha tassa tattha rūpakkhandho upp
 
 ##### *[BJT Page 72]*
 
-24. Yassa yattha vedanākkhandho uppajjati tassa tattha saññākkhandho uppajjitthāti: suddhāvāsaṃ uppajjantānaṃ tesaṃ tattha vedanākkhandho uppajjati. No ca tesaṃ tattha saññākkhandho uppajjittha. Itaresaṃ catuvokāraṃ pañcavokāraṃ upapajjantānaṃ tesaṃ tattha vedanākkhandho ca uppajjati. Saññākkhandho ca uppajjittha.
+24. Yassa yattha vedanākkhandho uppajjati tassa tattha saññākkhandho uppajjitthāti: suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha vedanākkhandho uppajjati. No ca tesaṃ tattha saññākkhandho uppajjittha. Itaresaṃ catuvokāraṃ pañcavokāraṃ upapajjantānaṃ tesaṃ tattha vedanākkhandho ca uppajjati. Saññākkhandho ca uppajjittha.
 
 Yassa vā pana yattha saññākkhandho uppajjittha, tassa tattha vedanākkhandho uppajjatīti: catuvokārā pañcavokārā cavantānaṃ tesaṃ tattha saññākkhandho uppajjittha. No ca tesaṃ tattha vedanākkhandho uppajjati. Catuvokāraṃ pañcavokāraṃ upapajjantānaṃ tesaṃ tattha saññākkhandho ca uppajjittha vedanākkhandho ca uppajjati. (anulomapuggalokāsa)
 
@@ -1155,7 +1153,7 @@ Yassa vā pana vedanākkhandho na nirujjhittha tassa rūpakkhandho na nirujjhat�
 
 26. Yassa vedanākkhandho na nirujjhati tassa saññākkhandho na nirujjhitthāti: nirujjhittha.
 
-Yassa vā pana saññākkhandho na nirujjhittha tassa vedanākkhandho na nirujjhitīti: natthi. (paccanīka puggala)
+Yassa vā pana saññākkhandho na nirujjhittha tassa vedanākkhandho na nirujjhatīti: natthi. (paccanīka puggala)
 
 27-28. Yattha rūpakkhandho na nirujjhati (yatthakaṃ paripuṇṇaṃ kātabbaṃ) (paccanīka okāsa)
 
@@ -1217,7 +1215,7 @@ Yassa vā pana saññākkhandho na nirujjhissati tassa vedanākkhandho na nirujj
 
 41. Yassa yattha rūpakkhandho na nirujjhati tassa tattha vedanākkhandho na nirujjhissatīti: pañcavokāraṃ upapajjantānaṃ, arūpānaṃ tesaṃ tattha rūpakkhandho na nirujjhati. No ca tesaṃ tattha vedanākkhandho na nirujjhissati. Arūpe parinibbantānaṃ, asaññasattaṃ upapajjantānaṃ tesaṃ tattha rūpakkhandho ca na nirujjhati, vedanākkhandho ca na nirujjhissati.
 
-Yassa vā pana yattha vedanākkhandho na nirujjhissati tassa tattha rūpakkhandho na nirujjhatīti: pañcavokāre parinibbantānaṃ, asaññasattaṃ upapajjantānaṃ tesaṃ tattha vedanākkhandho ca na nirujjhissati, rūpakkhandho ca na nirujjhati.
+Yassa vā pana yattha vedanākkhandho na nirujjhissati tassa tattha rūpakkhandho na nirujjhatīti: pañcavokāre parinibbantānaṃ, asaññasattā cavantānaṃ tesaṃ tattha vedanākkhandho na nirujjhissati, no ca tesaṃ tattha rūpakkhandho na nirujjhati. Arūpe parinibbantānaṃ, asaññasattaṃ upapajjantānaṃ tesaṃ tattha vedanākkhandho ca na nirujjhissati, rūpakkhandho ca na nirujjhati.
 
 
 <!-- BJT Page 106 -->
@@ -1345,7 +1343,7 @@ Yattha vā pana saññākkhandho na nirujjhati tattha vedanākkhandho nūppajjat
 
 Yassa vā pana yattha vedanākkhandho na nirujjhati tassa tattha rūpakkhandho nūppajjatīti: pañcavokāraṃ upapajjantānaṃ, asaññasattaṃ upapajjantānaṃ tesaṃ tattha vedanākkhandho na nirujjhati. No ca tesaṃ tattha rūpakkhandho nūppajjati. Arūpaṃ upapajjantānaṃ, asaññasattā cavantānaṃ tesaṃ tattha vedanākkhandho ca na nirujjhati, rūpakkhandho ca nūppajjati.
 
-12. Yassa yattha vedanākkhandho nūppajjati tassa tattha saññākkhandho na nirujjhatīki: catuvokārā pañcavokārā cavantānāṃ tesaṃ tattha vedanākkhandho nūppajjati. No ca tesaṃ tattha saññākkhandho na nirujjhati. Asaññasattānaṃ tesaṃ tattha vedanākkhandho ca nūppajjati. Saññākkhandho ca na nirujjhati.
+12. Yassa yattha vedanākkhandho nūppajjati tassa tattha saññākkhandho na nirujjhatīti: catuvokārā pañcavokārā cavantānaṃ tesaṃ tattha vedanākkhandho nūppajjati. No ca tesaṃ tattha saññākkhandho na nirujjhati. Asaññasattānaṃ tesaṃ tattha vedanākkhandho ca nūppajjati. Saññākkhandho ca na nirujjhati.
 
 Yassa vā pana yattha saññākkhandho na nirujjhati tassa tattha vedanākkhandho nūppajjatīti: catuvokāraṃ pañcavokāraṃ upapajjantānaṃ tesaṃ tattha saññākkhandho na nirujjhati. No ca tesaṃ tattha vedanākkhandho nūppajjati. Asaññasattānaṃ tesaṃ tattha saññākkhandho ca na nirujjhati vedanākkhandho ca nūppajjati. (paccanīka puggalokāsa)
 

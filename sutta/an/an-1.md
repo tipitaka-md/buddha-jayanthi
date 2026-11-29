@@ -1,6 +1,4 @@
-# 1. Ekaka nipāto
-
-**Suttapiṭaka / Aṅguttaranikāyo**
+# an-1
 
 > **Source:** Buddha Jayanthi Tripitaka (`an-1.json`)
 > **BJT Book:** Vol. 22

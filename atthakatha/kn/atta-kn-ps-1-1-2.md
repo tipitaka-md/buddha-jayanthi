@@ -1,6 +1,4 @@
-# 2. Sīlamayañāṇaniddesavaṇṇanā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Paṭisambhidāmagga-aṭṭhakathā / 1. Mahāvaggo / Ñāṇakathā**
+# atta-kn-ps-1-1-2
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-ps-1-1-2.json`)
 > **BJT Book:** Vol. 36

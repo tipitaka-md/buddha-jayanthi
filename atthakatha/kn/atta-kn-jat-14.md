@@ -1,6 +1,4 @@
-# 14. Pakiṇṇakanipāto
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Jātaka-aṭṭhakathā**
+# atta-kn-jat-14
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-jat-14.json`)
 > **BJT Book:** Vol. 31

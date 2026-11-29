@@ -1,6 +1,4 @@
-# 6. Chakkanipāto
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Jātaka-aṭṭhakathā**
+# atta-kn-jat-6
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-jat-6.json`)
 > **BJT Book:** Vol. 29

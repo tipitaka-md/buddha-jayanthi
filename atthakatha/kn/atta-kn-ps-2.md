@@ -1,6 +1,4 @@
-# 2. Yuganaddhavaggo
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Paṭisambhidāmagga-aṭṭhakathā**
+# atta-kn-ps-2
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-ps-2.json`)
 > **BJT Book:** Vol. 36

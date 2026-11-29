@@ -1,6 +1,4 @@
-# 4. Aṭṭhakathākaṇḍaṃ
-
-**Abhidhammapiṭaka / Dhammasaṅgaṇippakaraṇaṃ**
+# ap-dhs-5
 
 > **Source:** Buddha Jayanthi Tripitaka (`ap-dhs-5.json`)
 > **BJT Book:** Vol. 45
@@ -18,7 +16,7 @@
 
 1383. Katame dhammā kusalā:
 
-Catūsu bhūmisu kusalaṃ, ime dhammā kusalā.
+Catusu bhūmisu kusalaṃ, ime dhammā kusalā.
 
 1384. Katame dhammā akusalā:
 
@@ -26,7 +24,7 @@ Dvādasa akusalacittupādā, ime dhammā akusalā.
 
 1385. Katame dhammā avyākatā:
 
-Catūsu bhūmisu vipāko, tīsu bhūmīsu kiriyāvyākataṃ, rūpañca nibbānañca, ime dhammā avyākatā.
+Catusu bhūmisu vipāko, tīsu bhūmīsu kiriyāvyākataṃ, rūpañca nibbānañca, ime dhammā avyākatā.
 
 1386. Katame dhammā sukhāya vedanāya sampayuttā:
 
@@ -100,7 +98,7 @@ Rūpāvacarapañcakanaye dutiyaṃ jhānaṃ kusalato ca vipākato ca kiriyato c
 
 1400. Katame dhammā avitakkaavicārā:
 
-Dve pañcaviññāṇāni, rūpāvacaratikajjhānā kusalato ca vipākato ca kiriyato ca, cattāro āruppā kusalato ca vipākato ca kiriyato ca, lokuttaratikajjhānā kusaloto ca vipākato ca, pañcakanaye dutiyajjhāne uppanno ca vicāro, rūpañca nibbānaṃ ca, ime dhammā avitakkaavicārā.
+Dve pañcaviññāṇāni, rūpāvacaratikajjhānā kusalato ca vipākato ca kiriyato ca, cattāro āruppā kusalato ca vipākato ca kiriyato ca, lokuttaratikajjhānā kusalato ca vipākato ca, pañcakanaye dutiyajjhāne uppanno ca vicāro, rūpañca nibbānaṃ ca, ime dhammā avitakkaavicārā.
 
 Vitakkasahajāto vicāro na vattabbo savitakkasavicārotipi, avitakkavicāramattotipi, avitakkaavicārotipi.
 
@@ -374,13 +372,13 @@ Vicikicchāsahagataṃ uddhaccasahagataṃ mohaṃ ṭhapetvā avasesaṃ akusal
 
 Vicikicchāsahagato moho, uddhaccasahagato moho, dve pañcaviññāṇāni, tisso ca manodhātuyo, pañca ca ahetuka manoviññāṇadhātuyo, rūpaṃ ca nibbānaṃ ca, ime dhammā hetuvippayuttā.
 
-1446. Katame dhammā hetu ceva sahetukā ca:
+1446. Katame dhammā hetū ceva sahetukā ca:
 
-Yattha dve tayo hetu ekato uppajjanti, ime dhammā hetu ceva sahetukā ca.
+Yattha dve tayo hetu ekato uppajjanti, ime dhammā hetū ceva sahetukā ca.
 
 1447. Katame dhammā sahetukā ceva na ca hetu:
 
-Catusu bhūmisu kusalaṃ, akusalaṃ, kāmāvacarassa vipākato ahetuke cittuppāde ṭhapetvā catusu bhūmisu vipāko, kāmāvacarakiriyato ahetuke cittuppāde ṭhapetvā tīsu bhūmisu kiriyāvyākataṃ, etthuppanne hetu ṭhapetvā, ime dhammā sahetukā ceva na ca hetu.
+Catusu bhūmisu kusalaṃ, akusalaṃ, kāmāvacarassa vipākato ahetuke cittuppāde ṭhapetvā catusu bhūmisu vipāko, kāmāvacarakiriyato ahetuke cittuppāde ṭhapetvā tīsu bhūmisu kiriyāvyākataṃ, etthuppanne hetu ṭhapetvā, ime dhammā sahetukā ceva na ca hetū.
 
 Ahetukā dhammā na vattabbā hetu ceva sahetukātipi, sahetukā ceva na ca hetūtipi.
 
@@ -390,13 +388,13 @@ Yattha dve tayo hetu ekato uppajjanti, ime dhammā hetu ceva hetu sampayuttā ca
 
 1449. Katame dhammā hetusampayuttā ceva na ca hetu:
 
-Catusu bhūmisu kusalaṃ, akusalaṃ, kāmāvacarassa vipākato ahetuke cittuppāde ṭhapetvā catusu bhūmisu vipāko, kāmāvacarakiriyato ahetuke cittuppāde ṭhapetvā tīsu bhūmīsu kiriyāvyākataṃ, etthuppanne hetu ṭhapetvā, ime dhammā hetusampayuttā ce va na ca hetu.
+Catusu bhūmisu kusalaṃ, akusalaṃ, kāmāvacarassa vipākato ahetuke cittuppāde ṭhapetvā catusu bhūmisu vipāko, kāmāvacarakiriyato ahetuke cittuppāde ṭhapetvā tīsu bhūmīsu kiriyāvyākataṃ, etthuppanne hetu ṭhapetvā, ime dhammā hetusampayuttā ce va na ca hetū.
 
-Hetuvippayuttā dhammā na vattabbā hetu ceva hetu sampayuttātipi, hetusampayuttā ceva na ca hetūtipi.
+Hetuvippayuttā dhammā na vattabbā hetū ceva hetu sampayuttātipi, hetusampayuttā ceva na ca hetūtipi.
 
-1450. Katame dhammā na hetu sahetukā:
+1450. Katame dhammā na hetū sahetukā:
 
-Catusu bhūmisu kusalaṃ, akusalaṃ, kāmāvacarassa vipākato ahetuke cittuppāde ṭhapetvā catusu bhūmisu vipāko, kāmāvacarakiriyato ahetuke cittuppāde ṭhapetvā tīsu bhūmisu kiriyāvyākataṃ, etthuppanne hetu ṭhapetvā, ime dhammā na hetu sahetukā.
+Catusu bhūmisu kusalaṃ, akusalaṃ, kāmāvacarassa vipākato ahetuke cittuppāde ṭhapetvā catusu bhūmisu vipāko, kāmāvacarakiriyato ahetuke cittuppāde ṭhapetvā tīsu bhūmisu kiriyāvyākataṃ, etthuppanne hetu ṭhapetvā, ime dhammā na hetū sahetukā.
 
 
 <!-- BJT Page 520 -->
@@ -404,11 +402,11 @@ Catusu bhūmisu kusalaṃ, akusalaṃ, kāmāvacarassa vipākato ahetuke cittupp
 
 ##### *[BJT Page 520]*
 
-1451. Katame dhammā na hetu ahetukā:
+1451. Katame dhammā na hetū ahetukā:
 
 Dve pañca viññāṇāni, tisso ca manodhātuyo, pañca ca ahetuka manoviññāṇadhātuyo, rūpaṃ ca nibbānaṃ ca, ime dhammā na hetu ahetukā.
 
-Hetu dhammā na vattabbā na hetu sahetukātipi, na hetu ahetukātipi.
+Hetu dhammā na vattabbā na hetū sahetukātipi, na hetu ahetukātipi.
 
 ##### Hetu gocchakaṃ.
 
@@ -584,7 +582,7 @@ Asaññojaniyā dhammā na vattabbā saññojanā ceva saññojaniyātipi, sañ�
 
 Yattha dve tīṇi saññojanāni ekato uppajjanti, ime dhammā saññojanā ceva saññojanasampayuttā ca.
 
-1485. Katame dhammā saññojanasampayuttā ceva no ca saññejanā:
+1485. Katame dhammā saññojanasampayuttā ceva no ca saññojanā:
 
 Ṭhapetvā saññojane avasesaṃ akusalaṃ, ime dhammā saññojanasampayuttā ceva no ca saññojanā.
 
@@ -734,7 +732,7 @@ Nīvaraṇavippayuttā dhammā na vattabbā nīvaraṇā ceva nīvaraṇasampayu
 
 1512. Katame dhammā nīvaraṇavippayuttā nīvaraṇiyā:
 
-Tīsu bhūmisu kusalaṃ, tīsu bhūmisu vipāko, tīsu bhūmisu kiriyāvyākataṃ, sabbaṃ ca rūpaṃ, ime dhammā nīvaraṇavippayuttā nīvaraṇiyā.
+Tīsu bhūmīsu kusalaṃ, tīsu bhūmīsu vipāko, tīsu bhūmisu kiriyāvyākataṃ, sabbaṃ ca rūpaṃ, ime dhammā nīvaraṇavippayuttā nīvaraṇiyā.
 
 1513. Katame dhammā nīvaraṇavippayuttā anīvaraṇiyā:
 
@@ -760,7 +758,7 @@ Diṭṭhiparāmāso catusu diṭṭhigatasampayuttesu cittuppādesu uppajjati, 
 
 1516. Katame dhammā parāmaṭṭhā:
 
-Tīsu bhūmisu kusalaṃ, akusalaṃ, tīsu bhūmisu vipāko, tīsu bhūmisu kiriyāvyākataṃ, sabbaṃ ca rūpaṃ, ime dhammā parāmaṭṭhā.
+Tīsu bhūmīsu kusalaṃ, akusalaṃ, tīsu bhūmisu vipāko, tīsu bhūmisu kiriyāvyākataṃ, sabbaṃ ca rūpaṃ, ime dhammā parāmaṭṭhā.
 
 1517. Katame dhammā aparāmaṭṭhā:
 
@@ -926,11 +924,11 @@ Catusu bhūmisu kusalaṃ, akusalaṃ, catusu bhūmisu vipāko, tīsu bhūmisu k
 
 1550. Katame dhammā upādinnā:
 
-Tīsu bhūmisu vipāko, yaṃ ca rūpaṃ kammassa katattā, ime dhammā upādinnā.
+Tīsu bhūmīsu vipāko, yaṃ ca rūpaṃ kammassa katattā, ime dhammā upādinnā.
 
 1551. Katame dhammā anupādinnā:
 
-Tīsu bhūmisu kusalaṃ, akusalaṃ, tīsu bhūmisu kiriyāvyākataṃ, yaṃ ca rūpaṃ na kammassa katattā, cattāro maggā apariyāpannā, cattāri ca sāmaññaphalāni, nibbānaṃ ca, ime dhammā anupādinnā.
+Tīsu bhūmīsu kusalaṃ, akusalaṃ, tīsu bhūmisu kiriyāvyākataṃ, yaṃ ca rūpaṃ na kammassa katattā, cattāro maggā apariyāpannā, cattāri ca sāmaññaphalāni, nibbānaṃ ca, ime dhammā anupādinnā.
 
 ##### Mahantara dukaṃ.
 
@@ -1276,7 +1274,7 @@ Catusu bhūmisu kusalaṃ, catusu bhūmisu vipāko, tīsu bhūmisu kiriyāvyāka
 
 ##### Piṭṭhidukaṃ.
 
-<p align="center">Aṭṭhākathākaṇḍaṃ niṭṭhitaṃ.</p>
+<p align="center">Aṭṭhakathākaṇḍaṃ niṭṭhitaṃ.</p>
 
 <p align="center">Dhammasaṅgaṇippakaraṇaṃ niṭṭhitaṃ.[^p560-2]</p>
 

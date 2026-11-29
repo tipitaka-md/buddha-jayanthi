@@ -1,6 +1,4 @@
-# Yamakappakaraṇa-aṭṭhakathā
-
-**Abhidhamma aṭṭhakathā**
+# atta-ap-yam
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-ap-yam.json`)
 > **BJT Book:** Vol. 44

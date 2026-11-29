@@ -1,6 +1,4 @@
-# Sīlakkhandhavaggaṭṭhakathā
-
-**Sutta aṭṭhakathā / Dīghanikāya aṭṭhakathā**
+# atta-dn-1
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-dn-1.json`)
 > **BJT Book:** Vol. 5

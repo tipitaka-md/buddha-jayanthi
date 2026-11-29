@@ -1,6 +1,4 @@
-# Cūḷaniddesa-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā**
+# atta-kn-nc
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-nc.json`)
 > **BJT Book:** Vol. 35

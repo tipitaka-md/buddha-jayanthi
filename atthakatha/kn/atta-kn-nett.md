@@ -1,6 +1,4 @@
-# Nettippakaraṇa-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā**
+# atta-kn-nett
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-nett.json`)
 > **BJT Book:** Vol. 40

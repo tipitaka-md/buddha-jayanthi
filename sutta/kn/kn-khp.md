@@ -1,6 +1,4 @@
-# Khuddakapāṭhapāḷi
-
-**Suttapiṭaka / Khuddakanikāyo**
+# kn-khp
 
 > **Source:** Buddha Jayanthi Tripitaka (`kn-khp.json`)
 > **BJT Book:** Vol. 28
@@ -114,7 +112,7 @@ Dasa nāma kiṃ? Dasahaṅgehi samannāgato arahā’ti vuccatīti.
 
 ##### 5. Maṅgalasuttaṃ
 
-**e**vaṃ me suta: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Atha kho aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṃ jetavanaṃ obhāsetvā yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhitā kho sā devatā bhagavantaṃ gāthāya ajjhabhāsi.
+**e**vaṃ me sutaṃ: ekaṃ samayaṃ bhagavā **sāvatthiyaṃ** viharati **jetavane** anāthapiṇḍikassa ārāme. Atha kho aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṃ jetavanaṃ obhāsetvā yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhitā kho sā devatā bhagavantaṃ gāthāya ajjhabhāsi.
 
 1. Bahū devā manussā ca maṅgalāni acintayuṃ,  
 Ākaṅkhamānā sotthānaṃ brūhi maṅgalamuttamaṃ.
@@ -137,7 +135,7 @@ Anākulā ca kammantā etaṃ maṅgalamuttamaṃ.
 Anavajjāni kammāni etaṃ maṅgalamuttamaṃ.
 
 7. Ārati virati pāpā majjapānā ca saññamo  
-Appamādo ca dhammesū etaṃ maṅgalamuttamaṃ.
+Appamādo ca dhammesu etaṃ maṅgalamuttamaṃ.
 
 8. Gāravo ca nivāto ca santuṭṭhi ca kataññutā  
 Kālena dhammasavaṇaṃ etaṃ maṅgalamuttamaṃ.
@@ -209,7 +207,7 @@ Idampi saṅghe ratanaṃ paṇītaṃ
 Etena saccena suvatthi hotu.[^p10-2]
 
 8. Yathindakhīlo paṭhaviṃsito siyā  
-Catubbhi vātebhi asampakampiyo  
+Catubbhi vātehi asampakampiyo  
 Tathūpamaṃ sappurisaṃ vadāmi  
 Yo ariyasaccāni avecca passati.  
 Idampi saṅghe ratanaṃ paṇītaṃ  
@@ -217,7 +215,7 @@ Etena saccena suvatthi hotu.[^p10-3]
 
 9. Ye ariyasaccāni vibhāvayanti  
 Gambhīrapaññena sudesitāni  
-Kiñcāpi te honti bhūsappamattā  
+Kiñcāpi te honti bhusappamattā  
 Na te bhavaṃ aṭṭhamaṃ ādiyanti  
 Idampi saṅghe ratanaṃ paṇītaṃ  
 Etena saccena suvatthi hotu.[^p10-4]
@@ -231,7 +229,7 @@ Etena saccena suvatthi hotu.[^p10-4]
 10. Sahāvassa dassanasampadāya  
 Tayassu dhammā jahitā bhavanti  
 Sakkāyadiṭṭhī vicikicchitañca  
-Sīlabbataṃ vāpi yadatthi kiñcī  
+Sīlabbataṃ vāpi yadatthi kiñci  
 Catūhapāyehi ca vippamutto  
 Cha cābhiṭhānāni abhabbo kātuṃ  
 Idampi saṅghe ratanaṃ paṇītaṃ  
@@ -290,7 +288,7 @@ Saṅghaṃ namassāma suvatthi hotu.[^p14-1]
 
 ##### 7. Tirokuḍḍasuttaṃ
 
-1. Tirokuḍḍhesu tiṭṭhanti sandhisiṅghāṭakesu ca  
+1. Tirokuḍḍesu tiṭṭhanti sandhisiṅghāṭakesu ca  
 Dvārabāhāsu tiṭṭhanti āgantvāna sakaṃ gharaṃ.
 
 2. Pahūte annapānamhi khajjabhojje upaṭṭhite  
@@ -307,7 +305,7 @@ Te ca tattha samāgantvā ñātipetā samāgatā
 Amhākaṃ ca katā pūjā” dāyakā ca anipphalā.
 
 6. Na hi tattha kasī atthi gorakkhettha na vijjati  
-Vaṇijjā ta dīsi natthi hiraññena [kayākkayaṃ  
+Vaṇijjā tādisī natthi hiraññena kayākkayaṃ  
 Ito dinnena yāpenti petā kālakatā tahiṃ.
 
 7. Unname udakaṃ vaṭṭhaṃ[^p14-2] yathā ninnaṃ pavattati  
@@ -325,7 +323,7 @@ Evameva ito dinnaṃ, petānaṃ upakappati.
 9. Adāsi me akāsi me ñātimittā sakhā ca me  
 Petānaṃ dakkhiṇaṃ dajjā pubbe katamanussaraṃ.
 
-10. Na hi runnaṃ va soko vā yā caññā paridevanā  
+10. Na hi ruṇṇaṃ va soko vā yā caññā paridevanā  
 Na taṃ petānamatthāya evaṃ tiṭṭhanti ñātayo.
 
 11. Ayaṃ kho dakkhiṇā dinnā saṅghamhi suppatiṭṭhitā,  
@@ -375,12 +373,12 @@ Pahāya gamanīyesu etaṃ ādāya gacchati.
 Kayirātha dhīro puññāni yo nidhī anugāmiko
 
 10. Esa devamanussānaṃ sabbakāmadado nidhi  
-Yaṃ yadevāhipatthenti sabbametena labbhati.
+Yaṃ yadevābhipatthenti sabbametena labbhati.
 
-11. Suvaṇṇatā sussaratā susaṇṭhāna surūpatā  
+11. Suvaṇṇatā sussaratā susaṇṭhānā surūpatā  
 Ādhipaccaparivāraṃ sabbametena labbhati.
 
-12. Padesarajjaṃ issariya, cakkavattisukhaṃ piyaṃ  
+12. Padesarajjaṃ issariyaṃ cakkavattisukhaṃ piyaṃ  
 Devarajjampi dibbesu sabbametena labbhati.
 
 13. Mānusikā ca sampatti devaloke ca yā rati  

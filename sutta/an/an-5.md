@@ -1,6 +1,4 @@
-# 5. Pañcakanipāto
-
-**Suttapiṭaka / Aṅguttaranikāyo**
+# an-5
 
 > **Source:** Buddha Jayanthi Tripitaka (`an-5.json`)
 > **BJT Book:** Vol. 24

@@ -1,6 +1,4 @@
-# Vibhaṅga-aṭṭhakathā
-
-**Abhidhamma aṭṭhakathā**
+# atta-ap-vbh
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-ap-vbh.json`)
 > **BJT Book:** Vol. 42

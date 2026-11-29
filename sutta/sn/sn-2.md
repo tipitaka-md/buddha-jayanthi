@@ -1,6 +1,4 @@
-# Nidānavaggo
-
-**Suttapiṭaka / Saṃyuttanikāyo**
+# sn-2
 
 > **Source:** Buddha Jayanthi Tripitaka (`sn-2.json`)
 > **BJT Book:** Vol. 17
@@ -375,7 +373,7 @@ Ime dhamme pajānanti, imesaṃ dhammānaṃ samudayaṃ pajānanti. Imesaṃ dh
 
 15. **sāvatthiyaṃ–**
 
-Atha kho āyasmā **kaccānagotto** yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā kaccānagotto bhagavantaṃ etadavoca: “sammādiṭṭhi sammādiṭṭhi”ti bhante vuccati. Kittāvatā nu kho bhante sammādiṭṭhi hotīti?
+Atha kho āyasmā **kaccānagotto** yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā kaccānagotto bhagavantaṃ etadavoca: “sammādiṭṭhi sammādiṭṭhī”ti bhante vuccati. Kittāvatā nu kho bhante sammādiṭṭhi hotīti?
 
 [^p28-2]dvayaṃnissito kho’yaṃ kaccāna loko yebhuyyena atthitañceva natthitañca. Lokasamudayañca kho kaccāna yathābhūtaṃ sammappaññāya passato yā loke natthitā, sā na hoti. Lokanirodhaṃ kho kaccāna yathābhūtaṃ sammappaññāya passato yā loke atthitā, sā na hoti. Upāyupādānābhinivesavinibaddho[^p28-3] khvāyaṃ kaccāna loko yebhuyyena tañca upāyupādānaṃ cetaso adhiṭṭhānaṃ abhinivesānusayaṃ na upeti, na upādiyati, nādhiṭṭhāti ‘attā me’ti. Dukkhameva uppajjamānaṃ uppajjati, dukkhaṃ nirujjhamānaṃ nirujjhatīti na kaṅkhati. Na vicikicchati. Aparappaccayā ñāṇamevassa ettha hoti. Ettāvatā[^p28-4] kho kaccāna, sammādiṭṭhi hoti.
 
@@ -521,7 +519,7 @@ Ayaṃ kho bhikkhave, viseso ayaṃ adhippāyo idaṃ nānākaraṇaṃ paṇḍ
 
 Paṭiccasamuppādañca vo bhikkhave, desissāmi[^p40-1] paṭiccasamuppanne ca dhamme. Taṃ suṇātha, sādhukaṃ manasi karotha, bhāsissāmīti. Evambhanteti kho te bhikkhū bhagavato paccassosuṃ. Bhagavā etadavoca:
 
-Katamo ca bhikkhave, paṭiccasamuppādo? Jātipaccayā bhikkhave jarāmaraṇaṃ uppādā vā[^p40-2] tathāgatānaṃ anuppādā[^p40-2] vā tathāgatānaṃ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā idappaccayatā. Taṃ tathāgato abhisambujjhati, abhisameti. Abhisambujjhitvā abhisametvā ācikkhati deseti paññapeti[^p40-3] paṭṭhapeti vivarati vibhajati uttānīkaroti. Passathāti cāha. “jātipaccayā bhikkhave jarāmaraṇaṃ”[^p40-4] [iti kho bhikkhave, yā tatra tathatā avitathatā anaññathatā idapaccayatā. Ayaṃ vuccati bhikkhave, paṭiccasamuppādo.]
+Katamo ca bhikkhave, paṭiccasamuppādo? Jātipaccayā bhikkhave jarāmaraṇaṃ uppādā vā[^p40-2] tathāgatānaṃ anuppādā[^p40-2] vā tathāgatānaṃ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā idappaccayatā. Taṃ tathāgato abhisambujjhati, abhisameti. Abhisambujjhitvā abhisametvā ācikkhati deseti paññapeti[^p40-3] paṭṭhapeti vivarati vibhajati uttānīkaroti. Passathāti cāha. “jātipaccayā bhikkhave jarāmaraṇaṃ”[^p40-4] [iti kho bhikkhave, yā tatra tathatā avitathatā anaññathatā idappaccayatā. Ayaṃ vuccati bhikkhave, paṭiccasamuppādo.]
 
 Bhavapaccayā bhikkhave jāti -pe- upādānapaccayā bhikkhave bhavo -pe- taṇhāpaccayā bhikkhave upādānaṃ - vedanāpaccayā bhikkhave taṇhā - phassapaccayā bhikkhave vedanā - saḷāyatanapaccayā bhikkhave phasso - nāmarūpapaccayā bhikkhave saḷāyatanaṃ - viññāṇapaccayā bhikkhave nāmarūpaṃ - saṅkhārapaccayā bhikkhave viññāṇaṃ - avijjāpaccayā bhikkhave saṅkhārā uppādā vā tathāgatānaṃ anuppādā vā tathāgatānaṃ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā idappaccayatā. Taṃ tathāgato abhisambujjhati, abhisameti. Abhisambujjhitvā abhisametvā ācikkhati deseti paññapeti paṭṭhapeti vivarati vibhajati uttānīkaroti. Passathāti cāha. “avijjāpaccayā bhikkhave saṅkhārā” iti kho bhikkhave, yā tatra tathatā avitathatā anaññathatā idappaccayatā, ayaṃ vuccati bhikkhave, paṭiccasamuppādo.[^p40-dagger]
 
@@ -581,7 +579,7 @@ Evaṃ svākkhāto bhikkhave, mayā dhammo uttāno vivaṭo pakāsito chinnapilo
 
 Dukkhaṃ hi bhikkhave, kusīto viharati vokiṇṇo pāpakehi akusalehi dhammehi. Mahantañca sadatthaṃ parihāpeti. Āraddhaviriyo ca kho bhikkhave sukhaṃ viharati pavivitto pāpakehi akusalehi dhammehi. Mahantañca sadatthaṃ paripūreti.
 
-Na bhikkhave, hīnena aggassa patti hoti. Aggena ca kho[^p46-3] aggassa patti hoti. Maṇḍapeyyamidaṃ bhikkhave, brahmacariyaṃ, satthā[^p46-4] sammukhībhūto. Tasmātiha bhikkhave, viriyaṃ ārabhatha appattassa pattiyā, anadhigatassa adhigamāya, asacchikatassa sacchikiriyāya. “evaṃ no ayaṃ amhākaṃ pabbajjā avañjhā[^p46-5] bhavissati, saphalā saüdrayā, yesaṃ[^p46-6] mayaṃ paribhuñjāma cīvara piṇḍapāta senāsana gilānappaccaya bhesajja parikkhāraṃ, tesaṃ te kārā amhesu mahapphalā bhavissanti mahānisaṃsā”ti evaṃ hi vo bhikkhave sikkhitabbaṃ. Attatthaṃ vā hi bhikkhave sampassamānena alameva appamādena sampādetuṃ. Paratthaṃ vā hi bhikkhave sampassamānena alameva appamādena sampādetunti. Ubhayatthaṃ vā hi bhikkhave sampassamānena alameva appamādena sampādetunti.
+Na bhikkhave, hīnena aggassa patti hoti. Aggena ca kho[^p46-3] aggassa patti hoti. Maṇḍapeyyamidaṃ bhikkhave, brahmacariyaṃ, satthā[^p46-4] sammukhībhūto. Tasmātiha bhikkhave, viriyaṃ ārabhatha appattassa pattiyā, anadhigatassa adhigamāya, asacchikatassa sacchikiriyāya. “evaṃ no ayaṃ amhākaṃ pabbajjā avañjhā[^p46-5] bhavissati, saphalā saüdrayā, yesaṃ[^p46-6] mayaṃ paribhuñjāma cīvara piṇḍapāta senāsana gilānappaccaya bhesajja parikkhāraṃ, tesaṃ te kārā amhesu mahapphalā bhavissanti mahānisaṃsā”ti evaṃ hi vo bhikkhave sikkhitabbaṃ. Attatthaṃ vā hi bhikkhave sampassamānena alameva appamādena sampādetuṃ. Paratthaṃ vā hi bhikkhave sampassamānena alameva appamādena sampādetuṃ. Ubhayatthaṃ vā hi bhikkhave sampassamānena alameva appamādena sampādetunti.
 
 <p align="center">1. 3. 3.</p>
 
@@ -649,7 +647,7 @@ Assosi kho āyasmā **ānando** āyasmato sāriputtassa tehi aññatitthiyehi pa
 
 Sādhu sādhu ānanda, yathā taṃ sāriputto va[^p54-2] sammā byākaramāno byākareyya. Paṭiccasamuppannaṃ kho ānanda dukkhaṃ vuttaṃ mayā. Kiṃ paṭicca? Phassaṃ paṭicca. Iti vadaṃ vuttavādī ceva me assa. Na ca maṃ abhūtena abbhācikkheyya, dhammassa cānudhammaṃ byākareyya, na ca koci sahadhammiko vādānupāto gārayhaṃ ṭhānaṃ āgaccheyya.
 
-Tatrā’nanda, yepi te samaṇabrāhmaṇā kammavādā sayaṃkataṃ dukkhaṃ paññāpenti, tadapi phassapaccayā. Yepi te -pe- yepi te -pe- yepi te samaṇabrāhmaṇā kammavādā asayaṃkāraṃ aparaṃkāraṃ adhiccasamuppannaṃ dukkhaṃ paññāpenti, tadapi phassapaccayā.
+Tatrā’nanda, ye te samaṇabrāhmaṇā kammavādā sayaṃkataṃ dukkhaṃ paññāpenti, tadapi phassapaccayā. Yepi te -pe- yepi te -pe- yepi te samaṇabrāhmaṇā kammavādā asayaṃkāraṃ aparaṃkāraṃ adhiccasamuppannaṃ dukkhaṃ paññāpenti, tadapi phassapaccayā.
 
 Tatrā’nanda, yepi te samaṇabrāhmaṇā kammavādā sayaṃkataṃ dukkhaṃ paññāpenti, te vata aññatra phassā paṭisaṃvedissantīti netaṃ ṭhānaṃ vijjati. Yepi te -pe- yepi te -pe- yepi te samaṇabrāhmaṇā kammavādā asayaṃkāraṃ aparaṃkāraṃ adhiccasamuppannaṃ dukkhaṃ paññāpenti, te vata aññatra phassā paṭisaṃvedissantīti netaṃ ṭhānaṃ vijjati.
 
@@ -795,7 +793,7 @@ Yato kho bhikkhave, ariyasāvako evaṃ paccayaṃ[^p66-3] pajānāti, evaṃ pa
 
 28. **sāvatthiyaṃ–**
 
-Tatra kho bhagavā bhikkhu āmantesi bhikkhavoti. Bhadanteti kho te bhikkhu bhagavato paccassosuṃ. Bhagavā etadavoca:
+Tatra kho bhagavā bhikkhu āmantesi bhikkhavoti. Bhadanteti kho te bhikkhū bhagavato paccassosuṃ. Bhagavā etadavoca:
 
 Idha bhikkhave, bhikkhu jarāmaraṇaṃ pajānāti, jarāmaraṇasamudayaṃ pajānāti, jarāmaraṇanirodhaṃ pajānāti, jarāmaraṇa nirodhagāminiṃ paṭipadaṃ pajānāti. Jātiṃ pajānāti -pe- bhavaṃ pajānāti -pe- upādānaṃ pajānāti -pe- taṇhaṃ pajānāti -pe- vedanaṃ pajānāti -pe- phassaṃ pajānāti -pe- saḷāyatanaṃ pajānāti -pe- nāmarūpaṃ pajānāti -pe- viññāṇaṃ pajānāti -pe- saṅkhāre pajānāti, saṅkhārasamudayaṃ pajānāti, saṅkhāranirodhaṃ pajānāti, saṅkhāranirodhagāminiṃ paṭipadaṃ pajānāti.
 
@@ -817,7 +815,7 @@ Yato kho bhikkhave, bhikkhu evaṃ jarāmaraṇaṃ pajānāti, evaṃ jarāmara
 
 29. **sāvatthiyaṃ–**
 
-Tatra kho bhagavā bhikkhū āmantesi bhikkhavoti. Bhadanteti kho te bhikkhu bhagavato paccassosuṃ. Bhagavā etadavoca:
+Tatra kho bhagavā bhikkhū āmantesi bhikkhavoti. Bhadanteti kho te bhikkhū bhagavato paccassosuṃ. Bhagavā etadavoca:
 
 Ye hi keci bhikkhave, samaṇā vā brāhmaṇā vā jarāmaraṇaṃ na parijānanti, jarāmaraṇa samudayaṃ na parijānanti, jarāmaraṇanirodhaṃ na parijānanti, jarāmaraṇanirodhagāminiṃ paṭipadaṃ na parijānanti, -pe- jātiṃ na parijānanti, -pe- bhavaṃ na parijānanti -pe- upādānaṃ na parijānanti -pe- taṇhaṃ -pe- vedanaṃ -pe- phassaṃ -pe- saḷāyatanaṃ -pe- nāmarūpaṃ -pe- viññāṇaṃ -pe- saṅkhāre na parijānanti, saṅkhārasamudayaṃ na parijānanti, saṅkhāranirodhaṃ na parijānanti, saṅkhāranirodhagāminiṃ paṭipadaṃ na parijānanti, namete bhikkhave samaṇā vā brāhmaṇā vā samaṇesu vā samaṇasammatā, brāhmaṇesu vā brāhmaṇasammatā. Na ca panete āyasmantā sāmaññatthaṃ vā brahmaññatthaṃ vā diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharanti.
 
@@ -896,7 +894,7 @@ Iti kho bhante yaṃ taṃ vuttaṃ pārāyaṇe ajitapañhe:
 
 Imassa khvāhaṃ bhante saṃkhittena bhāsitassa evaṃ vitthārena atthaṃ ājānāmīti.
 
-Sādhu, sādhu, sāriputta. Bhūtamidanti sāriputta, yathābhūtaṃ sammappaññāya passati. Bhūtamidanti yathābhūtaṃ sammappaññāya disvā bhūtassa nibbidāya virāgāya nirodhāya paṭippanno hoti. Tadāhārasambhavanti yathābhūtaṃ sammappaññāya passati. Tadāhārasambhavanti yathābhūtaṃ sammappaññāya disvā āhārasambhavassa nibbidāya virāgāya nirodhāya paṭipanno hoti. Tadāhāranirodhā - yaṃ bhūtaṃ taṃ nirodhadhammanti yathābhūtaṃ sammappaññāya passati. Tadāhāranirodhā - yaṃ bhūtaṃ taṃ nirodhadhammanti yathābhūtaṃ sammappaññāya disvā nirodhadhammassa nibbidāya virāgāya nirodhāya paṭipanno hoti. Evaṃ kho sāriputta sekho hoti.
+Sādhu, sādhu, sāriputta. Bhūtamidanti sāriputta, yathābhūtaṃ sammappaññāya passati. Bhūtamidanti yathābhūtaṃ sammappaññāya disvā bhūtassa nibbidāya virāgāya nirodhāya paṭipanno hoti. Tadāhārasambhavanti yathābhūtaṃ sammappaññāya passati. Tadāhārasambhavanti yathābhūtaṃ sammappaññāya disvā āhārasambhavassa nibbidāya virāgāya nirodhāya paṭipanno hoti. Tadāhāranirodhā - yaṃ bhūtaṃ taṃ nirodhadhammanti yathābhūtaṃ sammappaññāya passati. Tadāhāranirodhā - yaṃ bhūtaṃ taṃ nirodhadhammanti yathābhūtaṃ sammappaññāya disvā nirodhadhammassa nibbidāya virāgāya nirodhāya paṭipanno hoti. Evaṃ kho sāriputta sekho hoti.
 
 Kathañca sāriputta, saṅkhātadhammo hoti? Bhūtamidanti sāriputta, yathābhūtaṃ sammappaññāya passati. Bhūtamidanti yathābhūtaṃ sammappaññāya disvā bhūtassa nibbidā virāgā nirodhā anupādā vimutto hoti. Tadāhārasambhavanti yathābhūtaṃ sammappaññāya passati. Tadāhārasambhavanti yathābhūtaṃ sammappaññāya disvā āhārasambhavassa nibbidā virāgā nirodhā anupādā vimutto hoti. Tadāhāranirodhā - yaṃ bhūtaṃ taṃ nirodhadhammanti yathābhūtaṃ sammappaññāya passati. Tadāhāranirodhā - yaṃ bhūtaṃ taṃ nirodhadhammanti yathābhūtaṃ sammappaññāya disvā nirodhadhammassa nibbidā virāgā nirodhā anupādā vimutto hoti. Evaṃ kho sāriputta, saṅkhātadhammo hoti.
 
@@ -938,7 +936,7 @@ Sace taṃ sāriputta, evaṃ puccheyyuṃ: kathaṃ jānatā pana tayā āvuso 
 
 Sace maṃ bhante, evaṃ puccheyyuṃ: kathaṃ jānatā pana tayā āvuso sāriputta, kathaṃ passatā aññā byākatā “khīṇā jāti. Vusitaṃ brahmacariyaṃ. Kataṃ karaṇīyaṃ. Nāparaṃ itthattāyāti pajānāmī”ti. Evaṃ puṭṭhohambhante. Evaṃ byākareyyanti.
 
-“yannidānāvuso jāti, tassa nidānassa khayā khīṇasmiṃ khīṇamiti[^p80-2] viditaṃ. Khīṇasmiṃ khīṇamihīti viditvā, khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyāti pajānāmī”ti. Evaṃ puṭṭhohambhante, evaṃ byākareyyanti.
+“yannidānāvuso jāti, tassa nidānassa khayā khīṇasmiṃ khīṇamiti[^p80-2] viditaṃ. Khīṇasmiṃ khīṇamiti viditvā, khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyāti pajānāmī”ti. Evaṃ puṭṭhohambhante, evaṃ byākareyyanti.
 
 Sace pana taṃ sāriputta, evaṃ puccheyyuṃ: jāti panāvuso sāriputta, kinnidānā? Kiṃsamudayā? Kiñjātikā? Kimpabhavāti? Evaṃ puṭṭho tvaṃ sāriputta, kinti byākareyyāsīti?
 
@@ -1172,7 +1170,7 @@ Avijjāyatveva bhikkhave, asesavirāganirodhā yānissa tāni visūkāyitāni vi
 
 37. **sāvatthiyaṃ–**
 
-Nāyaṃ bhikkhave, kāyo tumhākaṃ tāpi[^p100-2] aññesaṃ. Purāṇamidaṃ bhikkhave kammaṃ abhisaṅkhataṃ abhisañcetayitaṃ vedayitaṃ[^p100-3] daṭṭhabbaṃ.
+Nāyaṃ bhikkhave, kāyo tumhākaṃ nāpi[^p100-2] aññesaṃ. Purāṇamidaṃ bhikkhave kammaṃ abhisaṅkhataṃ abhisañcetayitaṃ vedayitaṃ[^p100-3] daṭṭhabbaṃ.
 
 Tatra kho bhikkhave, sutavā ariyasāvako paṭiccasamuppādaññeva sādhukaṃ yoniso manasikaroti: “iti imasmiṃ sati idaṃ hoti, imassuppādā idaṃ uppajjati, imasmiṃ asati idaṃ na hoti, imassa nirodhā idaṃ nirujjhati, yadidaṃ avijjāpaccayā saṅkhārā, saṅkhārapaccayā viññāṇaṃ -pe- evametassa kevalassa dukkhakkhandhassa samudayo hoti. Avijjāyatveva asesavirāganirodhā saṅkhāranirodho. Saṅkhāranirodhā viññāṇanirodho -pe- evametassa kevalassa dukkhakkhandhassa nirodho hotīti.
 

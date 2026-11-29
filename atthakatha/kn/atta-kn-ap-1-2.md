@@ -1,6 +1,4 @@
-# 2. Sīhāsaniyavaggo
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Apadāna-aṭṭhakathā / Therāpadānaṃ**
+# atta-kn-ap-1-2
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-ap-1-2.json`)
 > **BJT Book:** Vol. 37

@@ -1,6 +1,4 @@
-# Dukanipāta-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Aṅguttaranikāyo aṭṭhakathā**
+# atta-an-2
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-an-2.json`)
 > **BJT Book:** Vol. 14

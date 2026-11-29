@@ -1,6 +1,4 @@
-# Dhātukathā-aṭṭhakathā
-
-**Abhidhamma aṭṭhakathā**
+# atta-ap-dhk
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-ap-dhk.json`)
 > **BJT Book:** Vol. 43

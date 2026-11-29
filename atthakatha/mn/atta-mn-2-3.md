@@ -1,6 +1,4 @@
-# Paribbājakavaggo
-
-**Sutta aṭṭhakathā / Majjhimanikāya aṭṭhakathā / Majjhimapaṇṇāsa-aṭṭhakathā**
+# atta-mn-2-3
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-mn-2-3.json`)
 > **BJT Book:** Vol. 9

@@ -1,6 +1,4 @@
-# Itivuttaka-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā**
+# atta-kn-iti
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-iti.json`)
 > **BJT Book:** Vol. 20

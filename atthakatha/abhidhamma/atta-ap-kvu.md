@@ -1,6 +1,4 @@
-# Kathāvatthu-aṭṭhakathā
-
-**Abhidhamma aṭṭhakathā**
+# atta-ap-kvu
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-ap-kvu.json`)
 > **BJT Book:** Vol. 43

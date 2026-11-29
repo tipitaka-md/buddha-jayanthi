@@ -1,6 +1,4 @@
-# Mahāvaggaṭṭhakathā
-
-**Sutta aṭṭhakathā / Dīghanikāya aṭṭhakathā**
+# atta-dn-2
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-dn-2.json`)
 > **BJT Book:** Vol. 5

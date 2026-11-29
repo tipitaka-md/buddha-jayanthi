@@ -1,6 +1,4 @@
-# 2. Dukanipāto
-
-**Suttapiṭaka / Aṅguttaranikāyo**
+# an-2
 
 > **Source:** Buddha Jayanthi Tripitaka (`an-2.json`)
 > **BJT Book:** Vol. 22

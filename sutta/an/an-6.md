@@ -1,6 +1,4 @@
-# 6. Chakkanipāto
-
-**Suttapiṭaka / Aṅguttaranikāyo**
+# an-6
 
 > **Source:** Buddha Jayanthi Tripitaka (`an-6.json`)
 > **BJT Book:** Vol. 25

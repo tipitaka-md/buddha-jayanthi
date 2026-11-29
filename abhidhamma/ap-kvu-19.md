@@ -1,6 +1,4 @@
-# Ekūnavīsatimo vaggo
-
-**Abhidhammapiṭaka / Kathāvatthuppakaraṇaṃ**
+# ap-kvu-19
 
 > **Source:** Buddha Jayanthi Tripitaka (`ap-kvu-19.json`)
 > **BJT Book:** Vol. 50
@@ -48,7 +46,7 @@ Pa. Paṭiññā: āmantā.
 
 Sa. Anu: nanu atītaṃ natthi’ti.
 
-Sa. Paṭiññā: āmantā.
+Pa. Paṭiññā: āmantā.
 
 Sa. Ṭha: hañci atītaṃ natthi,
 
@@ -86,7 +84,7 @@ Pa. Paṭiññā: āmantā.
 
 Sa. Anu: nanu anāgataṃ natthi’ti.
 
-Sa. Paṭiññā: āmantā.
+Pa. Paṭiññā: āmantā.
 
 Sa. Ṭha: hañci anāgataṃ natthi,
 
@@ -94,7 +92,7 @@ Sa. Pā: no ca vata re vattabbe “anāgate kilese jahatī”ti.
 
 **7.** sa. Pu: paccuppanne kilese jahatī’ti.
 
-Pa. Paṭi: āmantā.
+Pa. Paṭiññā: āmantā.
 
 Sa. Anu: ratto rāgaṃ jahati, duṭṭho dosaṃ jahati, mūḷho mohaṃ jahati, kiliṭṭho kilese jahatī’ti.
 
@@ -136,7 +134,7 @@ Pa. Paṭiññā: āmantā.
 
 Sa. Pā: tena hi na vattabbaṃ ‘kusalākusalā -pe- sammukhībhāvaṃ āgacchantī’ti.
 
-11. Pa. Pu: na vattabbaṃ atīte kilese jahati, anāgate kilese jahati, paccuppannena kilese jahatī’ti.
+**11.** pa. Pu: na vattabbaṃ atīte kilese jahati, anāgate kilese jahati, paccuppannena kilese jahatī’ti.
 
 Sa. Paṭiññā: āmantā.
 
@@ -144,7 +142,7 @@ Pa. Anu: natthi kilese jahatī’ti[^p374-1].
 
 Sa. Paṭi: na hevaṃ vattabbe -pe-
 
-Pa. Pā: tena hi “atīte kilese jahati, anāgate kilese jahati, paccuppanne kilese jahatī’ti.
+Pa. Pā: tena hi “atīte kilese jahati, anāgate kilese jahati, paccuppanne kilese jahatī”ti.
 
 <p align="center">Kilesajahana kathā niṭṭhitā.</p>
 
@@ -212,7 +210,7 @@ Pa. Paṭiññā: āmantā.
 
 Sa. Ṭha: hañci saṅkhārakkhandho anicco -pe- vipariṇāmadhammo,
 
-Sa. Pā: no ca vata re vattabbe “suññatā saṅkhārakkhandhapariyāpannā’ti.
+Sa. Pā: no ca vata re vattabbe “suññatā saṅkhārakkhandhapariyāpannā”ti.
 
 **6.** sa. Pu: rūpakkhandhassa suññatā saṅkhārakkhandhapariyāpannā’ti.
 
@@ -234,7 +232,7 @@ Pa. Paṭi: na hevaṃ vattabbe -pe-
 
 Pa. Paṭiññā: āmantā.
 
-Sa. Anu: rūpakkhandhassa suññatā na vattabbā “saṅkhārakkhandhapariyāpannā’ti.
+Sa. Anu: rūpakkhandhassa suññatā na vattabbā “saṅkhārakkhandhapariyāpannā”ti.
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
@@ -256,7 +254,7 @@ Pa. Paṭi: na hevaṃ vattabbe -pe-
 
 Sa. Paṭiññā: āmantā.
 
-Pa. Anu: nanu vuttaṃ bhagavatā “suññamidaṃ bhikkhave saṃkhārā attena vā attaniyena vā “ti[^p380-a] attheva suttanto’ti.
+Pa. Anu: nanu vuttaṃ bhagavatā “suññamidaṃ bhikkhave saṅkhārā attena vā attaniyena vā”ti[^p380-a] attheva suttanto’ti.
 
 Sa. Paṭiññā: āmantā.
 
@@ -462,7 +460,7 @@ Sa. Anu: dve tāṇāni -pe- [dve] antarikā vā’ti.
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
-**10**. Sa. Pu: cīvarassa patti asaṅkhatā -pe- piṇḍapātassa -pe- senāsanassa -pe- gilānapaccayabhesajjaparikkhārassa patti asaṅkhatā, nibbānaṃ asaṅkhatanti.
+**10.** sa. Pu: cīvarassa patti asaṅkhatā -pe- piṇḍapātassa -pe- senāsanassa -pe- gilānapaccayabhesajjaparikkhārassa patti asaṅkhatā, nibbānaṃ asaṅkhatanti.
 
 Pa. Paṭiññā: āmantā.
 
@@ -516,7 +514,7 @@ Sa. Anu: nava tāṇāni -pe- [nava] antarikā vā’ti.
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
-16. Pa. Pu: na vattabbaṃ patti asaṅkhatā’ti.
+**16.** pa. Pu: na vattabbaṃ patti asaṅkhatā’ti.
 
 Sa. Paṭiññā: āmantā.
 
@@ -542,7 +540,7 @@ Pa. Pā: tena hi “patti asaṅkhatā”ti.
 
 **1.** sa. Pu: sabbadhammānaṃ tathatā asaṅkhatā’ti.
 
-Pa. Paṭi: āmantā.
+Pa. Paṭiññā: āmantā.
 
 Sa. Anu: nibbānaṃ tāṇaṃ leṇaṃ saraṇaṃ parāyanaṃ accutaṃ amatanti.
 
@@ -552,7 +550,7 @@ Pa. Paṭi: na hevaṃ vattabbe -pe-
 
 Pa. Paṭiññā: āmantā.
 
-Sa. Anu dve asaṅkhatānī’ti.
+Sa. Anu: dve asaṅkhatānī’ti.
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
@@ -590,7 +588,7 @@ Pa. Paṭi: na hevaṃ vattabbe -pe-
 
 Pa. Paṭiññā: āmantā.
 
-Sa. Anu: dve tāṇāni -pe- [dve] antarikā vā’ti
+Sa. Anu: dve tāṇāni -pe- [dve] antarikā vā’ti.
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
@@ -740,7 +738,7 @@ Pa. Paṭiññā: āmantā.
 
 Sa. Ṭha: hañci accantaniyatassa puggalassa vicikicchā uppajjeyya,
 
-Sa. Pā: no ca vata re vattabbe “atthi puthujjanassa accantaniyāmatā’ti.
+Sa. Pā: no ca vata re vattabbe “atthi puthujjanassa accantaniyāmatā”ti.
 
 **3.** sa. Pu: accantaniyatassa puggalassa vicikicchā nuppajjeyyā’ti.
 
@@ -782,7 +780,7 @@ Pa. Paṭiññā: āmantā.
 
 Sa. Ṭha: hañci akusalo maggo aniyyāniko -pe- saṅkilesiko,
 
-Sa. Pā: no ca vata re vattabbe “accantaniyatassa puggalassa vicikicchā akusalena maggena pahīnā’ti.
+Sa. Pā: no ca vata re vattabbe “accantaniyatassa puggalassa vicikicchā akusalena maggena pahīnā”ti.
 
 **6.** sa. Pu: sassatadiṭṭhiyā niyatassa puggalassa ucchedadiṭṭhi uppajjeyyāti.
 
@@ -792,7 +790,7 @@ Sa. Ṭha: hañci sassatadiṭṭhiyā niyatassa puggalassa ucchedadiṭṭhi up
 
 Sa. Pā: no ca vata re vattabbe “atthi puthujjanassa accantaniyāmatā”ti
 
-**7.** sa. Pu: sassatadiṭṭhiyā niyatassa puggalassa ucchedadiṭṭhi nuppajjeyyā”ti.
+**7.** sa. Pu: sassatadiṭṭhiyā niyatassa puggalassa ucchedadiṭṭhi nuppajjeyyā’ti.
 
 Pa. Paṭiññā: āmantā.
 
@@ -904,7 +902,7 @@ Pa. Paṭi: na hevaṃ vattabbe -pe-
 
 ##### *[BJT Page 408]*
 
-**16.** sa. Pu: vuttaṃ bhagavatā”idha bhikkhave ekacco puggalo samannāgato hoti ekantakāḷakehi akusalehi dhammehi. So sakiṃ nimuggo nimuggo’va hotī”ti katvā tena ca kāraṇena “atthi puthujjanassa accantaniyāmatā”ti.
+**16.** sa. Pu: vuttaṃ bhagavatā “idha bhikkhave ekacco puggalo samannāgato hoti ekantakāḷakehi akusalehi dhammehi. So sakiṃ nimuggo nimuggo’va hotī”ti katvā tena ca kāraṇena “atthi puthujjanassa accantaniyāmatā”ti.
 
 Pa. Paṭiññā: āmantā.
 
@@ -1000,11 +998,11 @@ Sa. Anu: atthi lokiyā paññā, atthi lokiyaṃ paññindriyanti.
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
-**9.** sa. Pu: atthi lokiyā saddhā, atthi lokiyaṃ saddhindriyanti.
+**9.** sa. Pu: atthi lokiyā saddhā, natthi lokiyaṃ saddhindriyanti.
 
 Pa. Paṭiññā: āmantā.
 
-Sa. Anu: atthi lokiyā mano, natthi lokiyaṃ manindriyanti.
+Sa. Anu: atthi lokiyo mano, natthi lokiyaṃ manindriyanti.
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
@@ -1084,7 +1082,7 @@ Sa. Anu: nanu vuttaṃ bhagavatā, “addasaṃ kho ahaṃ bhikkhave buddhacakkh
 
 Pa. Paṭiññā: āmantā.
 
-Sa. Pā: tena hi “atthi lokiyāni pañcindriyānī’ti.
+Sa. Pā: tena hi “atthi lokiyāni pañcindriyānī”ti.
 
 <p align="center">Indriya kathā niṭṭhitā.</p>
 
@@ -1377,7 +1375,7 @@ Sa. Anu: atthi manussesu kammakāraṇā, natthi ca kāraṇikā’ti.
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
-**5.** sa. Pu: atthi nirayesu nirayapālā’ti.
+**5.** pa. Pu: atthi nirayesu nirayapālā’ti.
 
 Sa. Paṭiññā: āmantā.
 
@@ -1400,7 +1398,7 @@ Sa. Paṭiññā: āmantā.
 
 Pa. Pā: tena hi natthi nirayesu nirayapālā’ti.
 
-**6.** sa. Pu: natthi nirayeyu nirayapālā’ti.
+**6.** sa. Pu: natthi nirayesu nirayapālā’ti.
 
 Pa. Paṭiññā: āmantā.
 
@@ -1408,13 +1406,13 @@ Sa. Anu: nanu vuttaṃ bhagavatā: “tamenaṃ bhikkhave nirayapālā pañcavid
 
 Pa. Paṭiññā: āmantā.
 
-Sa. Pā: te na hi atthi nirayesu nirayapālā’ti.
+Sa. Pā: tena hi atthi nirayesu nirayapālā’ti.
 
 **7.** sa. Pu: natthi nirayesu nirayapālā’ti.
 
 Pa. Paṭiññā: āmantā.
 
-Sa. Anu: nanu vuttaṃ bhagavatā: “tamenaṃ bhikkhave nirayapālā saṃvesetvā kuṭhārīhi[^p432-3] tacchanti. Tamenaṃ bhikkhave nirayapālā uddhapādaṃ[^p432-4]. Adhosiraṃ ṭhapetvā vāsīhi tacchanti. Tamenaṃ bhikkhave nirayapālā rathe yojetvā ādittāya paṭhaviyā sampajjalitāya sajotibhūtāya sārenti’pi paccāsārentipi -pe- tamenaṃ bhikkhave nirayapālā mahantaṃ aṅgārapabbataṃ ādittaṃ sampajjalitaṃ sajotibhūtaṃ āropenti’pi oropentī’pi -pe-
+Sa. Anu: nanu vuttaṃ bhagavatā: “tamenaṃ bhikkhave nirayapālā saṃvesetvā kuṭhārīhi[^p432-3] tacchanti. Tamenaṃ bhikkhave nirayapālā uddhapādaṃ[^p432-4]. Adhosiraṃ ṭhapetvā vāsīhi tacchanti. Tamenaṃ bhikkhave nirayapālā rathe yojetvā ādittāya paṭhaviyā sampajjalitāya sajotibhūtāya sārenti’pi paccāsārentipi -pe- tamenaṃ bhikkhave nirayapālā mahantaṃ aṅgārapabbataṃ ādittaṃ sampajjalitaṃ sajotibhūtaṃ āropenti’pi oropenti’pi -pe-
 
 
 <!-- BJT Page 434 -->
@@ -1430,7 +1428,7 @@ Ayopākārapariyanto ayasā paṭikujjito.
 Tassa ayomayābhūmi jalitā tejasā yutā  
 Samantā yojanasataṃ pharitvā tiṭṭhati sabbadā”ti.[^p434-a]
 
-Atthe va suttanto’ti.
+Atthe’va suttanto’ti.
 
 Pa. Paṭiññā: āmantā.
 
@@ -1484,7 +1482,7 @@ Sa. Paṭiññā: āmantā.
 
 Pa. Ṭha: hañci atthi tattha erāvaṇo nāma hatthināgo, sahassayuttaṃ dibbaṃ yānaṃ,
 
-Pa. Pā: tena vata re vattabbe ‘atthi devesu tiracchānagatā”ti.
+Pa. Pā: tena vata re vattabbe ‘atthi devesu tiracchānagatā’ti.
 
 
 <!-- BJT Page 438 -->
@@ -1543,7 +1541,7 @@ Atthe’va suttanto’ti.
 
 Pa. Paṭiññā: āmantā.
 
-Sa. Pa: tena hi “aṭṭhaṅgiko maggo”ti.
+Sa. Pā: tena hi “aṭṭhaṅgiko maggo”ti.
 
 **3.** sa. Pu: sammāvācā maggaṅgaṃ, sā ca na maggo’ti.
 
@@ -1593,7 +1591,7 @@ Pa. Paṭi: na hevaṃ vattabbe -pe-
 
 **8.** sa. Pu: sammāsaṅkappo -pe- sammāvāyāmo -pe- sammāsati -pe- sammāsamādhi maggaṅgaṃ, so ca maggo’ti.
 
-Pa. Paṭi: āmantā.
+Pa. Paṭiññā: āmantā.
 
 Sa. Anu: sammāvācā -pe- sammākammanto -pe- sammā ājīvo maggaṅgaṃ, so ca maggo’ti.
 
@@ -1623,7 +1621,7 @@ Sa. Anu: nanu vuttaṃ bhagavatā: “yasmiṃ kho **subhadda** dhammavinaye ari
 
 Pa. Paṭiññā: āmantā.
 
-Sa. Pā: tena hi”aṭṭhaṅgiko maggo”ti.
+Sa. Pā: tena hi “aṭṭhaṅgiko maggo”ti.
 
 <p align="center">Magga kathā niṭṭhitā.</p>
 
@@ -1857,7 +1855,7 @@ Pa. Paṭiññā: āmantā.
 
 Sa. Anu: arahā sarāgo sadoso samoho samāno samakkho sapaḷāpo saüpāyāso sakileso’ti.
 
-Pa. Paṭi na hevaṃ vattabbe -pe-
+Pa. Paṭi: na hevaṃ vattabbe -pe-
 
 Sa. Anu: nanu arahā nirāgo niddoso nimmoho nimmāno nimmakkho nippaḷāso nirupāyāso nikkileso’ti.
 
@@ -1899,7 +1897,7 @@ Sa. Anu: “niccapaṇṇarukkhā hontu”ti atthi adhippāya iddhi buddhānaṃ
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
-Sa. Anu: niccapupphā rukkhā hontu -pe- niccaphalitā rukkhā hontu -pe- niccaṃ juṇhaṃ hotu -pe- niccaṃ khemaṃ hotu -pe- niccaṃ subhikkhaṃ hotu -pe- niccaṃ suvatthi hotu”ti atthi adhippāyaïddhi buddhānaṃ vā sāvakānaṃ vā”ti.
+Sa. Anu: “niccapupphā rukkhā hontu -pe- niccaphalitā rukkhā hontu -pe- niccaṃ juṇhaṃ hotu -pe- niccaṃ khemaṃ hotu -pe- niccaṃ subhikkhaṃ hotu -pe- niccaṃ suvatthi hotu”ti atthi adhippāyaïddhi buddhānaṃ vā sāvakānaṃ vā’ti.
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
@@ -1911,7 +1909,7 @@ Sa. Anu: “uppanno phasso mā nirujjhī”ti atthi adhippāyaïddhi buddhāna�
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
-Sa. Anu: uppannā vedanā -pe- saññā -pe- cetanā -pe- cittaṃ -pe- saddhā -pe- viriyaṃ -pe- sati -pe- samādhi -pe- paññā mā nirujjhi”ti. Atthi adhippāyaïddhi buddhānaṃ vā sāvakānaṃ vā’ti.
+Sa. Anu: “uppannā vedanā -pe- saññā -pe- cetanā -pe- cittaṃ -pe- saddhā -pe- viriyaṃ -pe- sati -pe- samādhi -pe- paññā mā nirujjhī”ti. Atthi adhippāyaïddhi buddhānaṃ vā sāvakānaṃ vā’ti.
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
@@ -1933,7 +1931,7 @@ Sa. Anu: vedanā -pe- saññā -pe- saṅkhārā -pe- viññāṇaṃ niccaṃ h
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
-**4.** sa. Pu: atthi adhippāyaïddhi buddhānaṃ vā sāvakānaṃvā’ti.
+**4.** sa. Pu: atthi adhippāyaïddhi buddhānaṃ vā sāvakānaṃ vā’ti.
 
 Pa. Paṭiññā: āmantā.
 
@@ -1997,9 +1995,9 @@ Pa. Paṭi: na hevaṃ vattabbe -pe-
 
 **1.** sa. Pu: sabbā disā buddhā tiṭṭhantī’ti.
 
-Sa. Paṭiññā: āmantā.
+Pa. Paṭiññā: āmantā.
 
-Pa. Anu: puratthimāya disāya buddho tiṭṭhatī’ti.[^p464-1]
+Sa. Anu: puratthimāya disāya buddho tiṭṭhatī’ti.[^p464-1]
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
@@ -2111,15 +2109,15 @@ Sa. Anu: sammattaniyatanti.
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
-**5.** pa. Pu: na vattabbaṃ ‘rūpaṃ rūpaṭṭhena niyataṃ -pe- vedanā -pe- saññā -pe- saṅkhārā -pe- viññāṇaṃ viññāṇaṭṭhena niyata”nti.
+**5.** pa. Pu: na vattabbaṃ ‘rūpaṃ rūpaṭṭhena niyataṃ -pe- vedanā -pe- saññā -pe- saṅkhārā -pe- viññāṇaṃ viññāṇaṭṭhena niyata’nti.
 
 Sa. Paṭiññā: āmantā.
 
-Pa. Anu: rūpaṃ hoti, vedanā hoti, saññā hoti, saṅkhārā honti, viññāṇaṃ hoti, vedanā -pe- saññā -pe- saṅkhārā -pe- viññāṇaṃ -pe- rūpaṃ hoti, vedanā hoti, saññā hoti, saṅkhārā hontī”ti.
+Pa. Anu: rūpaṃ hoti, vedanā hoti, saññā hoti, saṅkhārā honti, viññāṇaṃ hoti, vedanā -pe- saññā -pe- saṅkhārā -pe- viññāṇaṃ -pe- rūpaṃ hoti, vedanā hoti, saññā hoti, saṅkhārā hontī’ti.
 
 Sa. Paṭi: na hevaṃ vattabbe -pe-
 
-Pa. Paṭi: tena hi rūpaṃ rūpaṭṭhena niyataṃ, vedanā -pe- saññā -pe- saṅkhārā -pe- viññāṇaṃ viññāṇaṭṭhena niyatanti.
+Pa. Pā: tena hi rūpaṃ rūpaṭṭhena niyataṃ, vedanā -pe- saññā -pe- saṅkhārā -pe- viññāṇaṃ viññāṇaṭṭhena niyatanti.
 
 <p align="center">Dhamma kathā niṭṭhitā.</p>
 
@@ -2189,7 +2187,7 @@ Sa. Anu: sammattaniyatanti.
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
-**4**. Sa. Pu: upapajjavedanīyaṃ kammaṃ -pe- aparāpariyavedanīyaṃ kammaṃ aparāpariyavedanīyaṭṭhena niyatanti?
+**4.** sa. Pu: upapajjavedanīyaṃ kammaṃ -pe- aparāpariyavedanīyaṃ kammaṃ aparāpariyavedanīyaṭṭhena niyatanti?
 
 Pa. Paṭiññā: āmantā.
 
@@ -2201,7 +2199,7 @@ Sa. Anu: sammattaniyatanti.
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
-**5.** pa. Pu: na vattabbaṃ “diṭṭhadhammavedanīyaṃ kammaṃ diṭṭhadhammavedaniyaṭṭhena niyataṃ, upapajjavedanīyaṃ kammaṃ -pe- aparāpariyavedanīyaṃ kammaṃ aparāpariyavedanīyaṭṭhena niyatanti.
+**5.** pa. Pu: na vattabbaṃ “diṭṭhadhammavedanīyaṃ kammaṃ diṭṭhadhammavedanīyaṭṭhena niyataṃ, upapajjavedanīyaṃ kammaṃ -pe- aparāpariyavedanīyaṃ kammaṃ aparāpariyavedanīyaṭṭhena niyata”nti.
 
 Sa. Paṭiññā: āmantā.
 
@@ -2209,7 +2207,7 @@ Pa. Anu: diṭṭhadhammavedanīyaṃ kammaṃ upapajjavedanīyaṃ hoti, aparā
 
 Sa. Paṭi: na hevaṃ vattabbe -pe-
 
-Pa. Pā: tena hi “diṭṭhadhammavedanīyaṃ kammaṃ diṭṭhammavedanīyaṭṭhena niyataṃ, upapajjavedanīyaṃ kammaṃ -pe- aparāpariyavedanīyaṃ kammaṃ aparāpariya vedanīyaṭṭhena niyatanti.
+Pa. Pā: tena hi “diṭṭhadhammavedanīyaṃ kammaṃ diṭṭhadhammavedanīyaṭṭhena niyataṃ, upapajjavedanīyaṃ kammaṃ -pe- aparāpariyavedanīyaṃ kammaṃ aparāpariya vedanīyaṭṭhena niyata”nti.
 
 <p align="center">Kamma kathā niṭṭhitā.</p>
 
@@ -2247,13 +2245,13 @@ Pa. Paṭiññā: āmantā.
 
 Sa. Anu: arahā sarāgo -pe- sakileso’ti.
 
-Pa. Paṭi: na hevaṃ vattabe -pe-
+Pa. Paṭi: na hevaṃ vattabbe -pe-
 
 Sa. Anu: nanu arahā nirāgo -pe- nikkileso’ti.
 
 Pa. Paṭiññā: āmantā.
 
-Sa. Ṭha: hañci arahā nirāgo ... Nikkileso,
+Sa. Ṭha: hañci arahā nirāgo -pe- nikkileso,
 
 Sa. Pā: no ca vata re vattabbe “atthi kiñci saññojanaṃ appahāya parinibbāna”nti.
 
@@ -2293,7 +2291,7 @@ Pa. Paṭi: na hevaṃ vattabbe -pe-
 
 Pa. Paṭiññā: āmantā.
 
-Sa. Anu: arahā ācinanto apacinanto pajahanto upādiyanto[^p476-3] visinento ussinento vidhūpento saṃdhūpento parinibbāyatī”ti.
+Sa. Anu: arahā ācinanto apacinanto pajahanto upādiyanto[^p476-3] visinento ussinento vidhūpento saṃdhūpento parinibbāyatī’ti.
 
 Pa. Paṭi: na hevaṃ vattabbe -pe-
 
@@ -2371,9 +2369,9 @@ Pa. Paṭiññā: āmantā.
 
 Sa. Ṭha: hañci arahā vipākacitte ṭhito parinibbāyati,
 
-Sa. Pā: no ca vata re vattabbe “arahā āneñjeṭhito parinibbāyatī”ti.
+Sa. Pā: no ca vata re vattabbe “arahā āneñje ṭhito parinibbāyatī”ti.
 
-**3.** sa. Pu: arahā aneñje ṭhito parinibbāyatī’ti.
+**3.** sa. Pu: arahā āneñje ṭhito parinibbāyatī’ti.
 
 Pa. Paṭiññā: āmantā.
 
@@ -2435,7 +2433,7 @@ Pa. Paṭiññā: āmantā.
 
 Sa. Ṭha: hañci natthi gabbhaseyyāya dhammadesanā, dhammasavaṇaṃ -pe- pubbarattāpararattaṃ jāgariyānuyogo,
 
-Sa. Pā: no ca vata re vattabbe”atthi gabbhaseyyāya dhammābhisamayo”ti.
+Sa. Pā: no ca vata re vattabbe “atthi gabbhaseyyāya dhammābhisamayo”ti.
 
 **2.** sa. Pu: atthi gabbhaseyyāya dhammābhisamayo’ti.
 
@@ -2471,7 +2469,7 @@ Pa. Paṭi: na hevaṃ vattabbe -pe-
 
 
 
-**1**. Sa. Pu: atthi gabbhaseyyāya arahattappattī’ti.
+**1.** sa. Pu: atthi gabbhaseyyāya arahattappattī’ti.
 
 Pa. Paṭiññā: āmantā.
 
@@ -2599,7 +2597,7 @@ Pa. Paṭiññā: āmantā.
 
 Sa. Pā: tena hi “atthi kāci āsevanapaccayatā”ti.
 
-**4.** sa. Pu: natthi kāci āsevanapaccayatā”ti.
+**4.** sa. Pu: natthi kāci āsevanapaccayatā’ti.
 
 Pa. Paṭiññā: āmantā.
 
@@ -2609,7 +2607,7 @@ Pa. Paṭiññā: āmantā.
 
 Sa. Pā: tena hi “atthi kāci āsevanapaccayatā”ti.
 
-**5.** sa. Pu: natthi kāci āsevanapaccayatā”ti.
+**5.** sa. Pu: natthi kāci āsevanapaccayatā’ti.
 
 Pa. Paṭiññā: āmantā.
 
@@ -2627,9 +2625,9 @@ Sa. Pā: tena hi “atthi kāci āsevanapaccayatā”ti.
 
 **6.** sa. Pu: natthi kāci āsevanapaccayatā’ti.
 
-Pa. Paṭi: āmantā.
+Pa. Paṭiññā: āmantā.
 
-Sa. Anu: nanu vuttaṃ bhagavatā’ sammāsaṃkappo bhikkhave āsevito bhāvito bahulīkato -pe- sammāsamādhi bhikkhave āsevito bhāvito bahulīkato amatogadho hoti amataparāyano amatapariyosāno”ti. Atthe’va suttanto’ti.
+Sa. Anu: nanu vuttaṃ bhagavatā: “sammāsaṃkappo bhikkhave āsevito bhāvito bahulīkato -pe- sammāsamādhi bhikkhave āsevito bhāvito bahulīkato amatogadho hoti amataparāyano amatapariyosāno”ti. Atthe’va suttanto’ti.
 
 Pa. Paṭiññā: āmantā.
 
@@ -2683,7 +2681,7 @@ Sa. Pā: tena hi na vattabbaṃ: “cakkhāyatanaṃ cakkhuviññāṇena sahaj�
 
 **4.** sa. Pu: ekacittakkhaṇikā sabbe dhammāti.
 
-Pa. Paṭi: āmantā.
+Pa. Paṭiññā: āmantā.
 
 Sa. Anu: sotāyatanaṃ -pe- ghānāyatanaṃ -pe- jivhāyatanaṃ -pe- kāyāyatanaṃ kāyaviññāṇena sahajātanti.
 
@@ -2715,7 +2713,7 @@ Pa. Pā: tena hi ekacittakkhaṇikā sabbe dhammā”ti.
 
 **tassuddānaṃ: **
 
-“atthi kiñci saññojanaṃ appahāya parinibbānaṃ, arahā kusalaṃ citto parinibbāyati, arahā aneñje ṭhito parinibbāyati, atthi gabbhaseyyāya dhammābhisamayo, atthi gabbhaseyyāya arahattappatti, atthi supinagatassa dhammābhisamayo, atthi supinagatassa arahattappatti, sabbaṃ supinagatassa cittaṃ abyākataṃ, natthi kāci āsevanapaccayatā, ekacittakkhaṇikā sabbe dhammā.
+“atthi kiñci saññojanaṃ appahāya parinibbānaṃ, arahā kusalacitto parinibbāyati, arahā aneñje ṭhito parinibbāyati, atthi gabbhaseyyāya dhammābhisamayo, atthi gabbhaseyyāya arahattappatti, atthi supinagatassa dhammābhisamayo, atthi supinagatassa arahattappatti, sabbaṃ supinagatassa cittaṃ abyākataṃ, natthi kāci āsevanapaccayatā, ekacittakkhaṇikā sabbe dhammā”.
 
 
 <!-- BJT Page 502 -->
@@ -2889,7 +2887,7 @@ Pa. Paṭi: natthi.
 
 Sa. Ṭha: ‘hañci bodhisatto issariyakāmakāritāhetu aññaṃ satthāraṃ uddīsī’ti nattheva suttanto,
 
-Sa. Pā: no ca vata re vattabbe “bodhisatto issariyakāmakāritāhetu aññaṃ satthāraṃ uddīsī’ti.
+Sa. Pā: no ca vata re vattabbe “bodhisatto issariyakāmakāritāhetu aññaṃ satthāraṃ uddīsī”ti.
 
 <p align="center">Issariyakāmakāritā kathā niṭṭhitā.</p>
 

@@ -1,6 +1,4 @@
-# Dhammasaṅgaṇī-aṭṭhakathā
-
-**Abhidhamma aṭṭhakathā**
+# atta-ap-dhs
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-ap-dhs.json`)
 > **BJT Book:** Vol. 41

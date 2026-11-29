@@ -1,6 +1,4 @@
-# Majjhimapaṇṇāsa-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Majjhimanikāya aṭṭhakathā**
+# atta-mn-2
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-mn-2.json`)
 > **BJT Book:** Vol. 9

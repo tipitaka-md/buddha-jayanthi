@@ -1,6 +1,4 @@
-# Saṅghādisesakaṇḍo
-
-**Vinayapiṭaka / Pārājikapāḷi**
+# vp-prj-3
 
 > **Source:** Buddha Jayanthi Tripitaka (`vp-prj-3.json`)
 > **BJT Book:** Vol. 1
@@ -480,7 +478,7 @@ Vālikā kaddamusseko sayanaṅguṭṭhakena cāti.
 
 31. Tena kho pana samayena aññatarassa bhikkhuno mocanādhippāyassa kaṭṭhena aṅgajātaṃ ghaṭṭentassa asuci mucci -pe- asuci na mucci. Tassa kukkuccaṃ ahosi -pe- “anāpatti bhikkhu saṅghādisesassa; āpatti thullaccayassā”ti. (43-44)
 
-32. Tena kho pana samayena aññatarassa bhikkhuno paṭisote nahāyantassa asuci mucci. Tassa kukkuccaṃ ahosi -pe- anāpatti bhikkhu na mocanādhippāyassā”ti. (45)
+32. Tena kho pana samayena aññatarassa bhikkhuno paṭisote nhāyantassa asuci mucci. Tassa kukkuccaṃ ahosi -pe- anāpatti bhikkhu na mocanādhippāyassā”ti. (45)
 
 33. Tena kho pana samayena aññatarassa bhikkhuno mocanādhippāyassa paṭisote nahāyantassa[^p288-2] asuci mucci -pe- asuci na mucci. Tassa kukkuccaṃ ahosi -pe- “anāpatti bhikkhu saṅghādisesassa; āpatti thullaccayassā”ti. (46-47)
 
@@ -610,9 +608,9 @@ Vālikā kaddamusseko sayanaṅguṭṭhakena cāti.
 
 ##### *[BJT Page 298]*
 
-1. Itthi ca hoti, itthisaññī sāratto ca, bhikkhu ca naṃ itthiyā kāyena kāyaṃ āmasati parāmasati omasati ummasati olaṅgheti ullaṅgheti ākaḍḍhati patikaḍḍhati abhiniggaṇhāti abhinippīḷeti gaṇhāti chupati, āpatti saṅghādisesassa.
+1. Itthī ca hoti, itthisaññī sāratto ca, bhikkhu ca naṃ itthiyā kāyena kāyaṃ āmasati parāmasati omasati ummasati olaṅgheti ullaṅgheti ākaḍḍhati patikaḍḍhati abhiniggaṇhāti abhinippīḷeti gaṇhāti chupati, āpatti saṅghādisesassa.
 
-2. Itthī ca hoti vematiko sāratto ca, bhikkhu ca naṃ itthiyā kāyena kāyaṃ āmasati parāmasati -pe- gaṇhāti chupati, āpatti thullaccayassa. Itthi ca hoti, paṇḍakasaññī sāratto ca. Bhikkhu ca naṃ itthiyā kāyena kāyaṃ āmasati parāmasati -pe- gaṇhāti chupati, āpatti thullaccayassa. Itthi ca hoti, purisasaññī sāratto ca, bhikkhu ca naṃ itthiyā kāyena kāyaṃ āmasati parāmasati -pe- gaṇhāti chupati, āpatti thullaccayassa. Itthi ca hoti, tiracchānagatasaññī sāratto ca, bhikkhu ca naṃ itthiyā kāyena kāyaṃ āmasati parāmasati -pe- gaṇhāti chupati, āpatti thullaccayassa.
+2. Itthī ca hoti vematiko sāratto ca, bhikkhu ca naṃ itthiyā kāyena kāyaṃ āmasati parāmasati -pe- gaṇhāti chupati, āpatti thullaccayassa. Itthi ca hoti, paṇḍakasaññī sāratto ca. Bhikkhu ca naṃ itthiyā kāyena kāyaṃ āmasati parāmasati -pe- gaṇhāti chupati, āpatti thullaccayassa. Itthī ca hoti, purisasaññī sāratto ca, bhikkhu ca naṃ itthiyā kāyena kāyaṃ āmasati parāmasati -pe- gaṇhāti chupati, āpatti thullaccayassa. Itthī ca hoti, tiracchānagatasaññī sāratto ca, bhikkhu ca naṃ itthiyā kāyena kāyaṃ āmasati parāmasati -pe- gaṇhāti chupati, āpatti thullaccayassa.
 
 3. Paṇḍako ca hoti, paṇḍakasaññī sāratto ca, bhikkhu ca naṃ paṇḍakassa kāyena kāyaṃ āmasati parāmasati -pe- gaṇhāti chupati, āpatti thullaccayassa. Paṇḍako ca hoti, vematiko sāratto ca, bhikkhu ca naṃ paṇḍakassa kāyena kāyaṃ āmasati parāmasati -pe- gaṇhāti chupati, āpatti dukkaṭassa. Paṇḍako ca hoti purisasaññī sāratto ca, bhikkhu ca naṃ paṇḍakassa kāyena kāyaṃ āmasati parāmasati -pe- gaṇhāti chupati, āpatti dukkaṭassa. Paṇḍako ca hoti tiracchānagatasaññī sāratto ca, bhikkhu ca naṃ paṇḍakassa kāyena kāyaṃ āmasati parāmasati -pe- gaṇhāti chupati, āpatti dukkaṭassa. Paṇḍako ca hoti itthisaññī sāratto ca, bhikkhu ca naṃ paṇḍakassa kāyena kāyaṃ āmasati parāmasati -pe- gaṇhāti chupati, āpatti dukkaṭassa.
 
@@ -844,7 +842,7 @@ Daṇḍo pattaṃ paṇāmesi vande vāyāmi nacchupeti.
 
 ##### *[BJT Page 318]*
 
-10. Tena kho pana samayena sambahulā itthiyo aññataraṃ bhikkhuṃ sampīḷetvā bāhāparamparāya nesuṃ[^p318-1]. Tassa kukkuccaṃ ahosi -pe- “sādiyi tvaṃ bhikkhu”ti. “nāhaṃ bhagavā sādiyi”nti. “anāpatti bhikkhū asādiyantassā”ti. (11)
+10. Tena kho pana samayena sambahulā itthiyo aññataraṃ bhikkhuṃ sampīḷetvā bāhāparamparāya nesuṃ[^p318-1]. Tassa kukkuccaṃ ahosi -pe- “sādiyi tvaṃ bhikkhū”ti. “nāhaṃ bhagavā sādiyi”nti. “anāpatti bhikkhu asādiyantassā”ti. (11)
 
 11. Tena kho pana samayena aññataro bhikkhu itthiyā abhirūḷhaṃ saṅkamaṃ sāratto sañcālesi. Tassa kukkuccaṃ ahosi -pe- “anāpatti bhikkhu saṅghādisesassa; āpatti dukkaṭassā”ti. (12)
 
@@ -856,7 +854,7 @@ Daṇḍo pattaṃ paṇāmesi vande vāyāmi nacchupeti.
 
 15. Tena kho pana samayena aññataro bhikkhu itthiyā gahitaṃ rajjuṃ sāratto āviñji[^p318-2] tassa kukkuccaṃ ahosi -pe- “anāpatti bhikkhu saṅghādisesassa. Āpatti thullaccayassā”ti. (16)
 
-16. Tena kho pana samayena aññataro bhikkhu itthiyā gahitaṃ daṇḍaṃ sāratto āviñji. Tassa kukkuccaṃ ahosi -pe- “anāpatti bhikkhu saṅghādisesassa. Āpatti thullaccayassā”ti. (17)
+16. Tena kho pana samayena aññataro bhikkhu itthiyā gahitaṃ daṇḍaṃ sāratto āviñchi. Tassa kukkuccaṃ ahosi -pe- “anāpatti bhikkhu saṅghādisesassa. Āpatti thullaccayassā”ti. (17)
 
 17. Tena kho pana samayena aññataro bhikkhu sāratto itthiṃ pattena paṇāmesi. Tassa kukkuccaṃ ahosi -pe- “anāpatti bhikkhu saṅghādisesassa. Āpatti thullaccayassā”ti. (18)
 
@@ -934,25 +932,25 @@ Daṇḍo pattaṃ paṇāmesi vande vāyāmi nacchupeti.
 
 ##### *[BJT Page 324]*
 
-1. Itthi ca hoti, itthisaññī, sāratto ca. Bhikkhu ca naṃ itthiyā vaccamaggaṃ passāvamaggaṃ ādissa vaṇṇampi bhaṇati avaṇṇampi bhaṇati yācati’pi āyācati’pi pucchati’pi paṭipucchati’pi, ācikkhati’pi, anusāsati’pi, akkosati’pi, āpatti saṅghādisesassa -pe-[^p324-1]
+1. Itthī ca hoti, itthisaññī, sāratto ca. Bhikkhu ca naṃ itthiyā vaccamaggaṃ passāvamaggaṃ ādissa vaṇṇampi bhaṇati avaṇṇampi bhaṇati yācati’pi āyācati’pi pucchati’pi paṭipucchati’pi, ācikkhati’pi, anusāsati’pi, akkosati’pi, āpatti saṅghādisesassa -pe-[^p324-1]
 
 2. Dve itthiyo, dvinnaṃ itthīnaṃ itthisaññī, sāratto ca. Bhikkhu ca naṃ dvinnaṃ itthīnaṃ vaccamaggaṃ passāvamaggaṃ ādissa vaṇṇampi bhaṇati avaṇṇaṃpi bhaṇati -pe- akkosati’pi, āpatti dvinnaṃ saṅghādisesānaṃ -pe-
 
 3. Itthi ca paṇḍako ca, ubhinnaṃ itthisaññī, sāratto ca. Bhikkhu ca naṃ ubhinnaṃ vaccamaggaṃ passāvamaggaṃ ādissa vaṇṇampi bhaṇati avaṇṇampi bhaṇati -pe- akkosati’pi, āpatti saṅghādisesena dukkaṭassa -pe-
 
-4. Itthi ca hoti, itthisaññī, sāratto ca. Bhikkhu ca naṃ itthiyā vaccamaggaṃ passāvamaggaṃ ṭhapetvā adhakkhakaṃ ubbhajāṇumaṇḍalaṃ ādissa vaṇṇampi bhaṇati avaṇṇampi bhaṇati -pe- akkosati’pi, āpatti thullaccayassa -pe-
+4. Itthī ca hoti, itthisaññī, sāratto ca. Bhikkhu ca naṃ itthiyā vaccamaggaṃ passāvamaggaṃ ṭhapetvā adhakkhakaṃ ubbhajāṇumaṇḍalaṃ ādissa vaṇṇampi bhaṇati avaṇṇampi bhaṇati -pe- akkosati’pi, āpatti thullaccayassa -pe-
 
 5. Dve itthiyo, dvinnaṃ itthīnaṃ itthisaññī, sāratto ca. Bhikkhu ca naṃ dvinnaṃ itthīnaṃ vaccamaggaṃ passāvamaggaṃ ṭhapetvā adhakkhakaṃ ubbhajāṇumaṇḍalaṃ ādissa vaṇṇampi bhaṇati avaṇṇampi bhaṇati -pe- akkosati’pi, āpatti dvinnaṃ thullaccayānaṃ -pe-
 
 6. Itthi ca paṇḍako ca, ubhinnaṃ itthisaññī, sāratto ca. Bhikkhu ca naṃ ubhinnaṃ vaccamaggaṃ passāvamaggaṃ ṭhapetvā adhakkhakaṃ ubbhajāṇumaṇḍalaṃ ādissa vaṇṇampi bhaṇati avaṇṇampi bhaṇati -pe- akkosatipi, āpatti thullaccayena dukkaṭassa -pe-
 
-7. Itthi ca hoti, itthisaññī, sāratto ca. Bhikkhu ca naṃ itthiyā ubbhakkhakaṃ adhojāṇumaṇḍalaṃ ādissa vaṇṇampi bhaṇati avaṇṇampi bhaṇati -pe- akkosati’pi, āpatti dukkaṭassa -pe-
+7. Itthī ca hoti, itthisaññī, sāratto ca. Bhikkhu ca naṃ itthiyā ubbhakkhakaṃ adhojāṇumaṇḍalaṃ ādissa vaṇṇampi bhaṇati avaṇṇampi bhaṇati -pe- akkosati’pi, āpatti dukkaṭassa -pe-
 
 8. Dve itthiyo, dvinnaṃ itthīnaṃ itthisaññī, sāratto ca. Bhikkhu ca naṃ dvinnaṃ itthīnaṃ ubbhakkhakaṃ adhojāṇumaṇḍalaṃ ādissa vaṇṇampi bhaṇati avaṇṇampi bhaṇati -pe- akkosati’pi, āpatti dvinnaṃ dukkaṭānaṃ -pe-
 
 9. Itthi ca paṇḍako ca, ubhinnaṃ itthisaññī, sāratto ca. Bhikkhu ca naṃ ubhinnaṃ ubbhakkhakaṃ adhojāṇumaṇḍalaṃ ādissa vaṇṇampi bhaṇati avaṇṇampi bhaṇati -pe- akkosati’pi, āpatti dvinnaṃ dukkaṭānaṃ -pe-
 
-10. Itthi ca hoti, itthisaññī, sāratto ca. Bhikkhu ca naṃ itthiyā kāyapaṭibaddhaṃ ādissa vaṇṇampi bhaṇati avaṇṇampi bhaṇati -pe- akkosati’pi, āpatti dukkaṭassa -pe-
+10. Itthī ca hoti, itthisaññī, sāratto ca. Bhikkhu ca naṃ itthiyā kāyapaṭibaddhaṃ ādissa vaṇṇampi bhaṇati avaṇṇampi bhaṇati -pe- akkosati’pi, āpatti dukkaṭassa -pe-
 
 
 <!-- BJT Page 326 -->

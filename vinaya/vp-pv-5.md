@@ -1,6 +1,4 @@
-# Khandhakapucchā
-
-**Vinayapiṭaka / Parivārapāḷi**
+# vp-pv-5
 
 > **Source:** Buddha Jayanthi Tripitaka (`vp-pv-5.json`)
 > **BJT Book:** Vol. 9
@@ -28,7 +26,7 @@
 
 2. Uposathaṃ pucchissaṃ sanidānaṃ saniddesaṃ, samukkaṭṭhapadānaṃ kati āpattiyo : uposathaṃ vissajjissaṃ sanidānaṃ saniddesaṃ, samukkaṭṭhapadānaṃ tisso āpattiyo.
 
-3. Vassūpanāyitaṃ pucchissaṃ sanidānaṃ saniddesaṃ, samukkaṭṭhapadānaṃ kati āpattiyo : vassūpanāyitaṃ vissajjissaṃ sanidānaṃ saniddesaṃ, samukkaṭṭhapadānaṃ ekā āpatti.
+3. Vassūpanāyikaṃ pucchissaṃ sanidānaṃ saniddesaṃ, samukkaṭṭhapadānaṃ kati āpattiyo : vassūpanāyikaṃ vissajjissaṃ sanidānaṃ saniddesaṃ, samukkaṭṭhapadānaṃ ekā āpatti.
 
 4. Pavāraṇaṃ pucchissaṃ sanidānaṃ saniddesaṃ, samukkaṭṭhapadānaṃ kati āpattiyo : pavāraṇaṃ vissajjissaṃ sanidānaṃ saniddesaṃ, samukkaṭṭhapadānaṃ tisso āpattiyo.
 
@@ -399,7 +397,7 @@ Aparesampi dvinnaṃ puggalānaṃ āsavā vaḍḍhanti : yo ca avinaye vinayas
 Saccaṃ bhūmi nikkhamanto, ādiyanto samādiyaṃ.
 
 2. Karonto dento gaṇhanto paribhogena ratti ca,  
-Aruṇā chindaṃ chādentā dhārento ca uposathā.
+Aruṇā chindaṃ chādento dhārento ca uposathā.
 
 3. Pavāraṇā kammā parā vatthu aparā dosā ca,  
 Aparā dve ca sampatti nānā samānameva ca.
@@ -682,7 +680,7 @@ Atthāpatti kammena āpajjati, akammena vuṭṭhāti, atthāpatti akammena āpa
 
 2. Cattāro anariyavohārā : adiṭṭhe diṭṭhavāditā, asute sutavāditā, amute mutavāditā, aviññāte viññātavāditā.
 
-Cattāro ariyavohārā : adiṭṭhe adiṭṭhavāditā, assute asutavāditā, amute amutavāditā, aviññāte aviññātavāditā.
+Cattāro ariyavohārā : adiṭṭhe adiṭṭhavāditā, asute asutavāditā, amute amutavāditā, aviññāte aviññātavāditā.
 
 Aparepi cattāro anariyavohārā : diṭṭhe adiṭṭhavāditā, sute asutavāditā, mute amutavāditā, viññāte aviññātavāditā.
 
@@ -712,7 +710,7 @@ Aparehipi catūhākārehi āpattiyā vuṭṭhāti : saṅghamajjhe, gaṇamajjh
 
 Cattāro parivāsā : paṭicchannaparivāso, appaṭicchannaparivāso, suddhantaparivāso, samodhānaparivāso.
 
-Cattāro mānattāni[^p40-2] : paṭicchannamānattaṃ, apaṭicchannamānattaṃ, pakkhamānattaṃ, samodhānamānattaṃ.
+Cattāri mānattāni[^p40-2] : paṭicchannamānattaṃ, apaṭicchannamānattaṃ, pakkhamānattaṃ, samodhānamānattaṃ.
 
 Cattāro mānattacārikassa bhikkhuno ratticchedā : sahavāso vippavāso, anārocanā, ūne gaṇe carati.
 
@@ -927,7 +925,7 @@ Pañcahākārehi adinnaṃ ādiyantassa āpatti dukkaṭassa.
 
 11. Pañca akappiyāni na paribhuñjitabbāni : adinnañca hoti, aviditañca hoti, akappiyañca hoti, apaṭiggahitañca hoti, akatātirittañca hoti.
 
-Pañca kappiyāni paribhuñjitabbāni : dinnañceva hoti, viditañca hoti, kappīyañca hoti, paṭiggahitañca hoti, katātirittañca hoti.
+Pañca kappiyāni paribhuñjitabbāni : dinnañceva hoti, viditañca hoti, kappiyañca hoti, paṭiggahitañca hoti, katātirittañca hoti.
 
 Pañca dānāni apuññāni puññasammatāni lokassa[^p52-1]: majjadānaṃ, samajjadānaṃ, itthidānaṃ, usabhadānaṃ, cittakammadānaṃ.
 
@@ -1031,11 +1029,11 @@ Pañcānisaṃsā pāsādike : appasannā pasīdanti, pasannānaṃ bhiyyobhāv�
 
 17. Pañca ādīnavā kulūpage[^p60-2] : anāmantacāro[^p60-3] āpajjati, raho nisajjāya āpajjati, paṭicchanne āsane āpajjati, mātugāmassa uttariṃ chappañcavācāhi dhammaṃ desento āpajjati, kāmasaṅkappabahulo ca viharati.
 
-Pañca ādīnavā kulūpagassa[^p60-4] bhikkhuno : ativelaṃ kulesu saṃsaṭṭhassa viharato : mātugāmassa abhiṇhadassanaṃ, dassane sati saṃsaggo, saṃsagge satī vissāso, vissāse sati otāro, otiṇṇacittassetaṃ bhikkhuno pāṭikaṅkhaṃ : anabhirato vā brahmacariyaṃ carissati, aññataraṃ vā saṃkiliṭṭhaṃ āpattiṃ āpajjissati, sikkhaṃ vā paccakkhāya hīnāyāvattissatīti.
+Pañca ādīnavā kulūpagassa[^p60-4] bhikkhuno : ativelaṃ kulesu saṃsaṭṭhassa viharato : mātugāmassa abhiṇhadassanaṃ, dassane sati saṃsaggo, saṃsagge sati vissāso, vissāse sati otāro, otiṇṇacittassetaṃ bhikkhuno pāṭikaṅkhaṃ : anabhirato vā brahmacariyaṃ carissati, aññataraṃ vā saṃkiliṭṭhaṃ āpattiṃ āpajjissati, sikkhaṃ vā paccakkhāya hīnāyāvattissatīti.
 
 18. Pañca bījāni : mūlabījaṃ, khandhabījaṃ, phalubījaṃ, aggabījaṃ, bījabījaññeva pañcamaṃ.
 
-Pañcahi samaṇakappehi phalaṃ paribhuñjitabbaṃ : aggiparicitaṃ, satthaparicitaṃ, nakhaparijitaṃ, abījaṃ, nibbaṭṭabījaññeva[^p60-5] pañcamaṃ.
+Pañcahi samaṇakappehi phalaṃ paribhuñjitabbaṃ : aggiparicitaṃ, satthaparicitaṃ, nakhaparicitaṃ, abījaṃ, nibbaṭṭabījaññeva[^p60-5] pañcamaṃ.
 
 19. Pañca visuddhiyo : nidānaṃ uddisitvā avasesaṃ sutena sāvetabbaṃ ayaṃ paṭhamā visuddhi, nidānaṃ uddisitvā cattāri pārājikāni uddisitvā avasesaṃ sutena sāvetabbaṃ ayaṃ dutiyā visuddhi, nidānaṃ uddisitvā cattāri pārājikāni uddisitvā terasa saṅghādisese uddisitvā avasesaṃ sutena sāvetabbaṃ ayaṃ tatiyā visuddhi, nidānaṃ uddisitvā cattāri pārājikāni uddisitvā terasa saṅghādisese uddisitvā dve aniyate uddisitvā avasesaṃ sutena sāvetabbaṃ ayaṃ catutthā visuddhi, vitthāreneva pañcamī.
 
@@ -1487,7 +1485,7 @@ Bhikkhunīsu ca akkoso dasete vesāliyaṃ katā.
 Adinnādānaṃ rājagahe dve anuddhaṃsanāpi ca.
 
 14. Dve pica bhedā antaravāsakaṃ rūpiyaṃ suttaṃ ujjhāpanena ca  
-Pācītapiṇḍaṃ gaṇabhojanaṃ vikāle ca cārittaṃ nahānaṃ ūnavīsati.
+Pācitapiṇḍaṃ gaṇabhojanaṃ vikāle ca cārittaṃ nahānaṃ ūnavīsati.
 
 15. Cīvaraṃ datvā vosāsantī ete rājagahe katā,  
 Giraggacariyā tattheva chandadānena ekavīsati.
@@ -1558,7 +1556,7 @@ Hassādhippāyo ayaṃ sā ācāravipatti sammatā.
 Abbhācikkhanti sambuddhaṃ duppaññā mohapārutā  
 Ayaṃ sā diṭṭhi vipattisammatā.
 
-8. Ājīvahetu ājīvakāraṇā pāpiccho icchāpakato asantaṃ abhūtaṃ uttarimanussadhammaṃ ullapati, ājīvahetu ājīvakāraṇā sañcarittaṃ samāpajjati, ājīvahetu ājīvakāraṇā ‘yo te vihāre vasati so bhikkhu arahā’ti bhaṇati, ājīvahetu ājīvakāraṇā bhikkhu paṇītabhojanāni attano atthāya viññāpetvā bhuñjati, ājīvahetu ājīvakāraṇā bhikkhū sūpaṃ vā odanaṃ vā agilāno attano atthāya viññāpetvā bhuñjati. Ayaṃ sā ājīvavipatti sammatā.
+8. Ājīvahetu ājīvakāraṇā pāpiccho icchāpakato asantaṃ abhūtaṃ uttarimanussadhammaṃ ullapati, ājīvahetu ājīvakāraṇā sañcarittaṃ samāpajjati, ājīvahetu ājīvakāraṇā ‘yo te vihāre vasati so bhikkhu arahā’ti bhaṇati, ājīvahetu ājīvakāraṇā bhikkhu paṇītabhojanāni attano atthāya viññāpetvā bhuñjati, ājīvahetu ājīvakāraṇā bhikkhu sūpaṃ vā odanaṃ vā agilāno attano atthāya viññāpetvā bhuñjati. Ayaṃ sā ājīvavipatti sammatā.
 
 9. Ekādasa yāvatatiyakā te suṇohi yathā kathaṃ,  
 Ukkhittānuvattikā aṭṭha yāvatatiyakā ;  
@@ -1777,7 +1775,7 @@ Vivādādhikaraṇaṃ ukkoṭento dve samathe ukkoṭeti. Anuvādādhikaraṇa�
 
 3. Kati ukkoṭā, katihākārehi ukkoṭanaṃ pasavati, katihaṅgehi samannāgato puggalo adhikaraṇaṃ ukkoṭeti, kati puggalā adhikaraṇaṃ ukkoṭentā āpattiṃ āpajjanti.
 
-Dvādasa ukkoṭā, dasahākārehi ukkoṭanaṃ pasavati. Catuhaṅgehi samannāgato puggalo adhikaraṇaṃ ukkoṭeti, cattāro puggalā adhikaraṇaṃ ukkoṭentā āpattiṃ āpajjanti.
+Dvādasa ukkoṭā, dasahākārehi ukkoṭanaṃ pasavati. Catūhaṅgehi samannāgato puggalo adhikaraṇaṃ ukkoṭeti, cattāro puggalā adhikaraṇaṃ ukkoṭentā āpattiṃ āpajjanti.
 
 4. Katame dvādasa ukkoṭā : akataṃ kammaṃ, dukkaṭaṃ kammaṃ, puna kātabbaṃ kammaṃ, anihataṃ, dunnihataṃ, puna nihanitabbaṃ, avinicchitaṃ, duvinicchitaṃ, puna vinicchitabbaṃ, avūpasantaṃ, duvūpasantaṃ, puna upasametabbanti ime dvādasa ukkoṭā.
 
@@ -2097,7 +2095,7 @@ Aññañca tāhaṃ pucchāmi kīdiso vuccati adhammacodako :
 
 ##### *[BJT Page 132]*
 
-14. Akāle codeti abhūtena pharusena anatthasaṃhitena,  
+14. Akālena codeti abhūtena pharusena anatthasaṃhitena,  
 Dosantaro codeti no mettacitto[^p132-1] ediso vuccati adhammacodako.
 
 15. Saccaṃ ahampi jānāmi ediso vuccati adhammacodako,  
@@ -2137,7 +2135,7 @@ Aññañca tāhaṃ pucchāmi codanā kinti vuccati :
 
 ##### Anuvijjakassa anuyogo
 
-1. Anuvijjake codako pucchitabbo “yaṃ kho tvaṃ āvuso imaṃ bhikkhuṃ codesi, kimhi naṃ codesi, sīlavipattiyā codesi, ācāravipattiyā codesi, diṭṭhivipattiyā codesī”ti.
+1. Anuvijjakena codako pucchitabbo “yaṃ kho tvaṃ āvuso imaṃ bhikkhuṃ codesi, kimhi naṃ codesi, sīlavipattiyā codesi, ācāravipattiyā codesi, diṭṭhivipattiyā codesī”ti.
 
 2. So ce evaṃ vadeyya : “sīlavipattiyā vā codemi, ācāravipattiyā vā codemi, diṭṭhivipattiyā vā codemī”ti. So evamassa vacanīyo : “jānāsi panāyasmā sīlavipattiṃ, jānāsi ācāravipattiṃ, jānāsi diṭṭhivipatti”nti.
 
@@ -2322,7 +2320,7 @@ Gati codanakaṇḍamhi sāsanaṃ patiṭṭhāpayanti[^p142-1]
 
 3. Saṅghena anumatena puggalena anuvijjakena anuvijjitukāmena saṅghagarukena bhavitabbaṃ no puggalagarukena, saddhammagarukena bhavitabbaṃ no āmisagarukena, atthavasikena bhavitabbaṃ no parisakappikena,[^p144-1] kālena anuvijjitabbaṃ no akālena, bhūtena anuvijjitabbaṃ no abhūtena, saṇhena anuvijjitabbaṃ no pharusena, atthasaṃhitena anuvijjitabbaṃ no anatthasaṃhitena, mettācittena anuvijjitabbaṃ no dosantarena, na upakaṇṇakajappinā bhavitabbaṃ, na jimhaṃ[^p144-2] pekkhitabbaṃ, na akkhi nikhaṇitabbaṃ, na bhamukā ukkhipitabbā, na sīsaṃ ukkhipitabbaṃ, na hatthavikāro kātabbo, na hatthamuddā dassetabbā.
 
-4. Āsanakusalena bhavitabbaṃ nisajjakusalena, yugamattaṃ pekkhantena atthaṃ anuvidhīyantena sake āsane nisīditabbaṃ, na ca āsanā vuṭṭhātabbaṃ, na vītihātabbaṃ, na kummaggo sevitabbo na bāhāvikkhepakaṃ bhaṇitabbaṃ aturitena bhavitabbaṃ asāhasikena, acaṇḍikkena bhavitabbaṃ vacanakkhamena, mettācittena bhavitabbaṃ
+4. Āsanakusalena bhavitabbaṃ nisajjakusalena, yugamattaṃ pekkhantena atthaṃ anuvidhīyantena sake āsane nisīditabbaṃ, na ca āsanā vuṭṭhātabbaṃ, na vītihātabbaṃ, na kummaggo sevitabbo na bāhāvikkhepakaṃ bhaṇitabbaṃ aturitena bhavitabbaṃ asāhasikena, acaṇḍikkena bhavitabbaṃ vacanakkhamena, mettacittena bhavitabbaṃ
 
 
 <!-- BJT Page 146 -->
@@ -2330,7 +2328,7 @@ Gati codanakaṇḍamhi sāsanaṃ patiṭṭhāpayanti[^p142-1]
 
 ##### *[BJT Page 146]*
 
-Hitānukampinā, kāruṇikena bhavitabbaṃ hitaparisakkinā[^p146-1], “asamphappalāpinā bhavitabbaṃ pariyantabhāṇinā, averavasikena bhavitabbaṃ anasuruttena, attā pariggahetabbo, paro pariggahetabbo, codako pariggahetabbo, cuditako pariggahetabbo, adhammacodako pariggahetabbo, adhammacuditako pariggahetabbo, dhammacodako pariggahetabbo, dhammacuditako pariggahetabbo, vuttaṃ ahāpentena avuttaṃ apakāsentena otiṇṇāni padavyañjanāni sādhukaṃ pariggahetvā[^p146-2] paro paṭipucchitvā yathā paṭiññāya kāretabbo mando pahāsetabbo[^p146-3], bhīrū assasetabbo, caṇḍo nisedhetabbo, asuci vibhāvetabbo, uju maddavena, na chandāgati gantabbā[^p146-4], na dosāgatiṃ gantabbā, na mohāgati gantabbā, na bhayāgati gantabbā majjhattena bhavitabbaṃ dhammesu ca puggalesu ca. Evañca pana anuvijjako anuvijjamāno satthu ceva sāsanakaro hoti, viññūnaṃ sabrahmacārīnaṃ piyo ca hoti manāpo ca garu ca bhāvanīyo ca.
+Hitānukampinā, kāruṇikena bhavitabbaṃ hitaparisakkinā[^p146-1], “asamphappalāpinā bhavitabbaṃ pariyantabhāṇinā, averavasikena bhavitabbaṃ anasuruttena, attā pariggahetabbo, paro pariggahetabbo, codako pariggahetabbo, cuditako pariggahetabbo, adhammacodako pariggahetabbo, adhammacuditako pariggahetabbo, dhammacodako pariggahetabbo, dhammacuditako pariggahetabbo, vuttaṃ ahāpentena avuttaṃ apakāsentena otiṇṇāni padavyañjanāni sādhukaṃ pariggahetvā[^p146-2] paro paṭipucchitvā yathā paṭiññāya kāretabbo mando pahāsetabbo[^p146-3], bhīrū assasetabbo, caṇḍo nisedhetabbo, asuci vibhāvetabbo, uju maddavena, na chandāgati gantabbā[^p146-4], na dosāgati gantabbā, na mohāgati gantabbā, na bhayāgati gantabbā majjhattena bhavitabbaṃ dhammesu ca puggalesu ca. Evañca pana anuvijjako anuvijjamāno satthu ceva sāsanakaro hoti, viññūnaṃ sabrahmacārīnaṃ piyo ca hoti manāpo ca garu ca bhāvanīyo ca.
 
 5. Suttaṃ saṃsandanatthāya, opammaṃ nidassanatthāya, attho viññāpanatthāya, paṭipucchā ṭhapanatthāya, okāsakammaṃ codanatthāya, codanā sāraṇatthāya, sāraṇā savacanīyatthāya, savacanīyaṃ paḷibodhatthāya, paḷibodho vinicchayatthāya, vinicchayo santīraṇatthāya, santīraṇaṃ ṭhānāṭhānagamanatthāya, ṭhānāṭhānagamanaṃ dummaṅkūnaṃ puggalānaṃ niggahatthāya, pesalānaṃ bhikkhūnaṃ sampaggahatthāya, saṅgho sampariggahatthāya, sampapariggaho sampaṭicchanatthāya, sampaṭicchanaṃ anibbidatthāya, saṅghena anumatā puggalā paccekaṭṭhāyino avisaṃvādakaṭṭhāyino.
 
@@ -2353,7 +2351,7 @@ Ratto duṭṭho ca mūḷho ca bhayā mohā ca gacchati.
 
 4. Na ca saññattikusalo nijjhattiyā ca akovido,  
 Laddhapakkho ahiriko kaṇhakammo anādaro ;  
-Sa ve tādisako bhikkhu appaṭikkhoti vuccatī.
+Sa ve tādisako bhikkhu appaṭikkhoti vuccati.
 
 5. Vatthuṃ vipattiṃ āpattiṃ nidānaṃ ākārakovido,  
 Pubbāparaṃ pajānāti katākataṃ samena ca.

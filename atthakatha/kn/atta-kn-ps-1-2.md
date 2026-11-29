@@ -1,6 +1,4 @@
-# Diṭṭhikathā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Paṭisambhidāmagga-aṭṭhakathā / 1. Mahāvaggo**
+# atta-kn-ps-1-2
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-ps-1-2.json`)
 > **BJT Book:** Vol. 36

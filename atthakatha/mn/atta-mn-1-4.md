@@ -1,6 +1,4 @@
-# Mahāyamakavaggo
-
-**Sutta aṭṭhakathā / Majjhimanikāya aṭṭhakathā / Mūlapaṇṇāsa-aṭṭhakathā**
+# atta-mn-1-4
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-mn-1-4.json`)
 > **BJT Book:** Vol. 8

@@ -1,6 +1,4 @@
-# 8. Sammappadhānavibhaṅgo
-
-**Abhidhamma aṭṭhakathā / Vibhaṅga-aṭṭhakathā**
+# atta-ap-vbh-8
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-ap-vbh-8.json`)
 > **BJT Book:** Vol. 42

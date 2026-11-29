@@ -1,6 +1,4 @@
-# Dhammasaṅgaṇippakaraṇaṃ
-
-**Abhidhammapiṭaka**
+# ap-dhs
 
 > **Source:** Buddha Jayanthi Tripitaka (`ap-dhs.json`)
 > **BJT Book:** Vol. 45
@@ -604,8 +602,7 @@ Paggāhanimittañca, 1364
 34. Paggāho ca, 1365  
 Avikkhepo ca, 1366
 
-35. Sīlavipattī ca, 1367  
-Diṭṭhivipattī ca, 1368
+35. Sīlavipattī ca, 1367 diṭṭhivipatti ca, 1368
 
 
 <!-- BJT Page 24 -->
@@ -656,7 +653,7 @@ Yasmiṃ samaye kāmāvacaraṃ kusalaṃ cittaṃ uppannaṃ hoti somanassa sah
 
 2. Katamo tasmiṃ samaye phasso hoti?
 
-Yo tasmiṃ samaye phasso phusanā samphusanā samaphusitattaṃ - ayaṃ tasmiṃ samaye **phasso** hoti.
+Yo tasmiṃ samaye phasso phusanā samphusanā samphusitattaṃ - ayaṃ tasmiṃ samaye **phasso** hoti.
 
 3. Katamā tasmiṃ samaye vedanā hoti?
 
@@ -1044,7 +1041,7 @@ Yā tasmiṃ samaye cittassa ṭhiti -pe- sammā samādhi - idaṃ tasmiṃ sama
 
 79. Katamaṃ tasmiṃ samaye paññindriyaṃ hoti?
 
-Yā tasmiṃ samaye paññā pajānanā vicayo pavicayo dhammavicayo sallakkhaṇā upalakkhaṇā paccupalakkhaṇā paṇḍiccaṃ kosallaṃ nepuññaṃ vebhayyā cintā upaparikkhā bhūrī medhā parināyikā vipassanā sampajaññaṃ patodo paññā paññindriyaṃ paññābalaṃ paññāsatthaṃ paññāpāsādo paññāāloko paññāobhāso paññāpajjoto paññāratanaṃ amoho dhammavicayo sammādiṭṭhi - idaṃ tasmiṃ samaye **paññindriyaṃ** hoti.
+Yā tasmiṃ samaye paññā pajānanā vicayo pavicayo dhammavicayo sallakkhaṇā upalakkhaṇā paccupalakkhaṇā paṇḍiccaṃ kosallaṃ nepuññaṃ vebhavyā cintā upaparikkhā bhūrī medhā parināyikā vipassanā sampajaññaṃ patodo paññā paññindriyaṃ paññābalaṃ paññāsatthaṃ paññāpāsādo paññāāloko paññāobhāso paññāpajjoto paññāratanaṃ amoho dhammavicayo sammādiṭṭhi - idaṃ tasmiṃ samaye **paññindriyaṃ** hoti.
 
 
 <!-- BJT Page 50 -->
@@ -1472,7 +1469,7 @@ Tasmiṃ kho pana samaye cattāro khandhā honti, dvāyatanāni honti, dve dhāt
 
 158. Katamo tasmiṃ samaye saṅkhārakkhandho hoti?
 
-Phasso cetanā vitakko vicāro cittasse’kaggatā saddhindriyaṃ viriyindriyaṃ satindriyaṃ samādhindriyaṃ jīvitindriyaṃ sammāsaṅkappo sammāvāyāmo sammāsati sammāsamādhi saddhābalaṃ viriyabalaṃ satibalaṃ samādhibalaṃ hiribalaṃ ottapabalaṃ alobho adoso anabhijjhā avyāpādo hiri ottappaṃ kāyapassaddhi cittapassaddhi kāyalahutā cittalahutā kāyamudutā cittamudutā kāyakammaññatā cittakammaññatā kāyapāguññatā cittapāguññatā kāyujjukatā cittujjukatā sati samatho paggāho avikkhepo, ye vā pana tasmiṃ samaye aññe’pi atthi paṭiccasamuppannā arūpino dhammā ṭhapetvā vedanākkhandhaṃ ṭhapetvā saññākkhandhaṃ ṭhapetvā viññāṇakkhandhaṃ - ayaṃ tasmiṃ samaye saṅkhārakkhandho hoti -pe- ime dhammā kusalā.
+Phasso cetanā vitakko vicāro cittasse’kaggatā saddhindriyaṃ viriyindriyaṃ satindriyaṃ samādhindriyaṃ jīvitindriyaṃ sammāsaṅkappo sammāvāyāmo sammāsati sammāsamādhi saddhābalaṃ viriyabalaṃ satibalaṃ samādhibalaṃ hiribalaṃ ottappabalaṃ alobho adoso anabhijjhā avyāpādo hiri ottappaṃ kāyapassaddhi cittapassaddhi kāyalahutā cittalahutā kāyamudutā cittamudutā kāyakammaññatā cittakammaññatā kāyapāguññatā cittapāguññatā kāyujjukatā cittujjukatā sati samatho paggāho avikkhepo, ye vā pana tasmiṃ samaye aññe’pi atthi paṭiccasamuppannā arūpino dhammā ṭhapetvā vedanākkhandhaṃ ṭhapetvā saññākkhandhaṃ ṭhapetvā viññāṇakkhandhaṃ - ayaṃ tasmiṃ samaye saṅkhārakkhandho hoti -pe- ime dhammā kusalā.
 
 ##### Sattamaṃ cittaṃ.
 
@@ -1622,7 +1619,7 @@ Yasmiṃ samaye rūpūpapattiyā maggaṃ bhāveti: vivicceva kāmehi -pe- paṭ
 
 177. Katame dhammā kusalā?
 
-Yasmiṃ samaye rūpūpapattiyā maggaṃ bhāvetī: vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati dukkhāpaṭipadaṃ[^p86-1] khippābhiññaṃ paṭhavīkasiṇaṃ[^p86-2], tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā.
+Yasmiṃ samaye rūpūpapattiyā maggaṃ bhāveti: vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati dukkhāpaṭipadaṃ[^p86-1] khippābhiññaṃ paṭhavīkasiṇaṃ[^p86-2], tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā.
 
 178. Katame dhammā kusalā?
 
@@ -1806,7 +1803,7 @@ Yasmiṃ samaye rūpūpapattiyā maggaṃ bhāveti ajjhattaṃ arūpasaññī ba
 
 210. Katame dhammā kusalā?
 
-Yasmiṃ samaye rūpūpapattiyā maggaṃ bhāveti ajjhattaṃ arūpasaññī bahiddhā rūpāni passati parittāni, tāni abhibhuyya jānāmi passāmī’ti vitakkavicārānaṃ vūpasamā -pe- dutiyaṃ jhānaṃ -pe- tatiyaṃ jhānaṃ -pe- catutthaṃ jhānaṃ -pe- paṭhamaṃ jhānaṃ -pe- pañcamaṃ jhānaṃ upasampajja viharati dukkhāpaṭipadaṃ dandhābhiññaṃ -pe- sukhāpaṭipadaṃ khippābhiññaṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā.
+Yasmiṃ samaye rūpūpapattiyā maggaṃ bhāveti ajjhattaṃ arūpasaññī bahiddhā rūpāni passati parittāni, tāni abhibhuyya jānāmi passāmī’ti vitakkavicārānaṃ vūpasamā -pe- dutiyaṃ jhānaṃ -pe- tatiyaṃ jhānaṃ -pe- catutthaṃ jhānaṃ -pe- paṭhamaṃ jhānaṃ -pe- pañcamaṃ jhānaṃ upasampajja viharati dukkhāpaṭipadaṃ dandhābhiññaṃ -pe- dukkhāpaṭipadaṃ khippābhiññaṃ -pe- sukhāpaṭipadaṃ dandhābhiññaṃ -pe- sukhāpaṭipadaṃ khippābhiññaṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā.
 
 ##### Catasso paṭipadā.
 
@@ -1816,7 +1813,7 @@ Yasmiṃ samaye rūpūpapattiyā maggaṃ bhāveti ajjhattaṃ arūpasaññī ba
 
 Yasmiṃ samaye rūpūpapattiyā maggaṃ bhāveti ajjhattaṃ arūpasaññī bahiddhā rūpāni passati parittāni tāni abhibhuyya jānāmi passāmī’ti vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati parittaṃ parittārammaṇaṃ tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā.
 
-212. Katame dhamme kusalā?
+212. Katame dhammā kusalā?
 
 Yasmiṃ samaye rūpūpapattiyā maggaṃ bhāveti ajjhattaṃ arūpasaññī bahiddhā rūpāni passati parittāni, tāni abhibhuyya jānāmi passāmī’ti vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati appamāṇaṃ parittārammaṇaṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā.
 
@@ -2098,7 +2095,7 @@ Yasmiṃ samaye rūpūpapattiyā maggaṃ bhāveti, vitakkavicārānaṃ vūpasa
 
 260. Katame dhammā kusalā?
 
-Yasmiṃ samaye rūpūpapattiyā maggaṃ bhāveti, vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati muditāsahagagaṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā.
+Yasmiṃ samaye rūpūpapattiyā maggaṃ bhāveti, vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati muditāsahagataṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā.
 
 261. Katame dhammā kusalā?
 
@@ -2310,7 +2307,7 @@ Yo tesaṃ[^p132-1] arūpīnaṃ dhammānaṃ āyu ṭhiti yapanā yāpanā irī
 
 296. Katamaṃ tasmiṃ samaye anaññātaññassāmītindriyaṃ hoti?
 
-Ye tesaṃ dhammānaṃ anaññātānaṃ adiṭṭhānaṃ appattānaṃ aviditānaṃ asacchikatānaṃ sacchikiriyāya paññā pajānanā vicayo pavicayo dhammavicayo sallakkhaṇā upalakkhaṇā paccupalakkhaṇā paṇḍiccaṃ kosallaṃ nepuññaṃ vebhavyā cintā upaparikkhā bhūrī medhā parināyikā vipassanā sampajaññaṃ patodo paññā paññindriyaṃ paññābalaṃ paññāsatthaṃ paññāpāsādo paññāāloko paññāobhāso paññāpajjoto paññāratanaṃ amoho dhammavicayo sammādiṭṭhi dhammavicayasambojjhaṅgo maggaṅgaṃ maggapariyāpannaṃ, idaṃ tasmiṃ samaye anaññātaññassāmītindriyaṃ hoti.
+Yā tesaṃ dhammānaṃ anaññātānaṃ adiṭṭhānaṃ appattānaṃ aviditānaṃ asacchikatānaṃ sacchikiriyāya paññā pajānanā vicayo pavicayo dhammavicayo sallakkhaṇā upalakkhaṇā paccupalakkhaṇā paṇḍiccaṃ kosallaṃ nepuññaṃ vebhavyā cintā upaparikkhā bhūrī medhā parināyikā vipassanā sampajaññaṃ patodo paññā paññindriyaṃ paññābalaṃ paññāsatthaṃ paññāpāsādo paññāāloko paññāobhāso paññāpajjoto paññāratanaṃ amoho dhammavicayo sammādiṭṭhi dhammavicayasambojjhaṅgo maggaṅgaṃ maggapariyāpannaṃ, idaṃ tasmiṃ samaye anaññātaññassāmītindriyaṃ hoti.
 
 297. Katamā tasmiṃ samaye sammādiṭṭhi hoti?
 
@@ -2366,7 +2363,7 @@ Yo tasmiṃ samaye cetasiko viriyārambho nikkamo parakkamo uyyāmo vāyāmo uss
 
 307. Katamaṃ tasmiṃ samaye satibalaṃ hoti?
 
-Yā tasmiṃ samaye sati anussati paṭissati sati saraṇatā dhāraṇatā apilāpanatā apammussanatā sati satindriyaṃ satibalaṃ sammāsati satimbojjhaṅgo maggaṅgaṃ maggapariyāpannaṃ, idaṃ tasmiṃ samaye satibalaṃ hoti.
+Yā tasmiṃ samaye sati anussati paṭissati sati saraṇatā dhāraṇatā apilāpanatā apammussanatā sati satindriyaṃ satibalaṃ sammāsati satisambojjhaṅgo maggaṅgaṃ maggapariyāpannaṃ, idaṃ tasmiṃ samaye satibalaṃ hoti.
 
 308. Katamaṃ tasmiṃ samaye samādhibalaṃ hoti?
 
@@ -2410,7 +2407,7 @@ Yo tasmiṃ samaye alobho alubbhanā alubbhitattaṃ asārāgo asārajjanā asā
 
 Yo tasmiṃ samaye adoso adussanā adussitattaṃ avyāpādo avyāpajjho adoso kusalamūlaṃ, ayaṃ tasmiṃ samaye avyāpādo hoti.
 
-317. Katamo tasmiṃ samaye sammādiṭṭhi hoti?
+317. Katamā tasmiṃ samaye sammādiṭṭhi hoti?
 
 Yā tasmiṃ samaye paññā pajānanā vicayo pavicayo dhammavicayo sallakkhaṇā upalakkhaṇā paccupalakkhaṇā paṇḍiccaṃ kosallaṃ nepuññaṃ vebhavyā cintā upaparikkhā bhūrī medhā parināyikā vipassanā sampajaññaṃ patodo paññā paññindriyaṃ paññābalaṃ paññāsatthaṃ paññāpāsādo paññāāloko paññāobhāso paññāpajjoto paññāratanaṃ amoho dhammavicayo sammādiṭṭhi dhammavicayasambojjhaṅgo maggaṅgaṃ maggapariyāpannaṃ, ayaṃ tasmiṃ samaye sammādiṭṭhi hoti.
 
@@ -2562,7 +2559,7 @@ Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ di
 
 345. Katame dhammā kusalā?
 
-Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ diṭṭhigatānaṃ pahānāya paṭhamāya bhūmiyā pattiyā, vitakkavicārānaṃ vūpasamā -pe- dutiyaṃ jhānaṃ -pe- tatiyaṃ jhānaṃ -pe- catutthaṃ jhānaṃ -pe- paṭhamaṃ jhānaṃ[^p148-3] -pe- pañcamaṃ jhānaṃ upasampajja viharati suññataṃ, tasmiṃ samaye phasesā hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā.
+Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ diṭṭhigatānaṃ pahānāya paṭhamāya bhūmiyā pattiyā, vitakkavicārānaṃ vūpasamā -pe- dutiyaṃ jhānaṃ -pe- tatiyaṃ jhānaṃ -pe- catutthaṃ jhānaṃ -pe- paṭhamaṃ jhānaṃ[^p148-3] -pe- pañcamaṃ jhānaṃ upasampajja viharati suññataṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā.
 
 ##### Suññataṃ.
 
@@ -2682,7 +2679,7 @@ Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ k�
 
 363. Katame dhammā kusalā?
 
-Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ kāmarāgavyāpādānaṃ anavasesappahānāya tatiyā bhūmiyā pattiyā, vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati dukkhāpaṭipadaṃ dandhābhiññaṃ, tasmiṃ samaye phasso hoti -pe- aññindriyaṃ hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā.
+Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ kāmarāgavyāpādānaṃ anavasesappahānāya tatiyāya bhūmiyā pattiyā, vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati dukkhāpaṭipadaṃ dandhābhiññaṃ, tasmiṃ samaye phasso hoti -pe- aññindriyaṃ hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā.
 
 ##### Tatiyo maggo.
 
@@ -2712,7 +2709,7 @@ Yasmiṃ samaye akusalaṃ cittaṃ uppannā hoti somanassasahagataṃ diṭṭh
 
 367. Katamo tasmiṃ samaye phasso hoti?
 
-Ayaṃ tasmiṃ samaye phasso phusanā samphusanā samphusitattaṃ, ayaṃ tasmiṃ samaye phasso hoti.
+Yo tasmiṃ samaye phasso phusanā samphusanā samphusitattaṃ, ayaṃ tasmiṃ samaye phasso hoti.
 
 368. Katamā tasmiṃ samaye vedanā hoti?
 
@@ -2840,7 +2837,7 @@ Yo tasmiṃ samaye lobho lubbhanā lubbhitattaṃ sārāgo sārajjanā sārajjit
 
 393. Katamā tasmiṃ samaye micchādiṭṭhi hoti?
 
-Yā tasmiṃ samaye diṭṭhi diṭṭhigataṃ diṭṭhigahanaṃ diṭṭhikantāro diṭṭhivisūkāyikaṃ[^p166-2] diṭṭhivipphanditaṃ diṭṭhisaṃññojanaṃ gāho patiṭṭhāho[^p166-3] abhiniveso parāmāso kummaggo micchāpatho micchattaṃ titthāyatanaṃ vipariyesagāho,[^p166-4] ayaṃ tasmiṃ samaye micchādiṭṭhi hoti.
+Yā tasmiṃ samaye diṭṭhi diṭṭhigataṃ diṭṭhigahanaṃ diṭṭhikantāro diṭṭhivisūkāyikaṃ[^p166-2] diṭṭhivipphanditaṃ diṭṭhisaññojanaṃ gāho patiṭṭhāho[^p166-3] abhiniveso parāmāso kummaggo micchāpatho micchattaṃ titthāyatanaṃ vipariyesagāho,[^p166-4] ayaṃ tasmiṃ samaye micchādiṭṭhi hoti.
 
 394. Katamaṃ tasmiṃ samaye ahirikaṃ hoti?
 
@@ -2946,7 +2943,7 @@ Yasmiṃ samaye akusalaṃ cittaṃ uppannaṃ hoti upekkhāsahagataṃ diṭṭ
 
 411. Katame dhammā akusalā?
 
-Yasmiṃ samaye akusalaṃ cittaṃ uppannaṃ hoti upekkhāsahagataṃ diṭṭhigatavippayuttaṃ rūpārammaṇaṃ vā saddārammaṇaṃ vā gandhārammaṇaṃ vā rasārammaṇaṃ vā phoṭṭhabbārammaṇaṃ vā dhammārammaṇaṃ vā yaṃ yaṃ vā panārabbha, tasmiṃ samaye phasso hoti, vedanā hoti, saññā hoti, cetanā hoti, cittaṃ hoti, vitakko hoti, vicāro hoti, upekkhā hoti, cittassekaggatā hoti, viriyindriyaṃ hoti, samādhindriyaṃ hoti, manindriyaṃ hoti, upekkhindriyaṃ hoti, jīvitindriyaṃ hoti, mivacchāsaṅkappo hoti, micchāvāyāmo hoti, micchāsamādhi hoti, viriyabalaṃ hoti, samādhibalaṃ hoti, ahirikabalaṃ hoti, anottappabalaṃ hoti, lobho hoti, moho hoti, abhijjhā hoti, ahirikaṃ hoti, anottappaṃ hoti, samatho hoti, paggāho hoti, avikkhepo hoti. Yevā pana tasmiṃ samaye aññepi atthi paṭiccasamuppannā arūpino dhammā, ime dhammā akusalā.
+Yasmiṃ samaye akusalaṃ cittaṃ uppannaṃ hoti upekkhāsahagataṃ diṭṭhigatavippayuttaṃ rūpārammaṇaṃ vā saddārammaṇaṃ vā gandhārammaṇaṃ vā rasārammaṇaṃ vā phoṭṭhabbārammaṇaṃ vā dhammārammaṇaṃ vā yaṃ yaṃ vā panārabbha, tasmiṃ samaye phasso hoti, vedanā hoti, saññā hoti, cetanā hoti, cittaṃ hoti, vitakko hoti, vicāro hoti, upekkhā hoti, cittassekaggatā hoti, viriyindriyaṃ hoti, samādhindriyaṃ hoti, manindriyaṃ hoti, upekkhindriyaṃ hoti, jīvitindriyaṃ hoti, micchāsaṅkappo hoti, micchāvāyāmo hoti, micchāsamādhi hoti, viriyabalaṃ hoti, samādhibalaṃ hoti, ahirikabalaṃ hoti, anottappabalaṃ hoti, lobho hoti, moho hoti, abhijjhā hoti, ahirikaṃ hoti, anottappaṃ hoti, samatho hoti, paggāho hoti, avikkhepo hoti. Yevā pana tasmiṃ samaye aññepi atthi paṭiccasamuppannā arūpino dhammā, ime dhammā akusalā.
 
 Tasmiṃ kho pana samaye cattāro khandhā honti, dvāyatanāni honti, dve dhātuyo honti, tayo āhārā honti, pañcindriyāni honti, caturaṅgikaṃ jhānaṃ hoti, tivaṅgiko maggo hoti, cattāri balāni honti, dve hetu honti, eko phasso hoti, -pe- ekaṃ dhammāyatanaṃ hoti, ekā dhammadhātu hoti. Ye vā pana tasmiṃ samaye aññepi atthi paṭiccasamuppannā arūpino dhammā, ime dhammā akusalā.
 
@@ -2978,7 +2975,7 @@ Yaṃ tasmiṃ samaye tajjāmanoviññāṇadhātusamphassajaṃ cetasikaṃ as�
 
 417. Katamaṃ tasmiṃ samaye dukkhaṃ hoti?
 
-Yaṃ tasmiṃ samaye cetasikaṃ asātaṃ cetasitaṃ dukkhaṃ cetosamphassajaṃ asātaṃ dukkhaṃ vedayitaṃ cetosamphassajā asātā dukkhā vedanā, idaṃ tasmiṃ samaye dukkhaṃ hoti -pe-
+Yaṃ tasmiṃ samaye cetasikaṃ asātaṃ cetasikaṃ dukkhaṃ cetosamphassajaṃ asātaṃ dukkhaṃ vedayitaṃ cetosamphassajā asātā dukkhā vedanā, idaṃ tasmiṃ samaye dukkhaṃ hoti -pe-
 
 418. Katamaṃ tasmiṃ samaye domanassindriyaṃ hoti?
 
@@ -3008,7 +3005,7 @@ Phasso cetanā vitakko vicāro cittassekaggatā viriyindriyaṃ samādhindriya�
 
 422. Katame dhammā akusalā?
 
-Yasmiṃ samaye akusalaṃ cittaṃ uppannaṃ hoti domanassahagataṃ paṭighasampayuttaṃ sasaṅkhārena rūpārammaṇaṃ vā -pe- dhammārammaṇaṃ vā, yaṃ yaṃ vā panārabbha, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā akusalā.
+Yasmiṃ samaye akusalaṃ cittaṃ uppannaṃ hoti domanassasahagataṃ paṭighasampayuttaṃ sasaṅkhārena rūpārammaṇaṃ vā -pe- dhammārammaṇaṃ vā, yaṃ yaṃ vā panārabbha, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā akusalā.
 
 423. Katame dhammā akusalā?
 
@@ -3056,7 +3053,7 @@ Yo tasmiṃ samaye phasso phusanā samphusanā samphusitattaṃ, ayaṃ tasmiṃ
 
 430. Katamaṃ tasmiṃ samaye uddhaccaṃ hoti?
 
-Yaṃ tasmiṃ samaye cittassa uddhaccaṃ avupasamo[^p182-1] cetaso vikkhepo bhantattaṃ cittassa, idaṃ tasmiṃ samaye uddhaccaṃ hoti -pe-
+Yaṃ tasmiṃ samaye cittassa uddhaccaṃ avūpasamo[^p182-1] cetaso vikkhepo bhantattaṃ cittassa, idaṃ tasmiṃ samaye uddhaccaṃ hoti -pe-
 
 Ye vā pana tasmiṃ samaye aññepi atthi paṭiccasamuppannā arūpino dhammā, ime dhammā akusalā.
 
@@ -3480,7 +3477,7 @@ Yasmiṃ samaye arūpūpapattiyā maggaṃ bhāveti sabbaso viññāṇañcāyat
 
 505. Katame dhammā avyākatā?
 
-Yasmiṃ samaye arūpūpapattiyā maggaṃ bhāveti sabbaso ākiñcaññāyatanaṃ samatikkamma nevasaññānāsaññāyatanasaññāsahatataṃ sukhassa ca pahānā -pe- catutthaṃ jhānaṃ upasampajja viharati, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā.
+Yasmiṃ samaye arūpūpapattiyā maggaṃ bhāveti sabbaso ākiñcaññāyatanaṃ samatikkamma nevasaññānāsaññāyatanasaññāsahagataṃ sukhassa ca pahānā -pe- catutthaṃ jhānaṃ upasampajja viharati, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā.
 
 
 <!-- BJT Page 208 -->
@@ -3528,7 +3525,7 @@ Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ di
 
 511. Katame dhammā avyākatā?
 
-Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ diṭṭhigatānaṃ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati suññataṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṃ vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upampajja viharati suññataṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
+Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ diṭṭhigatānaṃ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati suññataṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṃ vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati suññataṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
 
 
 <!-- BJT Page 212 -->
@@ -3538,7 +3535,7 @@ Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ di
 
 512. Katame dhammā avyākatā?
 
-Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ diṭṭhigatānaṃ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati suññataṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṃ vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upampajja viharati animittaṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
+Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ diṭṭhigatānaṃ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati suññataṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṃ vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati animittaṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
 
 513. Katame dhammā avyākatā?
 
@@ -3604,7 +3601,7 @@ Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ di
 
 ##### *[BJT Page 218]*
 
-522. Takame dhammā avyākatā?
+522. Katame dhammā avyākatā?
 
 Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ diṭṭhigatānaṃ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati appaṇihitaṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṃ vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati suññataṃ. Tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
 
@@ -3776,7 +3773,7 @@ Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ di
 
 547. Katame dhammā avyākatā?
 
-Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ diṭṭhigatānaṃ pahānāya paṭhamāya bhūmiyā pattiyā vitakkavicārānaṃ vūpasamā -pe- dutiyaṃ jhānaṃ -pe- tatiyaṃ jhānaṃ -pe- catutthaṃ jhānaṃ -pe- paṭhamaṃ jhānaṃ -pe- pañcamaṃ jhānaṃ upasampajja viharati appaṇihitaṃ chandādhipateyyanti kusalaṃ -pe- appaṇihitaṃ chandādhipateyyanti vipāko -pe- appaṇihitaṃ chandādhipateyyanti kusalaṃ -pe- animittaṃ chandādhipateyyanti vipāko -pe- appaṇihitaṃ chandādhipateyyanti kusalaṃ -pe- suññaṃ chandādhipateyyanti vipāko. Tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
+Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ diṭṭhigatānaṃ pahānāya paṭhamāya bhūmiyā pattiyā vitakkavicārānaṃ vūpasamā -pe- dutiyaṃ jhānaṃ -pe- tatiyaṃ jhānaṃ -pe- catutthaṃ jhānaṃ -pe- paṭhamaṃ jhānaṃ -pe- pañcamaṃ jhānaṃ upasampajja viharati appaṇihitaṃ chandādhipateyyanti kusalaṃ -pe- appaṇihitaṃ chandādhipateyyanti vipāko -pe- appaṇihitaṃ chandādhipateyyanti kusalaṃ -pe- animittaṃ chandādhipateyyanti vipāko -pe- appaṇihitaṃ chandādhipateyyanti kusalaṃ -pe- suññataṃ chandādhipateyyanti vipāko. Tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
 
 548. Katame dhammā avyākatā?
 
@@ -3784,7 +3781,7 @@ Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ di
 
 549. Katame dhammā avyākatā?
 
-Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ diṭṭhigatānaṃ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati dukkhāpaṭipadaṃ dandhābhiññaṃ appaṇihitaṃ chandādhipateyyaṃ, tasmi samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṃ vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati dukkhā paṭipadaṃ dandhābhiññaṃ animittaṃ chandādhipateyyaṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
+Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ diṭṭhigatānaṃ pahānāya paṭhamāya bhūmiyā pattiyā vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati dukkhāpaṭipadaṃ dandhābhiññaṃ appaṇihitaṃ chandādhipateyyaṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā kusalā. Tasseva lokuttarassa kusalassa jhānassa katattā bhāvitattā vipākaṃ vivicceva kāmehi -pe- paṭhamaṃ jhānaṃ upasampajja viharati dukkhā paṭipadaṃ dandhābhiññaṃ animittaṃ chandādhipateyyaṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
 
 
 <!-- BJT Page 236 -->
@@ -3798,7 +3795,7 @@ Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ di
 
 551. Katame dhammā avyākatā?
 
-Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ diṭṭhigatānaṃ pahānāya paṭhamāya bhūmiyā pattiyā vitakkāvicārānaṃ vūpasamā dutiyaṃ jhānaṃ -pe- tatiyaṃ jhānaṃ -pe- catutthaṃ jhānaṃ -pe- paṭhamaṃ jhānaṃ -pe- pañcamaṃ jhānaṃ upasampajja viharati dukkhāpaṭipadaṃ dandhābhiññaṃ appaṇihitaṃ chandādhipateyyanti vipāko -pe- dukkhāpaṭipadaṃ dandhābhiññaṃ appaṇihitaṃ chandādhipateyyanti kusalaṃ -pe- dukkhāpaṭipadaṃ dandhābhiññaṃ animittaṃ chandādhipateyyanti vipāko -pe- dukkhāpaṭipadaṃ dandhābhiññaṃ appaṇihitaṃ chandādhipateyyanti kusalaṃ -pe- dukkhāpaṭipadaṃ dandhābhiññaṃ suññataṃ chandādhipateyyanti vipāko, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
+Yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ diṭṭhigatānaṃ pahānāya paṭhamāya bhūmiyā pattiyā vitakkavicārānaṃ vūpasamā dutiyaṃ jhānaṃ -pe- tatiyaṃ jhānaṃ -pe- catutthaṃ jhānaṃ -pe- paṭhamaṃ jhānaṃ -pe- pañcamaṃ jhānaṃ upasampajja viharati dukkhāpaṭipadaṃ dandhābhiññaṃ appaṇihitaṃ chandādhipateyyanti vipāko -pe- dukkhāpaṭipadaṃ dandhābhiññaṃ appaṇihitaṃ chandādhipateyyanti kusalaṃ -pe- dukkhāpaṭipadaṃ dandhābhiññaṃ animittaṃ chandādhipateyyanti vipāko -pe- dukkhāpaṭipadaṃ dandhābhiññaṃ appaṇihitaṃ chandādhipateyyanti kusalaṃ -pe- dukkhāpaṭipadaṃ dandhābhiññaṃ suññataṃ chandādhipateyyanti vipāko, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
 
 552. Katame dhammā avyākatā?
 
@@ -4008,7 +4005,7 @@ Yasmiṃ samaye rūpāvacaraṃ jhānaṃ bhāveti kiriyaṃ neva kusalaṃ nāk
 
 580. Katame dhammā avyākatā?
 
-Yasmiṃ samaye rūpāvacara jhānaṃ bhāveti kiriyaṃ neva kusalaṃ nākusalaṃ na ca kammavipākaṃ diṭṭhadhammasukhavihāraṃ vitakkavicārānaṃ vūpasamā -pe- dutiyaṃ jhānaṃ -pe- tatiyaṃ jhānaṃ -pe- catutthaṃ jhānaṃ -pe- paṭhamaṃ jhānaṃ -pe- pañcamaṃ jhānaṃ upasampajja viharati paṭhavīkasiṇaṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
+Yasmiṃ samaye rūpāvacaraṃ jhānaṃ bhāveti kiriyaṃ neva kusalaṃ nākusalaṃ na ca kammavipākaṃ diṭṭhadhammasukhavihāraṃ vitakkavicārānaṃ vūpasamā -pe- dutiyaṃ jhānaṃ -pe- tatiyaṃ jhānaṃ -pe- catutthaṃ jhānaṃ -pe- paṭhamaṃ jhānaṃ -pe- pañcamaṃ jhānaṃ upasampajja viharati paṭhavīkasiṇaṃ, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
 
 <p align="center">Rūpāvacarakiriyā.</p>
 
@@ -4026,15 +4023,15 @@ Yasmiṃ samaye arūpāvacaraṃ jhānaṃ bhāveti kiriyaṃ neva kusalaṃ nā
 
 582. Katame dhammā avyākatā?
 
-Yasmiṃ samaye arūpāvacara jhānaṃ bhāveti kiriyaṃ neva kusalaṃ nākusalaṃ na ca kammavipākaṃ diṭṭhadhammasukhavihāraṃ, sabbaso ākāsānañcāyatanaṃ samatikkamma viññāṇañcāyatanasaññāsahagataṃ sukhassa ca pahānā -pe- catutthaṃ jhānaṃ upasampajja viharati, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
+Yasmiṃ samaye arūpāvacaraṃ jhānaṃ bhāveti kiriyaṃ neva kusalaṃ nākusalaṃ na ca kammavipākaṃ diṭṭhadhammasukhavihāraṃ, sabbaso ākāsānañcāyatanaṃ samatikkamma viññāṇañcāyatanasaññāsahagataṃ sukhassa ca pahānā -pe- catutthaṃ jhānaṃ upasampajja viharati, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
 
 583. Katame dhammā avyākatā?
 
-Yasmiṃ samaye arūpāvacara jhānaṃ bhāveti kiriyaṃ neva kusalaṃ nākusalaṃ na ca kammavipākaṃ diṭṭhadhammasukhavihāraṃ, sabbaso viññāṇañcāyatanaṃ samatikkamma ākiñcaññāyatanasaññāsahagataṃ sukhassa ca pahānā -pe- catutthaṃ jhānaṃ upasampajja viharati, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
+Yasmiṃ samaye arūpāvacaraṃ jhānaṃ bhāveti kiriyaṃ neva kusalaṃ nākusalaṃ na ca kammavipākaṃ diṭṭhadhammasukhavihāraṃ, sabbaso viññāṇañcāyatanaṃ samatikkamma ākiñcaññāyatanasaññāsahagataṃ sukhassa ca pahānā -pe- catutthaṃ jhānaṃ upasampajja viharati, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā.
 
 584. Katame dhammā avyākatā?
 
-Yasmiṃ samaye arūpāvacara jhānaṃ bhāveti kiriyaṃ neva kusalaṃ nākusalaṃ na ca kammavipākaṃ diṭṭhadhammasukhavihāraṃ, sabbaso ākiñcaññāyatanaṃ samatikkamma nevasaññānāsaññāyatanasaññāsahagataṃ sukhassa ca pahānā -pe- catutthaṃ jhānaṃ upasampajja viharati, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā -pe- alobho avyākatamūlaṃ -pe- adoso avyākatamūlaṃ -pe- amoho avyākatamūlaṃ -pe- ime dhammā avyākatā.
+Yasmiṃ samaye arūpāvacaraṃ jhānaṃ bhāveti kiriyaṃ neva kusalaṃ nākusalaṃ na ca kammavipākaṃ diṭṭhadhammasukhavihāraṃ, sabbaso ākiñcaññāyatanaṃ samatikkamma nevasaññānāsaññāyatanasaññāsahagataṃ sukhassa ca pahānā -pe- catutthaṃ jhānaṃ upasampajja viharati, tasmiṃ samaye phasso hoti -pe- avikkhepo hoti -pe- ime dhammā avyākatā -pe- alobho avyākatamūlaṃ -pe- adoso avyākatamūlaṃ -pe- amoho avyākatamūlaṃ -pe- ime dhammā avyākatā.
 
 <p align="center">Arūpāvacarakiriyā.</p>
 

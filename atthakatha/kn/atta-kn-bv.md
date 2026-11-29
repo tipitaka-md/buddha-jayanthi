@@ -1,6 +1,4 @@
-# Buddhavaṃsa-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā**
+# atta-kn-bv
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-bv.json`)
 > **BJT Book:** Vol. 38

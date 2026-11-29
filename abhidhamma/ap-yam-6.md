@@ -1,6 +1,4 @@
-# 6. Saṅkhārayamakaṃ
-
-**Abhidhammapiṭaka / Yamakappakaraṇaṃ**
+# ap-yam-6
 
 > **Source:** Buddha Jayanthi Tripitaka (`ap-yam-6.json`)
 > **BJT Book:** Vol. 53
@@ -41,7 +39,7 @@
 
 7. Kāyo kāyasaṅkhāro, saṅkhārā vacīsaṅkhāro.
 
-8. Kāyo kāyasaṃkhāro, saṅkhārā cittasaṅkhāro.
+8. Kāyo kāyasaṅkhāro, saṅkhārā cittasaṅkhāro.
 
 9. Vacī vacīsaṅkhāro, saṅkhārā kāyasaṅkhāro.
 
@@ -75,17 +73,17 @@
 
 20. Kāyasaṅkhāro cittasaṅkhāro, cittasaṅkhāro kāyasaṅkhāro.
 
-21. Vacīsaṅkhāro cittasaṅkhāro, cittasaṅkhāro vacīsaṃkhāro (anulomaṃ).
+21. Vacīsaṅkhāro cittasaṅkhāro, cittasaṅkhāro vacīsaṅkhāro (anulomaṃ).
 
 22. Na kāyasaṅkhāro na vacīsaṅkhāro, na vacīsaṅkhāro na kāyasaṅkhāro.
 
-23. Na kāyasaṅkhāro na cittasaṅkhāro, na cittasaṃkhāro na kāyasaṅkhāro.
+23. Na kāyasaṅkhāro na cittasaṅkhāro, na cittasaṅkhāro na kāyasaṅkhāro.
 
 24. Na vacīsaṅkhāro na cittasaṅkhāro, na cittasaṅkhāro na vacīsaṅkhāro (paccanīkaṃ).
 
 ##### Suddhasaṅkhāravāro.
 
-<p align="center">Paṇaṇattiuddesavāro niṭṭhito.</p>
+<p align="center">Paṇṇattiuddesavāro niṭṭhito.</p>
 
 
 <!-- BJT Page 6 -->
@@ -95,21 +93,21 @@
 
 #### 2. Paṇṇatti niddesavāro.
 
-1. Kāyo kāyasaṅkhāroti: no. Kāyasaṃkhāro kāyoti: no.
+1. Kāyo kāyasaṅkhāroti: no. Kāyasaṅkhāro kāyoti: no.
 
-2. Vacī vacīsaṅkhāroti: no. Vacīsaṃkhāro vacīti: no.
+2. Vacī vacīsaṅkhāroti: no. Vacīsaṅkhāro vacīti: no.
 
-3. Cittaṃ cittasaṅkhāroti: no. Cittasaṃkhāro cittanti: no. (anulomaṃ).
+3. Cittaṃ cittasaṅkhāroti: no. Cittasaṅkhāro cittanti: no. (anulomaṃ).
 
 4. Na kāyo na kāyasaṅkhāroti: kāyasaṅkhāro na kāyo, kāyasaṅkhāro. Kāyañca kāyasaṅkhārañca ṭhapetvā avasesā na ceva kāyo, na ca kāyasaṅkhāro. Na kāyasaṅkhāro na kāyoti: kāyo na kāyasaṅkhāro, kāyo. Kāyañca kāyasaṅkhārañca ṭhapetvā avasesā na ceva kāyo na ca kāyasaṅkhāro.
 
-5. Na vacī na vacīsaṅkhāroti: vacīsaṅkhāro na vacī, vacī saṅkhāro. Vacīñca vacīsaṅkhārañca ṭhapetvā avasesā na ceva vacī. Na ca vacīsaṅkhāro. Na vacīsaṅkhāro na vacīti: vacī na vacī saṅkhāro, vacī. Vaciñca vacīsaṅkhārañca ṭhapetvā avasesā na ceva vacī na ca vacīsaṅkhāro.
+5. Na vacī na vacīsaṅkhāroti: vacīsaṅkhāro na vacī, vacī saṅkhāro. Vaciñca vacīsaṅkhārañca ṭhapetvā avasesā na ceva vacī. Na ca vacīsaṅkhāro. Na vacīsaṅkhāro na vacīti: vacī na vacī saṅkhāro, vacī. Vaciñca vacīsaṅkhārañca ṭhapetvā avasesā na ceva vacī na ca vacīsaṅkhāro.
 
 6. Na cittaṃ na cittasaṅkhāroti: cittasaṅkhāro na cittaṃ. Cittasaṅkhāro. Cittañca cittasaṅkhārañca ṭhapetvā avasesā na ceva cittaṃ, na ca cittasaṅkhāro. Na cittasaṅkhāro na cittanti: cittaṃ na cittasaṅkhāro, cittaṃ. Cittañca cittasaṅkhārañca ṭhapetvā avasesā na ceva cittaṃ, na ca cittasaṅkhāro. (paccanīkaṃ)
 
 ##### Padasodhanavāro.
 
-7. Kāyo kāyasaṅkhāroti: no. Saṅkhārā vacīsaṅkhāroti: vacīsaṅkhāro saṅkhāro ceva vacīsaṅkhāro ca. Avasesā saṅkhārā saṃkhārā, na vacīsaṅkhāro[^p6-1].
+7. Kāyo kāyasaṅkhāroti: no. Saṅkhārā vacīsaṅkhāroti: vacīsaṅkhāro saṅkhāro ceva vacīsaṅkhāro ca. Avasesā saṅkhārā saṅkhārā, na vacīsaṅkhāro[^p6-1].
 
 
 <!-- BJT Page 8 -->
@@ -119,7 +117,7 @@
 
 8. Kāyo kāyasaṅkhāroti: no. Saṅkhārā cittasaṅkhāroti: cittasaṅkhāro saṅkhāro ceva cittasaṅkhāro ca. Avasesā saṅkhārā saṅkhārā, na cittasaṅkhāro.
 
-9. Vacī saṅkhāroti: no. Saṅkhārā kāyasaṅkhāroti: kāyasaṅkhāro saṅkhāro ceva kāyasaṅkhāro ca. Avasesā saṅkhārā saṅkhārā, na kāyasaṅkhāro.
+9. Vacī vacīsaṅkhāroti: no. Saṅkhārā kāyasaṅkhāroti: kāyasaṅkhāro saṅkhāro ceva kāyasaṅkhāro ca. Avasesā saṅkhārā saṅkhārā, na kāyasaṅkhāro.
 
 10. Vacī vacīsaṅkhāroti: no. Saṅkhārā cittasaṅkhāroti: cittasaṅkhāro saṅkhāro ceva cittasaṅkhāro ca. Avasesā saṅkhārā saṅkhārā, na cittasaṅkhāro.
 
@@ -127,7 +125,7 @@
 
 12. Cittaṃ cittasaṅkhāroti: no. Saṅkhārā vacīsaṅkhāroti: vacīsaṅkhāro saṅkhāro ceva vacīsaṅkhāro ca. Avasesā saṅkhārā saṅkhārā, na vacīsaṅkhāro. (anulomaṃ)
 
-13. Na kāyo kāya saṅkhāroti: kāyasaṅkhāro na kāyo. Kāyasaṅkhāro. Kāyañca kāyasaṅkhārañca ṭhapetvā avasesā na ceva kāyo na ca kāyasaṅkhāro. Na saṅkhārā na vacīsaṅkhāroti āmantā.
+13. Na kāyo na kāyasaṅkhāroti: kāyasaṅkhāro na kāyo. Kāyasaṅkhāro. Kāyañca kāyasaṅkhārañca ṭhapetvā avasesā na ceva kāyo na ca kāyasaṅkhāro. Na saṅkhārā na vacīsaṅkhāroti āmantā.
 
 14. Na kāyo na kāyasaṅkhāroti: kāyasaṅkhāro na kāyo. Kāyasaṅkhāro. Kāyañca kāyasaṅkhārañca ṭhapetvā avasesā na ceva kāyo, na ca kāyasaṅkhāro. Na saṅkhārā na cittasaṅkhāroti: āmantā.
 
@@ -147,13 +145,13 @@
 
 ##### Padasodhana mūlacakkavāro.
 
-19. Kāyasaṅkhāro vacisaṃkhāroti: no. Vacīsaṅkhāro kāyasaṅkhāroti: no.
+19. Kāyasaṅkhāro vacīsaṅkhāroti: no. Vacīsaṅkhāro kāyasaṅkhāroti: no.
 
-20. Kāyasaṅkhāro cittasaṅkhāroti: no. Cittasaṅkhāro kāyasaṃkhāroti: no.
+20. Kāyasaṅkhāro cittasaṅkhāroti: no. Cittasaṅkhāro kāyasaṅkhāroti: no.
 
 21. Vacīsaṅkhāro cittasaṅkhāroti: no. Cittasaṅkhāro vacīsaṅkhāroti: no. (anulomaṃ)
 
-22. Na kāyasaṅkhāro na vacīsaṅkhāroti: vacīsaṅkhāro na kāyasaṅkhāro, vacīsaṅkhāro. Kāyasaṅkhārañca vacīsaṃkhārañca ṭhapevā avasesā na ceva kāyasaṅkhāro, na ca vacīsaṅkhāro. Na vacīsaṅkhāro na kayasaṃkhāroti: kāyasaṅkhāro na vacīsaṃkhāro, kāyasaṅkhāro. Vacīsaṃkhārañca kāyasaṅkhārañca ṭhapetvā avasesā na ceva vacīsaṅkhāro. Na ca kāyasaṅkhāro.
+22. Na kāyasaṅkhāro na vacīsaṅkhāroti: vacīsaṅkhāro na kāyasaṅkhāro, vacīsaṅkhāro. Kāyasaṅkhārañca vacīsaṅkhārañca ṭhapetvā avasesā na ceva kāyasaṅkhāro, na ca vacīsaṅkhāro. Na vacīsaṅkhāro na kāyasaṅkhāroti: kāyasaṅkhāro na vacīsaṅkhāro, kāyasaṅkhāro. Vacīsaṅkhārañca kāyasaṅkhārañca ṭhapetvā avasesā na ceva vacīsaṅkhāro. Na ca kāyasaṅkhāro.
 
 23. Na kāyasaṅkhāro na cittasaṅkhāroti: cittasaṅkhāro na kāyasaṅkhāro, cittasaṅkhāro. Kāyasaṅkhārañca cittasaṅkhārañca ṭhapetvā avasesā na ceva kāyasaṅkhāro, na ca cittasaṅkhāro. Na cittasaṅkhāro na kāyasaṅkhāroti: kāyasaṅkhāro na cittasaṅkhāro, kāyasaṅkhāro. Cittasaṅkhārañca kāyasaṅkhārañca ṭhapetvā avasesā na ceva cittasaṅkhāro, na ca kāyasaṅkhāro.
 
@@ -177,7 +175,7 @@
 
 #### 3. Pavatti uppādavāro
 
-1. Yassa kāyasaṅkhāro uppajjati tassa vacīsaṅkhāro uppajjatīti: vinā vitakkavicārehi assāsapassāsānaṃ uppādakkhaṇo tesaṃ kāyasaṅkhāro uppajjati, no ca tesaṃ vacisaṅkhāre uppajjati. Paṭhamajjhānaṃ samāpannānaṃ kāmāvacarānaṃ assāsapassāsānaṃ uppādakkhaṇe tesaṃ kāyasaṃkhāro ca uppajjati. Vacīsaṅkhāro ca uppajjati.
+1. Yassa kāyasaṅkhāro uppajjati tassa vacīsaṅkhāro uppajjatīti: vinā vitakkavicārehi assāsapassāsānaṃ uppādakkhaṇo tesaṃ kāyasaṅkhāro uppajjati, no ca tesaṃ vacīsaṅkhāro uppajjati. Paṭhamajjhānaṃ samāpannānaṃ kāmāvacarānaṃ assāsapassāsānaṃ uppādakkhaṇe tesaṃ kāyasaṅkhāro ca uppajjati. Vacīsaṅkhāro ca uppajjati.
 
 Yassa vā pana vacīsaṅkhāro uppajjati tassa kāyasaṅkhāro uppajjatīti: vinā assāsapassāsehi vitakkavicārānaṃ uppādakkhaṇe tesaṃ vacīsaṅkhāro uppajjati, no ca tesaṃ kāyasaṅkhāro uppajjati. Paṭhamajjhānaṃ samāpannānaṃ, kāmāvacarānaṃ assāsapassāsānaṃ uppādakkhaṇe tesaṃ vacīsaṅkhāro ca uppajjati, kāyasaṅkhāro ca uppajjati.
 
@@ -267,7 +265,7 @@ Yassa vā pana cittasaṅkhāro -pe- āmantā.
 
 Yassa vā pana -pe- āmantā. (anulomapuggala)
 
-22-24. Yattha kāyasaṅkhāre uppajjittha -pe- (anulomaokāsa)
+22-24. Yattha kāyasaṅkhāro uppajjittha -pe- (anulomaokāsa)
 
 **(yatthakampi sabbattha ekasadisaṃ)**
 
@@ -311,7 +309,7 @@ Yassa vā pana -pe- natthi. (paccanīkapuggala)
 
 34. Yassa yattha kāyasaṅkhāro nūppajjittha tassa tattha vacīsaṅkhāro nūppajjitthāti: rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha kāyasaṅkhāro nūppajjittha, no ca tesaṃ tattha vacīsaṅkhāro nūppajjittha. Catutthajjhānaṃ samāpannānaṃ, suddhāvāsānaṃ dutiye citte vattamāne asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca nūppajjittha vacīsaṅkhāro ca nūppajjittha.
 
-Yassa vā pana yattha vacīsaṅkhāro nūppajjittha tassa tattha kāyasaṅkhāro uppajjitthāti: dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ tesaṃ tattha vacīsaṅkhāro nūppajjittha, no ca tesaṃ tattha kāyasaṅkhāro nūppajjittha. Catutthajjhānaṃ samāpannānaṃ suddhāvāsānaṃ dutiye citte vattamāne asaññasattānaṃ tesaṃ tattha vacī saṅkhāro ca nūppajjittha, kāyasaṅkhāro ca nūppajjittha.
+Yassa vā pana yattha vacīsaṅkhāro nūppajjittha tassa tattha kāyasaṅkhāro nūppajjitthāti: dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ tesaṃ tattha vacīsaṅkhāro nūppajjittha, no ca tesaṃ tattha kāyasaṅkhāro nūppajjittha. Catutthajjhānaṃ samāpannānaṃ suddhāvāsānaṃ dutiye citte vattamāne asaññasattānaṃ tesaṃ tattha vacī saṅkhāro ca nūppajjittha, kāyasaṅkhāro ca nūppajjittha.
 
 35. Yassa yattha kāyasaṅkhāro nūppajjittha tassa tattha cittasaṅkhāro nūppajjitthāti: catutthajjhānaṃ samāpannānaṃ rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha kāyasaṅkhāro nūppajjittha. No ca tesaṃ tattha cittasaṅkhāro nūppajjittha. Suddhāvāsaṃ upapajjantānaṃ asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca nūppajjittha, cittasaṅkhāro ca nūppajjittha.
 
@@ -331,11 +329,11 @@ Yassa vā pana yattha -pe- āmantā. (paccanīkapuggalokāsa)
 
 37. Yassa kāyasaṅkhāro uppajjissati tassa vacīsaṅkhāro uppajjissatīti: āmantā.
 
-Yassa vā pana yattha vacīsaṅkhāro uppajjissati tassa tattha kāyasaṅkhāro uppajjitthāti: yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacare arūpāvacare pacchimabhavikānaṃ, ye ca rūpāvacaraṃ arūpāvacaraṃ uppajjitvā parinibbāyissanti tesaṃ vacantānaṃ tesaṃ vacīsaṅkhāro uppajjissati, no ca tesaṃ kāyasaṅkhāro uppajjissati. Itaresaṃ tesaṃ vacīsaṅkhāro ca uppajjissati, kāyasaṅkhāro ca uppajjissati.
+Yassa vā pana vacīsaṅkhāro uppajjissati tassa kāyasaṅkhāro uppajjissatīti: yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacare arūpāvacare pacchimabhavikānaṃ, ye ca rūpāvacaraṃ arūpāvacaraṃ uppajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ vacīsaṅkhāro uppajjissati, no ca tesaṃ kāyasaṅkhāro uppajjissati. Itaresaṃ tesaṃ vacīsaṅkhāro ca uppajjissati, kāyasaṅkhāro ca uppajjissati.
 
 38. Yassa kāyasaṅkhāro uppajjissati tassa cittasaṅkhāro uppajjissatī’ti: āmantā.
 
-Yassa vā pana cittasaṅkhāro uppajjissati tassa kāyasaṅkhāro uppajjissatīti: yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacare arūpāvacare pacchimabhavikānaṃ, ye ca rūpāvacaraṃ arūpāvacaraṃ uppajjitvā parinibbāyissanti tesaṃ vacantānaṃ tesaṃ cittasaṅkhāro uppajjissati, no ca tesaṃ kāyasaṅkhāro uppajjissati. Itaresaṃ tesaṃ cittasaṅkhāro ca uppajjissati, kāyasaṅkhāro ca uppajjissati.
+Yassa vā pana cittasaṅkhāro uppajjissati tassa kāyasaṅkhāro uppajjissatīti: yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacare arūpāvacare pacchimabhavikānaṃ, ye ca rūpāvacaraṃ arūpāvacaraṃ uppajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cittasaṅkhāro uppajjissati, no ca tesaṃ kāyasaṅkhāro uppajjissati. Itaresaṃ tesaṃ cittasaṅkhāro ca uppajjissati, kāyasaṅkhāro ca uppajjissati.
 
 39. Yassa vacīsaṅkhāro uppajjissati tassa cittasaṅkhāro uppajjissatīti: āmantā.
 
@@ -349,9 +347,9 @@ Yassa vā pana cittasaṅkhāro uppajjissati tassa vacīsaṅkhāro uppajjissat�
 
 ##### *[BJT Page 28]*
 
-43. Yassa yattha kāyasaṅkhāro uppajjissati tassa tattha vacīsaṅkhāro uppajjissatī’ti: dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ tesaṃ tattha kāyasaṅkhāro uppajjissati, no ca tesaṃ tattha vacīsaṅkhāro uppajjissati. Paṭhamajjhānaṃ samāpannānaṃ kāmāvacarānaṃ seṃ tattha kāyasaṅkhāro ca uppajjissati, vacīsaṅkhāro ca uppajjissati.
+43. Yassa yattha kāyasaṅkhāro uppajjissati tassa tattha vacīsaṅkhāro uppajjissatī’ti: dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ tesaṃ tattha kāyasaṅkhāro uppajjissati, no ca tesaṃ tattha vacīsaṅkhāro uppajjissati. Paṭhamajjhānaṃ samāpannānaṃ kāmāvacarānaṃ tesaṃ tattha kāyasaṅkhāro ca uppajjissati, vacīsaṅkhāro ca uppajjissati.
 
-Yassa vā pana yattha vacīsaṅkhāro uppajjissati tassa tattha kāyasaṅkhāro uppajjissatīti: yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha vacīsaṅkhāro uppajjissati, no ca tesaṃ tattha kāyasaṅkhāro upajjissati. Paṭhamajjhānaṃ samāpannānaṃ itaresaṃ kāmāvacarānaṃ tesaṃ tattha vacīsaṅkhāro ca uppajjissati, kāyasaṅkhāro ca uppajjissati.
+Yassa vā pana yattha vacīsaṅkhāro uppajjissati tassa tattha kāyasaṅkhāro uppajjissatīti: yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha vacīsaṅkhāro uppajjissati, no ca tesaṃ tattha kāyasaṅkhāro uppajjissati. Paṭhamajjhānaṃ samāpannānaṃ itaresaṃ kāmāvacarānaṃ tesaṃ tattha vacīsaṅkhāro ca uppajjissati, kāyasaṅkhāro ca uppajjissati.
 
 44. Yassa yattha kāyasaṅkhāro uppajjissati tassa tattha cittasaṅkhāro uppajjissatīti: āmantā.
 
@@ -381,7 +379,7 @@ Yassa vā pana -pe- āmantā. (paccanīkapuggala)
 
 49-51. Yattha kāyasaṅkhāro nūppajjissati -pe- (paccanīkaokāsa)
 
-52. Yassa yattha kāyasaṅkhāro nūppajjissati tassa tattha vacīsaṅkhāro nūppajjissatīti: yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha kāyasaṅkhāro nūppajjissati, no ca tesaṃ tattha vacīsaṅkhāro nūppajjissati, pacchimacittasamaṅgīnaṃ yassa cittassa anantarā avitakkaavicāraṃ pacchimacittaṃ uppajjissati, catutthajjhānaṃ samāpannānaṃ, asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca nūppajjissati, vacīsaṅkhāro ca nūssappajjiti.
+52. Yassa yattha kāyasaṅkhāro nūppajjissati tassa tattha vacīsaṅkhāro nūppajjissatīti: yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha kāyasaṅkhāro nūppajjissati, no ca tesaṃ tattha vacīsaṅkhāro nūppajjissati, pacchimacittasamaṅgīnaṃ yassa cittassa anantarā avitakkaavicāraṃ pacchimacittaṃ uppajjissati, catutthajjhānaṃ samāpannānaṃ, asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca nūppajjissati, vacīsaṅkhāro ca nūppajjissati.
 
 
 <!-- BJT Page 32 -->
@@ -459,9 +457,9 @@ Yassa vā pana -pe- natthi. (paccanīkapuggala)
 
 ##### *[BJT Page 38]*
 
-70. Yassa yattha kāyasaṅkhāro nūppajjatī tassa tattha vacīsaṅkhāro nūppajjitthāti: paṭhamajjhānaṃ samāpannānaṃ, kāmāvacarānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe, tesaṃ yeva vinā assāsapassāsehi cittassa uppādakkhaṇe, rūpāvacarānaṃ, arūpāvacarānaṃ tesaṃ tattha kāyasaṅkhāro nūppajjati, no ca tesaṃ tattha vacīsaṅkhāro nūppajjittha. Dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe, tesaṃ yeva vinā assāsapassāsehi cittassa uppādakkhaṇe, catutthajjhānaṃ samāpannānaṃ suddhāvāsānaṃ dutiye citte vattamāne, asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca nūppajjati, vacīsaṅkhāro ca nūppajjittha.
+70. Yassa yattha kāyasaṅkhāro nūppajjati tassa tattha vacīsaṅkhāro nūppajjitthāti: paṭhamajjhānaṃ samāpannānaṃ, kāmāvacarānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe, tesaṃ yeva vinā assāsapassāsehi cittassa uppādakkhaṇe, rūpāvacarānaṃ, arūpāvacarānaṃ tesaṃ tattha kāyasaṅkhāro nūppajjati, no ca tesaṃ tattha vacīsaṅkhāro nūppajjittha. Dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe, tesaṃ yeva vinā assāsapassāsehi cittassa uppādakkhaṇe, catutthajjhānaṃ samāpannānaṃ suddhāvāsānaṃ dutiye citte vattamāne, asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca nūppajjati, vacīsaṅkhāro ca nūppajjittha.
 
-Yassa vā pana yattha vacīsaṅkhāro nūppajjittha tassa tattha kāyasaṅkhāro nūppajjatīti: dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ assāsapassāsānaṃ uppādakkhaṇe tesaṃ tattha vacīsaṅkhāro nūppajjittha, no ca tesaṃ tattha kāyasaṅkhāro nūppajjati. Dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe, tesaṃ yeva vinā assāsapassāsehi cittassa uppādakkhaṇe, catutthajjhānaṃ samāpannānaṃ, suddhāvāsānaṃ dutiye citte vattamāno, asaññasattānaṃ tesaṃ tattha vacīsaṅkhāro ca nūppajjittha, kāyasaṅkhāro ca nūppajjati.
+Yassa vā pana yattha vacīsaṅkhāro nūppajjittha tassa tattha kāyasaṅkhāro nūppajjatīti: dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ assāsapassāsānaṃ uppādakkhaṇe tesaṃ tattha vacīsaṅkhāro nūppajjittha, no ca tesaṃ tattha kāyasaṅkhāro nūppajjati. Dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe, tesaṃ yeva vinā assāsapassāsehi cittassa uppādakkhaṇe, catutthajjhānaṃ samāpannānaṃ, suddhāvāsānaṃ dutiye citte vattamāne, asaññasattānaṃ tesaṃ tattha vacīsaṅkhāro ca nūppajjittha, kāyasaṅkhāro ca nūppajjati.
 
 71. Yassa yattha kāyasaṅkhāro nūppajjati tassa tattha cittasaṅkhāro nūppajjitthāti: sabbesaṃ cittassa bhaṅgakkhaṇe, vinā assāsapassāsehi cittassa uppādakkhaṇe tesaṃ tattha kāyasaṅkhāro nūppajjati, no ca tesaṃ tattha cittasaṅkhāro nūppajjittha. Suddhāvāsaṃ upapajjantānaṃ, asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca nūppajjati, cittasaṅkhāro ca nūppajjittha.
 
@@ -487,7 +485,7 @@ Yassa vā pana vacīsaṅkhāro uppajjissati tassa kāyasaṅkhāro uppajjatīti
 
 Yassa vā pana cittasaṅkhāro uppajjissati tassa kāyasaṅkhāro uppajjatīti: sabbesaṃ cittassa bhaṅgakkhaṇe, vinā assāsapassāsehi cittassa uppādakkhaṇe, nirodhasamāpannānaṃ, asaññasattānaṃ tesaṃ cittasaṅkhāro uppajjissati, no ca tesaṃ kāyasaṅkhāro uppajjati. Assāsapassāsānaṃ uppādakkhaṇe tesaṃ cittasaṅkhāro ca uppajjissati, kāyasaṅkhāro ca uppajjati.
 
-75. Yassa vacīsaṅkhāro uppajjissati tassa cittasaṅkhāro uppajjissatīti: savitakkasavicārapacchimacittassa uppādakkhaṇe tesaṃ vacīsaṅkhāro uppajjissati, no ca tesaṃ cittasaṅkhāro uppajjissati. Itaresaṃ vitakkavicārānaṃ uppādakkhaṇe tesaṃ vacīsaṅkhāro ca uppajjati, cittasaṅkhāro ca uppajjissati.
+75. Yassa vacīsaṅkhāro uppajjati tassa cittasaṅkhāro uppajjissatīti: savitakkasavicārapacchimacittassa uppādakkhaṇe tesaṃ vacīsaṅkhāro uppajjati, no ca tesaṃ cittasaṅkhāro uppajjissati. Itaresaṃ vitakkavicārānaṃ uppādakkhaṇe tesaṃ vacīsaṅkhāro ca uppajjati, cittasaṅkhāro ca uppajjissati.
 
 Yassa vā pana cittasaṅkhāro uppajjissati tassa vacīsaṅkhāro uppajjatīti: sabbesaṃ cittassa bhaṅgakkhaṇe, vinā vitakkavicārehi cittassa uppādakkhaṇe, nirodhasamāpannānaṃ, asaññasattānaṃ tesaṃ cittasaṅkhāro uppajjissati, no ca tesaṃ vacīsaṅkhāro uppajjati. Vitakkavicārānaṃ uppādakkhaṇe tesaṃ cittasaṅkhāro ca uppajjissati, vacīsaṅkhāro ca uppajjati. (anulomapuggala)
 
@@ -531,7 +529,7 @@ Yassa vā pana cittasaṅkhāro nūppajjissati tassa vacīsaṅkhāro nūppajjat
 
 85-87. Yattha kāyasaṅkhāro nūppajjati -pe- (paccanīkaokāsa)
 
-88. Yassa yattha kāyasaṅkhāro nūppajjati tassa tattha vacīsaṅkhāro nūppajjissatīti: paṭhamajjhānaṃ samāpannānaṃ kāmāvacarānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe, tesaṃ yeva vinā assāpassāsehi cittassa uppādakkhaṇe, rūpāvacarānaṃ, arūpāvacarānaṃ tesaṃ tattha kāyasaṅkhāro nūppajjati, no ca tesaṃ tattha vacīsaṅkhāro nūppajjissati. Pacchimacittasamaṅgīnaṃ, yassa cittassa anantarā avitakka avicāraṃ pacchimacittaṃ uppajjissati, dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe, tesaṃ yeva vinā assāsapassāsehi cittassa uppādakkhaṇe, catutthajjhānaṃ samāpannānaṃ, asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca nūppajjati, vacīsaṅkhāro ca nūppajjissati.
+88. Yassa yattha kāyasaṅkhāro nūppajjati tassa tattha vacīsaṅkhāro nūppajjissatīti: paṭhamajjhānaṃ samāpannānaṃ kāmāvacarānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe, tesaṃ yeva vinā assāsapassāsehi cittassa uppādakkhaṇe, rūpāvacarānaṃ, arūpāvacarānaṃ tesaṃ tattha kāyasaṅkhāro nūppajjati, no ca tesaṃ tattha vacīsaṅkhāro nūppajjissati. Pacchimacittasamaṅgīnaṃ, yassa cittassa anantarā avitakka avicāraṃ pacchimacittaṃ uppajjissati, dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe, tesaṃ yeva vinā assāsapassāsehi cittassa uppādakkhaṇe, catutthajjhānaṃ samāpannānaṃ, asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca nūppajjati, vacīsaṅkhāro ca nūppajjissati.
 
 
 <!-- BJT Page 46 -->
@@ -571,7 +569,7 @@ Yassa vā pana -pe- āmantā. (anulomapuggala)
 
 94-96. Yattha kāyasaṅkhāro uppajjittha -pe- (anulomaokāsa)
 
-97. Yassa yattha kāyasaṅkhāro uppajjittha tassa tattha vacīsaṅkhāro uppajjissatīti: kāmāvacare pacchimacittasamaṅgīnaṃ dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ tesaṃ tattha kāyasaṅkhāro uppajjittha, no ca tesaṃ tattha vacīsaṅkhāro uppajjissati. Paṭhamajjhānaṃ samāpannānaṃ itarosaṃ kāmāvacarānaṃ tesaṃ tattha kāyasaṅkhāro ca uppajjittha, vacīsaṅkhāro ca uppajjissati.
+97. Yassa yattha kāyasaṅkhāro uppajjittha tassa tattha vacīsaṅkhāro uppajjissatīti: kāmāvacare pacchimacittasamaṅgīnaṃ dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ tesaṃ tattha kāyasaṅkhāro uppajjittha, no ca tesaṃ tattha vacīsaṅkhāro uppajjissati. Paṭhamajjhānaṃ samāpannānaṃ itaresaṃ kāmāvacarānaṃ tesaṃ tattha kāyasaṅkhāro ca uppajjittha, vacīsaṅkhāro ca uppajjissati.
 
 Yassa vā pana yattha vacīsaṅkhāro uppajjissati tassa tattha kāyasaṅkhāro uppajjitthāti: rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha vacīsaṅkhāro uppajjissati, no ca tesaṃ tattha kāyasaṅkhāro uppajjittha. Paṭhamajjhānaṃ samāpannānaṃ kāmāvacarānaṃ tesaṃ tattha vacīsaṅkhāro ca uppajjissati, kāyasaṅkhāro ca uppajjittha.
 
@@ -585,7 +583,7 @@ Yassa vā pana yattha vacīsaṅkhāro uppajjissati tassa tattha kāyasaṅkhār
 
 Yassa vā pana yattha cittasaṅkhāro uppajjissati, tassa tattha kāyasaṅkhāro uppajjitthāti: catutthajjhānaṃ samāpannānaṃ rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha cittasaṅkhāro uppajjissati, no ca tesaṃ tattha kāyasaṅkhāro uppajjittha. Paṭhamajjhānaṃ dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ kāmāvacarānaṃ tesaṃ tattha cittasaṅkhāro ca uppajjissati, kāyasaṅkhāro ca uppajjittha.
 
-99. Yassa yattha vacīsaṅkhāro uppajjittha tassa tattha cittasaṅkhāro uppajissatīti: savitakkasavicārabhūmiyaṃ pacchimacittasamaṅgīnaṃ tesaṃ tattha vacīsaṅkhāro uppajjittha, no ca tesaṃ tattha cittasaṅkhāro uppajjissati, itaresaṃ savitakkasavicārabhūmiyaṃ tesaṃ tattha vacīsaṅkhāro ca uppajjittha, cittasaṅkhāro ca uppajjissati.
+99. Yassa yattha vacīsaṅkhāro uppajjittha tassa tattha cittasaṅkhāro uppajjissatīti: savitakkasavicārabhūmiyaṃ pacchimacittasamaṅgīnaṃ tesaṃ tattha vacīsaṅkhāro uppajjittha, no ca tesaṃ tattha cittasaṅkhāro uppajjissati, itaresaṃ savitakkasavicārabhūmiyaṃ tesaṃ tattha vacīsaṅkhāro ca uppajjittha, cittasaṅkhāro ca uppajjissati.
 
 Yassa vā pana yattha cittasaṅkhāro uppajjissati tassa tattha vacīsaṅkhāro uppajjitthāti: avitakka avicārabhūmiyaṃ tesaṃ tattha cittasaṅkhāro uppajjissati, no ca tesaṃ tattha vacīsaṅkhāro uppajjittha, savitakkasavicārabhūmiyaṃ tesaṃ tattha cittasaṅkhāro ca uppajjissati, vacīsaṅkhāro ca uppajjittha. (anulomapuggalokāsa)
 
@@ -625,7 +623,7 @@ Yassa vā pana yattha cittasaṅkhāro nūppajjissati, tassa tattha kāyasaṅkh
 
 108. Yassa yattha vacīsaṅkhāro nūppajjittha tassa tattha cittasaṅkhāro nūppajjissatīti: avitakkaavicārabhūmiyaṃ tesaṃ tattha vacīsaṅkhāro nūppajjittha, no ca tesaṃ tattha cittasaṅkhāro nūppajjissati. Avitakkaavicārabhūmiyaṃ pacchimacittasamaṅgīnaṃ, asaññasattānaṃ tesaṃ tattha vacīsaṅkhāro ca nūppajjittha, cittasaṅkhāro ca nūppajjissati.
 
-Yassa vā pana yattha cittasaṅkhāro nūppajjissati tassa tattha vacīsaṅkhāro nūppajjitthāti: savitakkasavicārabhūmiyaṃ pacchimacittasamaṅgīnaṃ tesaṃ tattha vacīsaṅkhāro nūppajjittha, avitakka avicārabhūmiyaṃ pacchimacittasamaṅgīnaṃ, asaññasattānaṃ tesaṃ tattha cittasaṅkhāro ca nūppajjissati, vacīsaṅkhāro ca nūppajjittha. (paccanīkapuggalokāsa)
+Yassa vā pana yattha cittasaṅkhāro nūppajjissati tassa tattha vacīsaṅkhāro nūppajjitthāti: savitakkasavicārabhūmiyaṃ pacchimacittasamaṅgīnaṃ tesaṃ tattha cittasaṅkhāro nūppajjissati, no ca tesaṃ tattha vacīsaṅkhāro nūppajjittha. Avitakka avicārabhūmiyaṃ pacchimacittasamaṅgīnaṃ, asaññasattānaṃ tesaṃ tattha cittasaṅkhāro ca nūppajjissati, vacīsaṅkhāro ca nūppajjittha. (paccanīkapuggalokāsa)
 
 ##### Atītānāgatavāro.
 
@@ -641,7 +639,7 @@ Yassa vā pana yattha cittasaṅkhāro nūppajjissati tassa tattha vacīsaṅkh�
 
 1. Yassa kāyasaṅkhāro nirujjhati tassa vacīsaṅkhāro nirujjhatīti: vinā vitakkavicārehi assāsapassāsānaṃ bhaṅgakkhaṇe tesaṃ kāyasaṅkhāro nirujjhati, no ca tesaṃ vacīsaṅkhāro nirujjhati. Paṭhamajjhānaṃ samāpannānaṃ, kāmāvacarānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe tesaṃ kāyasaṅkhāro ca nirujjhati, vacīsaṅkhāro ca nirujjhati.
 
-Yassa vā pana vacīsaṅkhāro nirujjhati tassa kāyasaṅkhāro nirujjhatīti: vinā assāsapassāsehi vitakkavicārānaṃ bhaṅgakkhaṇe tesaṃ vacīsaṅkhāro nirujjhati, no ca tesaṃ kāsaṅkhāro nirujjhati. Paṭhamajjhānaṃ samāpannānaṃ, kāmāvacarānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe tesaṃ vacīsaṅkhāro ca nirujjhati, kāyasaṅkhāro ca nirujjhati.
+Yassa vā pana vacīsaṅkhāro nirujjhati tassa kāyasaṅkhāro nirujjhatīti: vinā assāsapassāsehi vitakkavicārānaṃ bhaṅgakkhaṇe tesaṃ vacīsaṅkhāro nirujjhati, no ca tesaṃ kāyasaṅkhāro nirujjhati. Paṭhamajjhānaṃ samāpannānaṃ, kāmāvacarānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe tesaṃ vacīsaṅkhāro ca nirujjhati, kāyasaṅkhāro ca nirujjhati.
 
 2. Yassa kāyasaṅkhāro nirujjhati tassa cittasaṅkhāro nirujjhatīti: āmantā.
 
@@ -701,7 +699,7 @@ Yassa vā pana -pe- āmantā, (anulomapuggala)
 
 37. Yassa kāyasaṅkhāro nirujjhissati tassa vacīsaṅkhāro nirujjhissatīti: āmantā.
 
-Yassa vā pana vacīsaṅkhāro nirujjhissati tassa kāyasaṅkhāro nirujjhissatīti: kāmāvacarānaṃ pacchimacittassa upāpādakkhaṇe, yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ uppajjitvā parinibbāyissanti tesaṃ vacantānaṃ tesaṃ vacīsaṅkhāro nirujjhissati, no ca tesaṃ kāyasaṅkhāro nirujjhissati. Itaresaṃ vacīsaṅkhāro ca nirujjhissati, kāyasaṅkhāro ca nirujjhissati.
+Yassa vā pana vacīsaṅkhāro nirujjhissati tassa kāyasaṅkhāro nirujjhissatīti: kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe, yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ uppajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ vacīsaṅkhāro nirujjhissati, no ca tesaṃ kāyasaṅkhāro nirujjhissati. Itaresaṃ vacīsaṅkhāro ca nirujjhissati, kāyasaṅkhāro ca nirujjhissati.
 
 
 <!-- BJT Page 62 -->
@@ -711,11 +709,11 @@ Yassa vā pana vacīsaṅkhāro nirujjhissati tassa kāyasaṅkhāro nirujjhissa
 
 38. Yassa kāyasaṅkhāro nirujjhissati tassa cittasaṅkhāro nirujjhissatīti: āmantā.
 
-Yassa vā pana cittasaṅkhāro nirujjhissati tassa kāyasaṅkhāro nirujjhissatīti: kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe, yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacare. Arūpāvacare pacchimabhavikānaṃ, ye ca rūpāvacaraṃ, arūpāvacaraṃ uppajjitvā parinibbāyissanti tesaṃ vacantānaṃ tesaṃ cittasaṅkhāro nirujjhissati no ca tesaṃ kāyasaṅkhāro nirujjhissati. Itaresaṃ tesaṃ cittasaṅkhāro ca nirujjhissati, kāyasaṅkhāro ca nirujjhissati.
+Yassa vā pana cittasaṅkhāro nirujjhissati tassa kāyasaṅkhāro nirujjhissatīti: kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe, yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacare. Arūpāvacare pacchimabhavikānaṃ, ye ca rūpāvacaraṃ, arūpāvacaraṃ uppajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cittasaṅkhāro nirujjhissati no ca tesaṃ kāyasaṅkhāro nirujjhissati. Itaresaṃ tesaṃ cittasaṅkhāro ca nirujjhissati, kāyasaṅkhāro ca nirujjhissati.
 
 39. Yassa vacīsaṅkhāro nirujjhissati tassa cittasaṅkhāro nirujjhissatīti: āmantā.
 
-Yassa vā pana cittasaṅkhāro nirujjhissati tassa vacīsaṅkhāro nirujjhissatīti: avitakkaavicārapacchimacittassa uppādakkhaṇe, yassa cittassa anantarā avitakkaavicāraṃ pacchimacittaṃ uppajjissati tesaṃ cittasaṅkhāro nirujjhissati, no ca tesaṃ vacīsaṅkhāro nirujjhissati, itaresaṃ tesaṃ cittasaṅkhāro ca nirujjhissati vacīsaṅkhāro ca nirujjhissati. (anulāmapuggala)
+Yassa vā pana cittasaṅkhāro nirujjhissati tassa vacīsaṅkhāro nirujjhissatīti: avitakkaavicārapacchimacittassa uppādakkhaṇe, yassa cittassa anantarā avitakkaavicāraṃ pacchimacittaṃ uppajjissati tesaṃ cittasaṅkhāro nirujjhissati, no ca tesaṃ vacīsaṅkhāro nirujjhissati, itaresaṃ tesaṃ cittasaṅkhāro ca nirujjhissati vacīsaṅkhāro ca nirujjhissati. (anulomapuggala)
 
 40-42. Yattha kāyasaṅkhāro nirujjhissati -pe- (anulomaokāsa)
 
@@ -747,7 +745,7 @@ Yassa vā pana vacīsaṅkhāro -pe- āmantā.
 
 ##### *[BJT Page 66]*
 
-47. Yassa kāyasaṅkhāro na nirujjhissati tassa cittasaṅkhāro na nirujjhissatīti: kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacare arūpāvacare pacchimabhavikānaṃ, ye ca rūpāvacaraṃ arūpāvacaraṃ uppajjitvā parinibbāyissanti tesaṃ vacantānaṃ tesaṃ kāyasaṅkhāro na nirujjhissati. No ca tesaṃ cittasaṅkhāro na nirujjhissati. Pacchimacittassa bhaṅgakkhaṇe tesaṃ kāyasaṅkhāro ca na nirujjhissati, cittasaṅkhāro ca na nirujjhissati.
+47. Yassa kāyasaṅkhāro na nirujjhissati tassa cittasaṅkhāro na nirujjhissatīti: kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacare arūpāvacare pacchimabhavikānaṃ, ye ca rūpāvacaraṃ arūpāvacaraṃ uppajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ kāyasaṅkhāro na nirujjhissati. No ca tesaṃ cittasaṅkhāro na nirujjhissati. Pacchimacittassa bhaṅgakkhaṇe tesaṃ kāyasaṅkhāro ca na nirujjhissati, cittasaṅkhāro ca na nirujjhissati.
 
 Yassa vā pana cittasaṅkhāro -pe- āmantā.
 
@@ -757,7 +755,7 @@ Yassa vā pana cittasaṅkhāro -pe- āmantā. (paccanīkapuggala)
 
 49-51. Yattha kāyasaṅkhāro na nirujjhissati -pe- (paccanīkaokāsa)
 
-52. Yassa yatthakāyasaṅkhāro na nirujjhissati tassa tattha vacīsaṅkhāro na nirujjhissatīti: kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha kāyasaṅkhāro nirujjhissati, ne ca tesaṃ tattha vacīsaṅkhāro na nirujjhissati. Savitakkasavicārapacchimacittassa bhaṅgakkhaṇe, avitakkaavicārapacchimacittasamaṅgīnaṃ, yassa cittassa anantarā avitakka avicāraṃ pacchimacittaṃ uppajjissati, catutthajjhānaṃ samāpannānaṃ asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca na nirujjhissati, vacīsaṅkhāro ca na nirujjhissati.
+52. Yassa yatthakāyasaṅkhāro na nirujjhissati tassa tattha vacīsaṅkhāro na nirujjhissatīti: kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha kāyasaṅkhāro na nirujjhissati, no ca tesaṃ tattha vacīsaṅkhāro na nirujjhissati. Savitakkasavicārapacchimacittassa bhaṅgakkhaṇe, avitakkaavicārapacchimacittasamaṅgīnaṃ, yassa cittassa anantarā avitakka avicāraṃ pacchimacittaṃ uppajjissati, catutthajjhānaṃ samāpannānaṃ asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca na nirujjhissati, vacīsaṅkhāro ca na nirujjhissati.
 
 Yassa vā pana yattha vacīsaṅkhāro na nirujjhissati tassa tattha kāyasaṅkhāro na nirujjhissatīti: dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ tesaṃ tattha vacīsaṅkhāro na nirujjhissati, no ca tesaṃ tattha kāyasaṅkhāro na nirujjhissati. Savitakkasavicāra pacchimacittassa bhaṅgakkhaṇe, avitakkaavicāra pacchimacittasamaṅgīnaṃ, yassa cittassa anantarā avitakkaavicāraṃ pacchimacittaṃ uppajjissati, catutthajjhānaṃ samāpannānaṃ asaññasattānaṃ tesaṃ tattha vacīsaṅkhāro ca na nirujjhissati, kāyasaṅkhāro ca na nirujjhissati.
 
@@ -799,7 +797,7 @@ Yassa vā pana cittasaṅkhāro nirujjhittha tassa vacīsaṅkhāro nirujjhatīt
 
 61. Yassa yattha kāyasaṅkhāro nirujjhati tassa tattha vacīsaṅkhāro nirujjhitthāti: dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe tesaṃ tattha kāyasaṅkhāro nirujjhati no ca tesaṃ tattha vacīsaṅkhāro nirujjhittha. Paṭhamajjhānaṃ samāpannānaṃ kāmāvacarānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe tesaṃ tattha kāyasaṅkhāro ca nirujjhati, vacīsaṅkhāro ca nirujjhittha.
 
-Yassa vā pana yattha vacīsaṅkhāro nirujjhittha tassa tattha kāyasaṅkhāro nirujjhatīti: paṭhamajjhānaṃ samāpannānaṃ, kāmāvacarānaṃ assāpassāsānaṃ uppādakkhaṇe tesaṃ yeva vinā assāsapassāsehi cittassa bhaṅgakkhaṇe, rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha vacīsaṅkhāro nirujjhittha. No ca tesaṃ tattha kāyasaṅkhāro nirujjhati. Paṭhamajjhānaṃ samāpannānaṃ, kāmāvacarānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe tesaṃ tattha vacīsaṅkhāro ca nirujjhittha, kāyasaṅkhāro ca nirujjhati.
+Yassa vā pana yattha vacīsaṅkhāro nirujjhittha tassa tattha kāyasaṅkhāro nirujjhatīti: paṭhamajjhānaṃ samāpannānaṃ, kāmāvacarānaṃ assāsapassāsānaṃ uppādakkhaṇe tesaṃ yeva vinā assāsapassāsehi cittassa bhaṅgakkhaṇe, rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha vacīsaṅkhāro nirujjhittha. No ca tesaṃ tattha kāyasaṅkhāro nirujjhati. Paṭhamajjhānaṃ samāpannānaṃ, kāmāvacarānaṃ assāsapassāsānaṃ bhaṅgakkhaṇe tesaṃ tattha vacīsaṅkhāro ca nirujjhittha, kāyasaṅkhāro ca nirujjhati.
 
 
 <!-- BJT Page 72 -->
@@ -993,7 +991,7 @@ Yassa vā pana cittasaṅkhāro na nirujjhissati tassa vacīsaṅkhāro na niruj
 
 103-105. Yattha kāyasaṅkhāro na nirujjhittha -pe- (paccanīkaokāsa)
 
-106. Yassa yattha kāyasaṅkhāro na nirujjhittha tassa tattha vacīsaṅkhāro na nirujjhissatīti: rūpāvacarānaṃ, arūpāvacarānaṃ tesaṃ tattha kāyasaṅkhāro na nirujjhittha, no ca tesaṃ tattha vacīsaṅkhāro na nirujjhissati. Rūpāvacare, arūpāvacare savitakkasavicāra pacchimacittassa bhaṅgakkhaṇe, avitakkaavicāra pacchimacittasamaṅgīnaṃ, yassa cittassa anantarā avitakkaavicāraṃ pacchimacittaṃ uppajjissati, catutthajjhānaṃ samāpannānaṃ, asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca na nirujjhittha, vacīsaṅkhāro ca na nirujjhistati.
+106. Yassa yattha kāyasaṅkhāro na nirujjhittha tassa tattha vacīsaṅkhāro na nirujjhissatīti: rūpāvacarānaṃ, arūpāvacarānaṃ tesaṃ tattha kāyasaṅkhāro na nirujjhittha, no ca tesaṃ tattha vacīsaṅkhāro na nirujjhissati. Rūpāvacare, arūpāvacare savitakkasavicāra pacchimacittassa bhaṅgakkhaṇe, avitakkaavicāra pacchimacittasamaṅgīnaṃ, yassa cittassa anantarā avitakkaavicāraṃ pacchimacittaṃ uppajjissati, catutthajjhānaṃ samāpannānaṃ, asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca na nirujjhittha, vacīsaṅkhāro ca na nirujjhissati.
 
 Yassa vā pana yattha vacīsaṅkhāro na nirujjhissati tassa tattha kāyasaṅkhāro na nirujjhitthāti: kāmāvacare pacchimacittassa bhaṅgakkhaṇe, dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ tesaṃ tattha vacīsaṅkhāro na nirujjhissati, no ca tesaṃ tattha kāyasaṅkhāro na nirujjhittha. Rūpāvacare, arūpāvacare savitakkasavicārapacchimacittassa bhaṅgakkhaṇe, avitakkaavicārapacchimacittasamaṅgīnaṃ, yassa cittassa anantarā avitakkaavicāraṃ pacchimacittaṃ uppajjissati, catutthajjhānaṃ samāpannānaṃ, asaññasattānaṃ tesaṃ tattha vacīsaṅkhāro ca na nirujjhissati, kāyasaṅkhāro ca na nirujjhittha,
 
@@ -1005,7 +1003,7 @@ Yassa vā pana yattha vacīsaṅkhāro na nirujjhissati tassa tattha kāyasaṅk
 
 ##### *[BJT Page 92]*
 
-No ca tesaṃ tattha cittasaṅkhāro na nirujjhisasti. Rūpāvacare, arūpāvacare pacchimacittassa bhaṅgakkhaṇe, asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca na nirujjhittha, cittasaṅkhāro ca na nirujjhissati.
+No ca tesaṃ tattha cittasaṅkhāro na nirujjhissati. Rūpāvacare, arūpāvacare pacchimacittassa bhaṅgakkhaṇe, asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca na nirujjhittha, cittasaṅkhāro ca na nirujjhissati.
 
 Yassa vā pana yattha cittasaṅkhāro na nirujjhissati tassa tattha kāyasaṅkhāro na nirujjhitthāti: kāmāvacare pacchimacittassa bhaṅgakkhaṇe tesaṃ tattha cittasaṅkhāro na nirujjhissati, no ca tesaṃ tattha kāyasaṅkhāro na nirujjhittha. Rūpāvacare, arūpāvacare pacchimacittassa bhaṅgakkhaṇe, asaññasattānaṃ tesaṃ tattha cittasaṅkhāro ca na nirujjhissati, kāyasaṅkhāro ca na nirujjhittha.
 
@@ -1085,7 +1083,7 @@ Yassa vā pana cittasaṅkhāro na nirujjhati tassa vacīsaṅkhāro nūppajjat�
 
 130. Yassa kāyasaṅkhāro uppajjissati tassa vacīsaṅkhāro nirujjhissatīti: āmantā.
 
-Yassa vā pana vacīsaṅkhāro nirujjhissati, tassa kāyasaṅkhāro uppajjissatīti: kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe, yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacare, arūpāvacare pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ uppajjitvā parinibbāyissanti. Tesaṃ cavantānaṃ tesaṃ vacīsaṅkhāro nirujjhissati, no ca tesaṃ kāyasaṅkhāro uppajjissati. Itaresaṃ tesaṃ vacīsaṅkhāro ca nirujjhissati, kāyasaṅkhāro ca uppapjissati.
+Yassa vā pana vacīsaṅkhāro nirujjhissati, tassa kāyasaṅkhāro uppajjissatīti: kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe, yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacare, arūpāvacare pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ uppajjitvā parinibbāyissanti. Tesaṃ cavantānaṃ tesaṃ vacīsaṅkhāro nirujjhissati, no ca tesaṃ kāyasaṅkhāro uppajjissati. Itaresaṃ tesaṃ vacīsaṅkhāro ca nirujjhissati, kāyasaṅkhāro ca uppajjissati.
 
 131. Yassa kāyasaṅkhāro uppajjissati tassa cittasaṅkhāro nirujjhissatīti: āmantā.
 
@@ -1141,7 +1139,7 @@ Yassa vā pana cittasaṅkhāro -pe- āmantā. (paccanīkapuggala)
 
 ##### *[BJT Page 104]*
 
-145. Yassa yattha kāyasaṅkhāro nūppajjissati tassa tattha vacīsaṅkhāro na nirujjhissatīti: kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha kāyasaṅkhāro nūppajjissati, no ca tesaṃ tattha vacīsaṅkhāro na nirujjhissati. Savicakkasavicārapacchimacittassa bhaṅgakkhaṇe avitakka avicārapacchimacittasamaṅgīnaṃ, yassa cittassa anantarā avitakkaavicārapacchimacittaṃ uppajjissati, catutthajjhānaṃ samāpannānaṃ, asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca nūppajjissati, vacīsaṅkhāro ca na nirujjhissati.
+145. Yassa yattha kāyasaṅkhāro nūppajjissati tassa tattha vacīsaṅkhāro na nirujjhissatīti: kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati, rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha kāyasaṅkhāro nūppajjissati, no ca tesaṃ tattha vacīsaṅkhāro na nirujjhissati. Savitakkasavicārapacchimacittassa bhaṅgakkhaṇe avitakka avicārapacchimacittasamaṅgīnaṃ, yassa cittassa anantarā avitakkaavicārapacchimacittaṃ uppajjissati, catutthajjhānaṃ samāpannānaṃ, asaññasattānaṃ tesaṃ tattha kāyasaṅkhāro ca nūppajjissati, vacīsaṅkhāro ca na nirujjhissati.
 
 Yassa vā pana yattha vacīsaṅkhāro na nirujjhissati tassa tattha kāyasaṅkhāro nūppajjissatīti: dutiyajjhānaṃ tatiyajjhānaṃ samāpannānaṃ tesaṃ tattha vacīsaṅkhāro na nirujjhissati, no ca tesaṃ tattha kāyasaṅkhāro nūppajjissati. Savitakkasavicārapacchimacittassa bhaṅgakkhaṇe avitakka avicārapacchimacittasamaṅgīnaṃ, yassa cittassa anantarā avitakkaavicāraṃ pacchimacittaṃ uppajjissati, catutthajjhānaṃ samāpannānaṃ, asaññasattānaṃ tesaṃ tattha vacīsaṅkhāro ca na nirujjhissati, kāyasaṅkhāro ca nūppajjissati.
 
@@ -1205,7 +1203,7 @@ Yassa vā pana yattha cittasaṅkhāro nirujjhissati tassa tattha kāyasaṅkhā
 
 159. Yassa yattha vacīsaṅkhāro uppajjati tassa tattha cittasaṅkhāro nirujjhissatīti: āmantā.
 
-Yassa vā pana cittasaṅkhāro nirujjhissati tassa vacīsaṅkhāro uppajjatīti: sabbesaṃ cittassa bhaṅgakkhaṇe, vinā vitakkavicārehi cittassa uppādakkhaṇe, tesaṃ tattha cittasaṅkhāro nirujjhissati. No ca tesaṃ tattha vacīsaṅkhāro uppajjati. Vitakkavicārānaṃ uppādakkhaṇe tesaṃ tattha cittasaṅkhāro ca nirujjhissati. Vacīsaṅkhāro ca uppajjati. (anulomapuggalokāsa)
+Yassa vā pana yattha cittasaṅkhāro nirujjhissati tassa tattha vacīsaṅkhāro uppajjatīti: sabbesaṃ cittassa bhaṅgakkhaṇe, vinā vitakkavicārehi cittassa uppādakkhaṇe, tesaṃ tattha cittasaṅkhāro nirujjhissati. No ca tesaṃ tattha vacīsaṅkhāro uppajjati. Vitakkavicārānaṃ uppādakkhaṇe tesaṃ tattha cittasaṅkhāro ca nirujjhissati. Vacīsaṅkhāro ca uppajjati. (anulomapuggalokāsa)
 
 160. Yassa kāyasaṅkhāro nūppajjati tassa vacīsaṅkhāro na nirujjhissatīti: sabbesaṃ cittassa bhaṅgakkhaṇe, vinā assāsapassāsehi cittassa uppādakkhaṇe, nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ kāyasaṅkhāro nūppajjati, no ca tesaṃ vacīsaṅkhāro na nirujjhissati, savitakkasavicārapacchimacittassa bhaṅgakkhaṇe avitakkaavicārapacchimacittasamaṅgīnaṃ, yassa cittassa anantarā avitakkaavicāraṃ pacchimacittaṃ uppajjissati tesaṃ kāyasaṅkhāro ca nūppajjati, vacīsaṅkhāro ca na nirujjhissati.
 
@@ -1261,7 +1259,7 @@ Yassa vā pana vacīsaṅkhāro nirujjhissati tassa kāyasaṅkhāro uppajjitth�
 
 Yassa vā pana cittasaṅkhāro nirujjhissati tassa kāyasaṅkhāro uppajjitthāti: āmantā. -pe-
 
-(yathā nirodhavāre atītānāgatā pucchā anulomampi paccanīkampi vittā evaṃ uppādanirodhavārepi atītānāgatā pucchā anulomampi paccanīkampi vibhajitabbā asammohantena, nirodhavārena sadisaṃ, natthi nānākaraṇaṃ.) (anulomapuggala)
+(yathā nirodhavāre atītānāgatā pucchā anulomampi paccanīkampi vibhattā evaṃ uppādanirodhavārepi atītānāgatā pucchā anulomampi paccanīkampi vibhajitabbā asammohantena, nirodhavārena sadisaṃ, natthi nānākaraṇaṃ.) (anulomapuggala)
 
 ##### Atītānāgatavāro.
 

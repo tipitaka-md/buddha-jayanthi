@@ -1,6 +1,4 @@
-# Mahāvagga-aṭṭhakathā
-
-**Vinaya aṭṭhakathā**
+# atta-vp-mv
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-vp-mv.json`)
 > **BJT Book:** Vol. 3

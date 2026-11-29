@@ -1,6 +1,4 @@
-# Khandhavagga-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Saṃyuttanikāyo aṭṭhakathā**
+# atta-sn-3
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-sn-3.json`)
 > **BJT Book:** Vol. 12

@@ -1,6 +1,4 @@
-# 5. Candakumārajātakavaṇṇanā 542
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Jātaka-aṭṭhakathā / Mahānipāto**
+# atta-kn-jat-22-5
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-jat-22-5.json`)
 > **BJT Book:** Vol. 33

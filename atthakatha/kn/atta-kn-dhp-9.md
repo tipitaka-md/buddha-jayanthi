@@ -1,6 +1,4 @@
-# 9. Pāpavaggo
-
-**Sutta aṭṭhakathā / Khuddakanikāyo aṭṭhakathā / Dhammapada-aṭṭhakathā**
+# atta-kn-dhp-9
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-kn-dhp-9.json`)
 > **BJT Book:** Vol. 17

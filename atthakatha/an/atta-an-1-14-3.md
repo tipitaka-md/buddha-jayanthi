@@ -1,6 +1,4 @@
-# Tatiyaetadaggavaggo
-
-**Sutta aṭṭhakathā / Aṅguttaranikāyo aṭṭhakathā / Ekakanipāta-aṭṭhakathā / Etadaggapāḷi**
+# atta-an-1-14-3
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-an-1-14-3.json`)
 > **BJT Book:** Vol. 14

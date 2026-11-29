@@ -1,6 +1,4 @@
-# Uparipaṇṇāsa-aṭṭhakathā
-
-**Sutta aṭṭhakathā / Majjhimanikāya aṭṭhakathā**
+# atta-mn-3
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-mn-3.json`)
 > **BJT Book:** Vol. 10

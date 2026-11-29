@@ -1,6 +1,4 @@
-# 5. Bhikkhunīsaṃyuttaṃ
-
-**Sutta aṭṭhakathā / Saṃyuttanikāyo aṭṭhakathā / Sagāthāvagga-aṭṭhakathā**
+# atta-sn-1-5
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-sn-1-5.json`)
 > **BJT Book:** Vol. 11

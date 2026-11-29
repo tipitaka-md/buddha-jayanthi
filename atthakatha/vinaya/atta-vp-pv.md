@@ -1,6 +1,4 @@
-# Parivāra-aṭṭhakathā
-
-**Vinaya aṭṭhakathā**
+# atta-vp-pv
 
 > **Source:** Buddha Jayanthi Tripitaka (`atta-vp-pv.json`)
 > **BJT Book:** Vol. 3
