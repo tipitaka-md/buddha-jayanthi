@@ -80,7 +80,7 @@ Tīhi bhikkhave dhammehi samannāgato paṇḍito veditabbo, katamehi tīhi: kus
 
 7. Tīhi bhikkhave dhammehi samannāgato bālo veditabbo, katamehi tīhi: sāvajjena kāyakammena, sāvajjena vacīkammena, sāvajjena manokammena. Imehi kho bhikkhave tīhi dhammehi samannāgato bālo veditabbo.
 
-Tīhi bhikkhave dhammehi samannāgato paṇḍito veditabbo, katamehi tīhi: anavajjena kāyakammena, anavajjena vacīkammena, anavajjena manokammena. Imehi kho bhikkhave tīhi dhammena samannāgato paṇḍito veditabbo. Tasmātiha -pe- evaṃ hi vo bhikkhave sikkhitabbanti.
+Tīhi bhikkhave dhammehi samannāgato paṇḍito veditabbo, katamehi tīhi: anavajjena kāyakammena, anavajjena vacīkammena, anavajjena manokammena. Imehi kho bhikkhave tīhi dhammehi samannāgato paṇḍito veditabbo. Tasmātiha -pe- evaṃ hi vo bhikkhave sikkhitabbanti.
 
 
 <!-- BJT Page 202 -->
@@ -797,7 +797,7 @@ Assutavā kho puthujjano attanā maraṇadhammo samāno maraṇaṃ anatīto par
 
 Tayo’me bhikkhave madā. Katame tayo: yobbanamado, ārogyamado, jīvitamado. Yobbanamadamatto vā bhikkhave assutavā puthujjano kāyena duccaritaṃ carati, vācāya duccaritaṃ carati, manasā duccaritaṃ carati. So kāyena duccaritaṃ caritvā, vācāya duccaritaṃ caritvā, manasā duccaritaṃ caritvā kāyassa bhedā parammaraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati. Ārogyamadamatto vā bhikkhave assutavā puthujjano -pe- jīvitamadamatto vā bhikkhave assutavā puthujjano kāyena duccaritaṃ carati, vācāya duccaritaṃ carati, manasā duccaritaṃ carati. So kāyena duccaritaṃ caritvā, vācāya duccaritaṃ caritvā, manasā duccaritaṃ caritvā kāyassa bhedā parammaraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati.
 
-Yobbanamadamatto vā bhikkhave bhikkhu sikkhaṃ paccakkhāya hīnāyāvattati. Ārogyamadamatto vā bhikkhave bhikkhu sikkhaṃ paccakāya hīnāyāvattati, jīvitamadamatto vā bhikkhave bhikkhu sikkhaṃ paccakkhāya hīnāyāvattatīti.
+Yobbanamadamatto vā bhikkhave bhikkhu sikkhaṃ paccakkhāya hīnāyāvattati. Ārogyamadamatto vā bhikkhave bhikkhu sikkhaṃ paccakkhāya hīnāyāvattati, jīvitamadamatto vā bhikkhave bhikkhu sikkhaṃ paccakkhāya hīnāyāvattatīti.
 
 36. Vyādhidhammā jarādhammā atho maraṇadhammino,  
 Yathā dhammā tathā santā jigucchanti puthujjanā.

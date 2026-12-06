@@ -86,7 +86,7 @@ Nāhaṃ bhikkhave aññaṃ ekaphoṭṭhabbampi samanupassāmi, yaṃ evaṃ i
 
 **[sāvatthinidānaṃ]**
 
-Nāhaṃ bhikkhave aññaṃ ekadhammampi samanupassāmi, yena anuppanno vā kāmacchando uppajjati, uppanno vā kāmacchando bhiyyobhāvāya vepullāya saṃvattati, yathayidaṃ bhikkhave subhanimittaṃ. Subhanimittaṃ bhikkhave ayoniso manasi karoto anuppanno ceva kāmacchando uppajjati, uppanno ca kāmacchando bhiyyobhāvāya vepullāya saṃvattatī.
+Nāhaṃ bhikkhave aññaṃ ekadhammampi samanupassāmi, yena anuppanno vā kāmacchando uppajjati, uppanno vā kāmacchando bhiyyobhāvāya vepullāya saṃvattati, yathayidaṃ bhikkhave subhanimittaṃ. Subhanimittaṃ bhikkhave ayoniso manasi karoto anuppanno ceva kāmacchando uppajjati, uppanno ca kāmacchando bhiyyobhāvāya vepullāya saṃvattatīti.
 
 ##### 1. 2. 2.
 
@@ -362,7 +362,7 @@ Nāhaṃ bhikkhave aññaṃ ekadhammampi samanupassāmi, yena anuppannā vā ku
 
 ##### 1. 7. 2.
 
-Nāhaṃ bhikkhave aññaṃ ekadhammampi samanupassāmi, yena anuppannā vā akusalā dhammā uppajjanti, uppannā vā kusalā dhammā parihāyanti, yathayidaṃ bhikkhave mahicchatā. Mahicchassa bhikkhave anuppannā ceva akusalā dhammā uppajjanti, uppannā ca kusalā dhammā parihāyantī.
+Nāhaṃ bhikkhave aññaṃ ekadhammampi samanupassāmi, yena anuppannā vā akusalā dhammā uppajjanti, uppannā vā kusalā dhammā parihāyanti, yathayidaṃ bhikkhave mahicchatā. Mahicchassa bhikkhave anuppannā ceva akusalā dhammā uppajjanti, uppannā ca kusalā dhammā parihāyantīti.
 
 ##### 1. 7. 3.
 
@@ -476,7 +476,7 @@ Nāhaṃ bhikkhave aññaṃ ekadhammampi samanupassāmi, yo evaṃ mahato anatt
 
 ##### 1. 9. 2.
 
-Nāhaṃ bhikkhave aññaṃ ekadhammampi samanupassāmi, yo evaṃ mahato atthāya saṃvattati, yathayidaṃ bhikkhave appamādo. Appapamādo bhikkhave mahato atthāya saṃvattatīti.
+Nāhaṃ bhikkhave aññaṃ ekadhammampi samanupassāmi, yo evaṃ mahato atthāya saṃvattati, yathayidaṃ bhikkhave appamādo. Appamādo bhikkhave mahato atthāya saṃvattatīti.
 
 ##### 1. 9. 3.
 
@@ -652,7 +652,7 @@ Nāhaṃ bhikkhave aññaṃ ekadhammampi samanupassāmi, yo evaṃ saddhammassa
 
 ##### 1. 10. 21-30.
 
-Nāhaṃ bhikkhave aññaṃ ekadhammampi samanupassāmi, yā evaṃ saddhammassa sammosāya antaradhānāya saṃvattati, yathayidaṃ bhikkhave mahicchatā -pe- appicchatā -pe- asantuṭṭhitā -pe- santuṭṭhitā -pe- ayonisomanasikāro -pe- yonisomanasikāro -pe- asampajaññaṃ -pe- sampajaññaṃ -pe- pāpamittatā -pe- kalyāṇamittatā. Kalyāṇamittatā bhikkhave saddhammassa ṭhitiyā asammosāya antaradhānāya saṃvattatīti.
+Nāhaṃ bhikkhave aññaṃ ekadhammampi samanupassāmi, yā evaṃ saddhammassa sammosāya antaradhānāya saṃvattati, yathayidaṃ bhikkhave mahicchatā -pe- appicchatā -pe- asantuṭṭhitā -pe- santuṭṭhitā -pe- ayonisomanasikāro -pe- yonisomanasikāro -pe- asampajaññaṃ -pe- sampajaññaṃ -pe- pāpamittatā -pe- kalyāṇamittatā. Kalyāṇamittatā bhikkhave saddhammassa ṭhitiyā asammosāya anantaradhānāya saṃvattatīti.
 
 ##### 1. 10. 31.
 
@@ -1042,7 +1042,7 @@ Nāhaṃ bhikkhave aññaṃ ekadhammampi samanupassāmi, yaṃ evaṃ mahāsāv
 
 ##### 1. 16. 3. 4.
 
-Nāhaṃ bhikkhave aññaṃ ekapuggalampi samanupassāmi, yo evaṃ bahujanāhitāya paṭipanno bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṃ, yathayidaṃ bhikkhave makkhalī moghapuriso. Seyyathāpi bhikkhave nadīmukhe khipaṃ[^p68-2] oḍḍeyya bahunnaṃ macchānaṃ ahitāya dukkhāya anatthāya vyasanāya. Evameva kho bhikkhave makkhalī moghapuriso manussakhipaṃ maññe loke uppanno bahunnaṃ sattānaṃ ahitāya dukkhāya anatthāyāya vyasanāyāti.
+Nāhaṃ bhikkhave aññaṃ ekapuggalampi samanupassāmi, yo evaṃ bahujanāhitāya paṭipanno bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṃ, yathayidaṃ bhikkhave makkhalī moghapuriso. Seyyathāpi bhikkhave nadīmukhe khipaṃ[^p68-2] oḍḍeyya bahunnaṃ macchānaṃ ahitāya dukkhāya anatthāya vyasanāya. Evameva kho bhikkhave makkhalī moghapuriso manussakhipaṃ maññe loke uppanno bahunnaṃ sattānaṃ ahitāya dukkhāya anatthāya vyasanāyāti.
 
 ##### 1. 16. 3. 5.
 
@@ -1426,7 +1426,7 @@ Amataṃ te bhikkhave nappamādiṃsu, ye kāyagatāsatiṃ nappamādiṃsu.
 
 Amataṃ tesaṃ bhikkhave pammuṭṭhaṃ, yesaṃ kāyagatāsati pammuṭṭhā.
 
-Amataṃ tesaṃ bhikkhave apammuṭṭhaṃ, yesaṃ kāyagatāsati apammuṭṭhāti.
+Amataṃ tesaṃ bhikkhave apammuṭṭhaṃ, yesaṃ kāyagatāsati apammuṭṭhā.
 
 Amataṃ tesaṃ bhikkhave anāsevitaṃ, yesaṃ kāyagatāsati anāsevitā.
 

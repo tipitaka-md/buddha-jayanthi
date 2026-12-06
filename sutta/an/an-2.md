@@ -496,7 +496,7 @@ Atthi brāhmaṇa lokasmiṃ yo imañceva kāmarāgavinivesavinibandhapaligedhap
 
 [ārāmadaṇḍo:]
 
-Ko pana so bho kaccāna, lokasmiṃ yo imañceva kāmagarāgavinivesavinibandhapaligedhapariyuṭṭhānajjhosānaṃ samatikkanto, imañca diṭṭhirāgavinivesavinibandhapaligedhapariyuṭṭhānajjhosānaṃ samatikkantoti?
+Ko pana so bho kaccāna, lokasmiṃ yo imañceva kāmarāgavinivesavinibandhapaligedhapariyuṭṭhānajjhosānaṃ samatikkanto, imañca diṭṭhirāgavinivesavinibandhapaligedhapariyuṭṭhānajjhosānaṃ samatikkantoti?
 
 [mahākaccāno:]
 
@@ -518,7 +518,7 @@ Abhikkantaṃ bho kaccāna -pe- seyyathāpi bho kaccāna nikkujjitaṃ vā ukkuj
 
 Sutaṃ metaṃ bho kaccāna, na samaṇo kaccāno brāhmaṇe jiṇṇe vuddhe mahallake addhagate vayo anuppatte abhivādeti vā paccuṭṭheti vā āsanena vā nimantetīti. Tayidaṃ bho kaccāna, tatheva, nahi bhavaṃ kaccāno brāhmaṇe jiṇṇe vuddhe mahallake addhagate vayo anuppatte abhivādeti vā paccuṭṭheti vā āsanena vā nimanteti. Tayidaṃ bho kaccāna na sampannamevāti.
 
-Atthi brāhmaṇa, tena bhagavatā jānatā passatā arahatā sammāsambuddhena vuddhabhūmi ca akkhātā daharabhūmi ca. Vuddho cepi brāhmaṇa hoti āsītiko vā nāvutiko vā vassasatiko vā jātiyā, so ca kāme paribhuñjati, kāmamajjhāvasati, kāmapariḷāhena pariḍayhati, kāmavitakkehi khajjati, kāmapariyesanāya ussukko. Atha kho so bālo[^p132-star] ttheva saṅkhaṃ gacchati. Daharo cepi brāhmaṇa, hoti yuvā susukālakeso bhadrena yobbanena samannāgato paṭhamena vayasā. So ca na kāme paribhuñjati, na kāmamajjhāvasati, na kāmapariḷāhena pariḍayhati, na kāmavitakkehi khajjati, na kāmapariyesanāya ussukko. Atha kho so paṇḍito therotveva saṅkhaṃ gacchatīti.
+Atthi brāhmaṇa, tena bhagavatā jānatā passatā arahatā sammāsambuddhena vuddhabhūmi ca akkhātā daharabhūmi ca. Vuddho cepi brāhmaṇa hoti āsītiko vā nāvutiko vā vassasatiko vā jātiyā, so ca kāme paribhuñjati, kāmamajjhāvasati, kāmapariḷāhena pariḍayhati, kāmavitakkehi khajjati, kāmapariyesanāya ussukko. Atha kho so bālo[^p132-star] tveva saṅkhaṃ gacchati. Daharo cepi brāhmaṇa, hoti yuvā susukālakeso bhadrena yobbanena samannāgato paṭhamena vayasā. So ca na kāme paribhuñjati, na kāmamajjhāvasati, na kāmapariḷāhena pariḍayhati, na kāmavitakkehi khajjati, na kāmapariyesanāya ussukko. Atha kho so paṇḍito therotveva saṅkhaṃ gacchatīti.
 
 Evaṃ vutte kaṇḍarāyaṇo brāhmaṇo uṭṭhāyāsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā daharānaṃ sudaṃ bhikkhūnaṃ pāde sirasā vandati : vuddhā bhavanto vuddhabhūmiyaṃ ṭhitā. Daharā mayaṃ daharabhūmiyaṃ ṭhitāti. Abhikkantaṃ bho kaccāna -pe- upāsakaṃ maṃ bhavaṃ kaccāno dhāretu ajjatagge pāṇupetaṃ saraṇaṃ gatanti.
 
@@ -751,7 +751,7 @@ Idha bhikkhave therassa bhikkhuno evaṃ hoti : theropi maṃ na vadeyya, majjhi
 
 Kathañca bhikkhave santasannivāso hoti: kathañca santo sannivasanti:
 
-Idha bhikkhave therassa bhikkhuno evaṃ hoti : theropi maṃ vadeyya, majjhimopi maṃ vadeyya. Navopi maṃ vadeyya, therampahaṃ vadeyyaṃ, majjhimampahaṃ vadeyyaṃ, navampahaṃ vadeyyaṃ. Thero cepi maṃ vadeyya, hitānukampī maṃ vadeyya, no ahitānukappī, sādhūti naṃ vadeyyaṃ, na viheseyyaṃ passampissa paṭikareyyaṃ. Majjhimo cepi maṃ vadeyya, navo cepi maṃ vadeyya hitānukampī maṃ vadeyya, no ahitānukampī, sādhūti naṃ vadeyyaṃ, na naṃ viheseyyaṃ, passampissa paṭikareyyaṃ. Majjhimassapi bhikkhuno evaṃ hoti -pe- navassapi bhikkhuno evaṃ hoti: theropi maṃ vadeyya, majjhimopi maṃ vadeyya, navopi maṃ vadeyya, therampahaṃ vadeyyaṃ, majjhimampahaṃ vadeyyaṃ, navampahaṃ vadeyyaṃ. Thero cepi maṃ vadeyya, hitānukampī maṃ vadeyya, no ahitānukampī. Sādhūti naṃ vadeyyaṃ, na naṃ viheseyyaṃ, passampissa paṭikareyyaṃ. Majjhimo cepi maṃ vadeyya, navo cepi maṃ vadeyya, hitānukampī maṃ vadeyya no ahitānukampī. Sādhūti naṃ vadeyyaṃ, na naṃ viheseyyaṃ, passampissa paṭikareyyaṃ. Evaṃ kho bhikkhave santasannivāso hoti. Evaṃ ca[^p152-1] santo sannivasantīti.
+Idha bhikkhave therassa bhikkhuno evaṃ hoti : theropi maṃ vadeyya, majjhimopi maṃ vadeyya. Navopi maṃ vadeyya, therampahaṃ vadeyyaṃ, majjhimampahaṃ vadeyyaṃ, navampahaṃ vadeyyaṃ. Thero cepi maṃ vadeyya, hitānukampī maṃ vadeyya, no ahitānukappī, sādhūti naṃ vadeyyaṃ, na naṃ viheseyyaṃ passampissa paṭikareyyaṃ. Majjhimo cepi maṃ vadeyya, navo cepi maṃ vadeyya hitānukampī maṃ vadeyya, no ahitānukampī, sādhūti naṃ vadeyyaṃ, na naṃ viheseyyaṃ, passampissa paṭikareyyaṃ. Majjhimassapi bhikkhuno evaṃ hoti -pe- navassapi bhikkhuno evaṃ hoti: theropi maṃ vadeyya, majjhimopi maṃ vadeyya, navopi maṃ vadeyya, therampahaṃ vadeyyaṃ, majjhimampahaṃ vadeyyaṃ, navampahaṃ vadeyyaṃ. Thero cepi maṃ vadeyya, hitānukampī maṃ vadeyya, no ahitānukampī. Sādhūti naṃ vadeyyaṃ, na naṃ viheseyyaṃ, passampissa paṭikareyyaṃ. Majjhimo cepi maṃ vadeyya, navo cepi maṃ vadeyya, hitānukampī maṃ vadeyya no ahitānukampī. Sādhūti naṃ vadeyyaṃ, na naṃ viheseyyaṃ, passampissa paṭikareyyaṃ. Evaṃ kho bhikkhave santasannivāso hoti. Evaṃ ca[^p152-1] santo sannivasantīti.
 
 ##### 2. 2. 6. 12.
 
@@ -787,7 +787,7 @@ Idha bhikkhave therassa bhikkhuno evaṃ hoti : theropi maṃ vadeyya, majjhimop
 
 ##### 2. 2. 7. 4.
 
-17. Dvemāni bhikkhave sukhāni. Katamāni dve: sāsavañca sukhaṃ, anāsakhañca sukhaṃ[^p154-2]. Imāni kho bhikkhave dve sukhāni. Etadaggaṃ bhikkhave imesaṃ dvinnaṃ sukhānaṃ yadidaṃ anāsavaṃ sukhanti.
+17. Dvemāni bhikkhave sukhāni. Katamāni dve: sāsavañca sukhaṃ, anāsavañca sukhaṃ[^p154-2]. Imāni kho bhikkhave dve sukhāni. Etadaggaṃ bhikkhave imesaṃ dvinnaṃ sukhānaṃ yadidaṃ anāsavaṃ sukhanti.
 
 ##### 2. 2. 7. 5.
 
@@ -1021,7 +1021,7 @@ Idha bhikkhave therassa bhikkhuno evaṃ hoti : theropi maṃ vadeyya, majjhimop
 
 ##### 2. 2. 10. 15.
 
-62. Dvinnaṃ bhikkhave āsavā vaḍḍhanti. Katamesaṃ dvinnaṃ: yo ca anāpattiyā āpattisaññīa, yo ca āpattiyā anāpattisaññī. Imesaṃ kho bhikkhave dvinnaṃ āsavā vaḍḍhantīti.
+62. Dvinnaṃ bhikkhave āsavā vaḍḍhanti. Katamesaṃ dvinnaṃ: yo ca anāpattiyā āpattisaññī, yo ca āpattiyā anāpattisaññī. Imesaṃ kho bhikkhave dvinnaṃ āsavā vaḍḍhantīti.
 
 ##### 2. 2. 10. 16.
 
@@ -1433,7 +1433,7 @@ Dvīhi bhikkhave dhammehi samannāgato sukhaṃ viharati. Katamehi dvīhi: akkod
 
 ##### 2. 16. 21-25.
 
-Dveme bhikkhave dhammā sekhassa bhikkhuno parihānāya saṃvattanti. Katame dve: kodho ca upanāho ca - makkho ca palāso ca - issā ca macchariyañca - māyā ca sāṭheyyañca - ahirikañca anottappañca. Ime kho bhikkhave dve dhammā sekhassa bhikkhuno parihānāya saṃvattanti.
+Dveme bhikkhave dhammā sekhassa bhikkhuno parihānāya saṃvattanti. Katame dve: kodho ca upanāho ca -pe- makkho ca palāso ca - issā ca macchariyañca - māyā ca sāṭheyyañca - ahirikañca anottappañca. Ime kho bhikkhave dve dhammā sekhassa bhikkhuno parihānāya saṃvattanti.
 
 ##### 2. 16. 26-30.
 
@@ -1487,7 +1487,7 @@ Dveme bhikkhave atthavase paṭicca tathāgatena sāvakānaṃ sikkhāpadaṃ pa
 
 <p align="center">11-300.</p>
 
-Dveme bhikkhave atthavase paṭicca tathāgatena sāvakānaṃ pātimokkhaṃ paññattaṃ -pe- pātimokkhuddeso paññattā -pe- pātimokkhaṭṭhapanaṃ paññattaṃ -pe- pavāraṇā paññattā -pe- pavāraṇaṭṭhapanaṃ paññattaṃ -pe- tajjanīyakammaṃ paññattaṃ -pe- niyassakammaṃ paññattaṃ -pe- pabbājanīyakammaṃ paññattaṃ -pe- paṭisāraṇīyakammaṃ paññattaṃ -pe- ukkhepanīyakammaṃ paññattaṃ -pe- parivāsadānaṃ paññattaṃ -pe- mūlāyapaṭikassanaṃ paññattaṃ -pe- mānattadānaṃ paññattaṃ -pe- abbhānaṃ paññattaṃ -pe- osāraṇīyaṃ paññattaṃ -pe- nissāraṇīyaṃ paññattaṃ -pe- upasampadā paññattā -pe- ñattikammaṃ paññattaṃ -pe- ñattidutiyakammaṃ paññattaṃ -pe- ñatticatutthakammaṃ paññattaṃ -pe- apaññatte paññattaṃ -pe- paññatte anuppaññattaṃ[^p192-2] -pe- sammukhāvinayo paññatto -pe- sativinayo paññatto -pe- amūḷhavinayo paññatto -pe- paṭiññātakaraṇaṃ paññattaṃ -pe- yebhuyyasikā paññattā -pe- tassa pāpiyasikā paññattā -pe- tiṇavatthārako paññatto.
+Dveme bhikkhave atthavase paṭicca tathāgatena sāvakānaṃ pātimokkhaṃ paññattaṃ -pe- pātimokkhuddesā paññattā -pe- pātimokkhaṭṭhapanaṃ paññattaṃ -pe- pavāraṇā paññattā -pe- pavāraṇaṭṭhapanaṃ paññattaṃ -pe- tajjanīyakammaṃ paññattaṃ -pe- niyassakammaṃ paññattaṃ -pe- pabbājanīyakammaṃ paññattaṃ -pe- paṭisāraṇīyakammaṃ paññattaṃ -pe- ukkhepanīyakammaṃ paññattaṃ -pe- parivāsadānaṃ paññattaṃ -pe- mūlāyapaṭikassanaṃ paññattaṃ -pe- mānattadānaṃ paññattaṃ -pe- abbhānaṃ paññattaṃ -pe- osāraṇīyaṃ paññattaṃ -pe- nissāraṇīyaṃ paññattaṃ -pe- upasampadā paññattā -pe- ñattikammaṃ paññattaṃ -pe- ñattidutiyakammaṃ paññattaṃ -pe- ñatticatutthakammaṃ paññattaṃ -pe- apaññatte paññattaṃ -pe- paññatte anuppaññattaṃ[^p192-2] -pe- sammukhāvinayo paññatto -pe- sativinayo paññatto -pe- amūḷhavinayo paññatto -pe- paṭiññātakaraṇaṃ paññattaṃ -pe- yebhuyyasikā paññattā -pe- tassa pāpiyasikā paññattā -pe- tiṇavatthārako paññatto.
 
 
 <!-- BJT Page 194 -->
